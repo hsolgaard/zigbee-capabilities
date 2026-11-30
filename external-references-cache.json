@@ -27,7 +27,7 @@
       "buy_candidate": null
     },
     "_TZ3000_famkxci2|TS0043": {
-      "searched_at": "2026-11-01",
+      "searched_at": "2026-11-30",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -580,7 +580,7 @@
       "buy_candidate": null
     },
     "Paulmann lamp|CCT Light": {
-      "searched_at": "2026-10-31",
+      "searched_at": "2026-11-30",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1159,5 +1159,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-11-28T10:56:15.078Z"
+  "generated_at": "2026-11-30T22:49:13.284Z"
 }
