@@ -91,6 +91,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3210_n0wbkysi|TS0003": {
+      "searched_at": "2026-11-30",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3290_gnl5a6a5xvql7c2a|TS1201": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -238,6 +243,11 @@
     },
     "IKEA of Sweden|Remote Control N2": {
       "searched_at": "2026-11-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "IKEA of Sweden|RODRET Dimmer": {
+      "searched_at": "2026-11-30",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1159,5 +1169,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-11-30T22:49:13.284Z"
+  "generated_at": "2026-11-30T22:50:37.583Z"
 }
