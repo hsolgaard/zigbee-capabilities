@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:49:16.121Z",
+  "generated_at": "2026-11-30T22:50:21.777Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -172,36 +172,6 @@
       ]
     },
     {
-      "id_hex": "0xfc11",
-      "seen_on": [
-        {
-          "manufacturer": "eWeLink",
-          "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
-          "count": 1
-        },
-        {
-          "manufacturer": "eWeLink",
-          "model": "SNZB-02P",
-          "count": 1
-        },
-        {
-          "manufacturer": "eWeLink",
-          "model": "SWITCH-ZR03-1",
-          "count": 1
-        },
-        {
-          "manufacturer": "sengled",
-          "model": "E1F-N5E",
-          "count": 1
-        },
-        {
-          "manufacturer": "SONOFF",
-          "model": "SNZB-03PR2",
-          "count": 1
-        }
-      ]
-    },
-    {
       "id_hex": "0xfc01",
       "seen_on": [
         {
@@ -227,6 +197,41 @@
         {
           "manufacturer": "LEDVANCE",
           "model": "A19 W 10 year",
+          "count": 1
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xfc11",
+      "seen_on": [
+        {
+          "manufacturer": "eWeLink",
+          "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
+          "count": 1
+        },
+        {
+          "manufacturer": "eWeLink",
+          "model": "SNZB-02P",
+          "count": 1
+        },
+        {
+          "manufacturer": "eWeLink",
+          "model": "SWITCH-ZR03-1",
+          "count": 1
+        },
+        {
+          "manufacturer": "sengled",
+          "model": "E1F-N5E",
+          "count": 1
+        },
+        {
+          "manufacturer": "SONOFF",
+          "model": "SNZB-03PR2",
           "count": 1
         }
       ]
@@ -332,6 +337,16 @@
         {
           "manufacturer": "LEDVANCE",
           "model": "PLUG EU EM T",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xfc08",
+      "seen_on": [
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG",
           "count": 1
         }
       ]
