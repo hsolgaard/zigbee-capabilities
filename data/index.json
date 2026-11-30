@@ -24235,7 +24235,19 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "rodret-dimmer",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Ikea_E2201.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "RODRET Dimmer",
+      "manufacturer": {
+        "url": "https://www.ikea.com/pt/en/p/rodret-wireless-dimmer-power-switch-smart-white-20528128/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "1.0.47",
     "scan_count": 1,
