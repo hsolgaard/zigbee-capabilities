@@ -1,0 +1,28 @@
+{
+  "observations": [],
+  "capabilities": {},
+  "behaviour_reports": [
+    {
+      "kind": "behaviour_report",
+      "schema": 1,
+      "behaviour": "group_binding",
+      "manufacturer": "Third Reality, Inc",
+      "model": "3RSB22BZ",
+      "firmware": {
+        "sw_build_id": null,
+        "registry_sw_version": "0x0000002f"
+      },
+      "endpoint": 1,
+      "clusters": [
+        "0x0006"
+      ],
+      "target_count": 3,
+      "result": "works",
+      "card_version": "1.13.4",
+      "provenance": {
+        "submitted_at": "2026-11-30T20:00:29.683Z",
+        "source_issue": 537
+      }
+    }
+  ]
+}
