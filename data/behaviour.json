@@ -488,5 +488,32 @@
       },
       "last_reported": "2026-11-11T23:05:06.306Z"
     }
+  },
+  "third-reality-inc/3rsb22bz": {
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSB22BZ",
+    "group_binding": {
+      "counts": {
+        "works": 1
+      },
+      "by_firmware": {
+        "0x0000002f": {
+          "works": 1
+        }
+      },
+      "by_clusters": {
+        "0x0006": {
+          "counts": {
+            "works": 1
+          },
+          "by_firmware": {
+            "0x0000002f": {
+              "works": 1
+            }
+          }
+        }
+      },
+      "last_reported": "2026-11-30T20:00:29.683Z"
+    }
   }
 }
