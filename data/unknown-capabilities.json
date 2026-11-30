@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T10:55:53.246Z",
+  "generated_at": "2026-11-30T22:49:16.121Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -22,6 +22,11 @@
         {
           "manufacturer": "IKEA of Sweden",
           "model": "LEPTITER Recessed spot light",
+          "count": 1
+        },
+        {
+          "manufacturer": "IKEA of Sweden",
+          "model": "RODRET Dimmer",
           "count": 1
         },
         {
