@@ -539,6 +539,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "LEDVANCE|PLUG": {
+      "searched_at": "2026-12-01",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "LEDVANCE|PLUG EU EM T": {
       "searched_at": "2026-11-26",
       "manufacturer_candidate": null,
@@ -837,6 +842,11 @@
         "evidence": "Third Reality's only Zigbee garage door tilt sensor (Z2M: 3RDTS01056Z); model number not printed on the page",
         "method": "manual research 2026-10-25 (page fetched and checked by hand)"
       },
+      "buy_candidate": null
+    },
+    "Third Reality, Inc|3RSB22BZ": {
+      "searched_at": "2026-12-01",
+      "manufacturer_candidate": null,
       "buy_candidate": null
     },
     "Third Reality, Inc|3RSP02028BZ": {
@@ -1167,7 +1177,11 @@
     "https://www.aqara.com/cn/productDetail/d18": {
       "title": "Aqara - Smart Home Automation Devices for Better Living",
       "shop": true
+    },
+    "https://www.ikea.com/pt/en/p/rodret-wireless-dimmer-power-switch-smart-white-20528128/": {
+      "title": "Smart Light Switches - Smart Dimmer Switch - Remote Switches",
+      "shop": true
     }
   },
-  "generated_at": "2026-11-30T22:50:37.583Z"
+  "generated_at": "2026-12-01T18:09:57.402Z"
 }
