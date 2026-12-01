@@ -358,6 +358,33 @@
       "last_reported": "2026-11-06T22:57:40.306Z"
     }
   },
+  "philips/rwl021": {
+    "manufacturer": "Philips",
+    "model": "RWL021",
+    "group_binding": {
+      "counts": {
+        "stored_ignored": 1
+      },
+      "by_firmware": {
+        "0x43007401": {
+          "stored_ignored": 1
+        }
+      },
+      "by_clusters": {
+        "0x0006,0x0008": {
+          "counts": {
+            "stored_ignored": 1
+          },
+          "by_firmware": {
+            "0x43007401": {
+              "stored_ignored": 1
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-01T17:50:55.574Z"
+    }
+  },
   "repenic-ltd/rs-r03azg": {
     "manufacturer": "Repenic Ltd.",
     "model": "RS-R03AZG",
