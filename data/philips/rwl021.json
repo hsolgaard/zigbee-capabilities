@@ -1,0 +1,29 @@
+{
+  "observations": [],
+  "capabilities": {},
+  "behaviour_reports": [
+    {
+      "kind": "behaviour_report",
+      "schema": 1,
+      "behaviour": "group_binding",
+      "manufacturer": "Philips",
+      "model": "RWL021",
+      "firmware": {
+        "sw_build_id": null,
+        "registry_sw_version": "0x43007401"
+      },
+      "endpoint": 1,
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "target_count": 3,
+      "result": "stored_ignored",
+      "card_version": "1.13.4",
+      "provenance": {
+        "submitted_at": "2026-12-01T17:50:55.574Z",
+        "source_issue": 549
+      }
+    }
+  ]
+}
