@@ -1,0 +1,61 @@
+{
+  "observations": [
+    {
+      "manufacturer": "_TZ3000_xr3htd96",
+      "model": "TS0201",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0001",
+              "0x0003",
+              "0x0402",
+              "0x0405",
+              "0x0000"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0019",
+              "0x000a"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-02T09:07:22.044Z",
+        "card_version": "1.13.4",
+        "source_issue": 553
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "last_seen": "2026-12-02T09:07:22.044Z",
+      "manufacturer": "_TZ3000_xr3htd96",
+      "model": "TS0201",
+      "in_clusters": [
+        "0x0001",
+        "0x0003",
+        "0x0402",
+        "0x0405",
+        "0x0000"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0019",
+        "0x000a"
+      ],
+      "clusters": {}
+    }
+  }
+}
