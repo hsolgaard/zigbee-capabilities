@@ -171,10 +171,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "IKEA of Sweden",
-    "checked_model": "TRADFRI on/off switch",
-    "manufacturer": {
-      "url": "https://www.ikea.com/gb/en/p/tradfri-wireless-dimmer-white-00468432/",
-      "confidence": "high"
-    }
+    "checked_model": "TRADFRI on/off switch"
   }
 }

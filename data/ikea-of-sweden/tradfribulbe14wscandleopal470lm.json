@@ -1621,10 +1621,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "IKEA of Sweden",
-    "checked_model": "TRADFRIbulbE14WScandleopal470lm",
-    "manufacturer": {
-      "url": "https://www.ikea.com/gb/en/p/tradfri-led-bulb-e14-470-lumen-wireless-dimmable-white-spectrum-chandelier-opal-white-30517643/",
-      "confidence": "high"
-    }
+    "checked_model": "TRADFRIbulbE14WScandleopal470lm"
   }
 }

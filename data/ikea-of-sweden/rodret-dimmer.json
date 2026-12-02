@@ -699,10 +699,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "IKEA of Sweden",
-    "checked_model": "RODRET Dimmer",
-    "manufacturer": {
-      "url": "https://www.ikea.com/pt/en/p/rodret-wireless-dimmer-power-switch-smart-white-20528128/",
-      "confidence": "high"
-    }
+    "checked_model": "RODRET Dimmer"
   }
 }

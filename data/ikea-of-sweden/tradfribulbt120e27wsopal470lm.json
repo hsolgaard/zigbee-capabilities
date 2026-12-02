@@ -1525,10 +1525,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "IKEA of Sweden",
-    "checked_model": "TRADFRIbulbT120E27WSopal470lm",
-    "manufacturer": {
-      "url": "https://www.ikea.com/cz/en/p/tradfri-led-bulb-e27-470-lumen-wireless-dimmable-white-spectrum-tube-shaped-white-frosted-glass-90461916/",
-      "confidence": "high"
-    }
+    "checked_model": "TRADFRIbulbT120E27WSopal470lm"
   }
 }

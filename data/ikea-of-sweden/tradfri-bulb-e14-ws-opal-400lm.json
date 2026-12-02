@@ -1547,10 +1547,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "IKEA of Sweden",
-    "checked_model": "TRADFRI bulb E14 WS opal 400lm",
-    "manufacturer": {
-      "url": "https://www.ikea.com/kr/en/catalog/products/40318285/",
-      "confidence": "high"
-    }
+    "checked_model": "TRADFRI bulb E14 WS opal 400lm"
   }
 }
