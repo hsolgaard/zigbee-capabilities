@@ -1,0 +1,468 @@
+{
+  "observations": [
+    {
+      "manufacturer": "qa8s8vca",
+      "model": "TS130F-LT",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "profile": "0x0104",
+            "device_type": "0xffff",
+            "in_clusters": [
+              "0x0000",
+              "0x0012",
+              "0xfc01"
+            ],
+            "out_clusters": [
+              "0x0019",
+              "0x0102"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "CustomBasicCluster",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 1,
+                  "name": "1",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 2,
+                  "name": "2",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 3,
+                  "name": "3",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 4,
+                  "name": "4",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 5,
+                  "name": "5",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 6,
+                  "name": "6",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 7,
+                  "name": "7",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 18,
+                  "name": "18",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 16384,
+                  "name": "16384",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 65280,
+                  "name": "65280",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 65281,
+                  "name": "networkIndicator",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 65282,
+                  "name": "multi_press_reset_count",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 65533,
+                  "name": "65533",
+                  "access": "READ|REPORT"
+                }
+              ]
+            },
+            "0x0012": {
+              "name": "CustomMultistateInputCluster",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 74,
+                  "name": "74",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 81,
+                  "name": "81",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 85,
+                  "name": "present_value",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 111,
+                  "name": "111",
+                  "access": "READ|REPORT"
+                }
+              ]
+            },
+            "0xfc01": {
+              "name": "CustomCoverSwitchCluster",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "switch_type",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 1,
+                  "name": "cover_index",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 2,
+                  "name": "reversal",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 3,
+                  "name": "local_mode",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 4,
+                  "name": "binded_mode",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 5,
+                  "name": "long_press_duration",
+                  "access": "READ|WRITE|REPORT"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "profile": "0x0104",
+            "device_type": "0xffff",
+            "in_clusters": [
+              "0x0102"
+            ],
+            "out_clusters": []
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0102": {
+              "name": "Window Covering",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "window_covering_type",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 8,
+                  "name": "current_position_lift_percentage",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 65280,
+                  "name": "moving",
+                  "access": "READ|REPORT"
+                },
+                {
+                  "id": 65281,
+                  "name": "motor_reversal",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 65282,
+                  "name": "open_time",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 65283,
+                  "name": "close_time",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 65284,
+                  "name": "open_deadzone",
+                  "access": "READ|WRITE|REPORT"
+                },
+                {
+                  "id": 65285,
+                  "name": "closed_deadzone",
+                  "access": "READ|WRITE|REPORT"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-02T09:11:27.760Z",
+        "card_version": "1.13.4",
+        "source_issue": 555
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "last_seen": "2026-12-02T09:11:27.760Z",
+      "manufacturer": "qa8s8vca",
+      "model": "TS130F-LT",
+      "in_clusters": [
+        "0x0000",
+        "0x0012",
+        "0xfc01"
+      ],
+      "out_clusters": [
+        "0x0019",
+        "0x0102"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "CustomBasicCluster",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 1,
+              "name": "1",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 2,
+              "name": "2",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 3,
+              "name": "3",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 4,
+              "name": "4",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 5,
+              "name": "5",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 6,
+              "name": "6",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 7,
+              "name": "7",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 18,
+              "name": "18",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 16384,
+              "name": "16384",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 65280,
+              "name": "65280",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 65281,
+              "name": "networkIndicator",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 65282,
+              "name": "multi_press_reset_count",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 65533,
+              "name": "65533",
+              "access": "READ|REPORT"
+            }
+          ]
+        },
+        "0x0012": {
+          "name": "CustomMultistateInputCluster",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 74,
+              "name": "74",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 81,
+              "name": "81",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 85,
+              "name": "present_value",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 111,
+              "name": "111",
+              "access": "READ|REPORT"
+            }
+          ]
+        },
+        "0xfc01": {
+          "name": "CustomCoverSwitchCluster",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "switch_type",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 1,
+              "name": "cover_index",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 2,
+              "name": "reversal",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 3,
+              "name": "local_mode",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 4,
+              "name": "binded_mode",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 5,
+              "name": "long_press_duration",
+              "access": "READ|WRITE|REPORT"
+            }
+          ]
+        }
+      }
+    },
+    "2|unknown": {
+      "endpoint": 2,
+      "firmware": null,
+      "scan_count": 1,
+      "last_seen": "2026-12-02T09:11:27.760Z",
+      "manufacturer": "qa8s8vca",
+      "model": "TS130F-LT",
+      "in_clusters": [
+        "0x0102"
+      ],
+      "out_clusters": [],
+      "clusters": {
+        "0x0102": {
+          "name": "Window Covering",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "window_covering_type",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 8,
+              "name": "current_position_lift_percentage",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 65280,
+              "name": "moving",
+              "access": "READ|REPORT"
+            },
+            {
+              "id": 65281,
+              "name": "motor_reversal",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 65282,
+              "name": "open_time",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 65283,
+              "name": "close_time",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 65284,
+              "name": "open_deadzone",
+              "access": "READ|WRITE|REPORT"
+            },
+            {
+              "id": 65285,
+              "name": "closed_deadzone",
+              "access": "READ|WRITE|REPORT"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
