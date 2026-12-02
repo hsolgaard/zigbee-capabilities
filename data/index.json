@@ -2145,7 +2145,11 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_famkxci2",
-      "checked_model": "TS0043"
+      "checked_model": "TS0043",
+      "manufacturer": {
+        "url": "https://www.loratap.com/products/ss600zb",
+        "confidence": "high"
+      }
     },
     "endpoint": 1,
     "firmware": null,
@@ -2304,7 +2308,11 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_famkxci2",
-      "checked_model": "TS0043"
+      "checked_model": "TS0043",
+      "manufacturer": {
+        "url": "https://www.loratap.com/products/ss600zb",
+        "confidence": "high"
+      }
     },
     "endpoint": 2,
     "firmware": null,
@@ -2369,7 +2377,11 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_famkxci2",
-      "checked_model": "TS0043"
+      "checked_model": "TS0043",
+      "manufacturer": {
+        "url": "https://www.loratap.com/products/ss600zb",
+        "confidence": "high"
+      }
     },
     "endpoint": 3,
     "firmware": null,
@@ -24242,11 +24254,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "RODRET Dimmer",
-      "manufacturer": {
-        "url": "https://www.ikea.com/pt/en/p/rodret-wireless-dimmer-power-switch-smart-white-20528128/",
-        "confidence": "high"
-      }
+      "checked_model": "RODRET Dimmer"
     },
     "endpoint": 1,
     "firmware": "1.0.47",
@@ -26513,11 +26521,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb E12 CWS 450lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/gb/en/p/tradfri-led-bulb-e14-470-lumen-wireless-dimmable-colour-and-white-spectrum-globe-opal-white-70517636/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb E12 CWS 450lm"
     },
     "endpoint": 1,
     "firmware": "1.0.021",
@@ -27639,11 +27643,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb E12 CWS 450lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/gb/en/p/tradfri-led-bulb-e14-470-lumen-wireless-dimmable-colour-and-white-spectrum-globe-opal-white-70517636/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb E12 CWS 450lm"
     },
     "endpoint": 242,
     "firmware": "1.0.021",
@@ -32572,11 +32572,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb E14 WS opal 400lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/kr/en/catalog/products/40318285/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb E14 WS opal 400lm"
     },
     "endpoint": 1,
     "firmware": "2.3.087",
@@ -33347,11 +33343,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb E14 WS opal 400lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/kr/en/catalog/products/40318285/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb E14 WS opal 400lm"
     },
     "endpoint": 242,
     "firmware": "2.3.087",
@@ -40753,11 +40745,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb E27 WS�opal 980lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/ae/en/p/tradfri-led-bulb-e27-980-lumen-wireless-dimmable-white-spectrum-opal-white-10318263/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb E27 WS�opal 980lm"
     },
     "endpoint": 1,
     "firmware": "2.3.095",
@@ -41528,11 +41516,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb E27 WS�opal 980lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/ae/en/p/tradfri-led-bulb-e27-980-lumen-wireless-dimmable-white-spectrum-opal-white-10318263/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb E27 WS�opal 980lm"
     },
     "endpoint": 242,
     "firmware": "2.3.095",
@@ -48750,11 +48734,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI on/off switch",
-      "manufacturer": {
-        "url": "https://www.ikea.com/gb/en/p/tradfri-wireless-dimmer-white-00468432/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI on/off switch"
     },
     "endpoint": 1,
     "firmware": null,
@@ -49065,11 +49045,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRIbulbE14WScandleopal470lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/gb/en/p/tradfri-led-bulb-e14-470-lumen-wireless-dimmable-white-spectrum-chandelier-opal-white-30517643/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRIbulbE14WScandleopal470lm"
     },
     "endpoint": 1,
     "firmware": "1.1.20",
@@ -49885,11 +49861,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRIbulbE14WScandleopal470lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/gb/en/p/tradfri-led-bulb-e14-470-lumen-wireless-dimmable-white-spectrum-chandelier-opal-white-30517643/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRIbulbE14WScandleopal470lm"
     },
     "endpoint": 242,
     "firmware": "1.1.20",
@@ -51447,11 +51419,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRIbulbT120E27WSopal470lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/cz/en/p/tradfri-led-bulb-e27-470-lumen-wireless-dimmable-white-spectrum-tube-shaped-white-frosted-glass-90461916/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRIbulbT120E27WSopal470lm"
     },
     "endpoint": 1,
     "firmware": "1.0.012",
@@ -52211,11 +52179,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRIbulbT120E27WSopal470lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/cz/en/p/tradfri-led-bulb-e27-470-lumen-wireless-dimmable-white-spectrum-tube-shaped-white-frosted-glass-90461916/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRIbulbT120E27WSopal470lm"
     },
     "endpoint": 242,
     "firmware": "1.0.012",
@@ -73784,11 +73748,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "LEDVANCE",
-      "checked_model": "P40 TW Value",
-      "manufacturer": {
-        "url": "https://www.ledvance.com/consumer/products/smart-home/smart-home-products-with-zigbee-technology/smart-home-lamps/classic-lamps-with-zigbee-technology/smart-mini-bulb-tunable-white/index.jsp",
-        "confidence": "high"
-      }
+      "checked_model": "P40 TW Value"
     },
     "endpoint": 1,
     "firmware": "03177310",
@@ -74516,11 +74476,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "LEDVANCE",
-      "checked_model": "P40 TW Value",
-      "manufacturer": {
-        "url": "https://www.ledvance.com/consumer/products/smart-home/smart-home-products-with-zigbee-technology/smart-home-lamps/classic-lamps-with-zigbee-technology/smart-mini-bulb-tunable-white/index.jsp",
-        "confidence": "high"
-      }
+      "checked_model": "P40 TW Value"
     },
     "endpoint": 242,
     "firmware": "03177310",
@@ -77368,7 +77324,11 @@
         "confidence": "high"
       },
       "checked_manufacturer": "LUMI",
-      "checked_model": "lumi.sensor_motion"
+      "checked_model": "lumi.sensor_motion",
+      "manufacturer": {
+        "url": "https://item.mi.com/product/5005.html",
+        "confidence": "high"
+      }
     },
     "endpoint": 1,
     "firmware": null,
@@ -83794,11 +83754,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Schneider Electric",
-      "checked_model": "CH2AX/SWITCH/1",
-      "manufacturer": {
-        "url": "https://www.clipsal.com/products/detail?CatNo=41E2PBSWMZ&itemno=41E2PBSWMZ-VW",
-        "confidence": "high"
-      }
+      "checked_model": "CH2AX/SWITCH/1"
     },
     "endpoint": 1,
     "firmware": "002.005.010 R",
@@ -84209,11 +84165,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Schneider Electric",
-      "checked_model": "CH2AX/SWITCH/1",
-      "manufacturer": {
-        "url": "https://www.clipsal.com/products/detail?CatNo=41E2PBSWMZ&itemno=41E2PBSWMZ-VW",
-        "confidence": "high"
-      }
+      "checked_model": "CH2AX/SWITCH/1"
     },
     "endpoint": 21,
     "firmware": "002.005.010 R",
@@ -84454,11 +84406,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Schneider Electric",
-      "checked_model": "CH2AX/SWITCH/1",
-      "manufacturer": {
-        "url": "https://www.clipsal.com/products/detail?CatNo=41E2PBSWMZ&itemno=41E2PBSWMZ-VW",
-        "confidence": "high"
-      }
+      "checked_model": "CH2AX/SWITCH/1"
     },
     "endpoint": 242,
     "firmware": "002.005.010 R",
@@ -84990,11 +84938,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "sengled",
-      "checked_model": "E11-G13",
-      "manufacturer": {
-        "url": "https://us.sengled.com/products/sengled-smart-led-soft-white-a19-bulb",
-        "confidence": "high"
-      }
+      "checked_model": "E11-G13"
     },
     "endpoint": 1,
     "firmware": null,
@@ -92067,11 +92011,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "SONOFF",
-      "checked_model": "S26R2ZB",
-      "manufacturer": {
-        "url": "https://sonoff.tech/product/smart-plug/s26r2zb/",
-        "confidence": "high"
-      }
+      "checked_model": "S26R2ZB"
     },
     "endpoint": 1,
     "firmware": "2.0.0",
@@ -92300,11 +92240,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "SONOFF",
-      "checked_model": "S26R2ZB",
-      "manufacturer": {
-        "url": "https://sonoff.tech/product/smart-plug/s26r2zb/",
-        "confidence": "high"
-      }
+      "checked_model": "S26R2ZB"
     },
     "endpoint": 13,
     "firmware": "2.0.0",
@@ -92330,11 +92266,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "SONOFF",
-      "checked_model": "S26R2ZB",
-      "manufacturer": {
-        "url": "https://sonoff.tech/product/smart-plug/s26r2zb/",
-        "confidence": "high"
-      }
+      "checked_model": "S26R2ZB"
     },
     "endpoint": 242,
     "firmware": "2.0.0",
