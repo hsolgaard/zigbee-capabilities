@@ -35,6 +35,17 @@ name: Ingest device submission
 on:
   issues:
     types: [opened, labeled]
+  # Run again for one issue: refresh-conflicting-submissions.yml uses this
+  # when a submission's PR conflicts with main (typically two submissions
+  # for a model that's new to the database, the first merged before the
+  # second). Rebuilding from today's main adds it to the merged file
+  # instead. A label added with GITHUB_TOKEN doesn't start a workflow, but
+  # workflow_dispatch does, so this is the way in.
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: "Issue to ingest again, rebuilding its PR from the latest main"
+        required: true
 
 permissions:
   contents: write
@@ -54,7 +65,21 @@ jobs:
             const fs = require("fs");
             const path = require("path");
 
-            const issue = context.payload.issue;
+            const refreshed = context.eventName === "workflow_dispatch";
+            let issue = context.payload.issue;
+            if (refreshed) {
+              const n = Number(context.payload.inputs && context.payload.inputs.issue_number);
+              if (!Number.isInteger(n) || n <= 0) {
+                core.setFailed("issue_number must be a positive whole number");
+                return;
+              }
+              issue = (await github.rest.issues.get({ ...context.repo, issue_number: n })).data;
+              // Only open issues: a closed one was merged or rejected.
+              if (issue.state !== "open" || issue.pull_request) {
+                core.info(`#${n} isn't an open issue, so there's nothing to rebuild.`);
+                return;
+              }
+            }
             const title = issue.title || "";
             const body = issue.body || "";
 
@@ -567,5 +592,7 @@ jobs:
             await github.rest.issues.createComment({
               ...context.repo,
               issue_number: issue.number,
-              body: `Opened/updated #${prNumber} with this data — review and merge to add it, or close the PR to reject it. Merging will close this issue automatically.${contributionSummary}`,
+              body: refreshed
+                ? `Rebuilt #${prNumber} on top of the latest data: another submission for this device was merged first, so this one now adds to it. It can be merged again.${contributionSummary}`
+                : `Opened/updated #${prNumber} with this data — review and merge to add it, or close the PR to reject it. Merging will close this issue automatically.${contributionSummary}`,
             });

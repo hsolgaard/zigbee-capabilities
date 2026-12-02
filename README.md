@@ -109,6 +109,12 @@ from scan `observations`), and the index rebuild summarises all reports into `da
 and per firmware. Reports contain the model, firmware, endpoint, clusters, number of lights and result only: no names,
 areas or addresses. Each issue counts once; identical results from different people count separately.
 
+Two submissions for a model that isn't in the database yet (a binding test and a scan a few minutes apart, say) each
+create the model's file, so once the first is merged the second PR conflicts. After every merge into `main`,
+`.github/workflows/refresh-conflicting-submissions.yml` finds open submission PRs that conflict and runs the ingest
+again for their issue, which rebuilds the PR from the latest `main` and adds the submission to the merged file. To do
+it by hand: **Actions → Ingest device submission → Run workflow**, with the issue number.
+
 ## Device answers
 
 A scan shows what a device says it can do. It can't show how it behaves once it's on someone's network: whether it
