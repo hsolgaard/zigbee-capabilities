@@ -1,0 +1,47 @@
+name: Rebuild conflicting submissions
+
+# After anything is merged into main, finds open submission PRs that now
+# conflict with it and ingests their issue again, which rebuilds the PR
+# from the latest main.
+#
+# The usual cause: two submissions for a model that's new to the database
+# (a binding test and a scan a few minutes apart, say). Each PR creates the
+# model's file from scratch, so once the first is merged the second can't
+# be (an add/add conflict, as on #542 and #552). Ingested again from
+# today's main, it's added to the merged file instead.
+#
+# The index rebuild's own commits to main use GITHUB_TOKEN, which doesn't
+# start workflows, so this runs once per merge, not again for each rebuild.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pull-requests: read
+  actions: write
+
+concurrency:
+  group: refresh-conflicting-submissions
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Rebuild submission PRs that conflict with main
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const path = require("path");
+            const rs = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "refresh-submissions.cjs"));
+            // GitHub works out whether PRs can still be merged in the
+            // background after main changes; give it a head start.
+            const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+            await sleep(20000);
+            const done = await rs.refreshConflicting({ github, repo: context.repo, sleep, log: (m) => core.info(m) });
+            core.info(`Rebuilt: ${done.rebuilt.map((n) => "#" + n).join(", ") || "none"}; fine: ${done.fine.length}; not known yet: ${done.unknown.length}`);
