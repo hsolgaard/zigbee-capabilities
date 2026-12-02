@@ -464,5 +464,10 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "qa8s8vca",
+    "checked_model": "TS130F-LT"
   }
 }
