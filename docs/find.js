@@ -18,6 +18,12 @@ import {
   FIND_GOAL_OPTIONS,
   FIND_GOAL_REDIRECTS,
 } from "./capexplorer.js";
+import { fetchBehaviour, fetchKnownIssues, bindingBadgesHtml, deviceKeyOf, escapeHtml as esc } from "./issues-data.js";
+
+// Binding tests and known issues, shown on each match (loaded after the
+// index; matches work without them).
+let BEHAVIOUR = {};
+let KNOWN = {};
 
 function escapeHtml(s) {
   return String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({
@@ -230,6 +236,18 @@ function evidenceListHtml(clusterEvidence) {
     .join("")}</ul>`;
 }
 
+// What people found when they used it: binding test results, and a
+// warning when the device has known issues.
+function testsLineHtml(m) {
+  const key = deviceKeyOf(m);
+  const badges = bindingBadgesHtml(BEHAVIOUR[key]);
+  const issues = (KNOWN[key] && KNOWN[key].issues) || [];
+  const warn = issues.length
+    ? `<a class="test-badge test-bad" href="issues.html#${esc(key)}">⚠ ${issues.length} known issue${issues.length === 1 ? "" : "s"}</a>`
+    : "";
+  return badges || warn ? `<p class="find-result-tests">${badges} ${warn}</p>` : "";
+}
+
 function resultCardHtml(m) {
   const key = `${m.manufacturerSlug}|${m.modelSlug}`;
   const params = new URLSearchParams({ manufacturer: m.manufacturer || "", model: m.model || "" });
@@ -248,6 +266,7 @@ function resultCardHtml(m) {
         ${starsHtml(m.rating)}
       </div>
       ${evidenceListHtml(m.clusterEvidence)}
+      ${testsLineHtml(m)}
       ${powerLine}
       ${channelsLine}
       <a class="btn btn-small" href="index.html?${params.toString()}#search-section">View device &rarr;</a>
@@ -276,7 +295,7 @@ function runMatch(req) {
       <p class="muted">This does not mean no Zigbee device supports them — only that we don't currently have the
         community evidence. Try removing a requirement above, or contribute a scan if you already own a device you
         think should match.</p>
-      <a class="btn" href="index.html#contribute">Contribute a scan</a>
+      <a class="btn" href="index.html#contribute">Contribute</a>
     </div>`;
     return;
   }
@@ -433,6 +452,12 @@ async function init() {
     )}). Try reloading.</p>`;
     return;
   }
+
+  Promise.all([fetchBehaviour().catch(() => ({})), fetchKnownIssues().catch(() => ({ devices: {} }))]).then(([b, k]) => {
+    BEHAVIOUR = b || {};
+    KNOWN = (k && k.devices) || {};
+    if (resultsCurrentlyShown) renderRequirementsAndMaybeRematch();
+  });
 
   renderGoalGrid();
   wireWizardControls();

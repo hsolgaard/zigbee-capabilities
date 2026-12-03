@@ -83,6 +83,8 @@ jobs:
                   full !== path.join("data", "answers.json") &&
                   full !== path.join("data", "questions.json") &&
                   full !== path.join("data", "network-reports.json") &&
+                  full !== path.join("data", "known-issues.json") &&
+                  full !== path.join("data", "known-issue-links.json") &&
                   full !== path.join("data", "z2m-models.json")
                 ) {
                   out.push(full);
@@ -386,6 +388,7 @@ jobs:
             // data/answers.json — device answers (questions.json) per device,
             // firmware and use; built by .github/scripts/device-answers.cjs.
             const answersFiles = [];
+            const knownIssueDevices = [];
             const allUnresolvedClusters = [];
             const allUnresolvedAttrs = [];
 
@@ -441,6 +444,7 @@ jobs:
                 // anything in recomputeCapabilities()/enrichCapabilities()
                 // above — those only ever look at `existing.observations`.
                 const references = existing.references || null;
+                knownIssueDevices.push({ key: `${manufacturerSlug}/${modelSlug}`, file: existing });
                 if (Array.isArray(existing.device_answers) && existing.device_answers.length) {
                   answersFiles.push({ key: `${manufacturerSlug}/${modelSlug}`, file: existing });
                 }
@@ -541,7 +545,31 @@ jobs:
             const reportsChanged = reportFiles.length > 0 && prevReports !== nextReports;
             if (reportsChanged) fs.writeFileSync("data/network-reports.json", nextReports);
 
-            if (changedFiles === 0 && !indexChanged && !unknownChanged && !behaviourChanged && !answersChanged && !reportsChanged) {
+            // data/known-issues.json — problems people observed, per model and
+            // firmware, with the firmware that fixed or broke each one. Built
+            // by .github/scripts/known-issues.cjs; the only hand-written input
+            // is data/known-issue-links.json (links to existing reports).
+            const knownLib = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "known-issues.cjs"));
+            const readJson = (f, fallback) => {
+              try {
+                return fs.existsSync(f) ? JSON.parse(fs.readFileSync(f, "utf8")) : fallback;
+              } catch (e) {
+                console.log(`Skipping ${f} for known issues: ${e.message}`);
+                return fallback;
+              }
+            };
+            const knownDoc = knownLib.build({
+              devices: knownIssueDevices,
+              questions: readJson("data/questions.json", {}),
+              networkSummary: readJson("data/network-reports.json", {}),
+              links: readJson("data/known-issue-links.json", {}),
+            });
+            const nextKnown = JSON.stringify(knownDoc, null, 2) + "\n";
+            const prevKnown = fs.existsSync("data/known-issues.json") ? fs.readFileSync("data/known-issues.json", "utf8") : null;
+            const knownChanged = prevKnown !== nextKnown;
+            if (knownChanged) fs.writeFileSync("data/known-issues.json", nextKnown);
+
+            if (changedFiles === 0 && !indexChanged && !unknownChanged && !behaviourChanged && !answersChanged && !reportsChanged && !knownChanged) {
               console.log(`Nothing to rebuild — every file's capabilities cache, data/index.json, and data/unknown-capabilities.json were already up to date (${index.length} records).`);
               return;
             }
@@ -556,7 +584,7 @@ jobs:
             await exec.exec("git", [
               "commit",
               "-m",
-              `Rebuild capability index (${index.length} records, ${changedFiles} file(s) recomputed${unknownChanged ? ", unknown-capabilities.json updated" : ""}${behaviourChanged ? ", behaviour.json updated" : ""}${answersChanged ? ", answers.json updated" : ""}${reportsChanged ? ", network-reports.json updated" : ""})`,
+              `Rebuild capability index (${index.length} records, ${changedFiles} file(s) recomputed${unknownChanged ? ", unknown-capabilities.json updated" : ""}${behaviourChanged ? ", behaviour.json updated" : ""}${answersChanged ? ", answers.json updated" : ""}${reportsChanged ? ", network-reports.json updated" : ""}${knownChanged ? ", known-issues.json updated" : ""})`,
             ]);
             await exec.exec("git", ["push", "origin", "HEAD:main"]);
             console.log(`Committed: ${index.length} records in data/index.json, ${changedFiles} file(s) recomputed, ${unknownDoc.unresolved_clusters.length} unresolved cluster(s) and ${unknownDoc.unresolved_attributes.length} unresolved attribute(s) tracked.`);
