@@ -101,6 +101,17 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3210_rcggc0ys|TS0505B": {
+      "searched_at": "2026-12-03",
+      "manufacturer_candidate": {
+        "url": "https://moeshouse.com/products/zigbee-smart-bulb-zb-td5-rcw-gu10-ms",
+        "title": "MOES ZigBee GU10 Led Bulb Light|Smart RGB Colorful Dimmable Lamp",
+        "shop": true,
+        "evidence": "page mentions \"zbtd5rcwgu10\"",
+        "method": "shop search on moeshouse.com"
+      },
+      "buy_candidate": null
+    },
     "_TZ3290_gnl5a6a5xvql7c2a|TS1201": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1194,5 +1205,5 @@
     },
     "https://expo.tuya.com/product/897026": null
   },
-  "generated_at": "2026-12-02T20:27:05.950Z"
+  "generated_at": "2026-12-03T22:35:23.831Z"
 }
