@@ -472,6 +472,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "innr|SP 242": {
+      "searched_at": "2026-12-03",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Inovelli|VZM30-SN": {
       "searched_at": "2026-10-25",
       "manufacturer_candidate": {
@@ -1205,5 +1210,5 @@
     },
     "https://expo.tuya.com/product/897026": null
   },
-  "generated_at": "2026-12-03T22:35:23.831Z"
+  "generated_at": "2026-12-03T22:36:06.208Z"
 }
