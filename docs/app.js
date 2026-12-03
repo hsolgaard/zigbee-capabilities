@@ -25,6 +25,13 @@ import {
 } from "./capexplorer.js";
 import { deviceImageUrl } from "./capexplorer-constants.js";
 import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js";
+import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js";
+
+// Binding tests (data/behaviour.json) and known issues
+// (data/known-issues.json): what people saw when they used the device.
+// Loaded after the index, like the answers; the page works without them.
+let BEHAVIOUR = {};
+let KNOWN = {};
 
 // Device answers (data/questions.json + data/answers.json): how a device
 // behaves in real use, per firmware and use. Loaded after the index and
@@ -151,6 +158,11 @@ async function init() {
       runSearch();
     })
     .catch(() => {}); // answers are extra: the page works without them
+  Promise.all([fetchBehaviour().catch(() => ({})), fetchKnownIssues().catch(() => ({ devices: {} }))]).then(([b, k]) => {
+    BEHAVIOUR = b || {};
+    KNOWN = (k && k.devices) || {};
+    runSearch();
+  });
   renderUnknowns(); // fire-and-forget — its own small section, shouldn't block the rest of the page
 }
 
@@ -446,7 +458,7 @@ function runSearch() {
       <p>No community observations currently match this search.</p>
       <p class="muted">This does not necessarily mean the capability is unsupported — it simply means nobody
         has submitted evidence for it yet.</p>
-      <a class="btn" href="#contribute">Contribute a scan</a>
+      <a class="btn" href="#contribute">Contribute</a>
     </div>`;
     return;
   }
@@ -483,6 +495,8 @@ function runSearch() {
           ${deviceOverviewHtml(r.entries)}
           ${externalReferencesHtml(r.references, r.manufacturer)}
           ${goodForHtml(r.goodFor)}
+          ${knownIssuesPanelHtml(KNOWN[deviceKeyOf(r)], deviceKeyOf(r))}
+          ${bindingTestsHtml(BEHAVIOUR[deviceKeyOf(r)])}
           ${deviceAnswersHtml(r)}
           <div class="techtoggle" data-key="${escapeHtml(key)}">
             ${expanded ? "Hide capabilities ▾" : "View capabilities →"}

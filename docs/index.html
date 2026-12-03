@@ -4,22 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zigbee Capabilities — community device capability database</title>
-<meta name="description" content="Discover what Zigbee devices really support — verified from real community scans, not manufacturer claims.">
+<meta name="description" content="What Zigbee devices really do — observed on real devices by the people who own them, not taken from manufacturer claims.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
     <h1>Zigbee Capabilities</h1>
-    <p class="tagline">Discover what Zigbee devices really support — verified from real community scans, not manufacturer claims.</p>
+    <p class="tagline">What Zigbee devices really do — observed on real devices by the people who own them, not taken from manufacturer claims.</p>
     <p class="stats" id="stats">Loading the community database&hellip;</p>
     <nav class="site-nav">
       <a href="find.html">Find the right device</a>
-      <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a>
-      <a href="https://github.com/hsolgaard/zha-bindings-manager" target="_blank" rel="noopener">ZHA Bindings Manager (Home Assistant card)</a>
+      <a href="issues.html">Known issues</a>
+      <a href="about.html">Using this data</a>
       <a href="clusters.html">Cluster glossary</a>
-      <a href="review.html">External reference review queue</a>
-      <a href="#contribute">Contribute a scan</a>
+      <a href="#contribute">Contribute</a>
+      <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a>
       <label class="photo-toggle" title="Photos are fetched from zigbee2mqtt.io — the same source the ZHA Bindings Manager card's Exploded view uses">
         <input type="checkbox" id="show-photos-toggle"> Show device photos
       </label>
@@ -28,6 +28,21 @@
 </header>
 
 <main class="wrap">
+  <section id="uses-section">
+    <h2>What you can do with this</h2>
+    <div class="use-grid">
+      <a class="use-card" href="find.html"><strong>Choose a device</strong>
+        <span>Can it dim a light without Home Assistant? Does it work with a group? Get a shortlist from what devices were seen doing.</span></a>
+      <a class="use-card" href="about.html#updating"><strong>Check before you update</strong>
+        <span>What a newer firmware changes, and which firmware fixed or broke a known problem.</span></a>
+      <a class="use-card" href="issues.html"><strong>Fix something that stopped working</strong>
+        <span>Known issues by manufacturer, model and firmware: is it the device, or your setup?</span></a>
+      <a class="use-card" href="about.html#manufacturers"><strong>Get a manufacturer to fix it</strong>
+        <span>Evidence per model and firmware, from many homes, to link in a bug report.</span></a>
+    </div>
+    <p class="hint">New here? <a href="about.html">Using this data</a> explains what each part means and what it can't tell you.</p>
+  </section>
+
   <section id="discoveries-section">
     <div id="discoveries"></div>
   </section>
@@ -73,16 +88,28 @@
   </section>
 
   <section id="unknowns-section">
-    <h2>Unidentified capabilities</h2>
+    <details>
+      <summary><strong>Unidentified capabilities</strong> <span class="muted">(for contributors)</span></summary>
     <p class="hint">Manufacturer-specific clusters and attributes the community scans have seen but nobody has put a name to yet, cross-referenced against Zigbee2MQTT and ZHA's own source where possible. If you recognize one of these, a PR to either upstream project (or a note in this database's own issues) helps everyone who scans a similar device next.</p>
     <div id="unknowns-body">Loading&hellip;</div>
+  </details>
   </section>
 
   <section id="contribute">
-    <h2>Contribute a scan</h2>
-    <p>This database only grows through real scans shared by real Home Assistant/ZHA users — there's no other way to add data to it.</p>
-    <p>The easiest way to contribute is the <a href="https://github.com/hsolgaard/zha-bindings-manager" target="_blank" rel="noopener">ZHA Bindings Manager</a> Lovelace card: open a device's exploded view, select <strong>Check supported commands</strong>, then <strong>Share this scan</strong>. The card prepares a pre-filled GitHub issue for you to review and submit under your own GitHub account — nothing is sent automatically, and the shared record never includes your IEEE address, entity IDs, Home Assistant areas, or binding data.</p>
-    <p>Prefer not to use the card? See the <a href="https://github.com/hsolgaard/zigbee-capabilities#readme" target="_blank" rel="noopener">database repo's own README</a> for the raw submission format and schema.</p>
+    <h2>Contribute</h2>
+    <p>The database grows only from what people share. There are four ways to add to it, and each takes about a minute.
+      You review everything before it's submitted, as a GitHub issue under your own account. Nothing that identifies
+      you or your home is included: no IEEE addresses, names, areas or entity IDs.</p>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Share</th><th>How, with <a href="https://github.com/hsolgaard/zha-bindings-manager-integration" target="_blank" rel="noopener">ZHA Bindings Manager</a></th><th>Without it</th></tr></thead>
+      <tbody>
+        <tr><td><strong>A device scan</strong></td><td>In a device's side panel: <strong>Show endpoints&hellip;</strong> &rarr; <strong>Check all endpoints</strong> &rarr; <strong>Share scan to community database</strong>.</td><td>See the <a href="https://github.com/hsolgaard/zigbee-capabilities#readme" target="_blank" rel="noopener">submission format</a>.</td></tr>
+        <tr><td><strong>A binding test</strong></td><td>Run <strong>Set up what this controls&hellip;</strong> for a remote. When its test finishes, it asks you to share the result.</td><td>&mdash;</td></tr>
+        <tr><td><strong>Device answers</strong></td><td><strong>How does it behave?</strong> &rarr; <strong>Answer a few questions</strong> in a device's side panel.</td><td><a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=device-answers.yml" target="_blank" rel="noopener">Answer on GitHub</a>, no app needed.</td></tr>
+        <tr><td><strong>A network report</strong></td><td>With <strong>Record address changes and missed presses</strong> on (an Experimental option), the card offers to share an anonymised report.</td><td>&mdash;</td></tr>
+      </tbody>
+    </table></div>
+    <p class="hint">For contributors and maintainers: <a href="review.html">external reference review queue</a> &middot; <a href="#unknowns-section">unidentified capabilities</a>.</p>
   </section>
 </main>
 

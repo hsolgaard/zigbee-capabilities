@@ -1,0 +1,738 @@
+{
+  "schema": 1,
+  "about": "Problems people observed, per manufacturer, model and firmware, built from this database's own submissions. No entry means nobody has reported a problem, not that a device has none.",
+  "totals": {
+    "devices": 13,
+    "issues": 23,
+    "fixed": 1,
+    "broke": 2
+  },
+  "devices": {
+    "ewelink/snzb-01p": {
+      "manufacturer": "eWeLink",
+      "model": "SNZB-01P",
+      "issues": [
+        {
+          "id": "binding:group_binding",
+          "source": "binding",
+          "kind": "not_scanned",
+          "title": "Group binding accepted but ignored",
+          "summary": "1 binding test (On/Off): accepted but ignored. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
+          "reports": 1,
+          "evidence": [
+            372
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x00002200",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        }
+      ]
+    },
+    "ikea-of-sweden/09ba": {
+      "manufacturer": "IKEA of Sweden",
+      "model": "09BA",
+      "issues": [
+        {
+          "id": "network:missed_presses",
+          "source": "network",
+          "kind": "reported_problem",
+          "title": "Presses missed by directly bound lights",
+          "summary": "5 of 10 presses (50%) weren't followed by the bound light; 0 came after the light's network address had changed.",
+          "reports": 5,
+          "evidence": [],
+          "confirmed": true,
+          "firmware": [],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": false,
+          "links": []
+        }
+      ]
+    },
+    "ikea-of-sweden/remote-control-n2": {
+      "manufacturer": "IKEA of Sweden",
+      "model": "Remote Control N2",
+      "issues": [
+        {
+          "id": "binding:group_binding",
+          "source": "binding",
+          "kind": "contradicts_declaration",
+          "title": "Group binding accepted but ignored",
+          "summary": "1 binding test (On/Off + Level Control): accepted but ignored. The device declares it can send these commands, so this contradicts its own signature.",
+          "reports": 1,
+          "evidence": [
+            490
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x00010024",
+              "bad": 0,
+              "good": 2
+            },
+            {
+              "firmware": "0x02040016",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": {
+            "firmware": "0x02040016",
+            "reports": 1
+          },
+          "worked_on": {
+            "firmware": "0x00010024",
+            "reports": 2
+          },
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        }
+      ]
+    },
+    "ikea-of-sweden/tradfri-on-off-switch": {
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI on/off switch",
+      "issues": [
+        {
+          "id": "binding:direct_binding",
+          "source": "binding",
+          "kind": "contradicts_declaration",
+          "title": "Direct binding accepted but ignored",
+          "summary": "1 binding test (On/Off + Level Control): accepted but ignored. The device declares it can send these commands, so this contradicts its own signature.",
+          "reports": 1,
+          "evidence": [
+            514
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x24040006",
+              "bad": 0,
+              "good": 1
+            },
+            {
+              "firmware": "0x22010631",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": {
+            "firmware": "0x24040006",
+            "reports": 1
+          },
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        },
+        {
+          "id": "binding:group_binding",
+          "source": "binding",
+          "kind": "contradicts_declaration",
+          "title": "Group binding refused",
+          "summary": "1 binding test (On/Off + Level Control): refused. The device declares it can send these commands, so this contradicts its own signature.",
+          "reports": 1,
+          "evidence": [
+            382
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x24040006",
+              "bad": 1,
+              "good": 0
+            },
+            {
+              "firmware": "0x22010631",
+              "bad": 0,
+              "good": 1
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": {
+            "firmware": "0x24040006",
+            "reports": 1
+          },
+          "worked_on": {
+            "firmware": "0x22010631",
+            "reports": 1
+          },
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        },
+        {
+          "id": "network:missed_presses",
+          "source": "network",
+          "kind": "reported_problem",
+          "title": "Presses missed by directly bound lights",
+          "summary": "57 of 963 presses (6%) weren't followed by the bound light; 6 came after the light's network address had changed.",
+          "reports": 57,
+          "evidence": [],
+          "confirmed": true,
+          "firmware": [],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": false,
+          "links": []
+        }
+      ]
+    },
+    "ikea-of-sweden/tradfri-open-close-remote": {
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI open/close remote",
+      "issues": [
+        {
+          "id": "binding:direct_binding",
+          "source": "binding",
+          "kind": "not_scanned",
+          "title": "Direct binding accepted but ignored",
+          "summary": "1 binding test (Level Control): accepted but ignored. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
+          "reports": 1,
+          "evidence": [
+            390
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "24.4.6",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        },
+        {
+          "id": "binding:group_binding",
+          "source": "binding",
+          "kind": "not_scanned",
+          "title": "Group binding accepted but ignored",
+          "summary": "1 binding test (Level Control): accepted but ignored. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
+          "reports": 1,
+          "evidence": [
+            388
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "24.4.6",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        }
+      ]
+    },
+    "ikea-of-sweden/tradfri-remote-control": {
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI remote control",
+      "issues": [
+        {
+          "id": "binding:group_binding",
+          "source": "binding",
+          "kind": "not_scanned",
+          "title": "Group binding refused",
+          "summary": "1 binding test (On/Off + Level Control): refused. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
+          "reports": 1,
+          "evidence": [
+            484
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x24040005",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        }
+      ]
+    },
+    "ikea-of-sweden/tradfri-shortcut-button": {
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI SHORTCUT Button",
+      "issues": [
+        {
+          "id": "binding:direct_binding",
+          "source": "binding",
+          "kind": "not_scanned",
+          "title": "Direct binding only partly works",
+          "summary": "1 binding test (On/Off + Level Control): partly worked. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
+          "reports": 1,
+          "evidence": [
+            394
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x24040006",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        },
+        {
+          "id": "binding:group_binding",
+          "source": "binding",
+          "kind": "not_scanned",
+          "title": "Group binding accepted but ignored",
+          "summary": "1 binding test (On/Off + Level Control): accepted but ignored. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
+          "reports": 1,
+          "evidence": [
+            396
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x24040006",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        }
+      ]
+    },
+    "keen-home-inc/sv01-410-mp-1-1": {
+      "manufacturer": "Keen Home Inc",
+      "model": "SV01-410-MP-1.1",
+      "issues": [
+        {
+          "id": "answers:battery_report",
+          "source": "answers",
+          "kind": "reported_problem",
+          "title": "Is the battery level it reports right? Drops suddenly near the end",
+          "question": "Is the battery level it reports right?",
+          "summary": "Owners answered: Drops suddenly near the end (1).",
+          "reports": 1,
+          "evidence": [
+            474
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x00000012",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        },
+        {
+          "id": "answers:stays_connected",
+          "source": "answers",
+          "kind": "reported_problem",
+          "title": "Does it stay connected? Drops off occasionally",
+          "question": "Does it stay connected?",
+          "summary": "Owners answered: Drops off occasionally (1).",
+          "reports": 1,
+          "evidence": [
+            474
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x00000012",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        }
+      ]
+    },
+    "philips/rwl021": {
+      "manufacturer": "Philips",
+      "model": "RWL021",
+      "issues": [
+        {
+          "id": "binding:direct_binding",
+          "source": "binding",
+          "kind": "not_scanned",
+          "title": "Direct binding accepted but ignored",
+          "summary": "1 binding test (On/Off + Level Control): accepted but ignored. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
+          "reports": 1,
+          "evidence": [
+            551
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x43007401",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        },
+        {
+          "id": "binding:group_binding",
+          "source": "binding",
+          "kind": "not_scanned",
+          "title": "Group binding accepted but ignored",
+          "summary": "1 binding test (On/Off + Level Control): accepted but ignored. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
+          "reports": 1,
+          "evidence": [
+            549
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x43007401",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        }
+      ]
+    },
+    "signify-netherlands-b-v/rwl022": {
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "RWL022",
+      "issues": [
+        {
+          "id": "binding:direct_binding",
+          "source": "binding",
+          "kind": "not_scanned",
+          "title": "Direct binding accepted but ignored",
+          "summary": "1 binding test (On/Off + Level Control): accepted but ignored. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
+          "reports": 1,
+          "evidence": [
+            500
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x02005501",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        }
+      ]
+    },
+    "sonoff/zbm5-1c-80-86": {
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-1C-80/86",
+      "issues": [
+        {
+          "id": "answers:needed_setting",
+          "source": "answers",
+          "kind": "reported_problem",
+          "title": "Did it need a setting changed before it controlled lights directly? It never worked",
+          "question": "Did it need a setting changed before it controlled lights directly?",
+          "summary": "Owners answered: It never worked (1).",
+          "reports": 1,
+          "evidence": [
+            453
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x00001004",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        },
+        {
+          "id": "answers:presses_arrive",
+          "source": "answers",
+          "kind": "reported_problem",
+          "title": "Does every press arrive? Sometimes missed",
+          "question": "Does every press arrive?",
+          "summary": "Owners answered: Sometimes missed (1).",
+          "reports": 1,
+          "evidence": [
+            453
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x00001004",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        },
+        {
+          "id": "answers:rejoins",
+          "source": "answers",
+          "kind": "reported_problem",
+          "title": "If it drops off, does it come back? Only by pairing it again",
+          "question": "If it drops off, does it come back?",
+          "summary": "Owners answered: Only by pairing it again (1).",
+          "reports": 1,
+          "evidence": [
+            453
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x00001004",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        },
+        {
+          "id": "answers:stays_connected",
+          "source": "answers",
+          "kind": "reported_problem",
+          "title": "Does it stay connected? Drops off often",
+          "question": "Does it stay connected?",
+          "summary": "Owners answered: Drops off often (1).",
+          "reports": 1,
+          "evidence": [
+            453
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x00001004",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        },
+        {
+          "id": "answers:wiring",
+          "source": "answers",
+          "kind": "reported_problem",
+          "title": "How is it wired? Without neutral, flickers or has problems",
+          "question": "How is it wired?",
+          "summary": "Owners answered: Without neutral, flickers or has problems (1).",
+          "reports": 1,
+          "evidence": [
+            453
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x00001004",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        }
+      ]
+    },
+    "sonoff/zbm5-3c-80-86": {
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-3C-80/86",
+      "issues": [
+        {
+          "id": "scan:ota_server",
+          "source": "scan",
+          "kind": "signature_fault",
+          "title": "Advertises itself as a firmware update server",
+          "summary": "Its signature lists OTA Upgrade (0x0019) as an input cluster on endpoint 3. A device that answers other devices' search for an update server can capture their update requests, so their firmware updates time out.",
+          "reports": 2,
+          "evidence": [
+            99,
+            124
+          ],
+          "confirmed": true,
+          "firmware": [
+            {
+              "firmware": "1.0.6",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": [
+            {
+              "label": "Zigbee2MQTT issue #33185",
+              "url": "https://github.com/Koenkk/zigbee2mqtt/issues/33185"
+            }
+          ]
+        }
+      ]
+    },
+    "sonoff/zbminir2": {
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "issues": [
+        {
+          "id": "binding:direct_binding",
+          "source": "binding",
+          "kind": "contradicts_declaration",
+          "title": "Direct binding accepted but ignored",
+          "summary": "1 binding test (On/Off): accepted but ignored. The device declares it can send these commands, so this contradicts its own signature.",
+          "reports": 1,
+          "evidence": [
+            460
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x00001008",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        }
+      ]
+    }
+  }
+}

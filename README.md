@@ -156,6 +156,25 @@ that across many networks.
   `data/network-reports.json`: address changes per coordinator and firmware, per device model and firmware, and
   missed presses per remote model, including how many came after the light's address changed.
 
+## Known issues
+
+`data/known-issues.json` lists problems people observed, per manufacturer, model and firmware, built by the index
+rebuild (`.github/scripts/known-issues.cjs`) from what's already in the database:
+
+- **binding tests** that were accepted but ignored, refused or only partly worked;
+- **device answers** that describe a problem (drops off, presses missed, lost its bindings…);
+- **scans**: a mains device whose signature lists the firmware update server cluster (0x0019) as an input, so it can
+  capture other devices' update requests;
+- **firmware**: a standard cluster a newer firmware no longer lists;
+- **network reports**: remotes whose presses a bound light didn't follow.
+
+Each entry says how many reports it rests on, links to the submissions, and, where the firmware versions involved can
+be put in order (1.0.6, 0x00001006 or plain numbers, one kind at a time), the firmware that **fixed** or **broke** it.
+A binding test that fails although the device declares it can send those commands is marked as contradicting the
+device's own signature; one it doesn't declare is marked as probably not supported by design. The only hand-written
+input is `data/known-issue-links.json`, which adds links to existing reports elsewhere. The website shows the list on
+`issues.html` and on each device's card.
+
 ## Zigbee2MQTT model map
 
 `data/z2m-models.json` says which Zigbee2MQTT product code each device belongs to, generated weekly from Zigbee2MQTT's

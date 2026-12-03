@@ -1,0 +1,7 @@
+{
+  "sonoff/zbm5-3c-80-86": {
+    "scan:ota_server": [
+      { "label": "Zigbee2MQTT issue #33185", "url": "https://github.com/Koenkk/zigbee2mqtt/issues/33185" }
+    ]
+  }
+}

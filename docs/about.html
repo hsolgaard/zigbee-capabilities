@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Using this data — Zigbee Capabilities</title>
+<meta name="description" content="How to use the Zigbee Capabilities database: choosing a device, deciding whether to update, finding out why something stopped working, giving manufacturers evidence, and using the data in your own tools.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <h1>Using this data</h1>
+    <p class="tagline">What the database can tell you, how to read it, and what it can't tell you.</p>
+    <nav class="site-nav">
+      <a href="index.html">&larr; Device explorer</a>
+      <a href="find.html">Find the right device</a>
+      <a href="issues.html">Known issues</a>
+      <a href="clusters.html">Cluster glossary</a>
+      <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap about">
+  <section>
+    <p>Zigbee Capabilities collects what real devices do, from people who own them. It answers the questions a box or
+      a product page doesn't: can this remote dim a light on its own, does it work with a group, what does the new
+      firmware change, does it drop off the network? It's free, open and not tied to any one app.</p>
+    <p>Everything comes from four kinds of submission, each tied to the device's firmware:</p>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Submission</th><th>What it tells you</th><th>Where you see it</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Device scan</strong></td><td>What the device declares it can do: which commands it can send to other devices (Output) and which it accepts (Input), per endpoint. Scans can also check which commands the firmware really accepts.</td><td>Each device's card, Compare firmware, Find the right device</td></tr>
+        <tr><td><strong>Binding test</strong></td><td>What happened when someone bound it: it <em>worked</em>, was <em>accepted but ignored</em>, <em>refused</em>, or <em>partly worked</em>.</td><td>"Tested by users" on each card, Find the right device, Known issues</td></tr>
+        <tr><td><strong>Device answers</strong></td><td>What a scan can't show: does it stay connected, do presses arrive, does it keep its bindings, battery life, plus a rating.</td><td>"How it behaves" on each card, Known issues</td></tr>
+        <tr><td><strong>Network report</strong></td><td>Anonymous: network address changes and presses a bound light didn't follow, to find out why some remotes stop working.</td><td>Known issues, and the data files</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="buying">
+    <h2>Before you buy</h2>
+    <p><a href="find.html">Find the right device</a> takes what you want ("dim a light without Home Assistant",
+      "a remote with 4 buttons") and lists the devices that have been seen doing it. Then open a device's card:</p>
+    <ul class="plain-list">
+      <li><strong>Community confidence</strong> (the stars) reflects how many scans there are: 1 star for one scan,
+        up to 5 for 20 or more. "Conflicting" means scans disagree with each other. It isn't a quality rating.</li>
+      <li><strong>Output</strong> is the key fact for direct control: the device declares it can send that command to
+        another device itself. It's the device's own declaration, accurate for the great majority but not proof.
+        <a href="clusters.html">More on Input and Output</a>.</li>
+      <li><strong>Tested by users</strong> is the proof: what happened when people actually bound it.</li>
+      <li><strong>Known issues</strong> on the card are problems owners observed, with the firmware they were seen on.</li>
+    </ul>
+    <p class="example"><strong>Example.</strong> Two SONOFF remotes that look much alike: the SNZB-01M was bound to a
+      group and it worked. The SNZB-01P accepted a group binding, but its presses never reached the lights. One test
+      each so far, so treat it as a strong hint rather than a verdict, but it's something no product page would tell
+      you.</p>
+  </section>
+
+  <section id="updating">
+    <h2>Before you update</h2>
+    <p><a href="index.html#compare-section">Compare firmware</a> shows what changed between two versions of the same
+      device, command by command. <a href="issues.html">Known issues</a> shows which firmware fixed or broke a problem,
+      where people have tested more than one version.</p>
+    <p class="example"><strong>Example.</strong> The IKEA TRÅDFRI on/off switch: on firmware 0x22010631 a direct binding
+      was accepted but ignored, and on 0x24040006 it worked. But a group binding that worked on 0x22010631 was refused
+      on 0x24040006. One test on each version, so not settled yet, but it shows why it's worth checking: an update can
+      fix one thing and break another.</p>
+  </section>
+
+  <section id="broken">
+    <h2>When something stops working</h2>
+    <p>Check <a href="issues.html">Known issues</a> for your model and firmware first: if others have seen the same
+      thing, it's probably the device, not your setup. If nobody has, that's useful too, and your answers would help
+      the next person.</p>
+    <p class="example"><strong>Example.</strong> Some remotes stop controlling a light although the binding is still
+      there. One theory is that the light's network address changed and the remote never heard about it. Network
+      reports test that: across 6 networks so far, 62 presses were missed, and only 6 of them came after the light's
+      address had changed. So far that points away from the theory as the main cause; more reports will settle it.</p>
+  </section>
+
+  <section id="manufacturers">
+    <h2>For manufacturers, and for reporting a problem to one</h2>
+    <p>A forum post saying "my remote stopped working" is easy to dismiss. Records per model and firmware, from
+      different people's devices, are not. Every entry in Known issues links to the submissions behind it, and each
+      device's data is a single file you can link to in a bug report or support ticket.</p>
+    <p class="example"><strong>Example.</strong> Firmware updates kept timing out for devices near a SONOFF ZBM5-3C
+      wall switch. Its scan shows that, on firmware 1.0.6, the 3-gang lists the firmware update server cluster on
+      endpoint 3, so nearby devices ask it for their updates, while the 1- and 2-gang on the same firmware don't. That
+      pointed SONOFF at exactly what needs fixing
+      (<a href="https://github.com/Koenkk/zigbee2mqtt/issues/33185" target="_blank" rel="noopener">Zigbee2MQTT #33185</a>).
+      When a fixed firmware is scanned, its Known issues entry will say "fixed in" by itself.</p>
+  </section>
+
+  <section id="developers">
+    <h2>For developers and other projects</h2>
+    <p>Every record is a plain JSON file in the
+      <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a>
+      repository, fetchable with no account and no API limits:</p>
+    <pre class="code">https://raw.githubusercontent.com/hsolgaard/zigbee-capabilities/main/data/&lt;manufacturer&gt;/&lt;model&gt;.json</pre>
+    <p>Manufacturer and model are lower-case, with anything that isn't a letter or digit turned into a hyphen: SONOFF
+      ZBM5-3C-80/86 is <code>data/sonoff/zbm5-3c-80-86.json</code>. Summary files in <code>data/</code>:</p>
+    <ul class="plain-list">
+      <li><code>index.json</code>: one row per device, endpoint and firmware, with its clusters and commands.</li>
+      <li><code>behaviour.json</code>: binding test results per device and firmware.</li>
+      <li><code>answers.json</code> and <code>questions.json</code>: device answers, and the questions they answer.</li>
+      <li><code>known-issues.json</code>: the Known issues list, with fixed in / broke in.</li>
+      <li><code>network-reports.json</code>: network reports, summarised.</li>
+    </ul>
+    <p>The <a href="https://github.com/hsolgaard/zigbee-capabilities#readme" target="_blank" rel="noopener">README</a>
+      describes each file and the licence. ZHA Bindings Manager uses the same files: it checks a replacement device
+      against them, suggests binding a remote directly or through a group, and compares your firmware with newer ones.</p>
+  </section>
+
+  <section id="limits">
+    <h2>What the data can't tell you</h2>
+    <ul class="plain-list">
+      <li><strong>Missing isn't the same as "no".</strong> A device or result that isn't here means nobody has shared
+        it yet.</li>
+      <li><strong>Declared isn't the same as tested.</strong> Scans show what a device declares. Binding tests and
+        answers show what people saw.</li>
+      <li><strong>One report is one data point.</strong> Known issues say how many reports there are. A result seen by
+        two or more people is much stronger than one.</li>
+      <li><strong>Firmware matters.</strong> Results are per firmware. Where versions are written in ways that can't be
+        put in order, the site won't say which is newer.</li>
+      <li><strong>Mostly from ZHA so far.</strong> Submissions currently come from Home Assistant's ZHA, mostly through
+        ZHA Bindings Manager. Zigbee2MQTT users are welcome to browse; submitting from Zigbee2MQTT isn't possible yet.</li>
+    </ul>
+  </section>
+
+  <section id="help">
+    <h2>Help make it better</h2>
+    <p>Every use above gets better with more submissions. See <a href="index.html#contribute">how to contribute</a>:
+      most take about a minute, and nothing that identifies you or your home is included.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Data is community-submitted and openly licensed — see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository.</p>
+    <p>Not affiliated with the Connectivity Standards Alliance (Zigbee), Home Assistant, or any device manufacturer.</p>
+  </div>
+</footer>
+</body>
+</html>
