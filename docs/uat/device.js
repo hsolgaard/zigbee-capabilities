@@ -10,7 +10,6 @@ import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js";
 import {
   escapeHtml as esc,
   evidenceCounts,
-  evidenceLevel,
   countsText,
   ownerRating,
   ownerRatingHtml,
@@ -160,10 +159,26 @@ function reportUrl(ctx, what = "") {
   return `https://github.com/${CAPABILITY_DB_REPO}/issues/new?${p.toString()}`;
 }
 
+// What would most improve what we know about this device, worked out from
+// the gaps in its evidence. Each prompt says why and links to how.
+function helpPromptsHtml(ctx, c) {
+  const p = [];
+  const sends = ctx.entries.some((e) => (e.out_clusters || []).includes("0x0006"));
+  const b = ctx.behaviour || {};
+  const fwList = [...new Set(ctx.entries.map((e) => e.firmware).filter(Boolean))];
+  if (sends && !b.direct_binding) p.push(["Direct control hasn't been tested", "Its scan says it can switch other devices directly. A binding test shows whether that works.", "contribute.html#test", "How to share a binding test"]);
+  if (sends && !b.group_binding) p.push(["Group control hasn't been tested", "Nobody has tried controlling a group of lights with it yet.", "contribute.html#test", "How to share a binding test"]);
+  if (!c.reports) p.push(["Do you own one?", "Tell us how it behaves day to day: whether presses arrive, whether it stays connected, what works well.", ISSUE_FORM_URL, "Answer a few questions"]);
+  if (!fwList.length) p.push(["Its scans don't record firmware", c.firmware ? "Tests and owner reports name a firmware, but no scan shows what the device declares on it. A new scan would add that." : "No submission records a firmware version, so firmware differences can't be shown yet. A new scan would add it.", "contribute.html#scan", "How to share a scan"]);
+  if (!p.length) return "";
+  return `<section class="help-prompts" id="help"><h2>Help us learn more about this device</h2>
+    <ul>${p.slice(0, 3).map(([t, why, href, cta]) => `<li><strong>${esc(t)}</strong> <span class="muted">${esc(why)}</span> <a href="${esc(href)}"${href.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${esc(cta)} &rarr;</a></li>`).join("")}</ul></section>`;
+}
+
 function render(ctx) {
   const c = evidenceCounts({ entries: ctx.entries, behaviour: ctx.behaviour, answers: ctx.answerDoc });
-  const lvl = evidenceLevel(c);
   const rows = buildRows(ctx);
+  const scanFw = new Set(ctx.entries.map((e) => e.firmware).filter(Boolean)).size;
   const untested = rows.filter((r) => r.tested.untested && r.says.kind !== "none").map((r) => r.need.toLowerCase());
   const rating = ownerRating(ctx.answerDoc);
   const fw = new Set([...ctx.entries.map((e) => e.firmware).filter(Boolean), ...Object.keys((ctx.answerDoc || {}).by_firmware || {})]);
@@ -175,7 +190,7 @@ function render(ctx) {
   document.title = `${ctx.manufacturer} ${ctx.model} - Zigbee Capabilities`;
 
   $("device-body").innerHTML = `
-    <nav class="crumbs small muted"><a href="index.html">Devices</a> › ${esc(ctx.manufacturer)} › ${esc(ctx.model)}</nav>
+    <nav class="crumbs small muted"><a href="devices.html">Devices</a> › ${esc(ctx.manufacturer)} › ${esc(ctx.model)}</nav>
     <header class="dev-head">
       ${img ? `<img class="dev-photo" src="${esc(img)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'dev-photo dev-photo-none'}))">` : `<div class="dev-photo dev-photo-none"></div>`}
       <div class="dev-title">
@@ -186,15 +201,22 @@ function render(ctx) {
       </div>
     </header>
 
-    ${onlyOlderData(ctx.entries) ? `<div class="notice">All we have for this device comes from older scans that don't include firmware details, device type and more. If you have one, please <a href="index.html#contribute">share a new scan</a> so we can fill these in.</div>` : ""}
+    ${onlyOlderData(ctx.entries) ? `<div class="notice">All we have for this device comes from older scans that don't include firmware details, device type and more. If you have one, please <a href="contribute.html">share a new scan</a> so we can fill these in.</div>` : ""}
 
     <nav class="sec-nav small"><a href="#summary">Summary</a> <a href="#firmware">By firmware</a> <a href="#scans">Scan details</a> <a href="#owners">Owner reports</a> <a href="#tests">Binding tests</a> <a href="#problems">Problems</a> <a href="#links">Links</a></nav>
 
-    <section class="ev-box ev-box-${lvl.key}" id="summary">
-      <span class="conf-label">Confidence</span> <strong>${esc(lvl.words)}</strong>
-      <span class="ev-counts">${[c.scans ? `<a href="#scans">${plural(c.scans, "scan")}</a>` : "", c.firmware ? `<a href="#firmware">${plural(c.firmware, "firmware version")}</a>` : "", c.tests ? `<a href="#tests">${plural(c.tests, "binding test")}</a>` : "", c.reports ? `<a href="#owners">${plural(c.reports, "owner report")}</a>` : ""].filter(Boolean).join(" · ") || "no submissions yet"}</span>
-      <p class="small muted">${c.reports + c.tests + c.scans < 4 ? "So far this comes from very few submissions. More scans and reports from other homes make the answers below more reliable." : "Each answer below shows how many submissions it rests on."} <a href="index.html#contribute">Add what you've seen</a></p>
+    <section class="ev-summary" id="summary">
+      <h2 class="sr-only">Evidence</h2>
+      <div class="ev-tiles">
+        <a class="ev-tile" href="#scans"><strong>${plural(c.scans, "scan")}</strong><span>What it declares it can do${scanFw ? `, on ${plural(scanFw, "firmware version")}` : ", firmware not recorded"}</span></a>
+        <a class="ev-tile" href="#tests"><strong>${plural(c.tests, "binding test")}</strong><span>Whether direct or group control actually worked</span></a>
+        <a class="ev-tile" href="#owners"><strong>${plural(c.reports, "owner report")}</strong><span>How it behaves in everyday use</span></a>
+      </div>
+      ${c.conflicting ? `<p class="notice small">Some scans of this device disagree with each other about what it declares. The scan details below show which.</p>` : ""}
+      <p class="small muted">Each answer below says what it rests on. Few submissions means an answer can still change.</p>
     </section>
+
+    ${helpPromptsHtml(ctx, c)}
 
     ${ctx.issues.length ? `<section class="issues-panel"><strong>${plural(ctx.issues.length, "observed problem")}</strong> <a href="#problems">see below</a></section>` : ""}
 
@@ -217,7 +239,7 @@ function render(ctx) {
         <details class="tech"><summary><strong>Every capability the scans recorded</strong></summary>${capabilitiesGroupsHtml(ctx.entries)}</details>
         <details class="tech"><summary><strong>Per endpoint</strong></summary>${technicalHtml(ctx)}</details>
         <p class="small"><a href="${esc(fileUrl)}" target="_blank" rel="noopener">Device data (JSON)</a> · <a href="devices.html?manufacturer=${encodeURIComponent(ctx.manufacturer)}&model=${encodeURIComponent(ctx.model)}#compare-section">Compare two firmware versions command by command</a></p>`
-        : `<p class="muted">Nobody has shared a scan of this device yet. <a href="index.html#contribute">How to share one</a></p>`}
+        : `<p class="muted">Nobody has shared a scan of this device yet. <a href="contribute.html">How to share one</a></p>`}
     </section>
 
     <section id="owners">
@@ -277,7 +299,7 @@ async function init() {
   const behaviour = behaviourAll[key] || null;
   if (!entries.length && !answerDoc && !behaviour) {
     $("device-body").innerHTML = `<h1>${esc(manufacturer)} ${esc(model)}</h1><p>Nobody has shared anything about this device yet.</p>
-      <p><a class="btn" href="index.html#contribute">Be the first</a></p>`;
+      <p><a class="btn" href="contribute.html">Be the first</a></p>`;
     return;
   }
   const first = entries[0] || answerDoc || behaviour || {};

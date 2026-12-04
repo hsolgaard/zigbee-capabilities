@@ -23,7 +23,7 @@ import {
   CAPABILITY_ROLE_EXPLANATION,
   scansOf,
 } from "./capexplorer.js";
-import { makeCtx, cardRows, cardStatus, buildRows, chip } from "./capabilities.js";
+import { makeCtx, cardRows, cardStatus, buildRows, chip, TYPE_FILTERS, typeGroup } from "./capabilities.js";
 import { deviceImageUrl } from "./capexplorer-constants.js";
 import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js";
 import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js";
@@ -188,6 +188,7 @@ function applyDeepLinkFromQueryString() {
   if (params.get("q")) explorer.query = params.get("q");
   if (params.get("need") && NEEDS[params.get("need")]) explorer.need = params.get("need");
   if (["working", "untested", "conflicting"].includes(params.get("evidence"))) explorer.evidence = params.get("evidence");
+  if (TYPE_FILTERS.some(([id]) => id === params.get("type"))) explorer.type = params.get("type");
   if (!manufacturer && !model && !cluster) return false;
   if (manufacturer) search.manufacturer = manufacturer;
   if (model) search.model = model;
@@ -338,6 +339,7 @@ const PAGE = 25;
 const explorer = {
   query: "",
   need: "",
+  type: "",
   evidence: "",
   limit: PAGE,
   view: (() => {
@@ -409,6 +411,16 @@ function bindExplorerControls() {
       runSearch();
     })
   );
+  const ty = document.getElementById("type-filter");
+  if (ty) {
+    ty.innerHTML = `<option value="">Any kind</option>` + TYPE_FILTERS.map(([id, l]) => `<option value="${id}">${escapeHtml(l)}</option>`).join("");
+    ty.value = explorer.type;
+    ty.addEventListener("change", () => {
+      explorer.type = ty.value;
+      explorer.limit = PAGE;
+      runSearch();
+    });
+  }
   const more = document.getElementById("load-more");
   if (more)
     more.addEventListener("click", () => {
@@ -421,6 +433,8 @@ function bindExplorerControls() {
       explorer.query = "";
       explorer.need = "";
       explorer.evidence = "";
+      explorer.type = "";
+      if (ty) ty.value = "";
       explorer.limit = PAGE;
       SEARCH_FIELDS.forEach((f) => (search[f] = ""));
       if (q) q.value = "";
@@ -544,7 +558,7 @@ const evidenceVolume = (c) => c.scans + 2 * c.tests + 2 * c.reports;
 
 function writeUrl() {
   const p = new URLSearchParams(window.location.search);
-  [["q", explorer.query.trim()], ["need", explorer.need], ["evidence", explorer.evidence]].forEach(([k, v]) => (v ? p.set(k, v) : p.delete(k)));
+  [["q", explorer.query.trim()], ["type", explorer.type], ["need", explorer.need], ["evidence", explorer.evidence]].forEach(([k, v]) => (v ? p.set(k, v) : p.delete(k)));
   const qs = p.toString();
   history.replaceState(null, "", `${location.pathname}${qs ? `?${qs}` : ""}${location.hash}`);
 }
@@ -565,6 +579,7 @@ function runSearch() {
     .filter((e) => !need || entryHasNeed(e, need));
   let devices = groupSearchResultsByDevice(matched, INDEX).map((r) => ({ r, info: deviceInfo(r) }));
   if (explorer.evidence) devices = devices.filter((d) => d.info.evidence === explorer.evidence);
+  if (explorer.type) devices = devices.filter((d) => typeGroup(d.info.ctx.typeLabel) === explorer.type);
   const terms = explorer.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
   if (terms.length) {
     devices = devices
@@ -581,14 +596,14 @@ function runSearch() {
   });
   resultsEl.className = `device-list view-${explorer.view}`;
 
-  const filtersOn = terms.length || need || explorer.evidence || SEARCH_FIELDS.some((f) => search[f]);
+  const filtersOn = terms.length || need || explorer.evidence || explorer.type || SEARCH_FIELDS.some((f) => search[f]);
   if (!devices.length) {
     countEl.textContent = "";
     if (moreEl) moreEl.hidden = true;
     resultsEl.innerHTML = `<div class="empty-search">
       <p>No device in the database matches this yet.</p>
       <p class="muted">That doesn't mean no device can do it: only that nobody has shared a scan that shows it.</p>
-      <p>${filtersOn ? `<button type="button" class="btn" id="empty-clear">Clear the filters</button> ` : ""}<a class="btn" href="find.html">Answer a few questions instead</a> <a class="btn" href="index.html#contribute">Share a scan</a></p>
+      <p>${filtersOn ? `<button type="button" class="btn" id="empty-clear">Clear the filters</button> ` : ""}<a class="btn" href="find.html">Answer a few questions instead</a> <a class="btn" href="contribute.html">Share a scan</a></p>
     </div>`;
     const b = document.getElementById("empty-clear");
     if (b) b.addEventListener("click", () => document.getElementById("clear-filters").click());
@@ -596,7 +611,8 @@ function runSearch() {
   }
 
   const shown = devices.slice(0, explorer.limit);
-  const what = [terms.length ? `matching "${explorer.query.trim()}"` : "", need ? `with ${need.label.toLowerCase()}` : "", explorer.evidence ? `(${EVIDENCE_FILTERS.find(([v]) => v === explorer.evidence)[1].toLowerCase()})` : ""].filter(Boolean).join(" ");
+  const typeName = explorer.type ? TYPE_FILTERS.find(([id]) => id === explorer.type)[1].toLowerCase() : "";
+  const what = [typeName ? `(${typeName})` : "", terms.length ? `matching "${explorer.query.trim()}"` : "", need ? `with ${need.label.toLowerCase()}` : "", explorer.evidence ? `(${EVIDENCE_FILTERS.find(([v]) => v === explorer.evidence)[1].toLowerCase()})` : ""].filter(Boolean).join(" ");
   countEl.textContent = `${devices.length} device${devices.length === 1 ? "" : "s"}${what ? ` ${what}` : ""}. ${terms.length ? "Best match first." : "Most evidence first."}${shown.length < devices.length ? ` Showing ${shown.length}.` : ""}`;
   if (moreEl) {
     moreEl.hidden = shown.length >= devices.length;

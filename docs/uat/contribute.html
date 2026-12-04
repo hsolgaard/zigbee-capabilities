@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Contribute - Zigbee Capabilities</title>
+<meta name="description" content="What Zigbee devices really do - observed on real devices by the people who own them, not taken from manufacturer claims.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a> <span class="uat-tag" title="Test version 4, 4 Dec 2026">UAT 4</span></p>
+    <h1>Contribute</h1>
+    <p class="tagline">Everything on this site comes from what owners share. You don't need to know anything about Zigbee to help: telling us how a device behaves is as useful as a technical scan.</p>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="find.html">Find the right device</a>
+      <a href="devices.html">Explore devices</a>
+      <a href="insights.html">Real-world insights</a>
+      <a href="manufacturers.html">For manufacturers</a>
+      <a href="contribute.html" aria-current="page">Contribute</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap about">
+  <section id="experience">
+    <h2>Share your experience</h2>
+    <p>Answer a few questions about a device you own: does every press arrive, does it stay connected, did a firmware update change anything, would you recommend it. Your answers appear on the device's page, counted with everyone else's.</p>
+    <p><a class="btn" href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=device-answers.yml" target="_blank" rel="noopener">Answer on GitHub</a> <span class="muted">No app needed, any Zigbee setup (ZHA, Zigbee2MQTT or another).</span></p>
+    <p class="hint">With <a href="https://github.com/hsolgaard/zha-bindings-manager-integration" target="_blank" rel="noopener">ZHA Bindings Manager</a>: in a device's side panel, <strong>How does it behave?</strong> &rarr; <strong>Answer a few questions</strong>. It fills in the model and firmware for you.</p>
+  </section>
+
+  <section id="test">
+    <h2>Share a test result</h2>
+    <p>A binding test shows whether a remote or switch really can control a light or group directly, so Home Assistant doesn't have to handle each press. This is the evidence that matters most when choosing a device, and the one we have least of.</p>
+    <p>With <a href="https://github.com/hsolgaard/zha-bindings-manager-integration" target="_blank" rel="noopener">ZHA Bindings Manager</a>: run <strong>Set up what this controls&hellip;</strong> for a remote. When its test finishes, it asks whether to share the result.</p>
+    <p class="hint">Not available for Zigbee2MQTT yet.</p>
+  </section>
+
+  <section id="scan">
+    <h2>Share device data</h2>
+    <p>A scan records what a device declares it can do: which commands it sends and accepts, on which firmware. It's the starting point for every device page.</p>
+    <p>With <a href="https://github.com/hsolgaard/zha-bindings-manager-integration" target="_blank" rel="noopener">ZHA Bindings Manager</a>: in a device's side panel, <strong>Show endpoints&hellip;</strong> &rarr; <strong>Check all endpoints</strong> &rarr; <strong>Share scan to community database</strong>.</p>
+    <p class="hint">Without it: see the <a href="https://github.com/hsolgaard/zigbee-capabilities#readme" target="_blank" rel="noopener">submission format</a>. A Zigbee2MQTT tool is planned.</p>
+  </section>
+
+  <section id="network">
+    <h2>Share network observations</h2>
+    <p>How often presses from a remote don't reach the lights it's bound to, and whether that follows a light changing its network address. It helps show how reliable devices are in real networks, which is hard to test any other way.</p>
+    <p>With <a href="https://github.com/hsolgaard/zha-bindings-manager-integration" target="_blank" rel="noopener">ZHA Bindings Manager</a>: turn on <strong>Record address changes and missed presses</strong> (an Experimental option). The card offers to share an anonymised report.</p>
+  </section>
+
+  <section id="privacy">
+    <h2>What is shared</h2>
+    <ul class="plain-list">
+      <li>You see everything before it's sent, and it's sent as a GitHub issue under your own account. <strong>Your GitHub username is public.</strong></li>
+      <li>The technical data never includes Zigbee or IP addresses, device or area names, or Home Assistant entity IDs.</li>
+      <li>Everything shared is published as open data (CC0). <a href="about.html#privacy">More about the data</a>.</li>
+    </ul>
+  </section>
+
+  <section id="developers">
+    <h2>For developers</h2>
+    <p>Recognise a manufacturer-specific cluster? <a href="devices.html#unknowns-section">Unidentified capabilities</a> lists the ones nobody has named yet.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="small">UAT version 4 (4 Dec 2026)</p>
+    <p class="footer-links"><a href="about.html">Understanding the evidence</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
+    <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
+    <p>Data is community-submitted and openly licensed - see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository for the full dataset, schema, and license.</p>
+    <p>Coverage is limited to devices someone has scanned and shared. An empty result usually means nobody has shared evidence yet; where a device was tested and something didn't work, the site says so.</p>
+    <p>Not affiliated with the Connectivity Standards Alliance (Zigbee), Home Assistant, or any device manufacturer.</p>
+  </div>
+</footer>
+
+</body>
+</html>

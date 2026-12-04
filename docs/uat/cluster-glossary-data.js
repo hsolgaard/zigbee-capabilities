@@ -46,7 +46,7 @@ export const CLUSTER_GLOSSARY = {
     asInput:
       "This device's own on/off state can be turned on or off - by Home Assistant, or by another Zigbee device bound directly to it.",
     asOutput:
-      "This device can send an on/off command directly to another device over a Zigbee bind - for example, a battery remote or wall switch operating a separate light or relay without a hub in the loop.",
+      "This device can send an on/off command directly to another device over a Zigbee bind - for example, a battery remote or wall switch operating a separate light or relay without Home Assistant handling each command.",
   },
   "0x0008": {
     name: "Level Control",
@@ -54,7 +54,7 @@ export const CLUSTER_GLOSSARY = {
     whatItIs: "Adjusts brightness or position on a sliding scale - dimming a light, or moving something partway.",
     asInput: "This device's own brightness/level can be adjusted - by Home Assistant, or by another device bound directly to it.",
     asOutput:
-      "This device can send dimming commands directly to another device over a Zigbee bind - e.g. a dimmer switch or rotary remote adjusting a separate light's brightness without a hub in the loop.",
+      "This device can send dimming commands directly to another device over a Zigbee bind - e.g. a dimmer switch or rotary remote adjusting a separate light's brightness without Home Assistant handling each command.",
   },
   "0x0300": {
     name: "Color Control",
@@ -62,7 +62,7 @@ export const CLUSTER_GLOSSARY = {
     whatItIs: "Changes color or color temperature - for lights that support tunable white or full RGB color.",
     asInput: "This device's own color can be changed - by Home Assistant, or by another device bound directly to it.",
     asOutput:
-      "This device can send color-change commands directly to another device over a Zigbee bind - a color-picking remote controlling a separate light's color without a hub in the loop.",
+      "This device can send color-change commands directly to another device over a Zigbee bind - a color-picking remote controlling a separate light's color without Home Assistant handling each command.",
   },
   "0x0005": {
     name: "Scenes",
@@ -70,7 +70,7 @@ export const CLUSTER_GLOSSARY = {
     whatItIs: "Stores and recalls preset combinations of settings (a \"scene\") across one or more devices.",
     asInput: "A stored scene can be recalled on this device - by Home Assistant, or by another device bound directly to it.",
     asOutput:
-      "This device can trigger a scene recall directly on another device over a Zigbee bind - a wall switch or remote recalling a lighting scene without a hub in the loop.",
+      "This device can trigger a scene recall directly on another device over a Zigbee bind - a wall switch or remote recalling a lighting scene without Home Assistant handling each command.",
   },
   "0x0004": {
     name: "Groups",
@@ -87,7 +87,7 @@ export const CLUSTER_GLOSSARY = {
     whatItIs: "Locks and unlocks - smart locks and locking mechanisms.",
     asInput: "This device's lock can be locked or unlocked - by Home Assistant, or by another device bound directly to it.",
     asOutput:
-      "This device can send lock/unlock commands directly to another device over a Zigbee bind - a keypad or remote controlling a separate lock without a hub in the loop.",
+      "This device can send lock/unlock commands directly to another device over a Zigbee bind - a keypad or remote controlling a separate lock without Home Assistant handling each command.",
   },
   "0x0102": {
     name: "Window Covering",
@@ -95,7 +95,7 @@ export const CLUSTER_GLOSSARY = {
     whatItIs: "Opens, closes, or positions covers - blinds, curtains, shades, and garage-door-style covers.",
     asInput: "This device's own position can be controlled - by Home Assistant, or by another device bound directly to it.",
     asOutput:
-      "This device can send open/close/position commands directly to another device over a Zigbee bind - a wall switch or remote controlling a separate cover motor without a hub in the loop.",
+      "This device can send open/close/position commands directly to another device over a Zigbee bind - a wall switch or remote controlling a separate cover motor without Home Assistant handling each command.",
   },
   "0x0201": {
     name: "Thermostat",
@@ -111,7 +111,7 @@ export const CLUSTER_GLOSSARY = {
     whatItIs: "Controls fan speed and mode.",
     asInput: "This device's fan speed/mode can be controlled - by Home Assistant, or by another device bound directly to it.",
     asOutput:
-      "This device can send fan-speed commands directly to another device over a Zigbee bind - e.g. a wall control operating a separate ceiling fan without a hub in the loop.",
+      "This device can send fan-speed commands directly to another device over a Zigbee bind - e.g. a wall control operating a separate ceiling fan without Home Assistant handling each command.",
   },
   "0x0200": {
     name: "Pump Control",
@@ -327,4 +327,4 @@ export const UNCURATED_CLUSTER_NOTE =
   "cluster (Zigbee's 0xFC00-0xFFFF range, where the same numeric ID can mean different things for different " +
   "vendors) or one this database has only seen once or twice. The same general rule still applies: " +
   "Input means this device can be commanded with it (or can report data over it); Output means this device can " +
-  "itself send that cluster's commands directly to another device, without a hub. See the general definitions above.";
+  "itself send that cluster's commands directly to another device, without Home Assistant handling each command. See the general definitions above.";

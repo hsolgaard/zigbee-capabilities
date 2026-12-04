@@ -1,17 +1,17 @@
 // Homepage: headline numbers and a few findings, all worked out from the
 // same data files as the rest of the site. Nothing here is picked by hand.
-import { fetchCapabilityIndex } from "./capexplorer.js";
+import { fetchCapabilityIndex, scansOf } from "./capexplorer.js";
 import { fetchAnswersDoc } from "./device-answers.js";
 import { fetchBehaviour, fetchKnownIssues } from "./issues-data.js";
 import { escapeHtml as esc, deviceUrl, totalScans } from "./evidence.js";
-import { buildFindings } from "./findings.js";
+import { buildFindings, isFinding } from "./findings.js";
 
 const $ = (id) => document.getElementById(id);
 const sum = (o) => Object.values(o || {}).reduce((s, n) => s + n, 0);
 
 const LABEL = {
   known: ["Known issue", "chip-warn"],
-  emerging: ["Reported once", "chip-none"],
+  gaps: ["Not tested yet", "chip-part"],
   firmware: ["Firmware difference", "chip-part"],
   works: ["Works", "chip-good"],
 };
@@ -34,10 +34,15 @@ function numbers({ index, behaviour, answers }) {
   $("numbers-note").textContent = `From ${totalScans(index).toLocaleString()} device scans shared by the community.`;
 }
 
-// A mix of the strongest findings, one per device.
-function pick(items, max = 6) {
-  const weight = (i) => (i.issue ? i.issue.reports || 0 : 0);
-  const queues = ["known", "firmware", "works", "emerging"].map((c) => items.filter((i) => i.cat === c).sort((a, b) => weight(b) - weight(a)));
+// Only findings with 2 or more observations behind them, one per device,
+// mixing kinds. Single reports stay on Real-world insights as signals.
+// Any space left goes to things nobody has tested yet, as an invitation.
+// Model codes like "_TZ3000_xxxx" or "18ejxno0" mean little to a visitor.
+const looksLikeCode = (m) => /^_T[A-Z0-9]+_|^[a-z0-9]{8}$/i.test(String(m || ""));
+
+function pick(items, max = 6, scans = new Map()) {
+  const strong = items.filter((i) => isFinding(i) && ["known", "firmware", "works"].includes(i.cat));
+  const queues = ["known", "firmware", "works"].map((c) => strong.filter((i) => i.cat === c).sort((a, b) => b.support - a.support));
   const out = [];
   const seen = new Set();
   while (out.length < max && queues.some((q) => q.length)) {
@@ -51,18 +56,23 @@ function pick(items, max = 6) {
       }
     });
   }
+  items
+    .filter((i) => i.cat === "gaps" && !seen.has(i.key))
+    .sort((a, b) => looksLikeCode(a.manufacturer) - looksLikeCode(b.manufacturer) || (scans.get(b.key) || 0) - (scans.get(a.key) || 0))
+    .slice(0, Math.max(0, max - out.length)).forEach((i) => out.push(i));
   return out;
 }
 
 function findingHtml(i) {
-  const [label, cls] = i.issue && i.issue.source === "network" ? ["Network reports", "chip-none"] : LABEL[i.cat];
-  const title = i.issue ? i.issue.title : i.title;
-  const summary = i.issue ? i.issue.summary : i.summary;
+  const [label, cls] = LABEL[i.cat];
+  const title = i.title || i.issue.title;
+  const summary = i.summary || i.issue.summary;
   return `<li class="finding">
       <span class="chip-ev ${cls}">${esc(label)}</span>
       <a class="finding-device" href="${esc(deviceUrl(i.manufacturer, i.model))}">${esc(i.manufacturer)} ${esc(i.model)}</a>
       <strong>${esc(title)}</strong>
       <p>${esc(summary)}</p>
+      ${i.cat === "gaps" ? `<p><a href="contribute.html#test">How to share a binding test</a></p>` : ""}
     </li>`;
 }
 
@@ -82,7 +92,14 @@ async function init() {
     return;
   }
   numbers(data);
-  const list = pick(buildFindings(data));
+  const byDevice = new Map();
+  data.index.forEach((e) => {
+    const k = `${e.manufacturer_slug}/${e.model_slug}`;
+    if (!byDevice.has(k)) byDevice.set(k, []);
+    byDevice.get(k).push(e);
+  });
+  const scans = new Map([...byDevice].map(([k, list]) => [k, scansOf(list)]));
+  const list = pick(buildFindings(data), 6, scans);
   $("findings").innerHTML = list.length ? list.map(findingHtml).join("") : `<li class="muted">Nothing to show yet.</li>`;
 }
 
