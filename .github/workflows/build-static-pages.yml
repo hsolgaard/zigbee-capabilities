@@ -1,0 +1,61 @@
+name: Build static pages
+
+# Writes a static page per device (docs/d/<maker>/<model>.html), plus
+# docs/sitemap.xml and docs/robots.txt, using tools/build-static-pages.mjs.
+# Everything it writes is derived from data/ and the site's own code, so it
+# commits straight to main like "Rebuild capability index" does.
+#
+# Triggers:
+#   - after "Rebuild capability index" finishes (new or changed data);
+#     that workflow's own commits can't trigger a push workflow, hence
+#     workflow_run.
+#   - a push to main that changes the site's code or this builder, so the
+#     pages pick up wording or layout changes.
+#   - manually, from the Actions tab.
+on:
+  workflow_dispatch: {}
+  workflow_run:
+    workflows: ["Rebuild capability index"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - "docs/*.js"
+      - "docs/device.html"
+      - "tools/build-static-pages.mjs"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-static-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Build device pages and sitemap
+        run: node tools/build-static-pages.mjs
+
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
+          git add docs/d docs/sitemap.xml docs/robots.txt
+          if git diff --cached --quiet; then
+            echo "No changes."
+            exit 0
+          fi
+          git commit -m "Rebuild static device pages and sitemap"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -2,71 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Known issues — Zigbee Capabilities</title>
-<meta name="description" content="Problems people observed with Zigbee devices, by manufacturer, model and firmware, with the firmware that fixed or broke each one.">
-<link rel="stylesheet" href="style.css">
+<title>Real-world insights - Zigbee Capabilities</title>
+<link rel="canonical" href="insights.html">
+<meta http-equiv="refresh" content="0; url=insights.html">
+<script>location.replace("insights.html" + location.hash);</script>
 </head>
-<body>
-<header class="site-header">
-  <div class="wrap">
-    <h1>Known issues</h1>
-    <p class="tagline">Problems people actually observed, by manufacturer, model and firmware, and which firmware fixed or broke them.</p>
-    <nav class="site-nav">
-      <a href="index.html">&larr; Device explorer</a>
-      <a href="find.html">Find the right device</a>
-      <a href="about.html">Using this data</a>
-      <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a>
-    </nav>
-  </div>
-</header>
-
-<main class="wrap">
-  <section>
-    <div class="discoveries">
-      <p class="discoveries-lead">Every entry comes from submissions in this database: binding tests, owners' answers,
-        device scans and network reports. Nothing is taken from manufacturer claims.</p>
-      <ul class="plain-list">
-        <li><strong>How strong is it?</strong> Each entry says whether it was <em>reported once</em> or <em>seen by 2
-          or more</em>, on which firmware, and links to the submissions behind it.</li>
-        <li><strong>Fixed in / broke in</strong> only appear when the firmware versions involved can be put in order.
-          Otherwise the entry just says where the result differed.</li>
-        <li><strong>"Not supported" isn't a fault.</strong> A binding a device doesn't declare it can make is probably
-          how it's designed. <strong>"Doesn't do what it declares"</strong> is the kind worth taking to the
-          manufacturer.</li>
-        <li><strong>No entry means nobody has reported a problem</strong>, not that a device has none.</li>
-      </ul>
-    </div>
-  </section>
-
-  <section>
-    <form class="filter-form" id="issue-filters">
-      <select id="i-manufacturer"><option value="">All manufacturers</option></select>
-      <select id="i-kind"><option value="">All kinds</option></select>
-      <select id="i-source"><option value="">All sources</option></select>
-      <label class="photo-toggle"><input type="checkbox" id="i-fw"> Only with a firmware fix or break</label>
-    </form>
-    <p class="hint" id="issues-count">Loading&hellip;</p>
-    <div id="issues-body"></div>
-  </section>
-
-  <section>
-    <h2>Seen something?</h2>
-    <p>Known issues grow from what people share. With ZHA Bindings Manager: run <strong>Set up what this
-      controls&hellip;</strong> and share its test result, or answer <strong>How does it behave?</strong> in a device's
-      side panel. Without it: <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=device-answers.yml" target="_blank" rel="noopener">answer the questions on GitHub</a>.
-      Found a newer firmware that fixes something listed here? Share a scan or your answers for that firmware, and the
-      entry will say so.</p>
-  </section>
-</main>
-
-<footer class="site-footer">
-  <div class="wrap">
-    <p>Built automatically from the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> data (<code>data/known-issues.json</code>) every time it changes.</p>
-    <p>Not affiliated with the Connectivity Standards Alliance (Zigbee), Home Assistant, or any device manufacturer.</p>
-  </div>
-</footer>
-
-<script type="module" src="issues.js"></script>
-</body>
+<body><p>This page has moved to <a href="insights.html">Real-world insights</a>.</p></body>
 </html>

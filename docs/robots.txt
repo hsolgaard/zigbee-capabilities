@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /uat/
+Disallow: /review.html
+
+Sitemap: https://zigbee.solgaard.uk/sitemap.xml

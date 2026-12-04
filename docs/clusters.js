@@ -1,15 +1,15 @@
 // -----------------------------------------------------------------------
 // Cluster Glossary page (docs/clusters.html)
 // -----------------------------------------------------------------------
-// Plain-DOM rendering, no framework — same pattern as app.js/review.js.
+// Plain-DOM rendering, no framework - same pattern as app.js/review.js.
 // Pulls the live community index so the glossary only ever lists clusters
 // this database has actually seen (never a guess at what might exist),
 // and prefers whatever resolved name the community data itself carries
-// over the curated fallback name — same "real evidence wins" rule as the
+// over the curated fallback name - same "real evidence wins" rule as the
 // rest of the site.
-import { fetchCapabilityIndex } from "./capexplorer.js";
-import { capabilityOutcomePhrase } from "./capexplorer-constants.js";
-import { CLUSTER_GLOSSARY, UNCURATED_CLUSTER_NOTE } from "./cluster-glossary-data.js";
+import { fetchCapabilityIndex } from "./capexplorer.js?v=2026.12.04";
+import { capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.04";
+import { CLUSTER_GLOSSARY, UNCURATED_CLUSTER_NOTE } from "./cluster-glossary-data.js?v=2026.12.04";
 
 function escapeHtml(s) {
   return String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({
@@ -26,7 +26,7 @@ function hex4(id) {
 }
 
 // Walks the whole live index once, building clusterId -> { count, name,
-// sawAsInput, sawAsOutput } — the same in_clusters/out_clusters/clusters
+// sawAsInput, sawAsOutput } - the same in_clusters/out_clusters/clusters
 // fields every other data-layer function on this site reads (see
 // groupCapabilitiesByOutcome in capexplorer.js), just aggregated across
 // every device instead of one device's entries.
@@ -82,7 +82,7 @@ function entryHtml(e) {
         <span class="cluster-entry-name">${escapeHtml(e.name)}</span>
         <span class="cluster-entry-id muted">${escapeHtml(e.clusterId)}</span>
         <span class="muted cluster-entry-count">seen on ${e.count} record${e.count === 1 ? "" : "s"}${
-    seenAs.length ? ` — as ${seenAs.join(" and ")}` : ""
+    seenAs.length ? ` - as ${seenAs.join(" and ")}` : ""
   }</span>
       </div>
       ${e.whatItIs ? `<p class="cluster-entry-what">${escapeHtml(e.whatItIs)}</p>` : ""}
@@ -97,6 +97,7 @@ function entryHtml(e) {
           : ""
       }
       ${!e.whatItIs ? `<p class="cluster-entry-what muted">${escapeHtml(UNCURATED_CLUSTER_NOTE)}</p>` : ""}
+      <p class="small"><a href="devices.html?cluster=${encodeURIComponent(e.clusterId)}#search-section">See the ${e.count} device record${e.count === 1 ? "" : "s"} with this cluster &rarr;</a></p>
     </div>`;
 }
 

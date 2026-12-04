@@ -1,12 +1,12 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml } from "./issues-data.js";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat4";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat4";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat4";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat4";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml } from "./issues-data.js?v=uat4";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat4";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -14,7 +14,9 @@ import {
   ownerRating,
   ownerRatingHtml,
   onlyOlderData,
-} from "./evidence.js";
+  STATIC_PAGES,
+  staticDevicePath,
+} from "./evidence.js?v=uat4";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -276,10 +278,31 @@ function render(ctx) {
 }
 
 
+// A static device page (d/<maker>/<model>.html) names its device on
+// #device-body; the dynamic page takes it from the address.
+const ROOT = new URL(".", import.meta.url);
+
+// Links in the rendered page are written relative to the site root, so on a
+// static page one or two folders down they're re-pointed at the root.
+function fixRelativeLinks(el) {
+  if (new URL(".", location.href).href === ROOT.href) return;
+  el.querySelectorAll("a[href], img[src]").forEach((n) => {
+    const attr = n.tagName === "IMG" ? "src" : "href";
+    const v = n.getAttribute(attr);
+    if (!v || /^(#|[a-z]+:|\/)/i.test(v)) return;
+    n.setAttribute(attr, new URL(v, ROOT).href);
+  });
+}
+
 async function init() {
   const p = new URLSearchParams(location.search);
-  const manufacturer = p.get("manufacturer") || "";
-  const model = p.get("model") || "";
+  const body = $("device-body");
+  const manufacturer = p.get("manufacturer") || body.dataset.manufacturer || "";
+  const model = p.get("model") || body.dataset.model || "";
+  if (STATIC_PAGES && p.get("manufacturer") && p.get("model")) {
+    const link = document.querySelector('link[rel="canonical"]') || document.head.appendChild(Object.assign(document.createElement("link"), { rel: "canonical" }));
+    link.href = new URL(staticDevicePath(p.get("manufacturer"), p.get("model")), ROOT).href;
+  }
   const key = `${slugify(manufacturer)}/${slugify(model)}`;
   let index;
   try {
@@ -300,6 +323,7 @@ async function init() {
   if (!entries.length && !answerDoc && !behaviour) {
     $("device-body").innerHTML = `<h1>${esc(manufacturer)} ${esc(model)}</h1><p>Nobody has shared anything about this device yet.</p>
       <p><a class="btn" href="contribute.html">Be the first</a></p>`;
+    fixRelativeLinks(body);
     return;
   }
   const first = entries[0] || answerDoc || behaviour || {};
@@ -309,6 +333,7 @@ async function init() {
   ctx.issues = ((known.devices || {})[key] || {}).issues || [];
   ctx.references = (entries[0] || {}).references || null;
   render(ctx);
+  fixRelativeLinks(body);
 }
 
 init();

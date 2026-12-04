@@ -5,9 +5,19 @@
 // Until submissions carry an installation ID (schema 2), the site can't tell
 // homes apart, so these levels use scans, binding tests and owner reports.
 
-import { scansOf } from "./capexplorer.js";
+import { scansOf, slugify } from "./capexplorer.js?v=uat4";
 
 export const CURRENT_SCHEMA = 1; // raise to 2 when the schema update ships
+
+// The live site has a static page per device (d/<maker>/<model>.html, built
+// by tools/build-static-pages.mjs). The UAT copy doesn't, so it links to the
+// dynamic page. tools/release.mjs sets this to true in the live copy.
+export const STATIC_PAGES = false;
+
+/** Address of a device's own static page, relative to the site root. */
+export function staticDevicePath(manufacturer, model) {
+  return `d/${slugify(manufacturer)}/${slugify(model)}.html`;
+}
 
 export function escapeHtml(s) {
   return String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({
@@ -91,6 +101,7 @@ export function ownerRatingHtml(r) {
 }
 
 export function deviceUrl(manufacturer, model) {
+  if (STATIC_PAGES && manufacturer && model) return staticDevicePath(manufacturer, model);
   const p = new URLSearchParams({ manufacturer: manufacturer || "", model: model || "" });
   return `device.html?${p.toString()}`;
 }
