@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-26T12:51:30.887Z",
-  "processed": 24,
+  "generated_at": "2026-12-04T23:23:02.230Z",
+  "processed": 29,
   "blakadderMatches": 0,
   "manufacturerLinks": 0,
-  "manualReview": 27,
+  "manualReview": 33,
   "noMatch": 0,
   "deadLinksCleared": 0,
   "ambiguous": [
@@ -218,6 +218,23 @@
       ]
     },
     {
+      "file": "data/ledvance/plug.json",
+      "manufacturer": "LEDVANCE",
+      "model": "PLUG",
+      "kind": "blakadder_ambiguous",
+      "reason": "Not matched by vendor + model (our manufacturer string is \"LEDVANCE\"), but Sylvania 72922-A: Zigbee2MQTT identifies it as Sylvania 72922-A. Confirm it's the same device.",
+      "candidates": [
+        {
+          "url": "https://zigbee.blakadder.com/Sylvania_72922.html",
+          "vendor": "Sylvania",
+          "model": "72922-A",
+          "zigbeemodel": [
+            "PLUG"
+          ]
+        }
+      ]
+    },
+    {
       "file": "data/nordtronic-a-s/boxdimz-98425031.json",
       "manufacturer": "Nordtronic A/S",
       "model": "BoxDIMZ 98425031",
@@ -421,6 +438,23 @@
       ]
     },
     {
+      "file": "data/third-reality-inc/3rsb22bz.json",
+      "manufacturer": "Third Reality, Inc",
+      "model": "3RSB22BZ",
+      "kind": "blakadder_ambiguous",
+      "reason": "Not matched by vendor + model (our manufacturer string is \"Third Reality, Inc\"), but Third Reality 3RSB22BZ: Zigbee model \"3RSB22BZ\" matches exactly. Confirm it's the same device.",
+      "candidates": [
+        {
+          "url": "https://zigbee.blakadder.com/Third_Reality_3RSB22BZ.html",
+          "vendor": "Third Reality",
+          "model": "3RSB22BZ",
+          "zigbeemodel": [
+            "3RSB22BZ"
+          ]
+        }
+      ]
+    },
+    {
       "file": "data/third-reality-inc/3rsp02028bz.json",
       "manufacturer": "Third Reality, Inc",
       "model": "3RSP02028BZ",
@@ -458,6 +492,165 @@
           "model": "3RWS18BZ",
           "zigbeemodel": [
             "3RWS18BZ"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "data/tz2000-a476raq2/ts0201.json",
+      "manufacturer": "_TZ2000_a476raq2",
+      "model": "TS0201",
+      "kind": "blakadder_ambiguous",
+      "reason": "Generic Tuya model \"TS0201\" matches 16 Blakadder page(s), but manufacturer string _TZ2000_a476raq2 isn't listed on any of them.",
+      "candidates": [
+        {
+          "url": "https://zigbee.blakadder.com/Akuvox_M423-9E.html",
+          "vendor": "Akuvox",
+          "model": "M423-9E",
+          "zigbeemodel": [
+            "TS0201",
+            "_TYZB01_ujfk3xd9"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/BlitzWolf_BW-IS4.html",
+          "vendor": "BlitzWolf",
+          "model": "BW-IS4",
+          "zigbeemodel": [
+            "TS0201",
+            "_TYZB01_hjsgdkfl"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Danfoss_014G2480.html",
+          "vendor": "Danfoss Ally",
+          "model": "014G2480",
+          "zigbeemodel": [
+            "TS0201",
+            "_TZ3000_mxzo5rhf"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Mercator_SMA03P.html",
+          "vendor": "Mercator Ikuü",
+          "model": "SMA03P",
+          "zigbeemodel": [
+            "TS0201",
+            "_TZ3000_82ptnsd4"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Moes_ZSS-KB-TH.html",
+          "vendor": "Moes",
+          "model": "ZSS-KB-TH",
+          "zigbeemodel": [
+            "_TZ3000_ywagc4rj",
+            "_TZ3000_itnrsufe",
+            "TS0201"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Nedis_ZBSC10WT.html",
+          "vendor": "Nedis",
+          "model": "ZBSC10WT",
+          "zigbeemodel": [
+            "TS0201",
+            "_TZ3000_fie1dpkm"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Neo_NAS-TH02B.html",
+          "vendor": "Neo",
+          "model": "NAS-TH02B",
+          "zigbeemodel": [
+            "TS0201",
+            "_TZ3000_qaaysllp"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Nous_E5.html",
+          "vendor": "Nous",
+          "model": "E5",
+          "zigbeemodel": [
+            "TS0201",
+            "_TZ3000_lbtpiody"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Tuya_IH-K009.html",
+          "vendor": "Tuya",
+          "model": "IH-K009",
+          "zigbeemodel": [
+            "TS0201",
+            "_TZ3000_dowj6gyi",
+            "_TZ3000_8ybe88nf"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Tuya_KCTW1Z.html",
+          "vendor": "Tuya",
+          "model": "KCTW1Z",
+          "zigbeemodel": [
+            "_TZ3000_itnrsufe",
+            "TS0201"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Tuya_MIR-TE100.html",
+          "vendor": "Tuya",
+          "model": "MIR-TE100",
+          "zigbeemodel": [
+            "TS0201",
+            "SNTZ003",
+            "_TZ2000_xogb73am"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Tuya_WL-TH02.html",
+          "vendor": "Tuya",
+          "model": "WL-TH02",
+          "zigbeemodel": [
+            "TS0201",
+            "_TZ3000_fllyghyj",
+            "_TZ3000_yd2e749y"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Tuya_WSD500A.html",
+          "vendor": "Tuya",
+          "model": "WSD500A",
+          "zigbeemodel": [
+            "TS0201",
+            "_TZ3000_bguser20",
+            "_TZ3000_xr3htd96"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Tuya_ZC-W1.html",
+          "vendor": "Tuya",
+          "model": "ZC-W1",
+          "zigbeemodel": [
+            "TS0201",
+            "_tz3000_i8jfiezr"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Tuya_ZXZTH.html",
+          "vendor": "Tuya",
+          "model": "ZXZTH",
+          "zigbeemodel": [
+            "RH3052",
+            "_TZ3000_lfa05ajd",
+            "TS0201"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Woox_R7048.html",
+          "vendor": "Woox",
+          "model": "R7048",
+          "zigbeemodel": [
+            "TS0201",
+            "_TZ3000_amqudjr0"
           ]
         }
       ]
@@ -1536,6 +1729,147 @@
       ]
     },
     {
+      "file": "data/tz3210-n0wbkysi/ts0003.json",
+      "manufacturer": "_TZ3210_n0wbkysi",
+      "model": "TS0003",
+      "kind": "blakadder_ambiguous",
+      "reason": "Generic Tuya model \"TS0003\" matches 12 Blakadder page(s), but manufacturer string _TZ3210_n0wbkysi isn't listed on any of them.",
+      "candidates": [
+        {
+          "url": "https://zigbee.blakadder.com/BSEED_TS0003.html",
+          "vendor": "BSEED",
+          "model": "TS0003",
+          "zigbeemodel": [
+            "TS0042",
+            "_TZ3000_adkvzooy"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/BlitzWolf_BW-SS7.html",
+          "vendor": "BlitzWolf",
+          "model": "BW-SS7",
+          "zigbeemodel": [
+            "TS0003"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/BlitzWolf_BW-SS7_1.html",
+          "vendor": "BlitzWolf",
+          "model": "BW-SS7_1",
+          "zigbeemodel": [
+            "TS0003",
+            "_TYZB01_aneiicmq"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Eardatek_ESW-3ZAB-EU.html",
+          "vendor": "Eardatek",
+          "model": "ESW-3ZAB-EU",
+          "zigbeemodel": [
+            "TS0003",
+            "_TZ3000_v4l4b0lp"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Larkkey_ZSTY-SM-1SRZG-EU.html",
+          "vendor": "Larkkey",
+          "model": "ZSTY-SM-1SRZG-EU",
+          "zigbeemodel": [
+            "TS0003",
+            "_TZE200_sbordckq"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Lerlink_X703A.html",
+          "vendor": "Lerlink",
+          "model": "X703A",
+          "zigbeemodel": [
+            "TS0003"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Lonsonho_QS-Zigbee-S04-2C-LN.html",
+          "vendor": "Lonsonho",
+          "model": "QS-Zigbee-S04-2C-LN",
+          "zigbeemodel": [
+            "TS0003",
+            "_TYZB01_zsl6z0pw"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Lonsonho_QS-Zigbee-S05-LN.html",
+          "vendor": "Lonsonho",
+          "model": "QS-Zigbee-S05-LN",
+          "zigbeemodel": [
+            "TS0003",
+            "_TYZB01_ncutbjdi"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Moes_MS-104CZ.html",
+          "vendor": "Moes",
+          "model": "MS-104CZ",
+          "zigbeemodel": [
+            "TS0003",
+            "_TZE3000_pfc7i3kt"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Tuya_SML-03Z.html",
+          "vendor": "Tuya",
+          "model": "SML-03Z",
+          "zigbeemodel": [
+            "TS0003",
+            "_TZ3000_vsasbzkf",
+            "_TZ3000_odzoiovu"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Weelite_LS300Z.html",
+          "vendor": "Weelite",
+          "model": "LS-300Z",
+          "zigbeemodel": [
+            "TS0003"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Zemismart_LXZB-41-AJ-3.html",
+          "vendor": "Zemismart",
+          "model": "LXZB-41-AJ-3",
+          "zigbeemodel": [
+            "TS0003"
+          ]
+        }
+      ]
+    },
+    {
+      "file": "data/tz3210-rcggc0ys/ts0505b.json",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "kind": "blakadder_ambiguous",
+      "reason": "Manufacturer string _TZ3210_rcggc0ys matched 2 Blakadder pages.",
+      "candidates": [
+        {
+          "url": "https://zigbee.blakadder.com/Moes_ZB-TD5-RCW-GU10.html",
+          "vendor": "Moes",
+          "model": "ZB-TD5-RCW-GU10",
+          "zigbeemodel": [
+            "TS0505B",
+            "_TZ3210_rcggc0ys"
+          ]
+        },
+        {
+          "url": "https://zigbee.blakadder.com/Moes_ZB-TDA9-RCW-E27.html",
+          "vendor": "Moes",
+          "model": "ZB-TDA9-RCW-E27",
+          "zigbeemodel": [
+            "TS0505B",
+            "_TZ3210_rcggc0ys"
+          ]
+        }
+      ]
+    },
+    {
       "file": "data/sonoff/dongle-e-r.json",
       "manufacturer": "SONOFF",
       "model": "DONGLE-E_R",
@@ -1547,15 +1881,15 @@
       "reason": "Found by vendor search (shop search on sonoff.tech; page mentions \"zbdonglee\"); pre-filled as this device's manufacturer link on this PR's branch — merge to approve, or edit/remove that file's diff hunk to decline."
     },
     {
-      "file": "data/sonoff/dongle-m.json",
+      "file": "data/sonoff/s26r2zb.json",
       "manufacturer": "SONOFF",
-      "model": "Dongle-M",
+      "model": "S26R2ZB",
       "kind": "manufacturer_link_search",
-      "guessedUrl": "https://sonoff.tech/en-us/products/sonoff-dongle-max-zigbee-thread-poe-dongle-dongle-m",
-      "title": "SONOFF Dongle Max Zigbee/Thread PoE Dongle - Dongle-M",
+      "guessedUrl": "https://sonoff.tech/en-us/products/sonoff-zigbee-bridge-ultra",
+      "title": "SONOFF Zigbee Bridge Ultra - ZBBridge-U",
       "method": "shop search on sonoff.tech",
-      "evidence": "page mentions \"donglem\"",
-      "reason": "Found by vendor search (shop search on sonoff.tech; page mentions \"donglem\"); pre-filled as this device's manufacturer link on this PR's branch — merge to approve, or edit/remove that file's diff hunk to decline."
+      "evidence": "page mentions \"s26r2zb\"",
+      "reason": "Found by vendor search (shop search on sonoff.tech; page mentions \"s26r2zb\"); pre-filled as this device's manufacturer link on this PR's branch — merge to approve, or edit/remove that file's diff hunk to decline."
     },
     {
       "file": "data/sonoff/snzb-03pr2.json",
@@ -1569,27 +1903,15 @@
       "reason": "Found by vendor search (shop search on sonoff.tech; page mentions \"snzb03pr2\"); pre-filled as this device's manufacturer link on this PR's branch — merge to approve, or edit/remove that file's diff hunk to decline."
     },
     {
-      "file": "data/ikea-of-sweden/badring-water-leakage-sensor.json",
-      "manufacturer": "IKEA of Sweden",
-      "model": "BADRING Water Leakage Sensor",
-      "fields": {
-        "manufacturer": "IKEA",
-        "deviceName": "Products",
-        "model": "E2202",
-        "zigbeeId": "BADRING Water Leakage Sensor",
-        "category": "sensor",
-        "vendorLink": "https://www.ikea.com/us/en/p/badring-water-leakage-sensor-smart-60504352/",
-        "manufacturerLink": "https://www.ikea.com/us/en/p/badring-water-leakage-sensor-smart-60504352/",
-        "gateways": [
-          "ZHA",
-          "Zigbee2MQTT"
-        ],
-        "description": "",
-        "notes": "Zigbee signature from a ZHA scan: manufacturer \"IKEA of Sweden\", model \"BADRING Water Leakage Sensor\". Capability scan: https://hsolgaard.github.io/zigbee-capabilities/"
-      },
-      "prefillUrl": "https://docs.google.com/forms/d/e/1FAIpQLSdtOVidl6QjBtN57Bta1wRttLB_gBOgReDZPmtaANhjrwdfpQ/viewform?usp=pp_url&entry.1402769771=IKEA&entry.686642770=Products&entry.2085911643=E2202&entry.1792822153=BADRING+Water+Leakage+Sensor&entry.1087176243=sensor&entry.1013187941=https%3A%2F%2Fwww.ikea.com%2Fus%2Fen%2Fp%2Fbadring-water-leakage-sensor-smart-60504352%2F&entry.909726705=https%3A%2F%2Fwww.ikea.com%2Fus%2Fen%2Fp%2Fbadring-water-leakage-sensor-smart-60504352%2F&entry.2131627877=ZHA&entry.2131627877=Zigbee2MQTT&entry.2090640393=Zigbee+signature+from+a+ZHA+scan%3A+manufacturer+%22IKEA+of+Sweden%22%2C+model+%22BADRING+Water+Leakage+Sensor%22.+Capability+scan%3A+https%3A%2F%2Fhsolgaard.github.io%2Fzigbee-capabilities%2F",
-      "manufacturerLinkPending": false,
-      "kind": "blakadder_submission"
+      "file": "data/tz3210-rcggc0ys/ts0505b.json",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "kind": "manufacturer_link_search",
+      "guessedUrl": "https://moeshouse.com/products/zigbee-smart-bulb-zb-td5-rcw-gu10-ms",
+      "title": "MOES ZigBee GU10 Led Bulb Light|Smart RGB Colorful Dimmable Lamp",
+      "method": "shop search on moeshouse.com",
+      "evidence": "page mentions \"zbtd5rcwgu10\"",
+      "reason": "Found by vendor search (shop search on moeshouse.com; page mentions \"zbtd5rcwgu10\"); pre-filled as this device's manufacturer link on this PR's branch — merge to approve, or edit/remove that file's diff hunk to decline."
     },
     {
       "file": "data/ikea-of-sweden/inspelning-smart-plug.json",
@@ -2361,6 +2683,30 @@
       "kind": "blakadder_submission_incomplete"
     },
     {
+      "file": "data/innr/sp-242.json",
+      "manufacturer": "innr",
+      "model": "SP 242",
+      "fields": {
+        "manufacturer": "Innr",
+        "deviceName": "Smart plug (EU)",
+        "model": "SP 240",
+        "zigbeeId": "SP 242",
+        "category": "plug",
+        "vendorLink": "",
+        "manufacturerLink": "",
+        "gateways": [
+          "ZHA",
+          "Zigbee2MQTT"
+        ],
+        "description": "",
+        "notes": "Zigbee signature from a ZHA scan: manufacturer \"innr\", model \"SP 242\". Capability scan: https://hsolgaard.github.io/zigbee-capabilities/"
+      },
+      "missing": [
+        "vendor (where to buy) link"
+      ],
+      "kind": "blakadder_submission_incomplete"
+    },
+    {
       "file": "data/jasco-products/35938.json",
       "manufacturer": "Jasco Products",
       "model": "35938",
@@ -2498,6 +2844,31 @@
         ],
         "description": "",
         "notes": "Zigbee signature from a ZHA scan: manufacturer \"pf7swkqp\", model \"TS0003-SB\". Capability scan: https://hsolgaard.github.io/zigbee-capabilities/"
+      },
+      "missing": [
+        "device name",
+        "category",
+        "vendor (where to buy) link"
+      ],
+      "kind": "blakadder_submission_incomplete"
+    },
+    {
+      "file": "data/qa8s8vca/ts130f-lt.json",
+      "manufacturer": "qa8s8vca",
+      "model": "TS130F-LT",
+      "fields": {
+        "manufacturer": "qa8s8vca",
+        "deviceName": "",
+        "model": "TS130F-LT",
+        "zigbeeId": "TS130F-LT",
+        "category": "",
+        "vendorLink": "",
+        "manufacturerLink": "",
+        "gateways": [
+          "ZHA"
+        ],
+        "description": "",
+        "notes": "Zigbee signature from a ZHA scan: manufacturer \"qa8s8vca\", model \"TS130F-LT\". Capability scan: https://hsolgaard.github.io/zigbee-capabilities/"
       },
       "missing": [
         "device name",
