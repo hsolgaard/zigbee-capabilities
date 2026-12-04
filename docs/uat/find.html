@@ -6,12 +6,14 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Find the right device - Zigbee Capabilities</title>
 <meta name="description" content="Tell us what you want your Zigbee device to do - get a shortlist backed by real community capability evidence, no cluster/endpoint/binding knowledge required.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
-    <h1>Find the right device <span class="uat-tag" title="Test version 3, 4 Dec 2026">UAT 3</span></h1>
+    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a></p>
+    <h1>Find the right device <span class="uat-tag" title="Test version 4, 4 Dec 2026">UAT 4</span></h1>
     <p class="tagline">Tell us what you want your Zigbee device to do - we'll match it against real community capability evidence, not manufacturer claims.</p>
     <nav class="site-nav" aria-label="Site">
       <a href="index.html">Home</a>
@@ -19,7 +21,7 @@
       <a href="devices.html">Explore devices</a>
       <a href="insights.html">Real-world insights</a>
       <a href="manufacturers.html">For manufacturers</a>
-      <a href="about.html">Using this data</a>
+      <a href="contribute.html">Contribute</a>
     </nav>
   </div>
 </header>
@@ -57,7 +59,7 @@
 
     <div class="find-step" id="find-step-2">
       <p class="find-step-label">Step 2 - Does it need to work without Home Assistant?</p>
-      <p class="hint">Choosing "Yes" requires the device to control the other device directly over a Zigbee bind, without a hub involved.</p>
+      <p class="hint">Choosing "Yes" requires the device to control the other device directly over a Zigbee bind, so Home Assistant doesn't have to handle each press. Your Zigbee coordinator still has to be running to keep the network up.</p>
       <div class="find-radio-row" id="find-direct-binding">
         <label><input type="radio" name="find-direct" value="yes"> Yes - direct binding</label>
         <label><input type="radio" name="find-direct" value="no"> No - Home Assistant can handle it</label>
@@ -68,6 +70,11 @@
     <div class="find-step" id="find-step-3">
       <p class="find-step-label">Step 3 - Device preferences <span class="muted">(optional)</span></p>
       <div class="find-pref-row">
+        <label class="find-pref-label">Kind of device
+          <select id="find-type-pref">
+            <option value="">Any</option>
+          </select>
+        </label>
         <label class="find-pref-label">Power source
           <select id="find-power-pref">
             <option value="dontcare">Don't care</option>
@@ -88,7 +95,7 @@
           <input type="text" id="find-manufacturer-pref" placeholder="Any manufacturer" autocomplete="off">
         </label>
       </div>
-      <p class="hint">Only preferences the community dataset can actually support are offered here - device type (e.g. "light" vs "switch") isn't reliably derivable yet, so it isn't included.</p>
+      <p class="hint">The kind of device is worked out from what its scans declare, for example a device that sends On/Off commands but doesn't accept them is a remote.</p>
     </div>
   </section>
 
@@ -113,12 +120,11 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="small">UAT version 3 (4 Dec 2026)</p>
-    <p class="footer-links"><a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="index.html#contribute">Contribute</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
+    <p class="small">UAT version 4 (4 Dec 2026)</p>
+    <p class="footer-links"><a href="about.html">Understanding the evidence</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
     <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
     <p>Matches are generated entirely from real community scan evidence - nothing here is inferred by AI or manufacturer marketing copy. "Output" evidence specifically reflects each device's own declared Zigbee capabilities, not an independently tested behavior - see the <a href="clusters.html">cluster glossary</a> for what that means in practice.</p>
-    <p>An empty or partial result means nobody has submitted evidence yet, not that no device supports it - see the
-      <a href="index.html#contribute">contribution instructions</a>.</p>
+    <p>A requirement can be unmet for three reasons, and each result says which: nobody has shared evidence for it yet, the device doesn't declare it, or it was tested and didn't work. <a href="contribute.html">Help fill the gaps</a>.</p>
     <p>Not affiliated with the Connectivity Standards Alliance (Zigbee), Home Assistant, or any device manufacturer.</p>
   </div>
 </footer>

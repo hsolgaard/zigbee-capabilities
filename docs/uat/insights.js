@@ -13,9 +13,9 @@ const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 const CATS = [
   { id: "all", label: "Everything" },
   { id: "known", label: "Known issues", help: "Problems seen by 2 or more people." },
-  { id: "emerging", label: "Emerging signals", help: "Reported once so far. Worth checking, not settled." },
+  { id: "emerging", label: "Signals", help: "Seen once, or from network reports that can't be compared across homes yet. Worth checking; not a conclusion." },
   { id: "works", label: "Works as declared", help: "Things owners and binding tests found working." },
-  { id: "firmware", label: "Firmware differences", help: "Results that differ between firmware versions." },
+  { id: "firmware", label: "Firmware differences", help: "Results that differ between firmware versions, with the results on each side. Usually from different homes, so not proof an update caused it." },
   { id: "design", label: "Design limits", help: "Things a device doesn't declare it can do, so probably not a fault." },
   { id: "gaps", label: "Not tested yet", help: "Devices that declare they can control lights, but nobody has tested binding them." },
 ];
@@ -24,7 +24,7 @@ let ITEMS = []; // {cat, key, manufacturer, model, issue | title+summary}
 let cat = "known";
 
 function simpleItemHtml(i) {
-  return `<li class="issue issue-${i.cat}"><div class="issue-head"><strong>${esc(i.title)}</strong></div><p>${esc(i.summary)}</p></li>`;
+  return `<li class="issue issue-${i.cat}"><div class="issue-head"><strong>${esc(i.title)}</strong>${i.cat === "works" && i.support < 2 ? ` <span class="muted small">seen once</span>` : ""}</div><p>${esc(i.summary)}</p></li>`;
 }
 
 function itemMd(i) {

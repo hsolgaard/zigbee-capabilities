@@ -17,10 +17,12 @@ import {
   parseNaturalLanguageQuery,
   FIND_GOAL_OPTIONS,
   FIND_GOAL_REDIRECTS,
+  powerSourceEvidence,
 } from "./capexplorer.js";
 import { fetchBehaviour, fetchKnownIssues, bindingBadgesHtml, deviceKeyOf, escapeHtml as esc } from "./issues-data.js";
 import { evidenceCounts, deviceUrl, countsLinksHtml, problemsHtml, ownerRating, ownerRatingHtml } from "./evidence.js";
 import { fetchAnswersDoc } from "./device-answers.js";
+import { deviceType, typeGroup, TYPE_FILTERS } from "./capabilities.js";
 let ANSWERS = {};
 
 // Binding tests and known issues, shown on each match (loaded after the
@@ -65,6 +67,7 @@ const wizard = {
   powerPref: "dontcare", // "battery" | "mains" | "dontcare"
   channelsPref: "",
   manufacturerPref: "",
+  typePref: "",
 };
 
 // ---- NL mode state ----
@@ -102,6 +105,7 @@ function requirementsToChips(req) {
   }
   if (req.minChannels) chips.push({ key: "minChannels", label: `${req.minChannels}+ buttons / channels` });
   if (req.manufacturer) chips.push({ key: "manufacturer", label: `Manufacturer: ${req.manufacturer}` });
+  if (req.deviceType) chips.push({ key: "deviceType", label: (TYPE_FILTERS.find(([id]) => id === req.deviceType) || [, req.deviceType])[1] });
   return chips;
 }
 
@@ -124,6 +128,7 @@ function buildRequirementsFromWizard() {
   if (wizard.powerPref !== "dontcare") req.powerSource = wizard.powerPref;
   if (wizard.channelsPref) req.minChannels = parseInt(wizard.channelsPref, 10);
   if (wizard.manufacturerPref.trim()) req.manufacturer = wizard.manufacturerPref.trim();
+  if (wizard.typePref) req.deviceType = wizard.typePref;
   return req;
 }
 
@@ -151,6 +156,8 @@ function removeChip(key) {
       wizard.channelsPref = "";
     } else if (key === "manufacturer") {
       wizard.manufacturerPref = "";
+    } else if (key === "deviceType") {
+      wizard.typePref = "";
     }
     syncWizardControls();
     renderWizardStep1Selection();
@@ -173,6 +180,7 @@ function syncWizardControls() {
   document.getElementById("find-power-pref").value = wizard.powerPref;
   document.getElementById("find-channels-pref").value = wizard.channelsPref;
   document.getElementById("find-manufacturer-pref").value = wizard.manufacturerPref;
+  document.getElementById("find-type-pref").value = wizard.typePref;
   updateChannelsVisibility();
 }
 
@@ -284,7 +292,10 @@ function resultCardHtml(m) {
 
 function runMatch(req) {
   resultsCurrentlyShown = true;
-  const { full, partial } = matchGuidedSearch(INDEX, req);
+  const ofType = (m) => !req.deviceType || typeGroup(deviceType(m.entries, powerSourceEvidence(m.entries), null)) === req.deviceType;
+  const matched = matchGuidedSearch(INDEX, req);
+  const full = matched.full.filter(ofType);
+  const partial = matched.partial.filter(ofType);
   const resultsSection = document.getElementById("find-results-section");
   const countEl = document.getElementById("find-results-count");
   const fullEl = document.getElementById("find-results-full");
@@ -304,7 +315,7 @@ function runMatch(req) {
       <p class="muted">This does not mean no Zigbee device supports them - only that we don't currently have the
         community evidence. Try removing a requirement above, or contribute a scan if you already own a device you
         think should match.</p>
-      <a class="btn" href="index.html#contribute">Contribute</a>
+      <a class="btn" href="contribute.html">Contribute</a>
     </div>`;
     return;
   }
@@ -317,8 +328,7 @@ function runMatch(req) {
   const hasOutputReq = (req.clusters || []).some((c) => c.direction === "output") || req.anyOutput;
   outputCaveatEl.innerHTML = hasOutputReq
     ? `"Output" below reflects what each device's own Zigbee signature declares, not an independently tested
-       behavior - accurate for the large majority of devices, but occasionally a device declares a capability its
-       hardware doesn't actually use. <a href="clusters.html">More on Input vs Output &rarr;</a>`
+       behavior. Each result shows separately whether a binding test or owner report confirmed it. <a href="clusters.html">More on Input vs Output &rarr;</a>`
     : "";
   fullEl.innerHTML = full.map(resultCardHtml).join("");
   if (partial.length) {
@@ -399,6 +409,12 @@ function wireWizardControls() {
   });
   document.getElementById("find-channels-pref").addEventListener("change", (e) => {
     wizard.channelsPref = e.target.value;
+    renderRequirementsAndMaybeRematch();
+  });
+  const typeSel = document.getElementById("find-type-pref");
+  typeSel.insertAdjacentHTML("beforeend", TYPE_FILTERS.map(([id, label]) => `<option value="${id}">${escapeHtml(label)}</option>`).join(""));
+  typeSel.addEventListener("change", (e) => {
+    wizard.typePref = e.target.value;
     renderRequirementsAndMaybeRematch();
   });
   document.getElementById("find-manufacturer-pref").addEventListener("input", (e) => {

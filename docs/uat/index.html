@@ -6,20 +6,22 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Zigbee Capabilities - community device capability database</title>
 <meta name="description" content="What Zigbee devices really do - observed on real devices by the people who own them, not taken from manufacturer claims.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
-    <h1>Zigbee Capabilities <span class="uat-tag" title="Test version 3, 4 Dec 2026">UAT 3</span></h1>
-    <p class="tagline">What Zigbee devices really do in real homes: what each device declares, and what owners found when they used it. Not taken from manufacturer claims.</p>
+    <h1><img class="site-logo" src="logo.svg" alt="" width="32" height="32">Zigbee Capabilities <span class="uat-tag" title="Test version 4, 4 Dec 2026">UAT 4</span></h1>
+    <p class="lead">How Zigbee devices actually behave in real homes.</p>
+    <p class="tagline">What each device supports, what works and what doesn't, and whether the firmware makes a difference. Open, independent evidence shared by owners, for buyers, developers and manufacturers.</p>
     <nav class="site-nav" aria-label="Site">
       <a href="index.html" aria-current="page">Home</a>
       <a href="find.html">Find the right device</a>
       <a href="devices.html">Explore devices</a>
       <a href="insights.html">Real-world insights</a>
       <a href="manufacturers.html">For manufacturers</a>
-      <a href="about.html">Using this data</a>
+      <a href="contribute.html">Contribute</a>
     </nav>
   </div>
 </header>
@@ -50,49 +52,44 @@
     <h2>What you can do here</h2>
     <div class="use-grid">
       <a class="use-card" href="find.html"><span class="use-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M7.8 10.6l1.9 1.9 3.6-3.6"/></svg></span><strong>Find the right device</strong>
-        <span>Say what you want it to do, such as dim a light without Home Assistant. Get a shortlist of devices owners have tested.</span></a>
+        <span>Buy something that does what you need. Get a shortlist of devices owners have tested, with any gaps shown.</span></a>
       <a class="use-card" href="devices.html"><span class="use-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="4" rx="1"/><rect x="3" y="10" width="18" height="4" rx="1"/><rect x="3" y="16" width="18" height="4" rx="1"/></svg></span><strong>Explore device capabilities</strong>
-        <span>Look up any device: what it declares it can do, and what owners found when they used it.</span></a>
+        <span>Check a device before you buy, bind or update it: what it claims, what owners found, and where firmware made a difference.</span></a>
       <a class="use-card" href="insights.html"><span class="use-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4.5a4.5 4.5 0 0 0-5.6 5.9L3.5 15.8a1.8 1.8 0 0 0 2.5 2.5l5.4-5.4a4.5 4.5 0 0 0 5.9-5.6l-2.8 2.8-2.3-.4-.4-2.3z"/></svg></span><strong>Real-world insights</strong>
-        <span>Known problems, what works, and what changed between firmware versions. Is it the device, or your setup?</span></a>
+        <span>Is it the device or your setup? See problems others have hit, what works, and what changed between firmware versions.</span></a>
       <a class="use-card" href="manufacturers.html"><span class="use-icon"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V10l5 3V10l5 3V5h3l1 8h4v8z"/><path d="M7 17h2M12 17h2M17 17h1"/></svg></span><strong>For manufacturers</strong>
-        <span>Pick a manufacturer to see its models, the evidence for each, the problems people found and what works.</span></a>
+        <span>See how your products behave in real installations. Spot unexpected behaviour and firmware differences early, with evidence you can follow up.</span></a>
     </div>
-    <p class="hint">New here? <a href="about.html">Using this data</a> explains what each part means and what it can't tell you.</p>
+    <p class="hint">New here? <a href="about.html">Understanding the evidence</a> explains what each part means and what it can't tell you.</p>
   </section>
 
   <section id="findings-section">
     <h2>What the community has found</h2>
-    <p class="hint">Worked out automatically from scans, binding tests and owner reports.</p>
+    <p class="hint">Worked out automatically. Only findings backed by 2 or more observations appear here; single reports are on <a href="insights.html">Real-world insights</a> as signals.</p>
     <ul class="findings" id="findings"><li class="muted">Loading&hellip;</li></ul>
     <p><a href="insights.html">All real-world insights &rarr;</a></p>
   </section>
 
   <section id="contribute">
-    <h2>Contribute</h2>
-    <p>The database grows only from what people share. There are four ways to add to it, and each takes about a minute.
-      You review everything before it's submitted, as a GitHub issue under your own account. Nothing that identifies
-      you or your home is included: no IEEE addresses, names, areas or entity IDs.</p>
-    <div class="table-scroll"><table>
-      <thead><tr><th>Share</th><th>How, with <a href="https://github.com/hsolgaard/zha-bindings-manager-integration" target="_blank" rel="noopener">ZHA Bindings Manager</a></th><th>Without it</th></tr></thead>
-      <tbody>
-        <tr><td><strong>A device scan</strong></td><td>In a device's side panel: <strong>Show endpoints&hellip;</strong> &rarr; <strong>Check all endpoints</strong> &rarr; <strong>Share scan to community database</strong>.</td><td>See the <a href="https://github.com/hsolgaard/zigbee-capabilities#readme" target="_blank" rel="noopener">submission format</a>.</td></tr>
-        <tr><td><strong>A binding test</strong></td><td>Run <strong>Set up what this controls&hellip;</strong> for a remote. When its test finishes, it asks you to share the result.</td><td>-</td></tr>
-        <tr><td><strong>Device answers</strong></td><td><strong>How does it behave?</strong> &rarr; <strong>Answer a few questions</strong> in a device's side panel.</td><td><a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=device-answers.yml" target="_blank" rel="noopener">Answer on GitHub</a>, no app needed.</td></tr>
-        <tr><td><strong>A network report</strong></td><td>With <strong>Record address changes and missed presses</strong> on (an Experimental option), the card offers to share an anonymised report.</td><td>-</td></tr>
-      </tbody>
-    </table></div>
-    <p class="hint">For contributors: <a href="devices.html#unknowns-section">unidentified capabilities</a>.</p>
+    <h2>Help build the evidence</h2>
+    <p>Everything here comes from what people share. Each way takes about a minute, and you see exactly what will be shared before you send it.</p>
+    <div class="use-grid contribute-grid">
+      <a class="use-card" href="contribute.html#experience"><strong>Share your experience</strong><span>Tell us how a device behaves day to day. No app needed.</span></a>
+      <a class="use-card" href="contribute.html#test"><strong>Share a test result</strong><span>Show whether a device really can control another one directly.</span></a>
+      <a class="use-card" href="contribute.html#scan"><strong>Share device data</strong><span>Record what a device declares it can do, and on which firmware.</span></a>
+      <a class="use-card" href="contribute.html#network"><strong>Share network observations</strong><span>Help show how reliable remotes and lights are in real networks.</span></a>
+    </div>
+    <p><a href="contribute.html">All the ways to contribute &rarr;</a></p>
   </section>
 </main>
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="small">UAT version 3 (4 Dec 2026)</p>
-    <p class="footer-links"><a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="index.html#contribute">Contribute</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
+    <p class="small">UAT version 4 (4 Dec 2026)</p>
+    <p class="footer-links"><a href="about.html">Understanding the evidence</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
     <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
     <p>Data is community-submitted and openly licensed - see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository for the full dataset, schema, and license.</p>
-    <p>Coverage is limited to devices someone has scanned and shared. A missing or empty result means nobody has confirmed it yet, not that a device is incapable of something.</p>
+    <p>Coverage is limited to devices someone has scanned and shared. An empty result usually means nobody has shared evidence yet; where a device was tested and something didn't work, the site says so.</p>
     <p>Not affiliated with the Connectivity Standards Alliance (Zigbee), Home Assistant, or any device manufacturer.</p>
   </div>
 </footer>

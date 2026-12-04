@@ -128,7 +128,7 @@ export function problemsHtml(entry, url) {
   const one = (i) => {
     const who = i.source === "network" ? "from network reports" : i.confirmed ? "seen by 2 or more" : "seen once";
     const fws = (i.firmware || []).filter((f) => f.bad > 0).map((f) => f.firmware);
-    const fixed = i.fixed_in ? `, works again from ${i.fixed_in.firmware}` : "";
+    const fixed = i.fixed_in ? `, worked on ${i.fixed_in.firmware}` : i.worked_on ? `, worked on ${i.worked_on.firmware}` : "";
     return `<li><a href="${escapeHtml(url)}#problems">${escapeHtml(i.title)}</a> <span class="muted">${escapeHtml(who)}${fws.length ? `, firmware ${escapeHtml(fws.join(", "))}` : ""}${escapeHtml(fixed)}</span></li>`;
   };
   const extra = list.length > 2 ? `<li><a href="${escapeHtml(url)}#problems">${list.length - 2} more</a></li>` : "";

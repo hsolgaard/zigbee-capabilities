@@ -6,7 +6,7 @@ import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js";
 import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js";
 import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js";
 import { makeCtx } from "./capabilities.js";
-import { buildFindings } from "./findings.js";
+import { buildFindings, isFinding } from "./findings.js";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -15,6 +15,19 @@ const TUYA_LABEL = "Generic Tuya";
 const makerOf = (m) => (TUYA.test(String(m || "")) ? TUYA_LABEL : m || "Unknown");
 
 let DATA = null;
+let CASES = {}; // device key -> case study anchor, read from case-studies.html
+
+// Case studies are Hans's own write-ups; each section names its device with
+// data-device, so links appear here without a list kept by hand.
+async function loadCaseStudies() {
+  try {
+    const html = await (await fetch("case-studies.html")).text();
+    const doc = new DOMParser().parseFromString(html, "text/html");
+    doc.querySelectorAll("section[data-device]").forEach((sec) => (CASES[sec.dataset.device] = sec.id));
+  } catch (e) {
+    /* links are extra */
+  }
+}
 let MAKERS = new Map(); // label -> { devices: Map(key -> {manufacturer, model, entries}) }
 
 function group(index) {
@@ -63,7 +76,7 @@ function overviewHtml() {
 }
 
 function findingLi(i) {
-  return i.issue ? issueHtml(i.issue) : `<li class="issue issue-${i.cat}"><div class="issue-head"><strong>${esc(i.title)}</strong></div><p>${esc(i.summary)}</p></li>`;
+  return i.issue ? issueHtml(i.issue) : `<li class="issue issue-${i.cat}"><div class="issue-head"><strong>${esc(i.title)}</strong>${i.cat === "works" && i.support < 2 ? ` <span class="muted small">seen once</span>` : ""}</div><p>${esc(i.summary)}</p></li>`;
 }
 
 function findingsBlock(items, keys, cats, title, help, id) {
@@ -92,6 +105,45 @@ function markdown(label, m, items) {
   return lines.join("\n");
 }
 
+function summaryTilesHtml(m, t, items, keys) {
+  const mine = items.filter((i) => keys.has(i.key));
+  const fw = new Set();
+  m.devices.forEach((d) => d.entries.forEach((e) => e.firmware && fw.add(`${d.key}|${e.firmware}`)));
+  const works = mine.filter((i) => i.cat === "works");
+  const problems = mine.filter((i) => i.cat === "known" || i.cat === "emerging");
+  const fwDiff = mine.filter((i) => i.cat === "firmware");
+  const gaps = mine.filter((i) => i.cat === "gaps");
+  const strong = (list) => list.filter(isFinding).length;
+  const tile = (href, n, title, sub) => {
+    const inner = `<strong>${n}</strong><span><b>${title}</b><br>${sub}</span>`;
+    return n ? `<a class="ev-tile" href="${href}">${inner}</a>` : `<div class="ev-tile">${inner}</div>`;
+  };
+  // The best-supported problem or firmware difference, chosen by the evidence behind it.
+  const featured = mine
+    .filter((i) => i.issue && ["known", "emerging", "firmware"].includes(i.cat))
+    .sort((a, b) => (b.support || 0) - (a.support || 0) || (b.cat === "known") - (a.cat === "known"))[0];
+  let featuredHtml = "";
+  if (featured) {
+    const d = m.devices.get(featured.key);
+    const caseLink = CASES[featured.key] ? ` · <a href="case-studies.html#${esc(CASES[featured.key])}">Case study</a>` : "";
+    const ext = (featured.issue.links || []).map((l) => ` · <a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join("");
+    featuredHtml = `<div class="featured">
+      <div class="muted small">${isFinding(featured) ? "Best-supported finding" : "Strongest signal so far (seen once, not a conclusion)"}</div>
+      <strong>${esc(d ? d.model : featured.model)}: ${esc(featured.issue.title)}</strong>
+      <p>${esc(featured.summary && featured.cat === "firmware" ? featured.summary : featured.issue.summary)}</p>
+      <p class="small"><a href="${esc(deviceUrl(featured.manufacturer, featured.model))}#problems">Supporting evidence</a>${caseLink}${ext}</p>
+    </div>`;
+  }
+  return `<div class="ev-tiles maker-tiles">
+      ${tile("#models", t.models, "Models covered", `${plural(t.scans, "scan")}, ${plural(fw.size, "firmware version")} recorded`)}
+      ${tile("#works", works.length, "Shown to work", `${strong(works)} backed by 2 or more tests or owners`)}
+      ${tile("#problems", problems.length, "Unexpected behaviour", `${strong(problems)} seen by 2 or more, ${problems.length - strong(problems)} seen once`)}
+      ${tile("#firmware", fwDiff.length, "Firmware differences", "with results on both sides")}
+    </div>
+    ${featuredHtml}
+    ${gaps.length ? `<p class="hint">${plural(gaps.length, "model")} declare they can control lights but haven't been binding-tested yet. <a href="#untested">See which</a>, and point owners to <a href="contribute.html#test">how to share a test</a>.</p>` : ""}`;
+}
+
 function makerHtml(label) {
   const m = MAKERS.get(label);
   if (!m) return `<p>No devices from "${esc(label)}" in the database yet. <a href="manufacturers.html">See all manufacturers</a>.</p>`;
@@ -103,8 +155,9 @@ function makerHtml(label) {
   return `<h2 class="maker-name">${esc(label)}</h2>
     ${tuyaNote}
     <p class="maker-summary">${plural(t.models, "model")} · ${plural(t.scans, "scan")} · ${plural(t.tests, "binding test")} · ${plural(t.reports, "owner report")} · ${t.problems ? plural(t.problems, "problem") + " found" : "no problems found yet"}</p>
+    ${summaryTilesHtml(m, t, items, keys)}
     <p><button type="button" class="btn btn-small" id="copy-maker">Copy a summary for a bug report</button> <a class="btn btn-small" href="insights.html">All real-world insights</a></p>
-    <nav class="sec-nav" aria-label="On this page"><a href="#models">Models</a><a href="#problems">Problems</a><a href="#works">What works</a><a href="#untested">Not tested yet</a></nav>
+    <nav class="sec-nav" aria-label="On this page"><a href="#models">Models</a><a href="#problems">Problems</a><a href="#works">What works</a><a href="#firmware">Firmware</a><a href="#untested">Not tested yet</a></nav>
     <section id="models"><h2>Models</h2>
       <div class="table-scroll"><table class="maker-table">
         <thead><tr><th>Model</th><th>What it is</th><th>Firmware seen</th><th>Evidence</th><th>Owner rating</th><th>Problems</th></tr></thead>
@@ -119,7 +172,7 @@ function makerHtml(label) {
           </tr>`)
           .join("")}</tbody></table></div>
     </section>
-    ${findingsBlock(items, keys, ["known", "emerging"], "Problems", "What people found when they used these devices. Seen by 2 or more is a known issue; seen once is a signal worth checking.", "problems") || `<section id="problems"><h2>Problems</h2><p class="muted">Nobody has reported a problem with these models yet.</p></section>`}
+    ${findingsBlock(items, keys, ["known", "emerging"], "Problems", "What people found when they used these devices. Seen by 2 or more is a known issue; seen once is a signal worth checking, not a conclusion.", "problems") || `<section id="problems"><h2>Problems</h2><p class="muted">Nobody has reported a problem with these models yet.</p></section>`}
     ${findingsBlock(items, keys, ["firmware"], "Firmware differences", "Results that differ between firmware versions.", "firmware")}
     ${findingsBlock(items, keys, ["works"], "What works", "Things owners and binding tests found working.", "works") || `<section id="works"><h2>What works</h2><p class="muted">No binding tests or owner reports yet.</p></section>`}
     ${findingsBlock(items, keys, ["design"], "Design limits", "Things a model doesn't declare it can do, so probably not a fault.", "design")}
@@ -159,6 +212,7 @@ async function init() {
     return;
   }
   MAKERS = group(DATA.index);
+  await loadCaseStudies();
   $("m-select").insertAdjacentHTML(
     "beforeend",
     [...MAKERS.keys()].sort((a, b) => a.localeCompare(b)).map((m) => `<option value="${esc(m)}">${esc(m)}</option>`).join("")

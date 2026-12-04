@@ -613,7 +613,7 @@ export const CAPABILITY_ROLE_EXPLANATION = {
   input:
     "This device can be commanded with this cluster - by Home Assistant, or by another device bound to it. It cannot use this cluster to control anything else.",
   output:
-    "This device declares, in its own Zigbee signature, that it can control another device using this cluster via a direct Zigbee bind - this is what lets one device operate another without Home Assistant in between. That's the device's own declaration, not an independently tested behavior: accurate for the large majority of devices, but occasionally a device declares a capability its hardware doesn't actually use.",
+    "This device declares, in its own Zigbee signature, that it can control another device using this cluster via a direct Zigbee bind - this is what lets one device operate another without Home Assistant in between. That's the device's own declaration, not an independently tested behavior; binding tests and owner reports show whether it works in practice.",
   both: "This device can be commanded with this cluster, and also declares - in its own Zigbee signature - that it can use it to control another device: a controller role on top of being controllable. As with any declared Output capability, that isn't independently tested behavior, though it holds for the large majority of devices.",
   unknown: "This submission predates input/output tracking, so this cluster's role isn't recorded.",
 };
@@ -832,7 +832,7 @@ function joinPhrases(list, conj = "and") {
 
 // The "voice-over" this whole Input/Output effort was for: a single plain-
 // English sentence answering "can I use this device to directly control
-// another Zigbee device, without a hub in the loop" - the exact question a
+// another Zigbee device, without Home Assistant handling each command" - the exact question a
 // support case spent over an hour on (see CAPABILITY_ROLE_EXPLANATION)
 // before landing on the Input/Output distinction that makes this answerable
 // at all. Deliberately its own function rather than folded into
@@ -871,7 +871,7 @@ export function directControlSummary(entries) {
   const control = controlUseCases(entries);
   if (!control.length) return "";
   const phrases = joinPhrases(control.map((c) => c.phrase));
-  return `Can likely ${phrases} directly over a Zigbee bind, without Home Assistant in the loop. This is based on what the device's own Zigbee signature declares - accurate for the large majority of devices, but declared rather than independently tested, so treat it as strong evidence rather than a guarantee; a successful bind on your own network still depends on binding-table capacity and the target device's own support.`;
+  return `Can likely ${phrases} directly over a Zigbee bind, without Home Assistant in the loop. This is based on what the device's own Zigbee signature declares, not on a test, so check the binding tests and owner reports before relying on it; a successful bind on your own network still depends on binding-table capacity and the target device's own support.`;
 }
 
 // The explicit "no" counterpart to directControlSummary - for exactly the

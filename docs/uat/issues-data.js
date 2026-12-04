@@ -108,12 +108,12 @@ export function bindingBadgesHtml(dev) {
 
 export const KIND = {
   contradicts_declaration: {
-    label: "Doesn't do what it declares",
-    help: "The device's own signature says it can do this, but people found it doesn't. Worth reporting to the manufacturer.",
+    label: "Differs from what it declares",
+    help: "Its own signature lists this, but when people tried it, it didn't work. That can be the device, its firmware or the setup; the evidence below shows which homes and firmware.",
   },
   signature_fault: {
-    label: "Fault in its signature",
-    help: "The device's own signature lists something it shouldn't, which affects other devices on the network.",
+    label: "Unexpected entry in its signature",
+    help: "Its own signature lists something that devices like it don't normally list, and that affects other devices on the network.",
   },
   removed_in_update: {
     label: "Removed by an update",
@@ -151,10 +151,10 @@ export function firmwareStoryHtml(i) {
   // difference is an observation, not proof an update fixed or broke it.
   if (i.fixed_in) {
     parts.push(
-      `<span class="fw-fixed">Works from <code>${escapeHtml(i.fixed_in.firmware)}</code></span> <span class="muted">(${plural(
+      `<span class="fw-fixed">Worked on <code>${escapeHtml(i.fixed_in.firmware)}</code></span> <span class="muted">(${plural(
         i.fixed_in.reports,
         "report"
-      )} on that firmware; an observed difference, not yet confirmed as a fix by the same home)</span>.`
+      )}; earlier firmware didn't. These results come from different homes, so this isn't confirmed as a fix)</span>.`
     );
   }
   if (i.broke_in) {
@@ -178,7 +178,7 @@ export function firmwareStoryHtml(i) {
 /** One issue as a list item; deviceLabel adds the device's name (for the all-issues page). */
 export function issueHtml(i, { deviceLabel = "" } = {}) {
   const kind = KIND[i.kind] || { label: i.kind, help: "" };
-  const strength = i.source === "network" ? "" : i.confirmed ? "seen by 2 or more" : "reported once";
+  const strength = i.source === "network" ? "" : i.confirmed ? "seen by 2 or more" : "seen once";
   const evidence = (i.evidence || [])
     .map((n) => `<a href="${escapeHtml(ISSUE_URL(n))}" target="_blank" rel="noopener">#${n}</a>`)
     .join(" ");

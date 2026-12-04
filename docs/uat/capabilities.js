@@ -260,3 +260,16 @@ export function cardStatus(r) {
   if (r.tested.untested) return { kind: "part", text: "Declared, not tested" };
   return { kind: r.tested.kind, text: `Tested: ${r.tested.chip.toLowerCase()}` };
 }
+
+/** Kinds of device people choose between, each grouping the labels deviceType() gives. */
+export const TYPE_FILTERS = [
+  ["remote", "Remote or button", ["Remote or button"]],
+  ["switch", "Wall switch, relay or plug", ["Switch with its own load", "Switch or plug"]],
+  ["light", "Light or dimmer", ["Light", "Dimmer or light"]],
+  ["blind", "Blind or curtain", ["Blind or curtain"]],
+  ["sensor", "Sensor", ["Sensor"]],
+];
+export function typeGroup(label) {
+  const t = TYPE_FILTERS.find(([, , labels]) => labels.includes(label));
+  return t ? t[0] : "other";
+}

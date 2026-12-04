@@ -96,7 +96,7 @@ export function externalReferencesHtml(references, manufacturer) {
 // another device, vs. only ever receiving one).
 function overviewControlBadgeHtml(canControl) {
   return canControl
-    ? `<span class="badge badge-output" title="This site calls this an Output capability: the device's own Zigbee signature declares that it can send this command directly to another device. That's a declaration, not an independently tested behavior - accurate for the large majority of devices, but occasionally a device declares more than its hardware actually uses.">Can control other devices (Output)</span>`
+    ? `<span class="badge badge-output" title="This site calls this an Output capability: the device's own Zigbee signature declares that it can send this command directly to another device. That's a declaration, not an independently tested behavior.">Can control other devices (Output)</span>`
     : `<span class="badge badge-input" title="This site calls this Input only: this device can only receive this command - it has no declared way to send it to another device.">Can't control other devices (Input only)</span>`;
 }
 
@@ -142,8 +142,8 @@ function overviewRoleHintHtml(sentences) {
   return `<div class="hint">
     <strong>Output</strong> means this device declares, in its own Zigbee signature, that it can send that command
     directly to another device over a Zigbee bind - without Home Assistant involved. That's the device's own
-    declaration rather than an independently tested behavior: accurate for the large majority of devices, but
-    occasionally a device declares a capability its hardware doesn't actually use. <strong>Input only</strong> means
+    declaration rather than an independently tested behavior; binding tests and owner reports show whether it
+    works in practice. <strong>Input only</strong> means
     this device can only receive the command itself; it has no declared way to send it onward to control something
     else.
     <a href="clusters.html">What does this mean for each specific cluster? &rarr;</a>
