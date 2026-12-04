@@ -90,6 +90,7 @@ function validate(input, q) {
     rating: null,
     tip: "",
     context: {},
+    ...require("./context.cjs").cleanContext(input),
   };
   if (!record.manufacturer || !record.model) errors.push("Manufacturer and model are needed.");
 
