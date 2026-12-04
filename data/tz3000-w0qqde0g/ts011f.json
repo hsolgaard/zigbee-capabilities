@@ -383,6 +383,8 @@
       "endpoint": 1,
       "firmware": null,
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-10-08T10:46:10.375Z",
       "manufacturer": "_TZ3000_w0qqde0g",
       "model": "TS011F",

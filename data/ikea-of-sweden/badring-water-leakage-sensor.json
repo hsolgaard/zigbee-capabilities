@@ -368,6 +368,8 @@
       "endpoint": 1,
       "firmware": "1.0.7",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-07-22T14:43:17.828Z",
       "manufacturer": "IKEA of Sweden",
       "model": "BADRING Water Leakage Sensor",

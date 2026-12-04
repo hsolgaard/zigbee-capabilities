@@ -663,6 +663,8 @@
       "endpoint": 1,
       "firmware": "2.1.9",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-11-09T16:26:47.467Z",
       "manufacturer": "Keen Home Inc",
       "model": "SV02-410-MP-1.3",

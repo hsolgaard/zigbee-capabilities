@@ -405,6 +405,8 @@
       "endpoint": 1,
       "firmware": null,
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-11-30T20:15:26.520Z",
       "manufacturer": "LEDVANCE",
       "model": "PLUG",

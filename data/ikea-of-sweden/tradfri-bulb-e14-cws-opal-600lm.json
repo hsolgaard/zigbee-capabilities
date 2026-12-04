@@ -739,6 +739,8 @@
       "endpoint": 1,
       "firmware": "1.3.002",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-10-26T21:12:53.472Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E14 CWS opal 600lm",

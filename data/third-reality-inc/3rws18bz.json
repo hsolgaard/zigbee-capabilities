@@ -246,6 +246,8 @@
       "endpoint": 1,
       "firmware": null,
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-11-09T16:37:11.763Z",
       "manufacturer": "Third Reality, Inc",
       "model": "3RWS18BZ",

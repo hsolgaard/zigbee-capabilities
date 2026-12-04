@@ -38,6 +38,8 @@
       "endpoint": 1,
       "firmware": null,
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-11-27T10:10:47.259Z",
       "manufacturer": "LUMI",
       "model": "lumi.magnet.agl02",

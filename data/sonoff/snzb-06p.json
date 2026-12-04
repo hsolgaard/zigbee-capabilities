@@ -198,6 +198,8 @@
       "endpoint": 1,
       "firmware": "1.0.6",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-07-29T05:09:58.754Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-06P",

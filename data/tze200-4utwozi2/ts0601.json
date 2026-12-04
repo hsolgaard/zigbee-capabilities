@@ -192,6 +192,8 @@
       "endpoint": 1,
       "firmware": null,
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-08-26T00:56:37.765Z",
       "manufacturer": "_TZE200_4utwozi2",
       "model": "TS0601",

@@ -334,6 +334,8 @@
       "endpoint": 1,
       "firmware": "2.2.0",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-08-03T18:56:41.574Z",
       "manufacturer": "eWeLink",
       "model": "SNZB-04P",

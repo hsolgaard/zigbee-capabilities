@@ -442,6 +442,8 @@
       "endpoint": 1,
       "firmware": "SW Release",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-11-06T16:06:18.078Z",
       "manufacturer": "Sinope Technologies",
       "model": "SP2600ZB",

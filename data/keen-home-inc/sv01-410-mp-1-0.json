@@ -598,6 +598,8 @@
       "endpoint": 1,
       "firmware": null,
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-11-09T16:29:36.735Z",
       "manufacturer": "Keen Home Inc",
       "model": "SV01-410-MP-1.0",

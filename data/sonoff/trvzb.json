@@ -568,6 +568,8 @@
       "endpoint": 1,
       "firmware": "1.4.4",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-08-23T12:18:04.006Z",
       "manufacturer": "SONOFF",
       "model": "TRVZB",

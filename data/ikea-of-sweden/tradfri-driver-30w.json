@@ -578,6 +578,8 @@
       "endpoint": 1,
       "firmware": "2.3.086",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-08-23T02:07:41.094Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI Driver 30W",

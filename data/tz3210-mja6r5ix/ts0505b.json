@@ -369,6 +369,8 @@
       "endpoint": 1,
       "firmware": null,
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-10-08T10:39:23.443Z",
       "manufacturer": "_TZ3210_mja6r5ix",
       "model": "TS0505B",

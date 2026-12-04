@@ -77,6 +77,8 @@
       "endpoint": 1,
       "firmware": null,
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-08-31T21:26:52.211Z",
       "manufacturer": "eWeLink",
       "model": "SA-003-Zigbee",

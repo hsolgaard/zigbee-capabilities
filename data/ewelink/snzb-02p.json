@@ -328,6 +328,8 @@
       "endpoint": 1,
       "firmware": "2.1.0",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-10-08T13:03:50.050Z",
       "manufacturer": "eWeLink",
       "model": "SNZB-02P",

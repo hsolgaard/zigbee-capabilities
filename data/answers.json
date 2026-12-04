@@ -55,7 +55,8 @@
           }
         }
       }
-    }
+    },
+    "homes": 0
   },
   "ikea-of-sweden/tredansen-block-out-cellul-blind": {
     "manufacturer": "IKEA of Sweden",
@@ -92,7 +93,8 @@
           }
         }
       }
-    }
+    },
+    "homes": 0
   },
   "ikea-of-sweden/tretakt-smart-plug": {
     "manufacturer": "IKEA of Sweden",
@@ -147,7 +149,8 @@
           }
         }
       }
-    }
+    },
+    "homes": 0
   },
   "ikea-of-sweden/vindstyrka": {
     "manufacturer": "IKEA of Sweden",
@@ -200,7 +203,8 @@
           }
         }
       }
-    }
+    },
+    "homes": 0
   },
   "keen-home-inc/sv01-410-mp-1-1": {
     "manufacturer": "Keen Home Inc",
@@ -256,7 +260,8 @@
           }
         }
       }
-    }
+    },
+    "homes": 0
   },
   "ledvance/p40-tw-value": {
     "manufacturer": "LEDVANCE",
@@ -314,7 +319,8 @@
           }
         }
       }
-    }
+    },
+    "homes": 0
   },
   "sonoff/snzb-01m": {
     "manufacturer": "SONOFF",
@@ -387,7 +393,8 @@
           }
         }
       }
-    }
+    },
+    "homes": 0
   },
   "sonoff/zbm5-1c-80-86": {
     "manufacturer": "SONOFF",
@@ -475,6 +482,7 @@
           }
         }
       }
-    }
+    },
+    "homes": 0
   }
 }

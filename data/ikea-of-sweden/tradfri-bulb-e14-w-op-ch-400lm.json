@@ -578,6 +578,8 @@
       "endpoint": 1,
       "firmware": "2.3.094",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-08-23T01:37:32.368Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E14 W op/ch 400lm",

@@ -441,6 +441,8 @@
       "endpoint": 1,
       "firmware": "1.1.001",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-07-22T15:16:44.546Z",
       "manufacturer": "IKEA of Sweden",
       "model": "STARKVIND Air purifier",

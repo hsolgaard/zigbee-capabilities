@@ -528,6 +528,8 @@
       "endpoint": 20,
       "firmware": "2209261",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-11-04T13:46:53.700Z",
       "manufacturer": "Schneider Electric",
       "model": "W599501",

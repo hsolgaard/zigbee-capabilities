@@ -11,6 +11,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:33:36.607Z",
     "manufacturer": "_TYZB01_wqcac7lo",
     "model": "TS0205",
@@ -241,7 +243,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz2000-a476raq2",
@@ -250,6 +253,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-27T21:03:29.557Z",
     "manufacturer": "_TZ2000_a476raq2",
     "model": "TS0201",
@@ -263,7 +268,8 @@
       "0x0019",
       "0x000a"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-1obwwnmq",
@@ -284,6 +290,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:24:36.815Z",
     "manufacturer": "_TZ3000_1obwwnmq",
     "model": "TS011F",
@@ -403,7 +411,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-1obwwnmq",
@@ -424,6 +433,8 @@
     "endpoint": 3,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:26:03.980Z",
     "manufacturer": "_TZ3000_1obwwnmq",
     "model": "TS011F",
@@ -543,7 +554,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-3n2minvf",
@@ -557,6 +569,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:16:49.506Z",
     "manufacturer": "_TZ3000_3n2minvf",
     "model": "TS0004",
@@ -878,7 +892,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-3n2minvf",
@@ -892,6 +907,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:17:40.378Z",
     "manufacturer": "_TZ3000_3n2minvf",
     "model": "TS0004",
@@ -983,7 +1000,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-3n2minvf",
@@ -997,6 +1015,8 @@
     "endpoint": 3,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:18:53.391Z",
     "manufacturer": "_TZ3000_3n2minvf",
     "model": "TS0004",
@@ -1088,7 +1108,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-3n2minvf",
@@ -1102,6 +1123,8 @@
     "endpoint": 4,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:19:56.099Z",
     "manufacturer": "_TZ3000_3n2minvf",
     "model": "TS0004",
@@ -1193,7 +1216,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-46t1rvdu",
@@ -1207,6 +1231,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:25:59.228Z",
     "manufacturer": "_TZ3000_46t1rvdu",
     "model": "TS0001",
@@ -1528,7 +1554,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-92chsky7",
@@ -1545,6 +1572,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:45:04.039Z",
     "manufacturer": "_TZ3000_92chsky7",
     "model": "TS110F",
@@ -1740,7 +1769,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-92chsky7",
@@ -1757,6 +1787,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:46:50.734Z",
     "manufacturer": "_TZ3000_92chsky7",
     "model": "TS110F",
@@ -1866,7 +1898,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-e3vhyirx",
@@ -1887,6 +1920,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T10:49:25.510Z",
     "manufacturer": "_TZ3000_e3vhyirx",
     "model": "TS130F",
@@ -2105,7 +2140,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-e3vhyirx",
@@ -2126,6 +2162,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T10:49:25.510Z",
     "manufacturer": "_TZ3000_e3vhyirx",
     "model": "TS130F",
@@ -2133,7 +2171,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-famkxci2",
@@ -2154,6 +2193,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-19T20:53:10.070Z",
     "manufacturer": "_TZ3000_famkxci2",
     "model": "TS0043",
@@ -2296,7 +2337,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-famkxci2",
@@ -2317,6 +2359,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-19T20:53:10.070Z",
     "manufacturer": "_TZ3000_famkxci2",
     "model": "TS0043",
@@ -2365,7 +2409,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-famkxci2",
@@ -2386,6 +2431,8 @@
     "endpoint": 3,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-19T20:53:10.070Z",
     "manufacturer": "_TZ3000_famkxci2",
     "model": "TS0043",
@@ -2434,7 +2481,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-fukaa7nc",
@@ -2443,6 +2491,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T10:43:34.179Z",
     "manufacturer": "_TZ3000_fukaa7nc",
     "model": "TS011F",
@@ -2789,7 +2839,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-ltt60asa",
@@ -2806,6 +2857,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:11:41.234Z",
     "manufacturer": "_TZ3000_ltt60asa",
     "model": "TS0004",
@@ -3051,7 +3104,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-ltt60asa",
@@ -3068,6 +3122,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:13:22.004Z",
     "manufacturer": "_TZ3000_ltt60asa",
     "model": "TS0004",
@@ -3172,7 +3228,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-ltt60asa",
@@ -3189,6 +3246,8 @@
     "endpoint": 3,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:14:14.159Z",
     "manufacturer": "_TZ3000_ltt60asa",
     "model": "TS0004",
@@ -3293,7 +3352,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-ltt60asa",
@@ -3310,6 +3370,8 @@
     "endpoint": 4,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:15:18.073Z",
     "manufacturer": "_TZ3000_ltt60asa",
     "model": "TS0004",
@@ -3414,7 +3476,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-okaz9tjs",
@@ -3431,6 +3494,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T10:29:35.001Z",
     "manufacturer": "_TZ3000_okaz9tjs",
     "model": "TS011F",
@@ -3494,7 +3559,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-pf7swkqp",
@@ -3508,6 +3574,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T22:45:29.068Z",
     "manufacturer": "_TZ3000_pf7swkqp",
     "model": "TS0003",
@@ -3829,7 +3897,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-pf7swkqp",
@@ -3843,6 +3912,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T22:45:29.068Z",
     "manufacturer": "_TZ3000_pf7swkqp",
     "model": "TS0003",
@@ -3934,7 +4005,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-pf7swkqp",
@@ -3948,6 +4020,8 @@
     "endpoint": 3,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T22:45:29.068Z",
     "manufacturer": "_TZ3000_pf7swkqp",
     "model": "TS0003",
@@ -4039,7 +4113,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-pf7swkqp",
@@ -4053,6 +4128,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T22:45:29.068Z",
     "manufacturer": "_TZ3000_pf7swkqp",
     "model": "TS0003",
@@ -4060,7 +4137,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-prits6g4",
@@ -4077,6 +4155,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-26T22:13:48.777Z",
     "manufacturer": "_TZ3000_prits6g4",
     "model": "TS0001",
@@ -4140,7 +4220,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-qa8s8vca",
@@ -4149,6 +4230,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T10:34:03.788Z",
     "manufacturer": "_TZ3000_qa8s8vca",
     "model": "TS130F",
@@ -4367,7 +4450,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-qa8s8vca",
@@ -4376,6 +4460,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T10:34:03.788Z",
     "manufacturer": "_TZ3000_qa8s8vca",
     "model": "TS130F",
@@ -4383,7 +4469,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-w0qqde0g",
@@ -4400,6 +4487,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T10:46:10.375Z",
     "manufacturer": "_TZ3000_w0qqde0g",
     "model": "TS011F",
@@ -4746,7 +4835,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3000-xr3htd96",
@@ -4767,6 +4857,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-12-02T09:07:22.044Z",
     "manufacturer": "_TZ3000_xr3htd96",
     "model": "TS0201",
@@ -4782,7 +4874,8 @@
       "0x0019",
       "0x000a"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-fgwhjm9j",
@@ -4796,6 +4889,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-15T07:23:29.857Z",
     "manufacturer": "_TZ3210_fgwhjm9j",
     "model": "TS011F",
@@ -5142,7 +5237,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-g0qr1fqo",
@@ -5159,6 +5255,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-26T22:00:07.703Z",
     "manufacturer": "_TZ3210_g0qr1fqo",
     "model": "TS0503B",
@@ -5469,7 +5567,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-g0qr1fqo",
@@ -5486,6 +5585,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-26T22:00:07.703Z",
     "manufacturer": "_TZ3210_g0qr1fqo",
     "model": "TS0503B",
@@ -5493,7 +5594,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-g0qr1fqo",
@@ -5510,6 +5612,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-20T14:08:06.492Z",
     "manufacturer": "_TZ3210_g0qr1fqo",
     "model": "unk_model",
@@ -5826,7 +5930,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-g0qr1fqo",
@@ -5843,6 +5948,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-20T14:08:06.492Z",
     "manufacturer": "_TZ3210_g0qr1fqo",
     "model": "unk_model",
@@ -5850,7 +5957,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-ho44khu8",
@@ -5870,6 +5978,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-25T21:12:24.796Z",
     "manufacturer": "_TZ3210_ho44khu8",
     "model": "TS011F",
@@ -6216,7 +6326,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-mja6r5ix",
@@ -6225,6 +6336,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T10:39:23.443Z",
     "manufacturer": "_TZ3210_mja6r5ix",
     "model": "TS0505B",
@@ -6558,7 +6671,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-n0wbkysi",
@@ -6567,6 +6681,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-30T20:05:29.857Z",
     "manufacturer": "_TZ3210_n0wbkysi",
     "model": "TS0003",
@@ -6793,7 +6909,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-n0wbkysi",
@@ -6802,6 +6919,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-30T20:05:29.857Z",
     "manufacturer": "_TZ3210_n0wbkysi",
     "model": "TS0003",
@@ -6923,7 +7042,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-n0wbkysi",
@@ -6932,6 +7052,8 @@
     "endpoint": 3,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-30T20:05:29.857Z",
     "manufacturer": "_TZ3210_n0wbkysi",
     "model": "TS0003",
@@ -7053,7 +7175,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-n0wbkysi",
@@ -7062,12 +7185,15 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-30T20:05:29.857Z",
     "manufacturer": "_TZ3210_n0wbkysi",
     "model": "TS0003",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-rcggc0ys",
@@ -7076,6 +7202,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-12-03T22:29:12.788Z",
     "manufacturer": "_TZ3210_rcggc0ys",
     "model": "TS0505B",
@@ -7402,7 +7530,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3210-rcggc0ys",
@@ -7411,12 +7540,15 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-12-03T22:29:12.788Z",
     "manufacturer": "_TZ3210_rcggc0ys",
     "model": "TS0505B",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3290-gnl5a6a5xvql7c2a",
@@ -7430,6 +7562,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-15T07:21:14.644Z",
     "manufacturer": "_TZ3290_gnl5a6a5xvql7c2a",
     "model": "TS1201",
@@ -7641,7 +7775,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tz3290-gnl5a6a5xvql7c2a",
@@ -7655,6 +7790,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-15T07:21:14.644Z",
     "manufacturer": "_TZ3290_gnl5a6a5xvql7c2a",
     "model": "TS1201",
@@ -7662,7 +7799,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "tze200-4utwozi2",
@@ -7676,6 +7814,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-26T00:56:37.765Z",
     "manufacturer": "_TZE200_4utwozi2",
     "model": "TS0601",
@@ -7835,7 +7975,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "18ejxno0",
@@ -7848,6 +7989,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-26T22:12:00.689Z",
     "manufacturer": "18ejxno0",
     "model": "Moes-2-gang",
@@ -8008,7 +8151,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "18ejxno0",
@@ -8021,6 +8165,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-26T22:12:00.689Z",
     "manufacturer": "18ejxno0",
     "model": "Moes-2-gang",
@@ -8032,7 +8178,8 @@
       "0x0006",
       "0x0008"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "18ejxno0",
@@ -8045,6 +8192,8 @@
     "endpoint": 3,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-26T22:12:00.689Z",
     "manufacturer": "18ejxno0",
     "model": "Moes-2-gang",
@@ -8100,7 +8249,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "18ejxno0",
@@ -8113,6 +8263,8 @@
     "endpoint": 4,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-26T22:12:00.689Z",
     "manufacturer": "18ejxno0",
     "model": "Moes-2-gang",
@@ -8168,7 +8320,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "46t1rvdu",
@@ -8181,6 +8334,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T11:10:28.916Z",
     "manufacturer": "46t1rvdu",
     "model": "WHD02-Aubess",
@@ -8346,7 +8501,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "46t1rvdu",
@@ -8359,6 +8515,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T11:10:28.916Z",
     "manufacturer": "46t1rvdu",
     "model": "WHD02-Aubess",
@@ -8404,7 +8562,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "4rbqgcuv",
@@ -8417,6 +8576,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T11:12:24.173Z",
     "manufacturer": "4rbqgcuv",
     "model": "TS0001-AVB",
@@ -8582,7 +8743,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "4rbqgcuv",
@@ -8595,6 +8757,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T11:12:24.173Z",
     "manufacturer": "4rbqgcuv",
     "model": "TS0001-AVB",
@@ -8640,7 +8804,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "adeo",
@@ -8653,6 +8818,8 @@
     "endpoint": 1,
     "firmware": "2.11.01",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-09T05:22:42.194Z",
     "manufacturer": "Adeo",
     "model": "ZBEK-5",
@@ -9427,7 +9594,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "adeo",
@@ -9440,12 +9608,15 @@
     "endpoint": 242,
     "firmware": "2.11.01",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-09T05:22:42.194Z",
     "manufacturer": "Adeo",
     "model": "ZBEK-5",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "al001",
@@ -9456,6 +9627,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T12:07:20.701Z",
     "manufacturer": "AL001",
     "model": "WG001-Z01",
@@ -9612,7 +9785,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "al001",
@@ -9623,6 +9797,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T12:07:20.701Z",
     "manufacturer": "AL001",
     "model": "WG001-Z01",
@@ -9809,7 +9985,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "al001",
@@ -9820,6 +9997,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T12:07:20.701Z",
     "manufacturer": "AL001",
     "model": "WG001-Z01",
@@ -9827,7 +10006,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "aqara",
@@ -9840,6 +10020,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T12:15:25.038Z",
     "manufacturer": "Aqara",
     "model": "Ceiling Light T1M",
@@ -10754,7 +10936,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "aqara",
@@ -10767,6 +10950,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T12:15:25.038Z",
     "manufacturer": "Aqara",
     "model": "Ceiling Light T1M",
@@ -11510,7 +11695,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "aqara",
@@ -11531,6 +11717,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T20:49:34.241Z",
     "manufacturer": "Aqara",
     "model": "lumi.light.acn003",
@@ -12395,7 +12583,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "aqara",
@@ -12408,6 +12597,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-26T03:54:13.405Z",
     "manufacturer": "Aqara",
     "model": "lumi.light.agl001",
@@ -13414,7 +13605,8 @@
         "resolved_name": "manuSpecificLumi",
         "resolved_source": "zigbee-herdsman-converters"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "aqara",
@@ -13427,6 +13619,8 @@
     "endpoint": 21,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-26T03:54:13.405Z",
     "manufacturer": "Aqara",
     "model": "lumi.light.agl001",
@@ -13434,7 +13628,8 @@
       "0x000c"
     ],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "aqara",
@@ -13447,6 +13642,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-06T12:33:49.136Z",
     "manufacturer": "Aqara",
     "model": "lumi.light.agl003",
@@ -14447,7 +14644,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "aqara",
@@ -14460,6 +14658,8 @@
     "endpoint": 21,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-06T12:33:49.136Z",
     "manufacturer": "Aqara",
     "model": "lumi.light.agl003",
@@ -14467,7 +14667,8 @@
       "0x000c"
     ],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "aurora",
@@ -14480,6 +14681,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-16T17:50:54.066Z",
     "manufacturer": "Aurora",
     "model": "TWMPROZXBulb50AU",
@@ -15118,7 +15321,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "aurora",
@@ -15131,6 +15335,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-16T17:50:54.066Z",
     "manufacturer": "Aurora",
     "model": "TWMPROZXBulb50AU",
@@ -15138,7 +15344,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "awox",
@@ -15152,6 +15359,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:22:07.065Z",
     "manufacturer": "AwoX",
     "model": "TLSR82xx",
@@ -15555,7 +15764,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "bseed",
@@ -15568,6 +15778,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-08T19:44:40.937Z",
     "manufacturer": "BSEED",
     "model": "EC-GL86ZPCS21",
@@ -15793,7 +16005,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "bseed",
@@ -15806,6 +16019,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-08T19:44:40.937Z",
     "manufacturer": "BSEED",
     "model": "EC-GL86ZPCS21",
@@ -15816,7 +16031,8 @@
       "0xe001"
     ],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "bseed",
@@ -15829,6 +16045,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-08T19:44:40.937Z",
     "manufacturer": "BSEED",
     "model": "EC-GL86ZPCS21",
@@ -15836,7 +16054,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "centralite",
@@ -15849,6 +16068,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-09T16:43:28.391Z",
     "manufacturer": "CentraLite",
     "model": "4257050-RZHAC",
@@ -16376,7 +16597,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "centralite",
@@ -16385,6 +16607,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-06T15:57:03.037Z",
     "manufacturer": "CentraLite",
     "model": "Motion Sensor-A",
@@ -16866,7 +17090,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "centralite",
@@ -16875,6 +17100,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-06T15:57:03.037Z",
     "manufacturer": "CentraLite",
     "model": "Motion Sensor-A",
@@ -16887,7 +17114,8 @@
     "out_clusters": [
       "0x0003"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ewelink",
@@ -16904,6 +17132,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T10:35:44.825Z",
     "manufacturer": "eWeLink",
     "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
@@ -16990,7 +17220,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ewelink",
@@ -17007,6 +17238,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-31T21:26:52.211Z",
     "manufacturer": "eWeLink",
     "model": "SA-003-Zigbee",
@@ -17051,7 +17284,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ewelink",
@@ -17072,6 +17306,8 @@
     "endpoint": 1,
     "firmware": "2.1.0",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T13:03:50.050Z",
     "manufacturer": "eWeLink",
     "model": "SNZB-02P",
@@ -17370,7 +17606,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ewelink",
@@ -17391,6 +17628,8 @@
     "endpoint": 1,
     "firmware": "2.2.0",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-03T18:56:41.574Z",
     "manufacturer": "eWeLink",
     "model": "SNZB-04P",
@@ -17693,7 +17932,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ewelink",
@@ -17710,6 +17950,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T11:19:50.247Z",
     "manufacturer": "eWeLink",
     "model": "SWITCH-ZR03-1",
@@ -17775,7 +18017,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ewelink",
@@ -17792,6 +18035,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T11:19:50.247Z",
     "manufacturer": "eWeLink",
     "model": "SWITCH-ZR03-1",
@@ -17799,7 +18044,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "frient-a-s",
@@ -17820,6 +18066,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-24T00:56:43.444Z",
     "manufacturer": "frient A/S",
     "model": "SMSZB-120",
@@ -17848,7 +18096,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "frient-a-s",
@@ -17869,6 +18118,8 @@
     "endpoint": 35,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-24T00:56:43.444Z",
     "manufacturer": "frient A/S",
     "model": "SMSZB-120",
@@ -18223,7 +18474,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "frient-a-s",
@@ -18244,6 +18496,8 @@
     "endpoint": 38,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-24T00:56:43.444Z",
     "manufacturer": "frient A/S",
     "model": "SMSZB-120",
@@ -18384,7 +18638,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "gjrubzje",
@@ -18397,6 +18652,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-20T14:15:42.980Z",
     "manufacturer": "gjrubzje",
     "model": "TS0001-ZTU",
@@ -18562,7 +18819,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "gjrubzje",
@@ -18575,6 +18833,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-20T14:15:42.980Z",
     "manufacturer": "gjrubzje",
     "model": "TS0001-ZTU",
@@ -18620,7 +18880,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "heiman",
@@ -18641,6 +18902,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-16T15:50:49.867Z",
     "manufacturer": "Heiman",
     "model": "DOOR_TPV13",
@@ -18991,7 +19254,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "hhiodade",
@@ -19004,6 +19268,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-20T14:12:07.427Z",
     "manufacturer": "hhiodade",
     "model": "Moes-1-gang",
@@ -19164,7 +19430,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "hhiodade",
@@ -19177,6 +19444,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-20T14:12:07.427Z",
     "manufacturer": "hhiodade",
     "model": "Moes-1-gang",
@@ -19232,7 +19501,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "hobeian",
@@ -19245,6 +19515,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-31T21:24:44.951Z",
     "manufacturer": "HOBEIAN",
     "model": "CK-BL702-ROUTER-01(7018)",
@@ -19386,7 +19658,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "hobeian",
@@ -19399,6 +19672,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-26T04:56:55.879Z",
     "manufacturer": "HOBEIAN",
     "model": "ZG-204ZX",
@@ -19661,7 +19936,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "hobeian",
@@ -19674,6 +19950,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-25T23:08:35.563Z",
     "manufacturer": "HOBEIAN",
     "model": "ZG-301Z",
@@ -19981,7 +20259,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -19994,6 +20273,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-25T12:24:46.730Z",
     "manufacturer": "IKEA of Sweden",
     "model": "09BA",
@@ -20036,7 +20317,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -20053,6 +20335,8 @@
     "endpoint": 1,
     "firmware": "1.0.002",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:02:38.502Z",
     "manufacturer": "IKEA of Sweden",
     "model": "ASKVADER on/off switch",
@@ -20581,7 +20865,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -20600,6 +20885,8 @@
     "endpoint": 1,
     "firmware": "1.0.7",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T14:43:17.828Z",
     "manufacturer": "IKEA of Sweden",
     "model": "BADRING Water Leakage Sensor",
@@ -20940,7 +21227,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -20958,6 +21246,8 @@
     "endpoint": 1,
     "firmware": "2.4.45",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T14:46:06.622Z",
     "manufacturer": "IKEA of Sweden",
     "model": "INSPELNING Smart plug",
@@ -21591,7 +21881,8 @@
         "resolved_name": "IkeaSmartPlugCluster",
         "resolved_source": "zha-device-handlers"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -21604,6 +21895,8 @@
     "endpoint": 1,
     "firmware": "1.0.34",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:54:02.683Z",
     "manufacturer": "IKEA of Sweden",
     "model": "JETSTROM 3030 wall",
@@ -22506,7 +22799,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -22523,6 +22817,8 @@
     "endpoint": 1,
     "firmware": "2.3.087",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:10:05.256Z",
     "manufacturer": "IKEA of Sweden",
     "model": "LEPTITER Recessed spot light",
@@ -23277,7 +23573,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -23296,6 +23593,8 @@
     "endpoint": 1,
     "firmware": "1.1.10",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T14:39:36.460Z",
     "manufacturer": "IKEA of Sweden",
     "model": "ORMANAS LED Strip",
@@ -24136,7 +24435,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -24155,6 +24455,8 @@
     "endpoint": 2,
     "firmware": "1.0.19",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T14:48:06.967Z",
     "manufacturer": "IKEA of Sweden",
     "model": "PARASOLL Door/Window Sensor",
@@ -24350,7 +24652,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -24367,6 +24670,8 @@
     "endpoint": 1,
     "firmware": "2.4.16",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T23:57:12.419Z",
     "manufacturer": "IKEA of Sweden",
     "model": "Remote Control N2",
@@ -24627,7 +24932,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -24644,6 +24950,8 @@
     "endpoint": 1,
     "firmware": "1.0.47",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-30T20:18:46.676Z",
     "manufacturer": "IKEA of Sweden",
     "model": "RODRET Dimmer",
@@ -24968,7 +25276,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -24989,6 +25298,8 @@
     "endpoint": 1,
     "firmware": "1.0.57",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-15T20:57:57.899Z",
     "manufacturer": "IKEA of Sweden",
     "model": "RODRET wireless dimmer",
@@ -25313,7 +25624,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -25334,6 +25646,8 @@
     "endpoint": 1,
     "firmware": "1.0.021",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:07:15.746Z",
     "manufacturer": "IKEA of Sweden",
     "model": "SILVERGLANS IP44 LED driver",
@@ -25867,7 +26181,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -25888,6 +26203,8 @@
     "endpoint": 1,
     "firmware": "1.1.001",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:16:44.546Z",
     "manufacturer": "IKEA of Sweden",
     "model": "STARKVIND Air purifier",
@@ -26295,7 +26612,8 @@
         "resolved_name": "IkeaAirpurifier",
         "resolved_source": "zha-device-handlers"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -26312,6 +26630,8 @@
     "endpoint": 1,
     "firmware": "1.1.7",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:04:00.311Z",
     "manufacturer": "IKEA of Sweden",
     "model": "STOFTMOLN ceiling/wall lamp WW24",
@@ -26894,7 +27214,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -26911,6 +27232,8 @@
     "endpoint": 1,
     "firmware": "1.0.021",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-09T16:39:28.472Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E12 CWS 450lm",
@@ -28016,7 +28339,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -28033,6 +28357,8 @@
     "endpoint": 242,
     "firmware": "1.0.021",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-09T16:39:28.472Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E12 CWS 450lm",
@@ -28040,7 +28366,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -28057,6 +28384,8 @@
     "endpoint": 1,
     "firmware": "1.0.021",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:14:58.467Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 CWS 470lm",
@@ -29155,7 +29484,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -29172,6 +29502,8 @@
     "endpoint": 1,
     "firmware": "1.3.002",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-26T21:12:53.472Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 CWS opal 600lm",
@@ -29933,7 +30265,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -29950,6 +30283,8 @@
     "endpoint": 1,
     "firmware": "2.3.094",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T01:37:32.368Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 W op/ch 400lm",
@@ -30484,7 +30819,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -30501,6 +30837,8 @@
     "endpoint": 1,
     "firmware": "2.3.087",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:03:20.780Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS 470lm",
@@ -31240,7 +31578,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -31257,6 +31596,8 @@
     "endpoint": 1,
     "firmware": "3.0.21",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T23:15:01.122Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS candle 470lm",
@@ -32071,7 +32412,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -32088,6 +32430,8 @@
     "endpoint": 242,
     "firmware": "3.0.21",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T23:15:01.122Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS candle 470lm",
@@ -32095,7 +32439,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -32116,6 +32461,8 @@
     "endpoint": 1,
     "firmware": "1.1.20",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T02:04:31.085Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS globe 470lm",
@@ -32915,7 +33262,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -32936,6 +33284,8 @@
     "endpoint": 242,
     "firmware": "1.1.20",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T02:04:31.085Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS globe 470lm",
@@ -32945,7 +33295,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -32962,6 +33313,8 @@
     "endpoint": 1,
     "firmware": "2.3.087",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T22:58:41.497Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS opal 400lm",
@@ -33716,7 +34069,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -33733,12 +34087,15 @@
     "endpoint": 242,
     "firmware": "2.3.087",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T22:58:41.497Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS opal 400lm",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -33755,6 +34112,8 @@
     "endpoint": 1,
     "firmware": "2.3.095",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T02:02:02.301Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS opal 600lm",
@@ -34509,7 +34868,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -34526,6 +34886,8 @@
     "endpoint": 242,
     "firmware": "2.3.095",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T02:02:02.301Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS opal 600lm",
@@ -34535,7 +34897,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -34556,6 +34919,8 @@
     "endpoint": 1,
     "firmware": "1.0.021",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-06T18:59:47.290Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E26 CWS 800lm",
@@ -35661,7 +36026,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -35682,6 +36048,8 @@
     "endpoint": 242,
     "firmware": "1.0.021",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-06T18:59:47.290Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E26 CWS 800lm",
@@ -35689,7 +36057,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -35702,6 +36071,8 @@
     "endpoint": 1,
     "firmware": "1.0.38",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-06T18:56:24.837Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E26 CWS globe 800lm",
@@ -36604,7 +36975,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -36617,6 +36989,8 @@
     "endpoint": 242,
     "firmware": "1.0.38",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-06T18:56:24.837Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E26 CWS globe 800lm",
@@ -36626,7 +37000,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -36637,6 +37012,8 @@
     "endpoint": 1,
     "firmware": "1.0.021",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:18:41.795Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 CWS 806lm",
@@ -37735,7 +38112,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -37748,6 +38126,8 @@
     "endpoint": 1,
     "firmware": "1.0.38",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-31T17:18:45.632Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 CWS globe 806lm",
@@ -38650,7 +39030,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -38663,6 +39044,8 @@
     "endpoint": 242,
     "firmware": "1.0.38",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-31T17:18:45.632Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 CWS globe 806lm",
@@ -38672,7 +39055,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -38689,6 +39073,8 @@
     "endpoint": 1,
     "firmware": "2.3.093",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T14:57:30.739Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 CWS opal 600lm",
@@ -39471,7 +39857,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -39488,6 +39875,8 @@
     "endpoint": 1,
     "firmware": "3.0.23",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T02:11:04.032Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS globe 1055lm",
@@ -40297,7 +40686,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -40314,6 +40704,8 @@
     "endpoint": 242,
     "firmware": "3.0.23",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T02:11:04.032Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS globe 1055lm",
@@ -40321,7 +40713,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -40338,6 +40731,8 @@
     "endpoint": 1,
     "firmware": "2.3.095",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T01:34:27.835Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS opal 1000lm",
@@ -41092,7 +41487,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -41109,6 +41505,8 @@
     "endpoint": 242,
     "firmware": "2.3.095",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T01:34:27.835Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS opal 1000lm",
@@ -41118,7 +41516,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -41135,6 +41534,8 @@
     "endpoint": 1,
     "firmware": "2.3.095",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T23:03:15.517Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS�opal 980lm",
@@ -41889,7 +42290,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -41906,12 +42308,15 @@
     "endpoint": 242,
     "firmware": "2.3.095",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T23:03:15.517Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS�opal 980lm",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -41928,6 +42333,8 @@
     "endpoint": 1,
     "firmware": "2.3.093",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T01:26:51.166Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW 806lm",
@@ -42475,7 +42882,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -42492,6 +42900,8 @@
     "endpoint": 242,
     "firmware": "2.3.093",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T01:26:51.166Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW 806lm",
@@ -42501,7 +42911,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -42518,6 +42929,8 @@
     "endpoint": 1,
     "firmware": "2.3.093",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T02:13:27.144Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW clear 250lm",
@@ -43065,7 +43478,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -43082,6 +43496,8 @@
     "endpoint": 242,
     "firmware": "2.3.093",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T02:13:27.144Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW clear 250lm",
@@ -43089,7 +43505,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -43106,6 +43523,8 @@
     "endpoint": 1,
     "firmware": "1.1.4",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T02:16:16.255Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW G95 CL 470lm",
@@ -43701,7 +44120,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -43718,6 +44138,8 @@
     "endpoint": 242,
     "firmware": "1.1.4",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T02:16:16.255Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW G95 CL 470lm",
@@ -43727,7 +44149,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -43748,6 +44171,8 @@
     "endpoint": 1,
     "firmware": "1.0.42",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T23:12:31.067Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW globe 806lm",
@@ -44343,7 +44768,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -44364,6 +44790,8 @@
     "endpoint": 242,
     "firmware": "1.0.42",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T23:12:31.067Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW globe 806lm",
@@ -44373,7 +44801,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -44390,6 +44819,8 @@
     "endpoint": 1,
     "firmware": "1.0.021",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:12:25.609Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb GU10 CWS 345lm",
@@ -45488,7 +45919,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -45505,6 +45937,8 @@
     "endpoint": 1,
     "firmware": "2.3.095",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T14:59:23.493Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb GU10 WS 400lm",
@@ -46257,7 +46691,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -46276,6 +46711,8 @@
     "endpoint": 1,
     "firmware": "1.0.42",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:01:35.014Z",
     "manufacturer": "IKEA of Sweden",
     "model": "\u001aTRADFRI bulb GU10 WW 345lm8",
@@ -46864,7 +47301,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -46881,6 +47319,8 @@
     "endpoint": 1,
     "firmware": "2.3.089",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:09:29.283Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI control outlet",
@@ -47303,7 +47743,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -47320,6 +47761,8 @@
     "endpoint": 1,
     "firmware": "1.2.245",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T12:35:49.299Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Driver 10W",
@@ -47937,7 +48380,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -47954,6 +48398,8 @@
     "endpoint": 1,
     "firmware": "2.3.086",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-22T18:33:20.577Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Driver 10W",
@@ -48496,7 +48942,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -48513,6 +48960,8 @@
     "endpoint": 242,
     "firmware": "2.3.086",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-22T18:33:20.577Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Driver 10W",
@@ -48520,7 +48969,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -48537,6 +48987,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-25T12:59:27.376Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Driver 10W",
@@ -48556,7 +49008,8 @@
       "0x0020",
       "0x1000"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -48573,6 +49026,8 @@
     "endpoint": 1,
     "firmware": "2.3.086",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T02:07:41.094Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Driver 30W",
@@ -49107,7 +49562,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -49124,6 +49580,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-25T12:21:08.143Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI on/off switch",
@@ -49145,7 +49603,8 @@
       "0x0102",
       "0x1000"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -49162,6 +49621,8 @@
     "endpoint": 1,
     "firmware": "2.3.086",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:00:54.348Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Signal Repeater",
@@ -49418,7 +49879,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -49435,6 +49897,8 @@
     "endpoint": 1,
     "firmware": "1.1.20",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T21:51:33.191Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbE14WScandleopal470lm",
@@ -50234,7 +50698,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -50251,12 +50716,15 @@
     "endpoint": 242,
     "firmware": "1.1.20",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T21:51:33.191Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbE14WScandleopal470lm",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -50273,6 +50741,8 @@
     "endpoint": 1,
     "firmware": "1.0.012",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T14:34:50.720Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbE27WSglobeopal1055lm",
@@ -51018,7 +51488,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -51031,6 +51502,8 @@
     "endpoint": 1,
     "firmware": "1.0.012",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T21:20:29.821Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbGU10WS345lm",
@@ -51774,7 +52247,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -51787,12 +52261,15 @@
     "endpoint": 242,
     "firmware": "1.0.012",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T21:20:29.821Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbGU10WS345lm",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -51809,6 +52286,8 @@
     "endpoint": 1,
     "firmware": "1.0.012",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T21:49:19.337Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbT120E27WSopal470lm",
@@ -52552,7 +53031,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -52569,12 +53049,15 @@
     "endpoint": 242,
     "firmware": "1.0.012",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T21:49:19.337Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbT120E27WSopal470lm",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -52591,6 +53074,8 @@
     "endpoint": 1,
     "firmware": "24.4.13",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T15:57:49.812Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TREDANSEN block-out cellul blind",
@@ -53144,7 +53629,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -53162,6 +53648,8 @@
     "endpoint": 1,
     "firmware": "2.4.25",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-22T16:04:53.339Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRETAKT Smart plug",
@@ -53684,7 +54172,8 @@
         "resolved_name": "IkeaSmartPlugCluster",
         "resolved_source": "zha-device-handlers"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -53702,6 +54191,8 @@
     "endpoint": 1,
     "firmware": "1.0.64",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-31T21:04:03.465Z",
     "manufacturer": "IKEA of Sweden",
     "model": "VALLHORN Wireless Motion Sensor",
@@ -54093,7 +54584,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -54111,6 +54603,8 @@
     "endpoint": 2,
     "firmware": "1.0.64",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-31T21:04:03.465Z",
     "manufacturer": "IKEA of Sweden",
     "model": "VALLHORN Wireless Motion Sensor",
@@ -54289,7 +54783,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -54307,6 +54802,8 @@
     "endpoint": 3,
     "firmware": "1.0.64",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-31T21:04:03.465Z",
     "manufacturer": "IKEA of Sweden",
     "model": "VALLHORN Wireless Motion Sensor",
@@ -54475,7 +54972,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -54492,6 +54990,8 @@
     "endpoint": 1,
     "firmware": "1.0.11",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T14:02:17.631Z",
     "manufacturer": "IKEA of Sweden",
     "model": "VINDSTYRKA",
@@ -54815,7 +55315,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -54832,6 +55333,8 @@
     "endpoint": 242,
     "firmware": "1.0.11",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T14:02:17.631Z",
     "manufacturer": "IKEA of Sweden",
     "model": "VINDSTYRKA",
@@ -54839,7 +55342,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "iluminize",
@@ -54860,6 +55364,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-12T20:06:10.814Z",
     "manufacturer": "iluminize",
     "model": "511.201",
@@ -55487,7 +55993,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "iluminize",
@@ -55508,12 +56015,15 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-12T20:06:10.814Z",
     "manufacturer": "iluminize",
     "model": "511.201",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "imagic-by-greatstar",
@@ -55524,6 +56034,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-31T21:27:58.990Z",
     "manufacturer": "iMagic by GreatStar",
     "model": "1117-S",
@@ -55913,7 +56425,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -55926,6 +56439,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T10:40:45.459Z",
     "manufacturer": "innr",
     "model": "BB 282 C",
@@ -56384,7 +56899,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -56397,12 +56913,15 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T10:40:45.459Z",
     "manufacturer": "innr",
     "model": "BB 282 C",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -56415,6 +56934,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-28T08:48:22.344Z",
     "manufacturer": "innr",
     "model": "BB 287 C",
@@ -56873,7 +57394,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -56886,6 +57408,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-28T08:48:22.344Z",
     "manufacturer": "innr",
     "model": "BB 287 C",
@@ -56893,7 +57417,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -56906,6 +57431,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T10:43:42.243Z",
     "manufacturer": "innr",
     "model": "FL 230 C",
@@ -57364,7 +57891,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -57377,12 +57905,15 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T10:43:42.243Z",
     "manufacturer": "innr",
     "model": "FL 230 C",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -57395,6 +57926,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-28T08:42:57.874Z",
     "manufacturer": "innr",
     "model": "RB 287 C",
@@ -57853,7 +58386,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -57866,6 +58400,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-28T08:42:57.874Z",
     "manufacturer": "innr",
     "model": "RB 287 C",
@@ -57873,7 +58409,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -57890,6 +58427,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-28T02:26:23.105Z",
     "manufacturer": "innr",
     "model": "RS 232 C",
@@ -57969,7 +58508,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -57986,12 +58526,15 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-28T02:26:23.105Z",
     "manufacturer": "innr",
     "model": "RS 232 C",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -58012,6 +58555,8 @@
     "endpoint": 1,
     "firmware": "2.7",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-29T14:42:56.549Z",
     "manufacturer": "innr",
     "model": "SP 224",
@@ -58660,7 +59205,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -58681,6 +59227,8 @@
     "endpoint": 242,
     "firmware": "2.7",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-29T14:42:56.549Z",
     "manufacturer": "innr",
     "model": "SP 224",
@@ -58688,7 +59236,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -58701,6 +59250,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-11T20:19:20.229Z",
     "manufacturer": "innr",
     "model": "SP 240",
@@ -59092,7 +59643,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -59105,12 +59657,15 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-11T20:19:20.229Z",
     "manufacturer": "innr",
     "model": "SP 240",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -59123,6 +59678,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-12-03T22:21:58.578Z",
     "manufacturer": "innr",
     "model": "SP 242",
@@ -59514,7 +60071,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "innr",
@@ -59527,12 +60085,15 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-12-03T22:21:58.578Z",
     "manufacturer": "innr",
     "model": "SP 242",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -59550,6 +60111,8 @@
     "endpoint": 1,
     "firmware": "1.03",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-10T02:32:56.314Z",
     "manufacturer": "Inovelli",
     "model": "VZM30-SN",
@@ -60594,7 +61157,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -60612,6 +61176,8 @@
     "endpoint": 2,
     "firmware": "1.03",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-10T02:32:56.314Z",
     "manufacturer": "Inovelli",
     "model": "VZM30-SN",
@@ -60900,7 +61466,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -60918,6 +61485,8 @@
     "endpoint": 3,
     "firmware": "1.03",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-10T02:32:56.314Z",
     "manufacturer": "Inovelli",
     "model": "VZM30-SN",
@@ -61206,7 +61775,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -61224,6 +61794,8 @@
     "endpoint": 4,
     "firmware": "1.03",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-10T02:32:56.314Z",
     "manufacturer": "Inovelli",
     "model": "VZM30-SN",
@@ -61395,7 +61967,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -61413,6 +61986,8 @@
     "endpoint": 242,
     "firmware": "1.03",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-10T02:32:56.314Z",
     "manufacturer": "Inovelli",
     "model": "VZM30-SN",
@@ -61420,7 +61995,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -61441,6 +62017,8 @@
     "endpoint": 1,
     "firmware": "3.04",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-29T04:59:52.598Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
@@ -62495,7 +63073,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -62516,6 +63095,8 @@
     "endpoint": 2,
     "firmware": "3.04",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-29T04:59:52.598Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
@@ -62634,7 +63215,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -62655,6 +63237,8 @@
     "endpoint": 242,
     "firmware": "3.04",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-29T04:59:52.598Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
@@ -62662,7 +63246,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -62683,6 +63268,8 @@
     "endpoint": 1,
     "firmware": "3.07",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T15:36:29.486Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
@@ -63745,7 +64332,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -63766,6 +64354,8 @@
     "endpoint": 2,
     "firmware": "3.07",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T15:36:29.486Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
@@ -64054,7 +64644,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -64075,6 +64666,8 @@
     "endpoint": 3,
     "firmware": "3.07",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T15:36:29.486Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
@@ -64363,7 +64956,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -64384,6 +64978,8 @@
     "endpoint": 242,
     "firmware": "3.07",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T15:36:29.486Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
@@ -64391,7 +64987,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -64409,6 +65006,8 @@
     "endpoint": 1,
     "firmware": "1.02",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T15:33:17.693Z",
     "manufacturer": "Inovelli",
     "model": "VZM32-SN",
@@ -65639,7 +66238,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -65657,6 +66257,8 @@
     "endpoint": 2,
     "firmware": "1.02",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T15:33:17.693Z",
     "manufacturer": "Inovelli",
     "model": "VZM32-SN",
@@ -65965,7 +66567,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -65983,6 +66586,8 @@
     "endpoint": 3,
     "firmware": "1.02",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T15:33:17.693Z",
     "manufacturer": "Inovelli",
     "model": "VZM32-SN",
@@ -66290,7 +66895,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -66308,6 +66914,8 @@
     "endpoint": 242,
     "firmware": "1.02",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T15:33:17.693Z",
     "manufacturer": "Inovelli",
     "model": "VZM32-SN",
@@ -66315,7 +66923,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -66336,6 +66945,8 @@
     "endpoint": 1,
     "firmware": "1.08",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T12:25:57.248Z",
     "manufacturer": "Inovelli",
     "model": "VZM35-SN",
@@ -67315,7 +67926,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -67336,6 +67948,8 @@
     "endpoint": 2,
     "firmware": "1.08",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T12:25:57.248Z",
     "manufacturer": "Inovelli",
     "model": "VZM35-SN",
@@ -67636,7 +68250,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -67657,6 +68272,8 @@
     "endpoint": 3,
     "firmware": "1.08",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T12:25:57.248Z",
     "manufacturer": "Inovelli",
     "model": "VZM35-SN",
@@ -67957,7 +68574,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -67978,6 +68596,8 @@
     "endpoint": 242,
     "firmware": "1.08",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-21T12:25:57.248Z",
     "manufacturer": "Inovelli",
     "model": "VZM35-SN",
@@ -67985,7 +68605,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -68003,6 +68624,8 @@
     "endpoint": 1,
     "firmware": "1.02",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-10T02:37:50.871Z",
     "manufacturer": "Inovelli",
     "model": "VZM36",
@@ -68755,7 +69378,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -68773,6 +69397,8 @@
     "endpoint": 2,
     "firmware": "1.02",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-10T02:37:50.871Z",
     "manufacturer": "Inovelli",
     "model": "VZM36",
@@ -69545,7 +70171,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "inovelli",
@@ -69563,6 +70190,8 @@
     "endpoint": 242,
     "firmware": "1.02",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-10T02:37:50.871Z",
     "manufacturer": "Inovelli",
     "model": "VZM36",
@@ -69570,7 +70199,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "jasco-products",
@@ -69583,6 +70213,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-31T21:20:43.512Z",
     "manufacturer": "Jasco Products",
     "model": "35938",
@@ -70066,7 +70698,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "jasco-products",
@@ -70079,6 +70712,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-31T21:20:43.512Z",
     "manufacturer": "Jasco Products",
     "model": "35938",
@@ -70199,7 +70834,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "jasco-products",
@@ -70208,6 +70844,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-15T12:12:18.705Z",
     "manufacturer": "Jasco Products",
     "model": "45857",
@@ -70691,7 +71329,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "jasco-products",
@@ -70700,6 +71339,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-15T12:12:18.705Z",
     "manufacturer": "Jasco Products",
     "model": "45857",
@@ -70820,7 +71461,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "keen-home-inc",
@@ -70829,6 +71471,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-09T16:29:36.735Z",
     "manufacturer": "Keen Home Inc",
     "model": "SV01-410-MP-1.0",
@@ -71410,7 +72054,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "keen-home-inc",
@@ -71419,6 +72064,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-09T16:16:39.931Z",
     "manufacturer": "Keen Home Inc",
     "model": "SV01-410-MP-1.1",
@@ -72000,7 +72647,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "keen-home-inc",
@@ -72009,6 +72657,8 @@
     "endpoint": 1,
     "firmware": "2.1.9",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-09T16:26:47.467Z",
     "manufacturer": "Keen Home Inc",
     "model": "SV02-410-MP-1.3",
@@ -72655,7 +73305,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ledvance",
@@ -72664,6 +73315,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-15T12:04:36.596Z",
     "manufacturer": "LEDVANCE",
     "model": "A19 W 10 year",
@@ -73183,7 +73836,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ledvance",
@@ -73204,6 +73858,8 @@
     "endpoint": 1,
     "firmware": "03197310",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-30T14:31:26.450Z",
     "manufacturer": "LEDVANCE",
     "model": "A60 RGBW Value II",
@@ -73965,7 +74621,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ledvance",
@@ -73986,6 +74643,8 @@
     "endpoint": 242,
     "firmware": "03197310",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-30T14:31:26.450Z",
     "manufacturer": "LEDVANCE",
     "model": "A60 RGBW Value II",
@@ -73993,7 +74652,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ledvance",
@@ -74010,6 +74670,8 @@
     "endpoint": 1,
     "firmware": "03177310",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-30T14:38:16.183Z",
     "manufacturer": "LEDVANCE",
     "model": "LEDVANCE DIM",
@@ -74519,7 +75181,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ledvance",
@@ -74536,6 +75199,8 @@
     "endpoint": 242,
     "firmware": "03177310",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-30T14:38:16.183Z",
     "manufacturer": "LEDVANCE",
     "model": "LEDVANCE DIM",
@@ -74543,7 +75208,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ledvance",
@@ -74560,6 +75226,8 @@
     "endpoint": 1,
     "firmware": "03177310",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T22:53:26.005Z",
     "manufacturer": "LEDVANCE",
     "model": "P40 TW Value",
@@ -75271,7 +75939,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ledvance",
@@ -75288,12 +75957,15 @@
     "endpoint": 242,
     "firmware": "03177310",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T22:53:26.005Z",
     "manufacturer": "LEDVANCE",
     "model": "P40 TW Value",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ledvance",
@@ -75304,6 +75976,8 @@
     "endpoint": 1,
     "firmware": "01056400",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-20T09:08:04.378Z",
     "manufacturer": "LEDVANCE",
     "model": "PAR16 TW Z3",
@@ -76142,7 +76816,8 @@
         "resolved_name": "OsramLight",
         "resolved_source": "zha-device-handlers"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ledvance",
@@ -76153,6 +76828,8 @@
     "endpoint": 242,
     "firmware": "01056400",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-20T09:08:04.378Z",
     "manufacturer": "LEDVANCE",
     "model": "PAR16 TW Z3",
@@ -76160,7 +76837,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ledvance",
@@ -76173,6 +76851,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-25T12:14:29.870Z",
     "manufacturer": "LEDVANCE",
     "model": "PLUG EU EM T",
@@ -76579,7 +77259,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "ledvance",
@@ -76592,12 +77273,15 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-25T12:14:29.870Z",
     "manufacturer": "LEDVANCE",
     "model": "PLUG EU EM T",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "ledvance",
@@ -76606,6 +77290,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-30T20:15:26.520Z",
     "manufacturer": "LEDVANCE",
     "model": "PLUG",
@@ -76980,7 +77666,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -77001,6 +77688,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-27T10:10:47.259Z",
     "manufacturer": "LUMI",
     "model": "lumi.magnet.agl02",
@@ -77014,7 +77703,8 @@
       "0x0006",
       "0x0019"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -77035,6 +77725,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-25T01:48:37.745Z",
     "manufacturer": "LUMI",
     "model": "lumi.plug.maeu01",
@@ -77735,7 +78427,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -77756,6 +78449,8 @@
     "endpoint": 21,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-25T01:48:37.745Z",
     "manufacturer": "LUMI",
     "model": "lumi.plug.maeu01",
@@ -77763,7 +78458,8 @@
       "0x000c"
     ],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -77784,6 +78480,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-25T01:48:37.745Z",
     "manufacturer": "LUMI",
     "model": "lumi.plug.maeu01",
@@ -77791,7 +78489,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -77808,6 +78507,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-24T02:09:26.182Z",
     "manufacturer": "LUMI",
     "model": "lumi.relay.c2acn01",
@@ -77902,7 +78603,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -77919,6 +78621,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-24T02:09:26.182Z",
     "manufacturer": "LUMI",
     "model": "lumi.relay.c2acn01",
@@ -77954,7 +78658,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -77971,6 +78676,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-26T03:00:38.633Z",
     "manufacturer": "LUMI",
     "model": "lumi.sensor_magnet",
@@ -78030,7 +78737,8 @@
         "resolved_name": "XIAOMI_CLUSTER_ID (legacy Xiaomi placeholder)",
         "resolved_source": "zha-device-handlers"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -78051,6 +78759,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-26T10:59:08.851Z",
     "manufacturer": "LUMI",
     "model": "lumi.sensor_motion.aq2",
@@ -78119,7 +78829,8 @@
         "resolved_name": "XIAOMI_CLUSTER_ID (legacy Xiaomi placeholder)",
         "resolved_source": "zha-device-handlers"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -78140,6 +78851,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-26T12:18:26.553Z",
     "manufacturer": "LUMI",
     "model": "lumi.sensor_motion",
@@ -78197,7 +78910,8 @@
         "resolved_name": "XIAOMI_CLUSTER_ID (legacy Xiaomi placeholder)",
         "resolved_source": "zha-device-handlers"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -78214,6 +78928,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-24T01:54:03.685Z",
     "manufacturer": "LUMI",
     "model": "lumi.sensor_smoke",
@@ -78272,7 +78988,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -78293,6 +79010,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T20:47:54.146Z",
     "manufacturer": "LUMI",
     "model": "lumi.switch.n1aeu1",
@@ -79121,7 +79840,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -79142,6 +79862,8 @@
     "endpoint": 21,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T20:47:54.146Z",
     "manufacturer": "LUMI",
     "model": "lumi.switch.n1aeu1",
@@ -79149,7 +79871,8 @@
       "0x000c"
     ],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -79170,6 +79893,8 @@
     "endpoint": 31,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T20:47:54.146Z",
     "manufacturer": "LUMI",
     "model": "lumi.switch.n1aeu1",
@@ -79177,7 +79902,8 @@
       "0x000c"
     ],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -79198,6 +79924,8 @@
     "endpoint": 41,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T20:47:54.146Z",
     "manufacturer": "LUMI",
     "model": "lumi.switch.n1aeu1",
@@ -79205,7 +79933,8 @@
       "0x0012"
     ],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -79226,6 +79955,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T20:47:54.146Z",
     "manufacturer": "LUMI",
     "model": "lumi.switch.n1aeu1",
@@ -79233,7 +79964,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "lumi",
@@ -79254,6 +79986,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-25T03:26:35.464Z",
     "manufacturer": "LUMI",
     "model": "lumi.weather",
@@ -79316,7 +80050,8 @@
         "resolved_name": "XIAOMI_CLUSTER_ID (legacy Xiaomi placeholder)",
         "resolved_source": "zha-device-handlers"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "nabu-casa",
@@ -79329,6 +80064,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-25T12:33:23.316Z",
     "manufacturer": "Nabu Casa",
     "model": "Home Assistant Connect ZBT-1",
@@ -79346,7 +80083,8 @@
       "0x0500",
       "0x0502"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "nabu-casa",
@@ -79359,6 +80097,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-25T12:33:23.316Z",
     "manufacturer": "Nabu Casa",
     "model": "Home Assistant Connect ZBT-1",
@@ -79366,7 +80106,8 @@
       "0x0000"
     ],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "nabu-casa",
@@ -79379,6 +80120,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-25T12:33:23.316Z",
     "manufacturer": "Nabu Casa",
     "model": "Home Assistant Connect ZBT-1",
@@ -79388,7 +80131,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "nordtronic-a-s",
@@ -79397,6 +80141,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T22:55:42.463Z",
     "manufacturer": "Nordtronic A/S",
     "model": "BoxDIMZ 98425031",
@@ -80029,7 +80775,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "nordtronic-a-s",
@@ -80038,12 +80785,15 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T22:55:42.463Z",
     "manufacturer": "Nordtronic A/S",
     "model": "BoxDIMZ 98425031",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "unknown",
@@ -80052,6 +80802,8 @@
     "endpoint": 1,
     "firmware": "1.0.7",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-24T17:15:16.796Z",
     "manufacturer": null,
     "model": null,
@@ -80807,7 +81559,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "osram",
@@ -80820,6 +81573,8 @@
     "endpoint": 3,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-30T15:29:35.364Z",
     "manufacturer": "OSRAM",
     "model": "CLA60 RGBW OSRAM",
@@ -81267,7 +82022,8 @@
         "resolved_name": "OsramLight",
         "resolved_source": "zha-device-handlers"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "paulmann-lamp",
@@ -81276,6 +82032,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-31T18:43:09.115Z",
     "manufacturer": "Paulmann lamp",
     "model": "CCT Light",
@@ -81356,7 +82114,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "paulmann-lamp",
@@ -81365,6 +82124,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-31T18:43:09.115Z",
     "manufacturer": "Paulmann lamp",
     "model": "CCT Light",
@@ -81374,7 +82135,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "paulmann-lamp",
@@ -81387,6 +82149,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-30T13:07:13.509Z",
     "manufacturer": "Paulmann lamp",
     "model": "Dimmable Light",
@@ -81460,7 +82224,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "paulmann-lamp",
@@ -81473,6 +82238,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-30T13:07:13.509Z",
     "manufacturer": "Paulmann lamp",
     "model": "Dimmable Light",
@@ -81480,7 +82247,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "pf7swkqp",
@@ -81493,6 +82261,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-25T01:46:27.914Z",
     "manufacturer": "pf7swkqp",
     "model": "TS0003-SB",
@@ -81658,7 +82428,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "pf7swkqp",
@@ -81671,6 +82442,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-25T01:46:27.914Z",
     "manufacturer": "pf7swkqp",
     "model": "TS0003-SB",
@@ -81682,7 +82455,8 @@
       "0x0006",
       "0x0008"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "pf7swkqp",
@@ -81695,6 +82469,8 @@
     "endpoint": 3,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-25T01:46:27.914Z",
     "manufacturer": "pf7swkqp",
     "model": "TS0003-SB",
@@ -81706,7 +82482,8 @@
       "0x0006",
       "0x0008"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "pf7swkqp",
@@ -81719,6 +82496,8 @@
     "endpoint": 4,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-25T01:46:27.914Z",
     "manufacturer": "pf7swkqp",
     "model": "TS0003-SB",
@@ -81764,7 +82543,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "pf7swkqp",
@@ -81777,6 +82557,8 @@
     "endpoint": 5,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-25T01:46:27.914Z",
     "manufacturer": "pf7swkqp",
     "model": "TS0003-SB",
@@ -81822,7 +82604,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "pf7swkqp",
@@ -81835,6 +82618,8 @@
     "endpoint": 6,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-25T01:46:27.914Z",
     "manufacturer": "pf7swkqp",
     "model": "TS0003-SB",
@@ -81880,7 +82665,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "philips",
@@ -81897,6 +82683,8 @@
     "endpoint": 11,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-24T00:03:09.276Z",
     "manufacturer": "Philips",
     "model": "LWV001",
@@ -81962,7 +82750,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "philips",
@@ -81979,6 +82768,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-24T00:03:09.276Z",
     "manufacturer": "Philips",
     "model": "LWV001",
@@ -81986,7 +82777,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "phoscon",
@@ -82007,6 +82799,8 @@
     "endpoint": 1,
     "firmware": "0401.0020001B",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T13:41:43.266Z",
     "manufacturer": "Phoscon",
     "model": "Hive",
@@ -82845,7 +83639,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "phoscon",
@@ -82866,12 +83661,15 @@
     "endpoint": 242,
     "firmware": "0401.0020001B",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T13:41:43.266Z",
     "manufacturer": "Phoscon",
     "model": "Hive",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "qa8s8vca",
@@ -82884,6 +83682,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-12-02T09:11:27.760Z",
     "manufacturer": "qa8s8vca",
     "model": "TS130F-LT",
@@ -83038,7 +83838,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "qa8s8vca",
@@ -83051,6 +83852,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-12-02T09:11:27.760Z",
     "manufacturer": "qa8s8vca",
     "model": "TS130F-LT",
@@ -83106,7 +83909,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "repenic-ltd",
@@ -83124,6 +83928,8 @@
     "endpoint": 1,
     "firmware": "1.07",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-26T11:13:49.314Z",
     "manufacturer": "Repenic Ltd.",
     "model": "RD-250ZG",
@@ -83924,7 +84730,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "repenic-ltd",
@@ -83942,6 +84749,8 @@
     "endpoint": 242,
     "firmware": "1.07",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-26T11:13:49.314Z",
     "manufacturer": "Repenic Ltd.",
     "model": "RD-250ZG",
@@ -83949,7 +84758,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "repenic-ltd",
@@ -83962,6 +84772,8 @@
     "endpoint": 1,
     "firmware": "1.0.5",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T21:53:55.510Z",
     "manufacturer": "Repenic Ltd.",
     "model": "RS-R03AZG",
@@ -84562,7 +85374,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "repenic-ltd",
@@ -84575,6 +85388,8 @@
     "endpoint": 2,
     "firmware": "1.0.5",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-07T21:53:55.510Z",
     "manufacturer": "Repenic Ltd.",
     "model": "RS-R03AZG",
@@ -84702,7 +85517,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "samjin",
@@ -84713,6 +85529,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-09T16:42:16.420Z",
     "manufacturer": "Samjin",
     "model": "button",
@@ -84729,7 +85547,8 @@
       "0x0003",
       "0x0019"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "samjin",
@@ -84740,6 +85559,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-09T16:46:06.882Z",
     "manufacturer": "Samjin",
     "model": "multi",
@@ -84757,7 +85578,8 @@
       "0x0003",
       "0x0019"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "samjin",
@@ -84768,6 +85590,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-09T16:33:05.069Z",
     "manufacturer": "Samjin",
     "model": "water",
@@ -84784,7 +85608,8 @@
       "0x0003",
       "0x0019"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "schneider-electric",
@@ -84801,6 +85626,8 @@
     "endpoint": 1,
     "firmware": "002.005.010 R",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-01T11:40:48.896Z",
     "manufacturer": "Schneider Electric",
     "model": "CH2AX/SWITCH/1",
@@ -85195,7 +86022,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "schneider-electric",
@@ -85212,6 +86040,8 @@
     "endpoint": 21,
     "firmware": "002.005.010 R",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-01T11:40:48.896Z",
     "manufacturer": "Schneider Electric",
     "model": "CH2AX/SWITCH/1",
@@ -85436,7 +86266,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "schneider-electric",
@@ -85453,6 +86284,8 @@
     "endpoint": 242,
     "firmware": "002.005.010 R",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-01T11:40:48.896Z",
     "manufacturer": "Schneider Electric",
     "model": "CH2AX/SWITCH/1",
@@ -85460,7 +86293,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "schneider-electric",
@@ -85473,6 +86307,8 @@
     "endpoint": 20,
     "firmware": "2209261",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T13:46:53.700Z",
     "manufacturer": "Schneider Electric",
     "model": "W599501",
@@ -85968,7 +86804,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sengled",
@@ -85985,6 +86822,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-15T12:01:09.900Z",
     "manufacturer": "sengled",
     "model": "E11-G13",
@@ -86472,7 +87311,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sengled",
@@ -86489,6 +87329,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-31T21:18:41.833Z",
     "manufacturer": "sengled",
     "model": "E1F-N5E",
@@ -87469,7 +88311,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "shelly",
@@ -87482,6 +88325,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-16T17:53:20.840Z",
     "manufacturer": "Shelly",
     "model": "1",
@@ -87818,7 +88663,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "shelly",
@@ -87831,6 +88677,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-16T17:53:20.840Z",
     "manufacturer": "Shelly",
     "model": "1",
@@ -87843,7 +88691,8 @@
       "0x0003",
       "0x0005"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "shelly",
@@ -87856,6 +88705,8 @@
     "endpoint": 239,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-16T17:53:20.840Z",
     "manufacturer": "Shelly",
     "model": "1",
@@ -87864,7 +88715,8 @@
       "0xfc02"
     ],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "shelly",
@@ -87877,6 +88729,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-16T17:53:20.840Z",
     "manufacturer": "Shelly",
     "model": "1",
@@ -87884,7 +88738,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "shyugj",
@@ -87893,6 +88748,8 @@
     "endpoint": 1,
     "firmware": "3.09",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T13:53:57.195Z",
     "manufacturer": "Shyugj",
     "model": "Dimmer-Switch-ZB3.0",
@@ -88394,7 +89251,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "shyugj",
@@ -88403,12 +89261,15 @@
     "endpoint": 242,
     "firmware": "3.09",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T13:53:57.195Z",
     "manufacturer": "Shyugj",
     "model": "Dimmer-Switch-ZB3.0",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sinope-technologies",
@@ -88417,6 +89278,8 @@
     "endpoint": 1,
     "firmware": "SW Release",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-06T16:06:18.078Z",
     "manufacturer": "Sinope Technologies",
     "model": "SP2600ZB",
@@ -88806,7 +89669,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "smartthings",
@@ -88823,6 +89687,8 @@
     "endpoint": 1,
     "firmware": "R880_#162",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-24T01:02:21.329Z",
     "manufacturer": "SmartThings",
     "model": "outletv4",
@@ -89276,7 +90142,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "smartwings",
@@ -89297,6 +90164,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-29T05:05:11.365Z",
     "manufacturer": "Smartwings",
     "model": "WM25/L-Z",
@@ -89540,7 +90409,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -89549,6 +90419,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-12T15:06:00.403Z",
     "manufacturer": "SONOFF",
     "model": "DONGLE-E_R",
@@ -90020,7 +90892,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -90029,6 +90902,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-12T15:06:00.403Z",
     "manufacturer": "SONOFF",
     "model": "DONGLE-E_R",
@@ -90036,7 +90911,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -90054,6 +90930,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-26T11:30:20.127Z",
     "manufacturer": "SONOFF",
     "model": "Dongle-M",
@@ -90071,7 +90949,8 @@
       "0x0500",
       "0x0502"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -90089,6 +90968,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-26T11:30:20.127Z",
     "manufacturer": "SONOFF",
     "model": "Dongle-M",
@@ -90096,7 +90977,8 @@
       "0x0000"
     ],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -90114,6 +90996,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-26T11:30:20.127Z",
     "manufacturer": "SONOFF",
     "model": "Dongle-M",
@@ -90123,7 +91007,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -90136,6 +91021,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-26T11:13:19.026Z",
     "manufacturer": "SONOFF",
     "model": "Dongle-PMG24_ZBRouter",
@@ -90712,7 +91599,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -90731,6 +91619,8 @@
     "endpoint": 1,
     "firmware": "1.0.4",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-21T22:37:03.821Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZB2GS-L",
@@ -91195,7 +92085,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -91214,6 +92105,8 @@
     "endpoint": 1,
     "firmware": "1.0.7",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-18T10:08:59.656Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZB2GS",
@@ -91583,7 +92476,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -91602,6 +92496,8 @@
     "endpoint": 2,
     "firmware": "1.0.7",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-18T10:08:59.656Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZB2GS",
@@ -91847,7 +92743,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -91866,6 +92763,8 @@
     "endpoint": 1,
     "firmware": "1.0.5",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-21T21:45:21.008Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZBDIM",
@@ -92511,7 +93410,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -92530,6 +93430,8 @@
     "endpoint": 1,
     "firmware": "1.0.5",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-14T16:21:38.311Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZBRBS",
@@ -93015,7 +93917,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -93034,6 +93937,8 @@
     "endpoint": 242,
     "firmware": "1.0.5",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-14T16:21:38.311Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZBRBS",
@@ -93041,7 +93946,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -93058,6 +93964,8 @@
     "endpoint": 1,
     "firmware": "2.0.0",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-08T19:41:01.440Z",
     "manufacturer": "SONOFF",
     "model": "S26R2ZB",
@@ -93270,7 +94178,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -93287,6 +94196,8 @@
     "endpoint": 13,
     "firmware": "2.0.0",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-08T19:41:01.440Z",
     "manufacturer": "SONOFF",
     "model": "S26R2ZB",
@@ -93296,7 +94207,8 @@
     "out_clusters": [
       "0x1000"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -93313,6 +94225,8 @@
     "endpoint": 242,
     "firmware": "2.0.0",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-08T19:41:01.440Z",
     "manufacturer": "SONOFF",
     "model": "S26R2ZB",
@@ -93320,7 +94234,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -93341,6 +94256,8 @@
     "endpoint": 1,
     "firmware": "1.1.0",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-06T23:00:57.955Z",
     "manufacturer": "SONOFF",
     "model": "S40LITE",
@@ -93560,7 +94477,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -93581,6 +94499,8 @@
     "endpoint": 13,
     "firmware": "1.1.0",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-06T23:00:57.955Z",
     "manufacturer": "SONOFF",
     "model": "S40LITE",
@@ -93590,7 +94510,8 @@
     "out_clusters": [
       "0x1000"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -93611,6 +94532,8 @@
     "endpoint": 242,
     "firmware": "1.1.0",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-06T23:00:57.955Z",
     "manufacturer": "SONOFF",
     "model": "S40LITE",
@@ -93618,7 +94541,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -93637,6 +94561,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 4,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-13T08:43:04.070Z",
     "manufacturer": "SONOFF",
     "model": "S60ZBTPG",
@@ -94148,7 +95074,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -94167,6 +95094,8 @@
     "endpoint": 242,
     "firmware": null,
     "scan_count": 4,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-13T08:43:04.070Z",
     "manufacturer": "SONOFF",
     "model": "S60ZBTPG",
@@ -94174,7 +95103,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -94193,6 +95123,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-13T17:31:14.654Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
@@ -94353,7 +95285,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -94372,6 +95305,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-13T17:31:14.654Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
@@ -94453,7 +95388,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -94472,6 +95408,8 @@
     "endpoint": 3,
     "firmware": null,
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-13T17:31:14.654Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
@@ -94553,7 +95491,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -94572,6 +95511,8 @@
     "endpoint": 4,
     "firmware": null,
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-13T17:31:14.654Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
@@ -94653,7 +95594,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -94662,6 +95604,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-05T16:33:34.841Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-03PR2",
@@ -94973,7 +95917,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -94994,6 +95939,8 @@
     "endpoint": 1,
     "firmware": "1.0.6",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-29T05:09:58.754Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-06P",
@@ -95156,7 +96103,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -95178,6 +96126,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-08T11:05:18.479Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-06P24",
@@ -95471,7 +96421,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -95492,6 +96443,8 @@
     "endpoint": 1,
     "firmware": "1.0.3",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-04T22:37:13.693Z",
     "manufacturer": "SONOFF",
     "model": "SWV",
@@ -95885,7 +96838,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -95906,6 +96860,8 @@
     "endpoint": 1,
     "firmware": "1.4.4",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-23T12:18:04.006Z",
     "manufacturer": "SONOFF",
     "model": "TRVZB",
@@ -96457,7 +97413,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -96477,8 +97434,10 @@
     },
     "endpoint": 1,
     "firmware": "1.0.6",
-    "scan_count": 2,
-    "last_seen": "2026-08-26T22:47:37.198Z",
+    "scan_count": 3,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-04T23:20:57.861Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-1C-80/86",
     "in_clusters": [
@@ -96505,10 +97464,10 @@
             "name": "reset_fact_default",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           }
         ],
-        "commands_received_scan_count": 2,
+        "commands_received_scan_count": 3,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -96570,24 +97529,24 @@
             "name": "identify",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 1,
             "name": "identify_query",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 64,
             "name": "Trigger identify effect",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 2,
+        "commands_received_scan_count": 3,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -96609,45 +97568,45 @@
             "name": "add",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 1,
             "name": "view",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 2,
             "name": "get_membership",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 3,
             "name": "remove",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 4,
             "name": "remove_all",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 5,
             "name": "add_if_identifying",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           }
         ],
-        "commands_received_scan_count": 2,
+        "commands_received_scan_count": 3,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -96669,73 +97628,73 @@
             "name": "Add",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 1,
             "name": "View",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 2,
             "name": "Remove",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 3,
             "name": "Remove all",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 4,
             "name": "Store",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 5,
             "name": "Recall",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 6,
             "name": "Get scene membership",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 64,
             "name": "Enhanced add",
             "present": false,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 65,
             "name": "Enhanced view",
             "present": false,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 66,
             "name": "Copy",
             "present": false,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           }
         ],
-        "commands_received_scan_count": 2,
+        "commands_received_scan_count": 3,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -96777,45 +97736,45 @@
             "name": "Off",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 1,
             "name": "On",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 2,
             "name": "Toggle",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 64,
             "name": "Off with effect",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 65,
             "name": "On with recall global scene",
             "present": false,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 66,
             "name": "On with timed off",
             "present": false,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           }
         ],
-        "commands_received_scan_count": 2,
+        "commands_received_scan_count": 3,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -96930,7 +97889,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 1
   },
   {
     "manufacturer_slug": "sonoff",
@@ -96950,15 +97910,18 @@
     },
     "endpoint": 242,
     "firmware": "1.0.6",
-    "scan_count": 1,
-    "last_seen": "2026-08-26T22:47:37.198Z",
+    "scan_count": 2,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-04T23:20:57.861Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-1C-80/86",
     "in_clusters": [],
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 1
   },
   {
     "manufacturer_slug": "sonoff",
@@ -96979,6 +97942,8 @@
     "endpoint": 1,
     "firmware": "1.0.4",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-17T20:33:37.574Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
@@ -97427,7 +98392,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -97448,6 +98414,8 @@
     "endpoint": 2,
     "firmware": "1.0.4",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-17T20:33:37.574Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
@@ -97806,7 +98774,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -97827,6 +98796,8 @@
     "endpoint": 242,
     "firmware": "1.0.4",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-17T20:33:37.574Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
@@ -97834,7 +98805,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -97855,6 +98827,8 @@
     "endpoint": 1,
     "firmware": "1.0.6",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-22T18:36:39.199Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
@@ -98307,7 +99281,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -98328,6 +99303,8 @@
     "endpoint": 2,
     "firmware": "1.0.6",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-22T18:36:39.199Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
@@ -98686,7 +99663,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -98707,6 +99685,8 @@
     "endpoint": 242,
     "firmware": "1.0.6",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-22T18:36:39.199Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
@@ -98714,7 +99694,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -98735,6 +99716,8 @@
     "endpoint": 1,
     "firmware": "1.0.6",
     "scan_count": 3,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-22T18:30:36.469Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
@@ -99187,7 +100170,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -99208,6 +100192,8 @@
     "endpoint": 2,
     "firmware": "1.0.6",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-22T18:30:36.469Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
@@ -99566,7 +100552,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -99587,6 +100574,8 @@
     "endpoint": 3,
     "firmware": "1.0.6",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-22T18:30:36.469Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
@@ -99958,7 +100947,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -99979,6 +100969,8 @@
     "endpoint": 242,
     "firmware": "1.0.6",
     "scan_count": 2,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-22T18:30:36.469Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
@@ -99986,7 +100978,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -100007,6 +101000,8 @@
     "endpoint": 1,
     "firmware": "1.0.14",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-21T22:26:27.019Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIL2",
@@ -100224,7 +101219,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -100245,6 +101241,8 @@
     "endpoint": 1,
     "firmware": "1.0.1",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-12T18:31:39.585Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIR2",
@@ -100553,7 +101551,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -100574,6 +101573,8 @@
     "endpoint": 242,
     "firmware": "1.0.1",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-09-12T18:31:39.585Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIR2",
@@ -100581,7 +101582,8 @@
     "out_clusters": [
       "0x0021"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -100602,6 +101604,8 @@
     "endpoint": 1,
     "firmware": "1.0.8",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-07-21T22:33:17.039Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIR2",
@@ -100927,7 +101931,8 @@
         "resolved_name": "WorksWithAllHubs (WWAH)",
         "resolved_source": "zigpy"
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -100948,6 +101953,8 @@
     "endpoint": 1,
     "firmware": "1.1.0",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-25T20:36:21.491Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIR2",
@@ -101402,7 +102409,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "sonoff",
@@ -101423,12 +102431,15 @@
     "endpoint": 242,
     "firmware": "1.1.0",
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-25T20:36:21.491Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIR2",
     "in_clusters": [],
     "out_clusters": [],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "texas-instruments",
@@ -101441,6 +102452,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-28T08:55:12.865Z",
     "manufacturer": "Texas Instruments",
     "model": "CC2652",
@@ -101458,7 +102471,8 @@
       "0x0500",
       "0x0502"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "texas-instruments",
@@ -101471,6 +102485,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-28T08:55:12.865Z",
     "manufacturer": "Texas Instruments",
     "model": "CC2652",
@@ -101485,7 +102501,8 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "third-reality-inc",
@@ -101498,6 +102515,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-10T11:25:57.409Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RCB01057Z",
@@ -101514,7 +102533,8 @@
     "out_clusters": [
       "0x0019"
     ],
-    "clusters": {}
+    "clusters": {},
+    "homes": 0
   },
   {
     "manufacturer_slug": "third-reality-inc",
@@ -101533,6 +102553,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-08-31T21:32:41.684Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RDTS01056Z",
@@ -101679,7 +102701,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "third-reality-inc",
@@ -101688,6 +102711,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-30T20:08:08.515Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSB22BZ",
@@ -101821,7 +102846,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "third-reality-inc",
@@ -101830,6 +102856,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-24T09:42:44.444Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSP02028BZ",
@@ -102178,7 +103206,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "third-reality-inc",
@@ -102187,6 +103216,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-11-09T16:37:11.763Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RWS18BZ",
@@ -102398,7 +103429,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tqlv4ug4",
@@ -102411,6 +103443,8 @@
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-20T14:13:20.883Z",
     "manufacturer": "tqlv4ug4",
     "model": "TS0001-custom",
@@ -102576,7 +103610,8 @@
           }
         ]
       }
-    }
+    },
+    "homes": 0
   },
   {
     "manufacturer_slug": "tqlv4ug4",
@@ -102589,6 +103624,8 @@
     "endpoint": 2,
     "firmware": null,
     "scan_count": 1,
+    "installations": 0,
+    "schema": 1,
     "last_seen": "2026-10-20T14:13:20.883Z",
     "manufacturer": "tqlv4ug4",
     "model": "TS0001-custom",
@@ -102634,6 +103671,7 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": []
       }
-    }
+    },
+    "homes": 0
   }
 ]

@@ -654,6 +654,8 @@
       "endpoint": 1,
       "firmware": "1.0.5",
       "scan_count": 1,
+      "installations": 0,
+      "schema": 1,
       "last_seen": "2026-07-21T21:45:21.008Z",
       "manufacturer": "SONOFF",
       "model": "MINI-ZBDIM",
