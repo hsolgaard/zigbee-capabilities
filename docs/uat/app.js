@@ -17,16 +17,17 @@ import {
   groupCapabilitiesByOutcome,
   firmwareVersions,
   diffFirmware,
-  interestingDiscoveries,
   confidenceStars,
   deviceOverview,
   CAPABILITY_ROLE_LABEL,
   CAPABILITY_ROLE_EXPLANATION,
+  scansOf,
 } from "./capexplorer.js";
+import { makeCtx, cardRows, cardStatus, buildRows, chip } from "./capabilities.js";
 import { deviceImageUrl } from "./capexplorer-constants.js";
 import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js";
 import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js";
-import { evidenceCounts, evidenceLevel, ownerRating, ownerRatingHtml, deviceUrl } from "./evidence.js";
+import { evidenceCounts, ownerRating, ownerRatingHtml, deviceUrl, totalScans, countsLinksHtml, problemsHtml } from "./evidence.js";
 
 // Binding tests (data/behaviour.json) and known issues
 // (data/known-issues.json): what people saw when they used the device.
@@ -129,9 +130,7 @@ async function init() {
   }
 
   const uniqueDevices = new Set(INDEX.map((e) => `${e.manufacturer_slug}|${e.model_slug}`));
-  statsEl.textContent = `${uniqueDevices.size} device${uniqueDevices.size === 1 ? "" : "s"} confirmed across ${
-    INDEX.length
-  } firmware observation${INDEX.length === 1 ? "" : "s"} - built entirely from scans shared by the community.`;
+  if (statsEl) statsEl.textContent = `${uniqueDevices.size} devices from ${totalScans(INDEX)} community scans.`;
 
   const photoToggle = document.getElementById("show-photos-toggle");
   if (photoToggle) {
@@ -143,8 +142,8 @@ async function init() {
     });
   }
 
-  renderDiscoveries();
   const deepLinked = applyDeepLinkFromQueryString();
+  bindExplorerControls();
   buildSearch();
   if (deepLinked) {
     syncSearchSelects();
@@ -152,16 +151,19 @@ async function init() {
     if (advanced) advanced.open = true;
   }
   buildCompare();
+  openCompareFromHash();
   Promise.all([fetchQuestions(), fetchAnswersDoc()])
     .then(([q, a]) => {
       QUESTIONS = q;
       ANSWERS = a || {};
+      INFO = new Map();
       runSearch();
     })
     .catch(() => {}); // answers are extra: the page works without them
   Promise.all([fetchBehaviour().catch(() => ({})), fetchKnownIssues().catch(() => ({ devices: {} }))]).then(([b, k]) => {
     BEHAVIOUR = b || {};
     KNOWN = (k && k.devices) || {};
+    INFO = new Map();
     runSearch();
   });
   renderUnknowns(); // fire-and-forget - its own small section, shouldn't block the rest of the page
@@ -183,6 +185,9 @@ function applyDeepLinkFromQueryString() {
   const manufacturer = params.get("manufacturer");
   const model = params.get("model");
   const cluster = params.get("cluster");
+  if (params.get("q")) explorer.query = params.get("q");
+  if (params.get("need") && NEEDS[params.get("need")]) explorer.need = params.get("need");
+  if (["working", "untested", "conflicting"].includes(params.get("evidence"))) explorer.evidence = params.get("evidence");
   if (!manufacturer && !model && !cluster) return false;
   if (manufacturer) search.manufacturer = manufacturer;
   if (model) search.model = model;
@@ -234,26 +239,6 @@ async function renderUnknowns() {
   `;
 }
 
-// ---- Community heartbeat (formerly "Interesting so far") ----
-// Real feedback on the card's identical panel: leading with a fact like
-// "newest contribution: X on firmware Y" doesn't read as interesting to
-// someone researching a specific device - it's an artifact of how the
-// highlight was computed, not a message aimed at the reader. The lead
-// sentence always renders (frames this as a living, community-built
-// resource); the conservatively-gated specific highlights (see
-// interestingDiscoveries' own doc comment) still follow underneath when
-// there are any worth showing.
-function renderDiscoveries() {
-  const el = document.getElementById("discoveries");
-  const discoveries = interestingDiscoveries(INDEX);
-  el.innerHTML = `<div class="discoveries">
-      <div class="discoveries-label">Community heartbeat</div>
-      <p class="discoveries-lead">This dataset is entirely community-built. Every scan shared by the community
-        adds real evidence for others deciding whether to buy or configure a device.</p>
-      ${discoveries.length ? `<ul>${discoveries.map((d) => `<li>${escapeHtml(d.text)}</li>`).join("")}</ul>` : ""}
-    </div>`;
-}
-
 // ---- Search ----
 const SEARCH_FIELDS = ["manufacturer", "model", "cluster", "command", "attribute", "firmware"];
 
@@ -294,85 +279,164 @@ function facetValues(field) {
   return [...set].sort((a, b) => a.localeCompare(b));
 }
 
-// Grouped Quick Search chips (Lighting / Sensors / Networking) - mirrors
-// the card's own _capExpSearchExampleGroups(), including its two
-// deliberate deviations from a literally-requested example list: "Motion
-// detection" and "Occupancy sensing" are combined into one chip (both
-// would otherwise resolve to the identical Occupancy Sensing cluster
-// filter, which would read as broken, not helpful), and "Attribute
-// reporting" isn't included (no single facet value means "reports
-// something" in general - every reporting cluster reports its own
-// specific attribute - so a chip for it would need a new kind of search
-// facet, out of scope for a wording/UX pass).
-function searchExampleGroups() {
-  const resolve = (needle) => {
-    const opts = facetValues("cluster");
-    return opts.find((v) => v.toLowerCase().includes(needle)) || "";
-  };
-  const groups = [
-    {
-      category: "Lighting",
-      examples: [
-        { label: "Switch things on/off", field: "cluster", value: resolve("on/off") },
-        { label: "Direct dimming", field: "cluster", value: resolve("level") },
-        { label: "Scene control", field: "cluster", value: resolve("scene") },
-        { label: "Color control", field: "cluster", value: resolve("color") },
-      ],
-    },
-    {
-      category: "Sensors",
-      examples: [
-        { label: "Motion / occupancy sensing", field: "cluster", value: resolve("occupancy") },
-        { label: "Reports illuminance", field: "cluster", value: resolve("illuminance") },
-        { label: "Security / contact sensing (IAS Zone)", field: "cluster", value: resolve("ias zone") },
-        { label: "Temperature monitoring", field: "cluster", value: resolve("temperature") },
-        { label: "Humidity monitoring", field: "cluster", value: resolve("humidity") },
-        { label: "Energy monitoring", field: "cluster", value: resolve("metering") },
-      ],
-    },
-    {
-      category: "Networking",
-      examples: [
-        { label: "Group control", field: "cluster", value: resolve("groups") },
-        { label: "OTA support", field: "cluster", value: resolve("ota") },
-      ],
-    },
-  ];
-  return groups.map((g) => ({ ...g, examples: g.examples.filter((ex) => ex.value) })).filter((g) => g.examples.length);
+// ---- What do you need it to do? ----
+// Each choice checks one direction: a device that SENDS a command can
+// control other devices; a device that RECEIVES it can be controlled.
+// Scans record both lists per endpoint (out_clusters / in_clusters).
+const NEED_GROUPS = [
+  {
+    category: "Controls other devices",
+    help: "It sends commands to lights, plugs or blinds, for example a remote or a wall switch.",
+    needs: [
+      ["sends-onoff", "Direct on/off control", "out", "0x0006"],
+      ["sends-level", "Direct dimming", "out", "0x0008"],
+      ["sends-colour", "Direct colour control", "out", "0x0300"],
+      ["sends-scene", "Recalls scenes", "out", "0x0005"],
+      ["sends-blind", "Opens and closes blinds", "out", "0x0102"],
+    ],
+  },
+  {
+    category: "Can be controlled",
+    help: "Other devices or Home Assistant can switch, dim or colour it, for example a light or a plug.",
+    needs: [
+      ["gets-onoff", "Can be switched on and off", "in", "0x0006"],
+      ["gets-level", "Can be dimmed", "in", "0x0008"],
+      ["gets-colour", "Colour control", "in", "0x0300"],
+      ["gets-group", "Can be controlled through a group", "in", "0x0004"],
+      ["gets-blind", "Blind or curtain motor", "in", "0x0102"],
+    ],
+  },
+  {
+    category: "Senses",
+    help: "It reports what it measures.",
+    needs: [
+      ["motion", "Motion or presence", "in", "0x0406"],
+      ["light", "Light level sensing", "in", "0x0400"],
+      ["security", "Security and contact sensing", "in", "0x0500"],
+      ["temperature", "Temperature", "in", "0x0402"],
+      ["humidity", "Humidity", "in", "0x0405"],
+      ["energy", "Energy monitoring", "in", ["0x0702", "0x0b04"]],
+    ],
+  },
+  {
+    category: "Other",
+    needs: [["ota", "Firmware update support", "out", "0x0019"]],
+  },
+];
+const NEEDS = {};
+NEED_GROUPS.forEach((g) => g.needs.forEach(([id, label, dir, cluster]) => (NEEDS[id] = { id, label, dir, clusters: [].concat(cluster) })));
+
+const EVIDENCE_FILTERS = [
+  ["", "Any evidence"],
+  ["working", "Shown to work in homes"],
+  ["untested", "Declared, not tested yet"],
+  ["conflicting", "Mixed or conflicting results"],
+];
+
+const VIEW_KEY = "zha-capability-explorer:view";
+const PAGE = 25;
+const explorer = {
+  query: "",
+  need: "",
+  evidence: "",
+  limit: PAGE,
+  view: (() => {
+    try {
+      return localStorage.getItem(VIEW_KEY) === "cards" ? "cards" : "list";
+    } catch (e) {
+      return "list";
+    }
+  })(),
+};
+
+function entryHasNeed(e, need) {
+  const list = e[`${need.dir}_clusters`] || [];
+  return need.clusters.some((c) => list.includes(c));
 }
 
-function buildSearch() {
-  const examplesEl = document.getElementById("search-examples");
-  examplesEl.innerHTML = searchExampleGroups()
-    .map(
-      (g) => `
+function renderNeedChips() {
+  const el = document.getElementById("search-examples");
+  if (!el) return;
+  el.innerHTML = NEED_GROUPS.map(
+    (g) => `
       <div class="search-example-group">
-        <div class="search-example-category">${escapeHtml(g.category)}</div>
+        <div class="search-example-category">${escapeHtml(g.category)}${g.help ? ` <span class="muted">${escapeHtml(g.help)}</span>` : ""}</div>
         <div class="chip-row">
-          ${g.examples
-            .map(
-              (ex) =>
-                `<button type="button" class="chip" data-field="${escapeHtml(ex.field)}" data-value="${escapeHtml(
-                  ex.value
-                )}">${escapeHtml(ex.label)}</button>`
-            )
+          ${g.needs
+            .map(([id, label]) => `<button type="button" class="chip${explorer.need === id ? " selected" : ""}" aria-pressed="${explorer.need === id}" data-need="${id}">${escapeHtml(label)}</button>`)
             .join("")}
         </div>
       </div>`
-    )
-    .join("");
-  examplesEl.querySelectorAll(".chip").forEach((btn) => {
+  ).join("");
+  el.querySelectorAll(".chip").forEach((btn) =>
     btn.addEventListener("click", () => {
-      SEARCH_FIELDS.forEach((f) => (search[f] = ""));
-      search[btn.dataset.field] = btn.dataset.value;
-      syncSearchSelects();
-      document.querySelector(".advanced-filters").open = true;
+      explorer.need = explorer.need === btn.dataset.need ? "" : btn.dataset.need;
+      explorer.limit = PAGE;
+      renderNeedChips();
+      runSearch();
+    })
+  );
+}
+
+function bindExplorerControls() {
+  const q = document.getElementById("q");
+  if (q) {
+    q.value = explorer.query;
+    q.addEventListener("input", () => {
+      explorer.query = q.value;
+      explorer.limit = PAGE;
       runSearch();
     });
-  });
+  }
+  const ev = document.getElementById("evidence-filter");
+  if (ev) {
+    ev.innerHTML = EVIDENCE_FILTERS.map(([v, l]) => `<option value="${v}">${escapeHtml(l)}</option>`).join("");
+    ev.value = explorer.evidence;
+    ev.addEventListener("change", () => {
+      explorer.evidence = ev.value;
+      explorer.limit = PAGE;
+      runSearch();
+    });
+  }
+  document.querySelectorAll("[data-view]").forEach((b) =>
+    b.addEventListener("click", () => {
+      explorer.view = b.dataset.view;
+      try {
+        localStorage.setItem(VIEW_KEY, explorer.view);
+      } catch (e) {
+        /* not essential */
+      }
+      runSearch();
+    })
+  );
+  const more = document.getElementById("load-more");
+  if (more)
+    more.addEventListener("click", () => {
+      explorer.limit += PAGE;
+      runSearch();
+    });
+  const clear = document.getElementById("clear-filters");
+  if (clear)
+    clear.addEventListener("click", () => {
+      explorer.query = "";
+      explorer.need = "";
+      explorer.evidence = "";
+      explorer.limit = PAGE;
+      SEARCH_FIELDS.forEach((f) => (search[f] = ""));
+      if (q) q.value = "";
+      if (ev) ev.value = "";
+      syncSearchSelects();
+      renderNeedChips();
+      runSearch();
+    });
+}
+
+function buildSearch() {
+  renderNeedChips();
 
   SEARCH_FIELDS.forEach((field) => {
     const select = document.getElementById(`f-${field}`);
+    if (!select) return;
     const opts = facetValues(field);
     const placeholder = { manufacturer: "All manufacturers", model: "All models", cluster: "All clusters",
       command: "All commands", attribute: "All attributes", firmware: "All firmware" }[field];
@@ -381,6 +445,7 @@ function buildSearch() {
       opts.map((v) => `<option value="${escapeHtml(v)}">${escapeHtml(v)}</option>`).join("");
     select.addEventListener("change", (e) => {
       search[field] = e.target.value;
+      explorer.limit = PAGE;
       runSearch();
     });
   });
@@ -422,108 +487,170 @@ function syncSearchSelects() {
   });
 }
 
-// Renders confidenceStars()' rating as a filled/empty star string, or a
-// distinct "Conflicting" callout when the community's own scans disagree
-// with each other - see confidenceStars' own doc comment (mirrors the
-// card's _capExpStarsHtml).
-function starsHtml(rating) {
-  if (rating.conflicting) {
-    return `<span class="trust-stars trust-conflict" title="Community confidence: the community's own scans disagree with each other for this device - see the technical detail below">⚠ Conflicting</span>`;
-  }
-  const filled = "★".repeat(rating.stars);
-  const empty = "☆".repeat(5 - rating.stars);
-  return `<span class="trust-stars" title="Community confidence: ${rating.stars}/5, based on ${rating.totalScans} scan${
-    rating.totalScans === 1 ? "" : "s"
-  }">${filled}${empty}</span>`;
+// ---- Results ----
+// Everything a row needs about one device, worked out once per data load.
+let INFO = new Map();
+function deviceInfo(r) {
+  const key = deviceKeyOf(r);
+  if (INFO.has(key)) return INFO.get(key);
+  const answerDoc = ANSWERS[key];
+  const behaviour = BEHAVIOUR[key];
+  const ctx = makeCtx({ manufacturer: r.manufacturer, model: r.model, entries: r.entries, answerDoc, behaviour, Q: QUESTIONS });
+  const rows = buildRows(ctx);
+  const c = evidenceCounts({ entries: r.entries, behaviour, answers: answerDoc });
+  const tested = rows.filter((x) => !x.tested.untested);
+  let evidence = "";
+  if (c.conflicting || tested.some((x) => x.tested.kind === "warn")) evidence = "conflicting";
+  else if (tested.some((x) => x.tested.kind === "good")) evidence = "working";
+  else if (!c.tests && !c.reports) evidence = "untested";
+  const capText = groupCapabilitiesByOutcome(r.entries).map((g) => g.label).join(" ");
+  const info = {
+    key,
+    ctx,
+    c,
+    evidence,
+    top: cardRows(ctx, 3),
+    rating: ownerRating(answerDoc),
+    haystack: {
+      model: String(r.model || "").toLowerCase(),
+      maker: manufacturerDisplayLabel(r.manufacturer).toLowerCase(),
+      type: String(ctx.typeLabel || "").toLowerCase(),
+      caps: `${rows.map((x) => x.need).join(" ")} ${capText}`.toLowerCase(),
+    },
+  };
+  INFO.set(key, info);
+  return info;
 }
 
-// Find a Device - one result card per matched manufacturer+model instead
-// of one row per firmware entry (see groupSearchResultsByDevice's own doc
-// comment for why Community confidence/Good for reflect the whole device,
-// not just the entries that happened to match this particular search).
+// How well a device matches the words typed. 0 means not every word matched.
+function relevance(info, terms) {
+  const h = info.haystack;
+  let score = 0;
+  for (const t of terms) {
+    let s = 0;
+    if (h.model === t) s = 100;
+    else if (h.model.startsWith(t)) s = 60;
+    else if (h.model.includes(t)) s = 40;
+    else if (h.maker.includes(t)) s = 25;
+    else if (h.type.includes(t)) s = 15;
+    else if (h.caps.includes(t)) s = 10;
+    if (!s) return 0;
+    score += s;
+  }
+  return score;
+}
+
+const evidenceVolume = (c) => c.scans + 2 * c.tests + 2 * c.reports;
+
+function writeUrl() {
+  const p = new URLSearchParams(window.location.search);
+  [["q", explorer.query.trim()], ["need", explorer.need], ["evidence", explorer.evidence]].forEach(([k, v]) => (v ? p.set(k, v) : p.delete(k)));
+  const qs = p.toString();
+  history.replaceState(null, "", `${location.pathname}${qs ? `?${qs}` : ""}${location.hash}`);
+}
+
 function runSearch() {
   const resultsEl = document.getElementById("results-body");
   const countEl = document.getElementById("search-count");
+  const moreEl = document.getElementById("load-more");
+  if (!resultsEl) return;
   // "Generic Tuya" isn't a real manufacturer string any entry actually
   // has, so it can't go through capexplorer.js's own (shared, untouched)
   // substring match - ask it for everything else, then expand the
   // sentinel back out to every _TZ/_TY entry here instead.
   const isGenericTuyaFilter = search.manufacturer === GENERIC_TUYA_LABEL;
-  const matched = searchIndex(INDEX, isGenericTuyaFilter ? { ...search, manufacturer: "" } : search).filter(
-    (e) => !isGenericTuyaFilter || isGenericTuyaManufacturer(e.manufacturer)
-  );
-  const devices = groupSearchResultsByDevice(matched, INDEX);
-  const shown = devices.slice(0, 100);
+  const need = NEEDS[explorer.need];
+  const matched = searchIndex(INDEX, isGenericTuyaFilter ? { ...search, manufacturer: "" } : search)
+    .filter((e) => !isGenericTuyaFilter || isGenericTuyaManufacturer(e.manufacturer))
+    .filter((e) => !need || entryHasNeed(e, need));
+  let devices = groupSearchResultsByDevice(matched, INDEX).map((r) => ({ r, info: deviceInfo(r) }));
+  if (explorer.evidence) devices = devices.filter((d) => d.info.evidence === explorer.evidence);
+  const terms = explorer.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  if (terms.length) {
+    devices = devices
+      .map((d) => ({ ...d, score: relevance(d.info, terms) }))
+      .filter((d) => d.score > 0)
+      .sort((a, b) => b.score - a.score || evidenceVolume(b.info.c) - evidenceVolume(a.info.c));
+  } else {
+    devices.sort((a, b) => evidenceVolume(b.info.c) - evidenceVolume(a.info.c));
+  }
+  writeUrl();
+  document.querySelectorAll("[data-view]").forEach((b) => {
+    b.classList.toggle("selected", b.dataset.view === explorer.view);
+    b.setAttribute("aria-pressed", String(b.dataset.view === explorer.view));
+  });
+  resultsEl.className = `device-list view-${explorer.view}`;
 
+  const filtersOn = terms.length || need || explorer.evidence || SEARCH_FIELDS.some((f) => search[f]);
   if (!devices.length) {
     countEl.textContent = "";
+    if (moreEl) moreEl.hidden = true;
     resultsEl.innerHTML = `<div class="empty-search">
-      <p>No community observations currently match this search.</p>
-      <p class="muted">This does not necessarily mean the capability is unsupported - it simply means nobody
-        has submitted evidence for it yet.</p>
-      <a class="btn" href="#contribute">Contribute</a>
+      <p>No device in the database matches this yet.</p>
+      <p class="muted">That doesn't mean no device can do it: only that nobody has shared a scan that shows it.</p>
+      <p>${filtersOn ? `<button type="button" class="btn" id="empty-clear">Clear the filters</button> ` : ""}<a class="btn" href="find.html">Answer a few questions instead</a> <a class="btn" href="index.html#contribute">Share a scan</a></p>
     </div>`;
+    const b = document.getElementById("empty-clear");
+    if (b) b.addEventListener("click", () => document.getElementById("clear-filters").click());
     return;
   }
 
-  countEl.textContent =
-    devices.length > 100
-      ? `Showing the top 100 of ${devices.length} matching devices, ranked by how much evidence there is - narrow your search to see more.`
-      : `${devices.length} matching device${devices.length === 1 ? "" : "s"}, the best-evidenced first`;
-
-  resultsEl.innerHTML = shown
-    .map((r) => {
-      const key = `${r.manufacturerSlug}|${r.modelSlug}`;
-      const expanded = expandedDevices.has(key);
-      const url = deviceUrl(r.manufacturer, r.model);
-      const c = evidenceCounts({ entries: r.entries, behaviour: BEHAVIOUR[deviceKeyOf(r)], answers: ANSWERS[deviceKeyOf(r)] });
-      return `
-        <div class="device-card device-card-simple">
-          <div class="device-card-top">
-            ${devicePhotoHtml(r.model)}
-            <div class="device-card-main">
-              <div class="device-card-header"><a href="${escapeHtml(url)}">${escapeHtml(manufacturerDisplayLabel(r.manufacturer))} ${escapeHtml(r.model || "-")}</a></div>
-              ${cardSummaryHtml(r)}
-              <div class="trust-panel">
-                <span class="conf-label">Confidence</span>
-                ${confidenceLinksHtml(c, url)}
-                ${ownerRatingHtml(ownerRating(ANSWERS[deviceKeyOf(r)]))}
-              </div>
-              ${problemsBadgeHtml(KNOWN[deviceKeyOf(r)], url)}
-              <a class="btn btn-small" href="${escapeHtml(url)}">View device &rarr;</a>
-            </div>
-          </div>
-        </div>`;
-    })
-    .join("");
+  const shown = devices.slice(0, explorer.limit);
+  const what = [terms.length ? `matching "${explorer.query.trim()}"` : "", need ? `with ${need.label.toLowerCase()}` : "", explorer.evidence ? `(${EVIDENCE_FILTERS.find(([v]) => v === explorer.evidence)[1].toLowerCase()})` : ""].filter(Boolean).join(" ");
+  countEl.textContent = `${devices.length} device${devices.length === 1 ? "" : "s"}${what ? ` ${what}` : ""}. ${terms.length ? "Best match first." : "Most evidence first."}${shown.length < devices.length ? ` Showing ${shown.length}.` : ""}`;
+  if (moreEl) {
+    moreEl.hidden = shown.length >= devices.length;
+    moreEl.textContent = `Show ${Math.min(PAGE, devices.length - shown.length)} more (${devices.length - shown.length} not shown yet)`;
+  }
+  resultsEl.innerHTML = shown.map(({ r, info }) => deviceRowHtml(r, info)).join("");
 }
 
-// One plain line about what the device is, from what its scans declare.
-function cardSummaryHtml(r) {
-  const groups = groupCapabilitiesByOutcome(r.entries);
-  const sends = groups.filter((g) => (g.role === "output" || g.role === "both") && ["0x0006", "0x0008", "0x0300", "0x0005", "0x0102"].includes(g.clusterId)).map((g) => g.label.toLowerCase());
-  const USEFUL = ["0x0006", "0x0008", "0x0300", "0x0102", "0x0201", "0x0202", "0x0101", "0x0402", "0x0405", "0x0406", "0x0500", "0x0400", "0x0403", "0x0702", "0x0b04"];
-  const has = groups.filter((g) => (g.role === "input" || g.role === "both") && USEFUL.includes(g.clusterId)).map((g) => g.label.toLowerCase());
-  const parts = [];
-  if (sends.length) parts.push(`Can control other devices: ${sends.slice(0, 3).join(", ")}`);
-  if (has.length) parts.push(`Has ${has.slice(0, 3).join(", ")}${has.length > 3 ? " and more" : ""}`);
-  return parts.length ? `<p class="card-line">${escapeHtml(parts.join(". "))}.</p>` : "";
-}
-
-// The confidence word, then each count linking to the part of the device page it comes from.
-function confidenceLinksHtml(c, url) {
-  const lvl = evidenceLevel(c);
-  const link = (n, one, anchor) => (n ? `<a href="${escapeHtml(url)}#${anchor}">${n} ${n === 1 ? one : one + "s"}</a>` : "");
-  const counts = [link(c.scans, "scan", "scans"), link(c.tests, "binding test", "tests"), link(c.reports, "owner report", "owners")].filter(Boolean).join(" · ");
-  return `<span class="ev ev-${lvl.key}">${escapeHtml(lvl.short)}</span> <span class="ev-counts">${counts}</span>`;
-}
-
-function problemsBadgeHtml(entry, url) {
-  const n = entry && entry.issues ? entry.issues.length : 0;
-  return n ? `<p class="card-problems"><a href="${escapeHtml(url)}#problems">${n} observed problem${n === 1 ? "" : "s"}</a></p>` : "";
+function deviceRowHtml(r, info) {
+  const url = deviceUrl(r.manufacturer, r.model);
+  const caps = info.top.length
+    ? `<ul class="xr-caps">${info.top
+        .map((row) => {
+          const st = cardStatus(row);
+          return `<li><span class="xr-cap">${escapeHtml(row.need)}</span> ${chip(st.kind, st.text)}</li>`;
+        })
+        .join("")}</ul>`
+    : `<p class="muted small">Its scans don't show any of the everyday capabilities yet.</p>`;
+  return `<article class="xr-row">
+      ${devicePhotoHtml(r.model)}
+      <div class="xr-main">
+        <div class="xr-title"><a href="${escapeHtml(url)}">${escapeHtml(manufacturerDisplayLabel(r.manufacturer))} ${escapeHtml(r.model || "-")}</a>${info.ctx.typeLabel ? ` <span class="xr-type">${escapeHtml(info.ctx.typeLabel)}</span>` : ""}</div>
+        ${caps}
+      </div>
+      <div class="xr-meta">
+        <div class="xr-counts">${countsLinksHtml(info.c, url)}</div>
+        ${ownerRatingHtml(info.rating)}
+        ${problemsHtml(KNOWN[info.key], url)}
+      </div>
+    </article>`;
 }
 
 // ---- Compare firmware ----
+// device.html links here with ?manufacturer=&model=#compare-section: open
+// the panel with that device already picked.
+function openCompareFromHash() {
+  if (location.hash !== "#compare-section") return;
+  const box = document.querySelector("#compare-section details");
+  if (box) box.open = true;
+  const p = new URLSearchParams(location.search);
+  const pickOpt = (id, v) => {
+    const sel = document.getElementById(id);
+    if (!sel || !v) return;
+    const opt = [...sel.options].find((o) => o.value === v);
+    if (!opt) return;
+    sel.value = v;
+    sel.dispatchEvent(new Event("change"));
+  };
+  pickOpt("c-manufacturer", p.get("manufacturer"));
+  pickOpt("c-model", p.get("model"));
+  const sec = document.getElementById("compare-section");
+  if (sec) sec.scrollIntoView({ block: "start" });
+}
+
 function buildCompare() {
   const manufacturers = [...new Set(INDEX.map((e) => e.manufacturer).filter(Boolean))].sort();
   const mSelect = document.getElementById("c-manufacturer");

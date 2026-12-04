@@ -97,7 +97,7 @@ function entryHtml(e) {
           : ""
       }
       ${!e.whatItIs ? `<p class="cluster-entry-what muted">${escapeHtml(UNCURATED_CLUSTER_NOTE)}</p>` : ""}
-      <p class="small"><a href="index.html?cluster=${encodeURIComponent(e.clusterId)}#search-section">See the ${e.count} device record${e.count === 1 ? "" : "s"} with this cluster &rarr;</a></p>
+      <p class="small"><a href="devices.html?cluster=${encodeURIComponent(e.clusterId)}#search-section">See the ${e.count} device record${e.count === 1 ? "" : "s"} with this cluster &rarr;</a></p>
     </div>`;
 }
 

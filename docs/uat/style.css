@@ -473,3 +473,75 @@ table.case th { width: 26%; color: var(--fg); font-size: 0.9em; }
 .fw-table td { font-size: 0.92em; }
 .fw-table .chip-ev { margin: 2px 0; }
 .fw-table .chip-ev { border-radius: 8px; white-space: normal; }
+
+/* ---- UAT 3 ---- */
+.site-nav a[aria-current="page"] { font-weight: 700; text-decoration: none; color: var(--fg); }
+.footer-links a { white-space: nowrap; }
+.chip.selected { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* Homepage */
+.home-search { margin-top: 24px; }
+.home-search label { display: block; font-weight: 700; font-size: 1.15em; margin-bottom: 6px; }
+.home-search-row { display: flex; gap: 8px; }
+.home-search-row input, .q-input { flex: 1; width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--fg); }
+.home-search-row input:focus, .q-input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.numbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 18px; }
+.number { display: block; padding: 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--card-bg); color: inherit; text-decoration: none; text-align: center; }
+a.number:hover { border-color: var(--accent); }
+.number strong { display: block; font-size: 1.6em; line-height: 1.2; }
+.number span { color: var(--muted); font-size: 0.9em; }
+.findings { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.finding { padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--card-bg); }
+.finding .chip-ev { margin-right: 6px; }
+.finding-device { font-size: 0.9em; }
+.finding strong { display: block; margin-top: 6px; }
+.finding p { margin: 4px 0 0; color: var(--muted); font-size: 0.9em; }
+
+/* Explorer */
+.q-label { display: block; font-weight: 700; margin-bottom: 6px; }
+.need-heading { font-size: 1.05em; margin: 18px 0 6px; }
+.search-example-category .muted { font-weight: 400; }
+.explorer-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 14px 0 6px; padding: 8px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.explorer-bar select { font: inherit; }
+.view-switch button { border: 1px solid var(--border); background: var(--bg); color: inherit; cursor: pointer; font: inherit; font-size: 0.85em; padding: 3px 10px; }
+.view-switch button:first-child { border-radius: 6px 0 0 6px; }
+.view-switch button:last-child { border-radius: 0 6px 6px 0; border-left: 0; }
+.view-switch button.selected { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-link { background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; font: inherit; text-decoration: underline; }
+.load-more { display: block; margin: 14px auto 0; }
+#compare-section details > summary, #unknowns-section details > summary { cursor: pointer; }
+
+.xr-row { display: grid; grid-template-columns: auto 1fr minmax(200px, 34%); gap: 6px 16px; align-items: start; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--card-bg); }
+.xr-row > .device-photo, .xr-row > .device-photo-fallback { width: 48px; height: 48px; object-fit: contain; }
+.xr-title a { font-weight: 700; text-decoration: none; }
+.xr-title a:hover { text-decoration: underline; }
+.xr-type { display: inline-block; margin-left: 6px; font-size: 0.8em; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 0 8px; }
+.xr-caps { list-style: none; padding: 0; margin: 6px 0 0; display: flex; flex-direction: column; gap: 3px; font-size: 0.9em; }
+.xr-cap { margin-right: 4px; }
+.xr-caps .chip-ev { font-size: 0.75em; padding: 1px 8px; }
+.xr-meta { font-size: 0.88em; display: flex; flex-direction: column; gap: 4px; }
+.xr-counts a { white-space: nowrap; }
+.xr-meta .owner-rating { font-size: 0.95em; }
+.xr-problems { list-style: none; margin: 4px 0 0; padding: 6px 8px; border-radius: 8px; background: var(--amber-bg); border: 1px solid var(--amber-border); font-size: 0.9em; }
+.xr-problems li + li { margin-top: 3px; }
+.xr-problems a { color: inherit; font-weight: 600; }
+
+/* Cards view: same content, laid out as tiles */
+.device-list.view-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.view-cards .xr-row { grid-template-columns: 1fr; }
+.view-cards .xr-row > .device-photo, .view-cards .xr-row > .device-photo-fallback { width: 100%; height: 120px; }
+.view-cards .xr-meta { border-top: 1px solid var(--border); padding-top: 6px; }
+
+/* For manufacturers */
+.maker-pick select { font: inherit; margin-left: 6px; }
+.maker-summary { font-size: 1.05em; }
+.maker-table td { vertical-align: top; }
+
+@media (max-width: 700px) {
+  .numbers { grid-template-columns: repeat(2, 1fr); }
+  .findings { grid-template-columns: 1fr; }
+  .xr-row { grid-template-columns: 1fr; }
+  .xr-row > .device-photo, .xr-row > .device-photo-fallback { display: none; }
+}
+.search-example-category .muted { text-transform: none; letter-spacing: 0; font-size: 1.2em; }
+.load-more[hidden] { display: none; }

@@ -5,6 +5,8 @@
 // Until submissions carry an installation ID (schema 2), the site can't tell
 // homes apart, so these levels use scans, binding tests and owner reports.
 
+import { scansOf } from "./capexplorer.js";
+
 export const CURRENT_SCHEMA = 1; // raise to 2 when the schema update ships
 
 export function escapeHtml(s) {
@@ -21,14 +23,7 @@ const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 
 /** Counts behind a device: scans (index), binding tests (behaviour.json), owner reports (answers.json). */
 export function evidenceCounts({ entries = [], behaviour = null, answers = null } = {}) {
-  // Index rows are per endpoint and firmware, and one scan covers every
-  // endpoint, so count the busiest endpoint per firmware, not every row.
-  const perFw = new Map();
-  entries.forEach((e) => {
-    const k = String(e.firmware || "unknown");
-    perFw.set(k, Math.max(perFw.get(k) || 0, e.scan_count || 0));
-  });
-  const scans = [...perFw.values()].reduce((s, n) => s + n, 0);
+  const scans = scansOf(entries);
   const firmware = new Set(entries.map((e) => e.firmware).filter(Boolean));
   if (answers && answers.by_firmware) Object.keys(answers.by_firmware).forEach((f) => firmware.add(f));
   let tests = 0;
@@ -105,3 +100,38 @@ export function onlyOlderData(entries) {
   if (CURRENT_SCHEMA < 2) return false;
   return !entries.some((e) => (e.schema || 1) >= CURRENT_SCHEMA);
 }
+
+/** Scans across many devices: counted per device, then added up. */
+export function totalScans(index) {
+  const byDevice = new Map();
+  (index || []).forEach((e) => {
+    const k = `${e.manufacturer_slug}|${e.model_slug}`;
+    if (!byDevice.has(k)) byDevice.set(k, []);
+    byDevice.get(k).push(e);
+  });
+  let n = 0;
+  byDevice.forEach((entries) => (n += scansOf(entries)));
+  return n;
+}
+
+/** Scans, binding tests and owner reports, each linking to its part of the device page. */
+export function countsLinksHtml(c, url) {
+  const link = (n, one, anchor) => (n ? `<a href="${escapeHtml(url)}#${anchor}">${n} ${n === 1 ? one : one + "s"}</a>` : "");
+  return [link(c.scans, "scan", "scans"), link(c.tests, "binding test", "tests"), link(c.reports, "owner report", "owners")].filter(Boolean).join(" · ");
+}
+
+
+// Problems read as what happened, not as a scary number.
+export function problemsHtml(entry, url) {
+  const list = ((entry && entry.issues) || []).filter((i) => i.kind !== "not_supported");
+  if (!list.length) return "";
+  const one = (i) => {
+    const who = i.source === "network" ? "from network reports" : i.confirmed ? "seen by 2 or more" : "seen once";
+    const fws = (i.firmware || []).filter((f) => f.bad > 0).map((f) => f.firmware);
+    const fixed = i.fixed_in ? `, works again from ${i.fixed_in.firmware}` : "";
+    return `<li><a href="${escapeHtml(url)}#problems">${escapeHtml(i.title)}</a> <span class="muted">${escapeHtml(who)}${fws.length ? `, firmware ${escapeHtml(fws.join(", "))}` : ""}${escapeHtml(fixed)}</span></li>`;
+  };
+  const extra = list.length > 2 ? `<li><a href="${escapeHtml(url)}#problems">${list.length - 2} more</a></li>` : "";
+  return `<ul class="xr-problems" aria-label="Problems people found">${list.slice(0, 2).map(one).join("")}${extra}</ul>`;
+}
+

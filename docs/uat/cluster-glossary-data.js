@@ -324,7 +324,7 @@ export const CLUSTER_GLOSSARY = {
 // shown by docs/clusters.js under any cluster without its own entry.
 export const UNCURATED_CLUSTER_NOTE =
   "This specific cluster hasn't been individually described here yet - usually because it's a manufacturer-private " +
-  "cluster (Zigbee's 0xFC00–0xFFFF range, where the same numeric ID can mean different things for different " +
+  "cluster (Zigbee's 0xFC00-0xFFFF range, where the same numeric ID can mean different things for different " +
   "vendors) or one this database has only seen once or twice. The same general rule still applies: " +
   "Input means this device can be commanded with it (or can report data over it); Output means this device can " +
   "itself send that cluster's commands directly to another device, without a hub. See the general definitions above.";

@@ -17,6 +17,22 @@ import { CAPABILITY_DB_REPO, capabilityOutcomePhrase } from "./capexplorer-const
 // the same slug the community database's files (and this index) are keyed
 // by. Collapsing every run of non a-z0-9 characters to a single hyphen is
 // what makes "IKEA of Sweden" and "ikea-of-sweden" compare equal here.
+/**
+ * Number of scans behind a set of index rows. Rows are per endpoint and
+ * firmware, and one scan covers every endpoint, so take the busiest endpoint
+ * per firmware rather than adding up every row.
+ */
+export function scansOf(entries) {
+  const perFw = new Map();
+  (entries || []).forEach((e) => {
+    const k = String(e.firmware || "unknown");
+    perFw.set(k, Math.max(perFw.get(k) || 0, e.scan_count || 0));
+  });
+  let n = 0;
+  perFw.forEach((v) => (n += v));
+  return n;
+}
+
 export function slugify(s) {
   return (
     (s || "unknown")
@@ -233,7 +249,7 @@ export function groupSearchResultsByDevice(matchingEntries, fullIndex) {
     const first = entries[0];
     const rating = confidenceStars(entries);
     const fw = firmwareVersions(entries);
-    const totalScans = entries.reduce((sum, e) => sum + (e.scan_count || 0), 0);
+    const totalScans = scansOf(entries);
     const lastSeenTimes = entries.map((e) => e.last_seen).filter(Boolean).sort();
     results.push({
       manufacturerSlug: first.manufacturer_slug,
@@ -360,7 +376,7 @@ export function confidenceStars(entries) {
       (cluster.commands_received || []).some((row) => row.conflicting)
     )
   );
-  const totalScans = (entries || []).reduce((sum, e) => sum + (e.scan_count || 0), 0);
+  const totalScans = scansOf(entries);
   if (anyConflicting) return { stars: null, conflicting: true, totalScans };
   let stars;
   if (totalScans >= 20) stars = 5;
@@ -660,7 +676,7 @@ export const CAPABILITY_ROLE_EXPLANATION = {
 const USE_CASE_RULES = [
   { id: "switch-onoff", clusterId: "0x0006", kind: "command", label: "Switch things on/off", attribute: "on/off state" },
   { id: "dimmer", clusterId: "0x0008", kind: "command", label: "Dim brightness / adjust level", attribute: "brightness" },
-  { id: "color", clusterId: "0x0300", kind: "command", label: "Color control", attribute: "color" },
+  { id: "color", clusterId: "0x0300", kind: "command", label: "Colour control", attribute: "color" },
   { id: "lock", clusterId: "0x0101", kind: "command", label: "Lock / unlock", attribute: "lock state" },
   { id: "cover", clusterId: "0x0102", kind: "command", label: "Open / close covers", attribute: "open/close position" },
   { id: "thermostat", clusterId: "0x0201", kind: "command", label: "Control heating / cooling", attribute: "heating/cooling setpoint" },
@@ -993,9 +1009,9 @@ export const FIND_GOAL_OPTIONS = [
 // section. Kept as data here (not hardcoded in find.js) so the goal list
 // stays one source of truth for the wizard's Step 1 options.
 export const FIND_GOAL_REDIRECTS = [
-  { id: "find-capability", label: "Find a device with a particular capability", href: "index.html#search-section" },
-  { id: "compare-firmware", label: "Compare firmware", href: "index.html#compare-section" },
-  { id: "other-advanced", label: "Other / advanced search", href: "index.html#search-section" },
+  { id: "find-capability", label: "Find a device with a particular capability", href: "devices.html#search-section" },
+  { id: "compare-firmware", label: "Compare firmware", href: "devices.html#compare-section" },
+  { id: "other-advanced", label: "Other / advanced search", href: "devices.html#search-section" },
 ];
 
 const POWER_CLUSTER_IDS = ["0x0b04", "0x0702"]; // Electrical Measurement, Metering
@@ -1244,7 +1260,7 @@ export function interestingDiscoveries(index, opts = {}) {
   let mostConfirmed = null;
   byDevice.forEach((entries, deviceKey) => {
     if (!entries[0].manufacturer || !entries[0].model) return;
-    const total = entries.reduce((sum, e) => sum + (e.scan_count || 0), 0);
+    const total = scansOf(entries);
     if (total >= minScansForMostConfirmed && (!mostConfirmed || total > mostConfirmed.total)) {
       mostConfirmed = { deviceKey, manufacturer: entries[0].manufacturer, model: entries[0].model, total };
     }
