@@ -22,12 +22,12 @@ import {
   CAPABILITY_ROLE_LABEL,
   CAPABILITY_ROLE_EXPLANATION,
   scansOf,
-} from "./capexplorer.js?v=2026.12.04";
-import { makeCtx, cardRows, cardStatus, buildRows, chip, TYPE_FILTERS, typeGroup } from "./capabilities.js?v=2026.12.04";
-import { deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.04";
-import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.04";
-import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js?v=2026.12.04";
-import { evidenceCounts, ownerRating, ownerRatingHtml, deviceUrl, totalScans, countsLinksHtml, problemsHtml } from "./evidence.js?v=2026.12.04";
+} from "./capexplorer.js?v=2026.12.04-2";
+import { makeCtx, cardRows, cardStatus, buildRows, chip, TYPE_FILTERS, typeGroup } from "./capabilities.js?v=2026.12.04-2";
+import { deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.04-2";
+import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.04-2";
+import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js?v=2026.12.04-2";
+import { evidenceCounts, ownerRating, ownerRatingHtml, deviceUrl, totalScans, countsLinksHtml, problemsHtml } from "./evidence.js?v=2026.12.04-2";
 
 // Binding tests (data/behaviour.json) and known issues
 // (data/known-issues.json): what people saw when they used the device.

@@ -5,9 +5,9 @@
 // Until submissions carry an installation ID (schema 2), the site can't tell
 // homes apart, so these levels use scans, binding tests and owner reports.
 
-import { scansOf, slugify } from "./capexplorer.js?v=2026.12.04";
+import { scansOf, slugify } from "./capexplorer.js?v=2026.12.04-2";
 
-export const CURRENT_SCHEMA = 1; // raise to 2 when the schema update ships
+export const CURRENT_SCHEMA = 2; // ZHA Bindings Manager 1.14.0+ sends schema 2
 
 // The live site has a static page per device (d/<maker>/<model>.html, built
 // by tools/build-static-pages.mjs). The UAT copy doesn't, so it links to the
