@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explore devices - Zigbee Capabilities</title>
+<meta name="description" content="What Zigbee devices really do - observed on real devices by the people who own them, not taken from manufacturer claims.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=2026.12.04">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a></p>
+    <h1>Explore devices</h1>
+    <p class="stats" id="stats">Loading the community database&hellip;</p>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="find.html">Find the right device</a>
+      <a href="devices.html" aria-current="page">Explore devices</a>
+      <a href="insights.html">Real-world insights</a>
+      <a href="manufacturers.html">For manufacturers</a>
+      <a href="contribute.html">Contribute</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="search-section">
+    <label class="q-label" for="q">Search by name, model or what it does</label>
+    <input type="search" id="q" class="q-input" placeholder="For example: SNZB-01M, Hue dimmer, temperature" autocomplete="off">
+    <h2 class="need-heading">What do you need it to do?</h2>
+    <div id="search-examples"></div>
+    <details class="advanced-filters">
+      <summary>Advanced filters <span class="muted">(exact manufacturer, model, cluster, command, attribute or firmware)</span></summary>
+      <form class="filter-form" id="search-form">
+        <select id="f-manufacturer" data-field="manufacturer"></select>
+        <select id="f-model" data-field="model"></select>
+        <select id="f-cluster" data-field="cluster"></select>
+        <select id="f-command" data-field="command"></select>
+        <select id="f-attribute" data-field="attribute"></select>
+        <select id="f-firmware" data-field="firmware"></select>
+      </form>
+    </details>
+    <div class="explorer-bar">
+      <label>Kind <select id="type-filter"></select></label>
+      <label>Evidence <select id="evidence-filter"></select></label>
+      <span class="view-switch" role="group" aria-label="How to show results">
+        <button type="button" class="btn-small" data-view="list">List</button><button type="button" class="btn-small" data-view="cards">Cards</button>
+      </span>
+      <label class="photo-toggle" title="Photos come from zigbee2mqtt.io"><input type="checkbox" id="show-photos-toggle"> Show device photos</label>
+      <button type="button" class="btn-link" id="clear-filters">Clear all</button>
+    </div>
+    <p class="hint" id="search-count" aria-live="polite"></p>
+    <div id="results-body" class="device-list"></div>
+    <button type="button" class="btn load-more" id="load-more" hidden>Show more</button>
+  </section>
+
+  <section id="compare-section">
+    <details>
+    <summary><strong>Compare two firmware versions</strong> <span class="muted">(what changed, command by command)</span></summary>
+    <div class="compare-form">
+      <label>Manufacturer <select id="c-manufacturer"></select></label>
+      <label>Model <select id="c-model"></select></label>
+      <label>Firmware A <select id="c-fwa"></select></label>
+      <label>Firmware B <select id="c-fwb"></select></label>
+    </div>
+    <div id="compare-result"></div>
+    </details>
+  </section>
+
+  <section id="unknowns-section">
+    <details>
+      <summary><strong>Unidentified capabilities</strong> <span class="muted">(for contributors)</span></summary>
+    <p class="hint">Manufacturer-specific clusters and attributes the community scans have seen but nobody has put a name to yet, cross-referenced against Zigbee2MQTT and ZHA's own source where possible. If you recognize one of these, a PR to either upstream project (or a note in this database's own issues) helps everyone who scans a similar device next.</p>
+    <div id="unknowns-body">Loading&hellip;</div>
+  </details>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="small">Release 2026.12.04</p>
+    <p class="footer-links"><a href="about.html">Understanding the evidence</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
+    <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
+    <p>Data is community-submitted and openly licensed - see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository for the full dataset, schema, and license.</p>
+    <p>Coverage is limited to devices someone has scanned and shared. An empty result usually means nobody has shared evidence yet; where a device was tested and something didn't work, the site says so.</p>
+    <p>Not affiliated with the Connectivity Standards Alliance (Zigbee), Home Assistant, or any device manufacturer.</p>
+  </div>
+</footer>
+
+<script type="module" src="app.js?v=2026.12.04"></script>
+</body>
+</html>

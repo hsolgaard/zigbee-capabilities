@@ -3,21 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Find the right device — Zigbee Capabilities</title>
-<meta name="description" content="Tell us what you want your Zigbee device to do — get a shortlist backed by real community capability evidence, no cluster/endpoint/binding knowledge required.">
-<link rel="stylesheet" href="style.css">
+<title>Find the right device - Zigbee Capabilities</title>
+<meta name="description" content="Tell us what you want your Zigbee device to do - get a shortlist backed by real community capability evidence, no cluster/endpoint/binding knowledge required.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=2026.12.04">
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
+    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a></p>
     <h1>Find the right device</h1>
-    <p class="tagline">Tell us what you want your Zigbee device to do — we'll match it against real community capability evidence, not manufacturer claims.</p>
-    <nav class="site-nav">
-      <a href="index.html">&larr; Back to device explorer</a>
-      <a href="clusters.html">Cluster glossary</a>
-      <a href="issues.html">Known issues</a>
-      <a href="about.html">Using this data</a>
-      <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a>
+    <p class="tagline">Tell us what you want your Zigbee device to do - we'll match it against real community capability evidence, not manufacturer claims.</p>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="find.html" aria-current="page">Find the right device</a>
+      <a href="devices.html">Explore devices</a>
+      <a href="insights.html">Real-world insights</a>
+      <a href="manufacturers.html">For manufacturers</a>
+      <a href="contribute.html">Contribute</a>
     </nav>
   </div>
 </header>
@@ -32,7 +35,7 @@
 
   <section id="find-nl-section" hidden>
     <h2>Ask in plain English</h2>
-    <p class="hint">Describe what you want the device to do. This is matched with simple rules, not AI — no data ever leaves your browser.</p>
+    <p class="hint">Describe what you want the device to do. This is matched with simple rules, not AI - no data ever leaves your browser.</p>
     <form id="find-nl-form" class="find-nl-form">
       <input type="text" id="find-nl-input" placeholder="e.g. a battery remote that can directly dim lights" autocomplete="off">
       <button type="submit" class="btn">Find devices</button>
@@ -46,7 +49,7 @@
     <h2>Build your search</h2>
 
     <div class="find-step" id="find-step-1">
-      <p class="find-step-label">Step 1 — What are you trying to do?</p>
+      <p class="find-step-label">Step 1 - What are you trying to do?</p>
       <p class="hint">Pick as many as apply.</p>
       <div class="find-goal-grid" id="find-goal-grid"></div>
       <p class="hint">Looking for something more specific?</p>
@@ -54,18 +57,23 @@
     </div>
 
     <div class="find-step" id="find-step-2">
-      <p class="find-step-label">Step 2 — Does it need to work without Home Assistant?</p>
-      <p class="hint">Choosing "Yes" requires the device to control the other device directly over a Zigbee bind, without a hub involved.</p>
+      <p class="find-step-label">Step 2 - Does it need to work without Home Assistant?</p>
+      <p class="hint">Choosing "Yes" requires the device to control the other device directly over a Zigbee bind, so Home Assistant doesn't have to handle each press. Your Zigbee coordinator still has to be running to keep the network up.</p>
       <div class="find-radio-row" id="find-direct-binding">
-        <label><input type="radio" name="find-direct" value="yes"> Yes — direct binding</label>
-        <label><input type="radio" name="find-direct" value="no"> No — Home Assistant can handle it</label>
+        <label><input type="radio" name="find-direct" value="yes"> Yes - direct binding</label>
+        <label><input type="radio" name="find-direct" value="no"> No - Home Assistant can handle it</label>
         <label><input type="radio" name="find-direct" value="dontcare" checked> Don't care</label>
       </div>
     </div>
 
     <div class="find-step" id="find-step-3">
-      <p class="find-step-label">Step 3 — Device preferences <span class="muted">(optional)</span></p>
+      <p class="find-step-label">Step 3 - Device preferences <span class="muted">(optional)</span></p>
       <div class="find-pref-row">
+        <label class="find-pref-label">Kind of device
+          <select id="find-type-pref">
+            <option value="">Any</option>
+          </select>
+        </label>
         <label class="find-pref-label">Power source
           <select id="find-power-pref">
             <option value="dontcare">Don't care</option>
@@ -86,7 +94,7 @@
           <input type="text" id="find-manufacturer-pref" placeholder="Any manufacturer" autocomplete="off">
         </label>
       </div>
-      <p class="hint">Only preferences the community dataset can actually support are offered here — device type (e.g. "light" vs "switch") isn't reliably derivable yet, so it isn't included.</p>
+      <p class="hint">The kind of device is worked out from what its scans declare, for example a device that sends On/Off commands but doesn't accept them is a remote.</p>
     </div>
   </section>
 
@@ -102,7 +110,7 @@
     <p class="hint" id="find-output-caveat"></p>
     <div id="find-results-full" class="device-list"></div>
     <div id="find-results-partial-wrap" hidden>
-      <p class="find-partial-heading">Partial matches — meet some, not all, requirements</p>
+      <p class="find-partial-heading">Partial matches - meet some, not all, requirements</p>
       <div id="find-results-partial" class="device-list"></div>
     </div>
     <div id="find-no-results" hidden></div>
@@ -111,13 +119,15 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p>Matches are generated entirely from real community scan evidence — nothing here is inferred by AI or manufacturer marketing copy. "Output" evidence specifically reflects each device's own declared Zigbee capabilities, not an independently tested behavior — see the <a href="clusters.html">cluster glossary</a> for what that means in practice.</p>
-    <p>An empty or partial result means nobody has submitted evidence yet, not that no device supports it — see the
-      <a href="index.html#contribute">contribution instructions</a>.</p>
+    <p class="small">Release 2026.12.04</p>
+    <p class="footer-links"><a href="about.html">Understanding the evidence</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
+    <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
+    <p>Matches are generated entirely from real community scan evidence - nothing here is inferred by AI or manufacturer marketing copy. "Output" evidence specifically reflects each device's own declared Zigbee capabilities, not an independently tested behavior - see the <a href="clusters.html">cluster glossary</a> for what that means in practice.</p>
+    <p>A requirement can be unmet for three reasons, and each result says which: nobody has shared evidence for it yet, the device doesn't declare it, or it was tested and didn't work. <a href="contribute.html">Help fill the gaps</a>.</p>
     <p>Not affiliated with the Connectivity Standards Alliance (Zigbee), Home Assistant, or any device manufacturer.</p>
   </div>
 </footer>
 
-<script type="module" src="find.js"></script>
+<script type="module" src="find.js?v=2026.12.04"></script>
 </body>
 </html>

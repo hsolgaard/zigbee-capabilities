@@ -1,22 +1,38 @@
 // -----------------------------------------------------------------------
 // Capability Explorer data layer
 // -----------------------------------------------------------------------
-// Everything in this file is pure/data-only — no DOM, no `this`, no
-// zha-toolkit calls — deliberately, so it can be lifted into a future
+// Everything in this file is pure/data-only - no DOM, no `this`, no
+// zha-toolkit calls - deliberately, so it can be lifted into a future
 // standalone app or a GitHub Pages site (see the zigbee-capabilities
 // product spec) without dragging the rest of the card along with it. The
 // card wires this into the UI in card.js; nothing here depends on card.js.
 // Its only import is capexplorer-constants.js, which is equally standalone
-// — the two files together are the complete data layer the docs/ site
+// - the two files together are the complete data layer the docs/ site
 // (see build.js) copies verbatim and imports directly.
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase } from "./capexplorer-constants.js";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.04";
 
 // Client-side mirror of the ingest workflow's slugify (zigbee-capabilities
-// repo, .github/workflows/ingest-submission.yml) — must stay behaviorally
+// repo, .github/workflows/ingest-submission.yml) - must stay behaviorally
 // identical so a local device's raw manufacturer/model strings resolve to
 // the same slug the community database's files (and this index) are keyed
 // by. Collapsing every run of non a-z0-9 characters to a single hyphen is
 // what makes "IKEA of Sweden" and "ikea-of-sweden" compare equal here.
+/**
+ * Number of scans behind a set of index rows. Rows are per endpoint and
+ * firmware, and one scan covers every endpoint, so take the busiest endpoint
+ * per firmware rather than adding up every row.
+ */
+export function scansOf(entries) {
+  const perFw = new Map();
+  (entries || []).forEach((e) => {
+    const k = String(e.firmware || "unknown");
+    perFw.set(k, Math.max(perFw.get(k) || 0, e.scan_count || 0));
+  });
+  let n = 0;
+  perFw.forEach((v) => (n += v));
+  return n;
+}
+
 export function slugify(s) {
   return (
     (s || "unknown")
@@ -32,7 +48,7 @@ const INDEX_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/
 const UNKNOWN_CAPABILITIES_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/unknown-capabilities.json`;
 const CACHE_KEY = "zha-capability-explorer:index-cache";
 // A community dataset like this changes by the hour at busiest, not by the
-// minute — no reason to refetch a few-hundred-KB file on every card reload.
+// minute - no reason to refetch a few-hundred-KB file on every card reload.
 const CACHE_TTL_MS = 6 * 60 * 60 * 1000;
 
 let _memoryCache = null;
@@ -52,11 +68,11 @@ function saveToLocalStorage(index) {
   try {
     localStorage.setItem(CACHE_KEY, JSON.stringify({ index, fetchedAt: Date.now() }));
   } catch (e) {
-    /* ignore quota/availability errors — cache is a nice-to-have, not required */
+    /* ignore quota/availability errors - cache is a nice-to-have, not required */
   }
 }
 
-// Fetches data/index.json from the community repo — a flat array of every
+// Fetches data/index.json from the community repo - a flat array of every
 // confirmed endpoint+firmware capability record across every device anyone
 // has submitted (see zigbee-capabilities' ingest workflow for exactly
 // how it's built). Cached in memory for the life of the card instance and
@@ -84,12 +100,12 @@ export async function fetchCapabilityIndex({ force = false } = {}) {
   return index;
 }
 
-// Fetches data/unknown-capabilities.json — the "known unknowns" tracker
+// Fetches data/unknown-capabilities.json - the "known unknowns" tracker
 // (see the PRD "Unknown Capability Labeling and Device Photos"): every
 // manufacturer-specific cluster/attribute the rebuild workflow's
 // enrichment step couldn't resolve against zha-device-handlers/zigpy
 // source, aggregated with how many devices/scans have seen each one. Not
-// cached the way fetchCapabilityIndex is — this is a much smaller file
+// cached the way fetchCapabilityIndex is - this is a much smaller file
 // fetched far less often (only when the Unidentified capabilities section
 // is actually rendered), so a plain no-store fetch is enough.
 export async function fetchUnknownCapabilities() {
@@ -100,7 +116,7 @@ export async function fetchUnknownCapabilities() {
   return res.json();
 }
 
-// Groups the flat index by manufacturer_slug+model_slug — most of the UI
+// Groups the flat index by manufacturer_slug+model_slug - most of the UI
 // needs "everything known about this device" rather than one endpoint+
 // firmware row at a time.
 export function groupByDevice(index) {
@@ -116,7 +132,7 @@ export function groupByDevice(index) {
 // Cross-references a set of local ZHA devices (each with raw .manufacturer /
 // .model strings straight from the HA device registry) against the
 // community index, matching on slugified manufacturer+model rather than
-// exact string equality — the same normalization the ingest workflow
+// exact string equality - the same normalization the ingest workflow
 // applies on the way in, so casing/punctuation differences don't matter.
 // Returns only devices that have at least one community match; callers
 // that also want to show local devices with *no* community data yet
@@ -135,7 +151,7 @@ export function matchLocalDevices(localDevices, index) {
 }
 
 // Unique firmware versions observed across a set of entries (already
-// filtered to one manufacturer+model), sorted with unknown/null last —
+// filtered to one manufacturer+model), sorted with unknown/null last -
 // "no firmware reported" is a real, distinct state (see the PRD's
 // "preserve uncertainty" principle), not something to silently drop.
 export function firmwareVersions(entries) {
@@ -150,7 +166,7 @@ export function firmwareVersions(entries) {
 
 // Every {id,name,present,conflicting} command row across every cluster in
 // an entry, flattened, for "what can this device do" summaries. Only rows
-// with present === true are commands worth listing — present === false or
+// with present === true are commands worth listing - present === false or
 // conflicting rows are real evidence too, just not "capabilities".
 export function confirmedCommands(entry) {
   const out = [];
@@ -206,22 +222,22 @@ export function searchIndex(index, facets = {}) {
 }
 
 // Turns a flat set of matched search-result entries (from searchIndex)
-// into one summary per DEVICE instead of one row per firmware entry — the
+// into one summary per DEVICE instead of one row per firmware entry - the
 // Search tab's move from a protocol-level table to discovery-oriented
 // result cards. Deliberately pulls every entry for each matched device
 // from the *whole* index, not just the entries that happened to match the
 // current search facets, so a card's Community confidence and Good for
-// reflect the complete evidence for that model — the same "same model,
+// reflect the complete evidence for that model - the same "same model,
 // any firmware" evidence bar useCaseTags() and confidenceStars() already
 // use elsewhere (see their own doc comments); a device that matched on
 // one firmware's cluster shouldn't show a thinner confidence/Good-for
 // picture than Explore mode would show for the exact same device.
 //
 // Sorted per the stated ranking: highest community confidence first (by
-// star count — conflicting evidence sorts last, since that's a
+// star count - conflicting evidence sorts last, since that's a
 // data-quality flag rather than a lower-but-still-real trust level), then
 // most recently confirmed, then most firmware versions observed, then
-// alphabetical by manufacturer/model — so the best-supported evidence
+// alphabetical by manufacturer/model - so the best-supported evidence
 // surfaces first instead of an arbitrary index order.
 export function groupSearchResultsByDevice(matchingEntries, fullIndex) {
   const matchedKeys = new Set(matchingEntries.map((e) => `${e.manufacturer_slug}|${e.model_slug}`));
@@ -233,7 +249,7 @@ export function groupSearchResultsByDevice(matchingEntries, fullIndex) {
     const first = entries[0];
     const rating = confidenceStars(entries);
     const fw = firmwareVersions(entries);
-    const totalScans = entries.reduce((sum, e) => sum + (e.scan_count || 0), 0);
+    const totalScans = scansOf(entries);
     const lastSeenTimes = entries.map((e) => e.last_seen).filter(Boolean).sort();
     results.push({
       manufacturerSlug: first.manufacturer_slug,
@@ -246,11 +262,11 @@ export function groupSearchResultsByDevice(matchingEntries, fullIndex) {
       firmwareCount: fw.length,
       totalScans,
       lastSeen: lastSeenTimes.length ? lastSeenTimes[lastSeenTimes.length - 1] : null,
-      // External references (Blakadder / manufacturer product page — see
+      // External references (Blakadder / manufacturer product page - see
       // PRD: "External Device References"). Same value on every firmware
       // entry for this device (it's per manufacturer+model, stored once in
       // the source file), so `first`'s copy is as good as any. Purely a
-      // passthrough for the UI to render as supplementary context — nothing
+      // passthrough for the UI to render as supplementary context - nothing
       // above this (rating, goodFor, groupCapabilitiesByOutcome, etc.) ever
       // reads it, and it must stay that way: external references describe
       // what other sites document, never what a scan actually confirmed.
@@ -270,9 +286,9 @@ export function groupSearchResultsByDevice(matchingEntries, fullIndex) {
   return results;
 }
 
-// Every {id,name,present,conflicting} command row where present === false —
+// Every {id,name,present,conflicting} command row where present === false -
 // the counterpart to confirmedCommands(). Real evidence too (the scan
-// looked and it genuinely wasn't there), just not a "capability" — this is
+// looked and it genuinely wasn't there), just not a "capability" - this is
 // what the PRD's Search results spec calls "Not reported commands".
 export function notReportedCommands(entry) {
   const out = [];
@@ -287,7 +303,7 @@ export function notReportedCommands(entry) {
 }
 
 // Whether this entry has evidence the device can report its own state
-// changes (as opposed to only being controllable) — a real ZCL concept
+// changes (as opposed to only being controllable) - a real ZCL concept
 // (the attribute's access string literally contains "REPORT"), not a
 // guess, so "Reporting: yes" only ever reflects something a scan actually
 // observed.
@@ -300,11 +316,11 @@ export function reportsState(entry) {
 // Classifies the strength of evidence behind one capability entry, per the
 // PRD's Confidence Model (Single observation / Repeated observation /
 // Well confirmed / Strong evidence / Conflicting evidence). Deliberately
-// coarse — the thresholds aren't scientific, just enough to stop a single
+// coarse - the thresholds aren't scientific, just enough to stop a single
 // lucky scan from reading the same as fifty confirming ones. The
 // "Well confirmed" bucket (5-9 scans) was added on top of the original
 // 3-bucket model specifically so it isn't the same bucket as "Strong
-// evidence" (10+) — a device with exactly 5 scans and one with 50 used to
+// evidence" (10+) - a device with exactly 5 scans and one with 50 used to
 // both read as "Strong evidence", which flattened a real, meaningful
 // difference in how well-established the evidence actually is.
 export function confidenceLabel(entry) {
@@ -319,11 +335,11 @@ export function confidenceLabel(entry) {
   return "Strong evidence";
 }
 
-// Short "trust tier" word for a confidenceLabel() result — real feedback
+// Short "trust tier" word for a confidenceLabel() result - real feedback
 // was that a reader's actual question is "can I trust this", not "how many
 // observations were there", so the badge people actually look at should
 // answer that question directly. confidenceLabel()'s own wording (the
-// PRD's precise Confidence Model terms) isn't replaced anywhere — it's
+// PRD's precise Confidence Model terms) isn't replaced anywhere - it's
 // still the right thing to show as a tooltip/detail, alongside the plain
 // scan/firmware counts already shown beneath the badge in both UIs. This
 // is purely a friendlier label for the exact same five values.
@@ -339,17 +355,17 @@ export function confidenceTier(label) {
 }
 
 // Star rating (1-5) summarizing how much community evidence backs a whole
-// device (every firmware entry combined) — the same underlying scan-count
+// device (every firmware entry combined) - the same underlying scan-count
 // evidence confidenceLabel()/confidenceTier() use, just expressed as a
 // single compact number instead of a text badge, so a reader can compare
 // several devices' evidence maturity at a glance rather than reading a
 // label on each one. This is deliberately its own graduated scale (1/2/4/
-// 10/20+ scans) rather than reusing confidenceLabel's 3 buckets verbatim —
+// 10/20+ scans) rather than reusing confidenceLabel's 3 buckets verbatim -
 // those buckets top out at "5+ scans is Strong evidence", which would flatten
 // a device with exactly 5 scans and one with 50 into the same 5-star
 // rating, understating just how much more confirmed the second one is.
 // Conflicting evidence anywhere overrides the star count entirely (rather
-// than just docking a star) — conflicting evidence is a data-quality
+// than just docking a star) - conflicting evidence is a data-quality
 // problem (the community's own scans disagree with each other), not simply
 // "somewhat less trustworthy", so it gets a distinct, explicit callout
 // instead of being folded into a lower number that could be misread as
@@ -360,7 +376,7 @@ export function confidenceStars(entries) {
       (cluster.commands_received || []).some((row) => row.conflicting)
     )
   );
-  const totalScans = (entries || []).reduce((sum, e) => sum + (e.scan_count || 0), 0);
+  const totalScans = scansOf(entries);
   if (anyConflicting) return { stars: null, conflicting: true, totalScans };
   let stars;
   if (totalScans >= 20) stars = 5;
@@ -437,7 +453,7 @@ function firmwareDependentKeys(entries) {
 
 // Given every community entry for one device (all firmware versions), finds
 // capability names (commands or reporting-only cluster names) that aren't
-// consistently present across every firmware version that confirmed them —
+// consistently present across every firmware version that confirmed them -
 // i.e. capabilities worth flagging as firmware-dependent in Explore mode,
 // rather than listed flatly alongside ones that have never changed.
 export function firmwareDependentCapabilities(entries) {
@@ -447,26 +463,26 @@ export function firmwareDependentCapabilities(entries) {
 
 // Capability Outcomes (PRD v2, Phase 2): turns a device's confirmed
 // commands into plain-English, cluster-grouped statements instead of one
-// flat alphabetical wall of raw ZCL command names — e.g. "Brightness
+// flat alphabetical wall of raw ZCL command names - e.g. "Brightness
 // control: Move to level, Step, Stop" instead of "Move", "Move to level",
 // "Step", "Stop" scattered alphabetically next to unrelated color/lock
 // commands. Grouping is the "translate technology into outcomes" piece;
-// nothing about the underlying evidence is hidden or summarized away — a
+// nothing about the underlying evidence is hidden or summarized away - a
 // firmware-dependent command like "On with timed off" (the real gap that
 // broke a Sonoff ZBMINIR2 binding, see CLUSTER_COMMANDS) still shows up by
 // its exact name, just organized under the cluster it belongs to instead
 // of floating loose. A cluster with no confirmed commands at all (sensor/
 // reporting clusters like Occupancy, whose presence *is* the capability)
-// gets its own group with no items — the group label alone is the
+// gets its own group with no items - the group label alone is the
 // capability, matching how the flat-list version showed the bare cluster
 // name as a single tag.
 export function groupCapabilitiesByOutcome(entries) {
   const fwDependent = firmwareDependentKeys(entries);
   const names = commandNames(entries);
   // All entries passed in here are for one device (one manufacturer/model
-  // — see groupByDevice), so any entry's manufacturer works; needed to
+  // - see groupByDevice), so any entry's manufacturer works; needed to
   // resolve vendor-private manufacturer-specific cluster names correctly
-  // (see MANUFACTURER_SPECIFIC_CLUSTER_NAMES — the same cluster ID can mean
+  // (see MANUFACTURER_SPECIFIC_CLUSTER_NAMES - the same cluster ID can mean
   // unrelated things for different vendors, so this can't be looked up by
   // ID alone).
   const manufacturer = (entries[0] || {}).manufacturer;
@@ -475,16 +491,16 @@ export function groupCapabilitiesByOutcome(entries) {
   entries.forEach((entry) => {
     // Every capabilities-cache entry already carries its own endpoint's
     // declared in_clusters/out_clusters (see rebuild-capability-index.yml's
-    // recomputeCapabilities — this has been captured on every submission
+    // recomputeCapabilities - this has been captured on every submission
     // all along, just never surfaced in the UI until now). A cluster only
     // ever appearing in in_clusters is one this device can be commanded
-    // with, not one it can use to command something else — see the role
+    // with, not one it can use to command something else - see the role
     // note rendered alongside CAPABILITY_ROLE_EXPLANATIONS below.
     const inSet = new Set(entry.in_clusters || []);
     const outSet = new Set(entry.out_clusters || []);
     Object.entries(entry.clusters || {}).forEach(([clusterId, cluster]) => {
       // resolved_name (see the PRD's upstream-enrichment automation) wins
-      // over the raw name the scanning device happened to record —
+      // over the raw name the scanning device happened to record -
       // resolved_name only ever gets set when that raw name was a generic
       // "Cluster 0xNNNN"/"Manufacturer Specific" fallback in the first
       // place, so preferring it here can only make a label more specific,
@@ -506,11 +522,11 @@ export function groupCapabilitiesByOutcome(entries) {
     });
     // A cluster declared ONLY as output (a genuine remote's On/Off or
     // Level Control, say) never gets a clusters[hexKey] entry above at
-    // all — the card's per-cluster command detail is only ever built from
+    // all - the card's per-cluster command detail is only ever built from
     // in_clusters, since output-side commands aren't something this
     // project's scanning pipeline discovers. Without this pass, that
     // cluster would silently vanish from the whole capability listing
-    // instead of showing up as an Output group — confirmed missing
+    // instead of showing up as an Output group - confirmed missing
     // against a fixture shaped like an IKEA TRADFRI remote (On/Off and
     // Level Control both declared output-only, neither showed up at all)
     // while chasing the exact bug report that motivated this feature.
@@ -534,7 +550,7 @@ export function groupCapabilitiesByOutcome(entries) {
         label,
         reportsOnly: items.length === 0,
         // True only for a synthesized output-only group with no scanned
-        // command detail at all — distinct from an ordinary reports-only
+        // command detail at all - distinct from an ordinary reports-only
         // input cluster (Electrical Measurement, say), which genuinely has
         // no commands to send. This one might have plenty; the scanning
         // pipeline just doesn't capture output-side command discovery, so
@@ -554,7 +570,7 @@ export function groupCapabilitiesByOutcome(entries) {
         // mapped, and no real cluster name was ever resolved either).
         // Matters for reportsOnly groups specifically: "the group label
         // alone is the capability" only holds up when the label is
-        // meaningful (e.g. "Occupancy Sensing") — a bare, unidentified
+        // meaningful (e.g. "Occupancy Sensing") - a bare, unidentified
         // "Cluster 0xfbfe" heading with nothing underneath just reads as
         // broken, not as "reports data." The card combines these into one
         // summary line instead of giving each its own confusing heading.
@@ -572,7 +588,7 @@ export function groupCapabilitiesByOutcome(entries) {
 // existing bindings using a cluster don't prove it can control another
 // device with that cluster, because Home Assistant reporting its state
 // (an attribute report) and issuing that cluster's commands to a peer are
-// two different mechanisms — only the second one requires this "output"
+// two different mechanisms - only the second one requires this "output"
 // declaration, and no amount of binding-table evidence substitutes for it.
 export const CAPABILITY_ROLE_LABEL = {
   input: "Input",
@@ -581,7 +597,7 @@ export const CAPABILITY_ROLE_LABEL = {
   unknown: "Role unknown",
 };
 // The output/both wording deliberately says "declares" rather than
-// asserting the capability as flat fact — see the Feature Log project doc
+// asserting the capability as flat fact - see the Feature Log project doc
 // ("A data-fidelity note on declared Output") for the real case that
 // prompted this: a Xiaomi/Aqara contact sensor whose community record
 // declares On/Off, Level Control, and Scenes as output clusters despite
@@ -591,18 +607,18 @@ export const CAPABILITY_ROLE_LABEL = {
 // given the same hedge: a cluster's Input role reflects what the
 // community's own scan actually exercised (see commands_received), so it
 // carries real behavioral evidence in a way a bare Output declaration
-// currently doesn't — see directControlSummary's doc comment for the full
+// currently doesn't - see directControlSummary's doc comment for the full
 // reasoning and why this isn't (yet) solved by excluding any manufacturer.
 export const CAPABILITY_ROLE_EXPLANATION = {
   input:
-    "This device can be commanded with this cluster — by Home Assistant, or by another device bound to it. It cannot use this cluster to control anything else.",
+    "This device can be commanded with this cluster - by Home Assistant, or by another device bound to it. It cannot use this cluster to control anything else.",
   output:
-    "This device declares, in its own Zigbee signature, that it can control another device using this cluster via a direct Zigbee bind — this is what lets one device operate another without Home Assistant in between. That's the device's own declaration, not an independently tested behavior: accurate for the large majority of devices, but occasionally a device declares a capability its hardware doesn't actually use.",
-  both: "This device can be commanded with this cluster, and also declares — in its own Zigbee signature — that it can use it to control another device: a controller role on top of being controllable. As with any declared Output capability, that isn't independently tested behavior, though it holds for the large majority of devices.",
+    "This device declares, in its own Zigbee signature, that it can control another device using this cluster via a direct Zigbee bind - this is what lets one device operate another without Home Assistant in between. That's the device's own declaration, not an independently tested behavior; binding tests and owner reports show whether it works in practice.",
+  both: "This device can be commanded with this cluster, and also declares - in its own Zigbee signature - that it can use it to control another device: a controller role on top of being controllable. As with any declared Output capability, that isn't independently tested behavior, though it holds for the large majority of devices.",
   unknown: "This submission predates input/output tracking, so this cluster's role isn't recorded.",
 };
 
-// "Good for" buying guidance (PRD v2, Phase 3 — the single most-requested
+// "Good for" buying guidance (PRD v2, Phase 3 - the single most-requested
 // item from real user feedback on the Capability Explorer page: "which
 // switch will let me control my dimmer relay?" should be answerable without
 // knowing what a cluster is). Turns confirmed cluster+command evidence into
@@ -611,12 +627,12 @@ export const CAPABILITY_ROLE_EXPLANATION = {
 // a switch" themselves.
 //
 // Evidence bar is deliberately "same model, any firmware in the community
-// database", not "this exact device's exact firmware" — firmware-exact
+// database", not "this exact device's exact firmware" - firmware-exact
 // coverage is sparse this early in the database's life, and a capability
 // common to a whole product line essentially never disappears on one
 // firmware revision. When every entry confirming a tag used a firmware
 // other than the one actually asked about (see localFirmware), the tag
-// still shows — it's real evidence, not a guess — but comes back with
+// still shows - it's real evidence, not a guess - but comes back with
 // exactFirmware: false so the caller can render a small caveat rather than
 // silently overclaim. This mirrors the "preserve uncertainty" principle
 // used everywhere else in the Capability Explorer (see confidenceLabel,
@@ -624,7 +640,7 @@ export const CAPABILITY_ROLE_EXPLANATION = {
 // dressed up as more certain than it is.
 // Labels intentionally stay close to the underlying evidence rather than
 // the more marketing-flavored outcome names sometimes suggested (e.g.
-// "Motion lighting" for a plain occupancy sensor) — a bare occupancy
+// "Motion lighting" for a plain occupancy sensor) - a bare occupancy
 // sensor has no evidence it can control a light itself, only that it can
 // detect motion; a device only earns a "controls X" tag when this file
 // has actually confirmed a command for X. Renamed a few labels below to
@@ -635,32 +651,32 @@ export const CAPABILITY_ROLE_EXPLANATION = {
 // still used by useCaseTags/goodForHtml).
 //
 // `attribute` (command-kind rules only) is the noun form of what gets
-// controlled — e.g. "on/off state", not "switch things on/off". This
+// controlled - e.g. "on/off state", not "switch things on/off". This
 // exists specifically to avoid a real ambiguity a first version of this
 // sentence got wrong: "this device can switch things on and off" reads as
 // "this device controls other things," which is only true if it has an
-// OUTPUT declaration for that cluster (a separate, much rarer fact — see
+// OUTPUT declaration for that cluster (a separate, much rarer fact - see
 // controlUseCases/directControlSummary). What a plain Input declaration
 // actually means is that the device's OWN on/off state (its own relay or
 // load) can be switched, and by two possible sources: Home Assistant, or
-// another Zigbee device bound directly to it — e.g. a second switch using
+// another Zigbee device bound directly to it - e.g. a second switch using
 // this device as a relay. deviceOverview() below always phrases these as
 // "this device's <attribute> can be controlled by Home Assistant, or by
-// another Zigbee device bound directly to it" for exactly that reason —
+// another Zigbee device bound directly to it" for exactly that reason -
 // never as an active verb with the device as the one doing the switching.
 // Deliberately says nothing about what the on/off state is physically
-// wired to (a hardwired lamp, a wired appliance, or nothing at all) —
+// wired to (a hardwired lamp, a wired appliance, or nothing at all) -
 // that's real-world context no scan can confirm and belongs in the
 // per-cluster glossary explanation, not a claim this template makes up.
 //
 // `fragment` (presence-kind rules only) is the same idea for sensor
-// clusters, which don't have this ambiguity — a temperature sensor
+// clusters, which don't have this ambiguity - a temperature sensor
 // reporting "the temperature it senses" is unambiguous regardless of
 // what's nearby, so these stay as simple sentence fragments.
 const USE_CASE_RULES = [
   { id: "switch-onoff", clusterId: "0x0006", kind: "command", label: "Switch things on/off", attribute: "on/off state" },
   { id: "dimmer", clusterId: "0x0008", kind: "command", label: "Dim brightness / adjust level", attribute: "brightness" },
-  { id: "color", clusterId: "0x0300", kind: "command", label: "Color control", attribute: "color" },
+  { id: "color", clusterId: "0x0300", kind: "command", label: "Colour control", attribute: "color" },
   { id: "lock", clusterId: "0x0101", kind: "command", label: "Lock / unlock", attribute: "lock state" },
   { id: "cover", clusterId: "0x0102", kind: "command", label: "Open / close covers", attribute: "open/close position" },
   { id: "thermostat", clusterId: "0x0201", kind: "command", label: "Control heating / cooling", attribute: "heating/cooling setpoint" },
@@ -678,7 +694,7 @@ const USE_CASE_RULES = [
 const USE_CASE_RULE_BY_ID = Object.fromEntries(USE_CASE_RULES.map((r) => [r.id, r]));
 
 // Control-type clusters worth calling out specifically when a device
-// declares them as *output* — i.e. clusters common enough on real
+// declares them as *output* - i.e. clusters common enough on real
 // controllers/remotes that a plain-English phrase is worth curating, same
 // spirit as USE_CASE_RULES' curation for the input side. Not every possible
 // output cluster gets one; groupCapabilitiesByOutcome's unscanned-cluster
@@ -687,7 +703,7 @@ const USE_CASE_RULE_BY_ID = Object.fromEntries(USE_CASE_RULES.map((r) => [r.id, 
 //
 // Historical note: this list used to gate a single blunt "Act as a remote /
 // controller" tag that was suppressed entirely if *any* of these four
-// clusters was *ever* confirmed as input on *any* entry — meant to avoid
+// clusters was *ever* confirmed as input on *any* entry - meant to avoid
 // mislabeling an ordinary switch/light as a remote, but it actually hid
 // genuine dual-role devices (e.g. a device that is both commandable via
 // On/Off *and* separately declares Level Control as output) and, worse,
@@ -695,7 +711,7 @@ const USE_CASE_RULE_BY_ID = Object.fromEntries(USE_CASE_RULES.map((r) => [r.id, 
 // output tag that was really about Scene control). controlUseCases() below
 // replaces that with a per-cluster check instead, sourced directly from
 // groupCapabilitiesByOutcome's role field (the same role/badge logic the
-// per-device capability panel already shows) — a cluster only needs to be
+// per-device capability panel already shows) - a cluster only needs to be
 // declared output somewhere in the record to be listed here, independent
 // of whether it (or any other cluster) is also input somewhere else. A
 // cluster genuinely used both ways (role "both") is exactly the case the
@@ -718,8 +734,8 @@ const CONTROL_PHRASES_BY_CLUSTER = {
 // curated control-relevant clusters does this device declare as *output*
 // (role "output" or "both") anywhere in its community record, with a
 // human phrase available for it. Deliberately reuses
-// groupCapabilitiesByOutcome's already-computed role — the exact same
-// signal behind each device's Input/Output badges — so this can never
+// groupCapabilitiesByOutcome's already-computed role - the exact same
+// signal behind each device's Input/Output badges - so this can never
 // disagree with what a reader sees after clicking "View capabilities".
 export function controlUseCases(entries) {
   if (!entries || !entries.length) return [];
@@ -732,16 +748,16 @@ export function controlUseCases(entries) {
 // curated control-relevant clusters this device is confirmed commandable
 // on (input) but has NO output declaration for anywhere in its community
 // record. This exists specifically for the buyer's question this feature
-// was built to answer — "I like this device, but before I buy it I want
+// was built to answer - "I like this device, but before I buy it I want
 // to know whether it'll let me directly bind it to control a separate
-// relay" — where silence (the earlier version of this feature) isn't good
+// relay" - where silence (the earlier version of this feature) isn't good
 // enough; a shopper needs an explicit no, not just the absence of a yes.
 //
 // Deliberately scoped to only the clusters this device is *already*
 // commandable on, same reasoning as directControlSummary's positive case:
 // for a device with no on/off/dimming/color/scene evidence at all (a plain
 // sensor), a user isn't likely to be asking "can this control a relay" in
-// the first place, so nothing is asserted either way — silence stays
+// the first place, so nothing is asserted either way - silence stays
 // correct there. It's specifically the devices that look like they might
 // be a switch/controller (commandable on one of these clusters) where the
 // missing output declaration is the exact fact worth surfacing, because
@@ -759,10 +775,10 @@ export function notControllableUseCases(entries) {
     .map((clusterId) => ({ clusterId, phrase: CONTROL_PHRASES_BY_CLUSTER[clusterId] }));
 }
 
-// entries: every community entry for one manufacturer+model (any firmware —
+// entries: every community entry for one manufacturer+model (any firmware -
 // see groupByDevice). localFirmware, if supplied, is the asking device's own
-// sw_build_id (same format community entries use — see
-// _capExpLocalFirmwareFor) — used only to flag exactFirmware, never to
+// sw_build_id (same format community entries use - see
+// _capExpLocalFirmwareFor) - used only to flag exactFirmware, never to
 // filter which tags are returned.
 export function useCaseTags(entries, localFirmware = null) {
   if (!entries || !entries.length) return [];
@@ -788,7 +804,7 @@ export function useCaseTags(entries, localFirmware = null) {
   });
 
   // One tag per curated control-relevant cluster this device declares as
-  // output — independent per cluster (see controlUseCases' doc comment for
+  // output - independent per cluster (see controlUseCases' doc comment for
   // why the old all-or-nothing version was wrong), so a device that's both
   // commandable on one cluster and a genuine controller on another (or even
   // the same) cluster gets both tags rather than the output one vanishing.
@@ -816,7 +832,7 @@ function joinPhrases(list, conj = "and") {
 
 // The "voice-over" this whole Input/Output effort was for: a single plain-
 // English sentence answering "can I use this device to directly control
-// another Zigbee device, without a hub in the loop" — the exact question a
+// another Zigbee device, without Home Assistant handling each command" - the exact question a
 // support case spent over an hour on (see CAPABILITY_ROLE_EXPLANATION)
 // before landing on the Input/Output distinction that makes this answerable
 // at all. Deliberately its own function rather than folded into
@@ -829,12 +845,12 @@ function joinPhrases(list, conj = "and") {
 // on every ordinary light bulb and sensor.
 //
 // The trailing disclaimer is deliberate and covers two distinct kinds of
-// uncertainty, not one — neither is about how much community evidence
+// uncertainty, not one - neither is about how much community evidence
 // backs the observation itself (the trust-panel/star rating shown right
 // above already covers that):
 //   1. A device *declaring* an output cluster in its Zigbee signature is
 //      the device's own claim, not an independently tested behavior. True
-//      for the large majority of devices — but a real, observed exception
+//      for the large majority of devices - but a real, observed exception
 //      exists: a Xiaomi/Aqara contact sensor in this database declares
 //      On/Off, Level Control, and Scenes as output despite having no
 //      physical way to trigger any of them (see the Feature Log project
@@ -846,7 +862,7 @@ function joinPhrases(list, conj = "and") {
 //      capacity, coordinator/router behavior, and the target device's own
 //      support all still matter).
 // Deliberately says nothing about "Input"/"Output" (the ZCL terms the
-// capability panel below uses) — this sentence is the first thing a
+// capability panel below uses) - this sentence is the first thing a
 // visitor reads, with no legend or hover tooltip nearby to teach the
 // jargon first, so it's phrased in terms anyone can follow: what the
 // device can send, versus what it can only receive. Same underlying fact,
@@ -855,10 +871,10 @@ export function directControlSummary(entries) {
   const control = controlUseCases(entries);
   if (!control.length) return "";
   const phrases = joinPhrases(control.map((c) => c.phrase));
-  return `Can likely ${phrases} directly over a Zigbee bind, without Home Assistant in the loop. This is based on what the device's own Zigbee signature declares — accurate for the large majority of devices, but declared rather than independently tested, so treat it as strong evidence rather than a guarantee; a successful bind on your own network still depends on binding-table capacity and the target device's own support.`;
+  return `Can likely ${phrases} directly over a Zigbee bind, without Home Assistant in the loop. This is based on what the device's own Zigbee signature declares, not on a test, so check the binding tests and owner reports before relying on it; a successful bind on your own network still depends on binding-table capacity and the target device's own support.`;
 }
 
-// The explicit "no" counterpart to directControlSummary — for exactly the
+// The explicit "no" counterpart to directControlSummary - for exactly the
 // buyer's question this whole feature exists to answer: "I like this
 // device, but before I buy it I want to know whether it'll let me
 // directly bind it to control a separate relay." A missing positive
@@ -875,28 +891,28 @@ export function notDirectControlSummary(entries) {
     notControl.map((c) => c.phrase),
     "or"
   );
-  return `Cannot ${phrases} directly over a Zigbee bind — its Zigbee signature only lets it receive ${
+  return `Cannot ${phrases} directly over a Zigbee bind - its Zigbee signature only lets it receive ${
     notControl.length > 1 ? "those commands" : "that command"
   }, not send ${notControl.length > 1 ? "them" : "it"} to another device.`;
 }
 
-// deviceOverview: the "quick overview" a reader wants at a glance — 2-3
+// deviceOverview: the "quick overview" a reader wants at a glance - 2-3
 // plain sentences instead of scanning a row of tags. Built entirely from
 // facts useCaseTags() and directControlSummary() already compute (nothing
 // here infers anything new), and with no live AI/LLM call: this site is
 // static (no backend to call one from securely), and more importantly, an
 // LLM asked to "describe what this device is good for" would be free to
-// state something the actual scan never confirmed — exactly what this
+// state something the actual scan never confirmed - exactly what this
 // project's whole Confidence Model (confidenceLabel, the never-overclaim
 // comments throughout groupCapabilitiesByOutcome/useCaseTags) exists to
 // prevent. Every clause below traces back to one specific confirmed
 // command, declared cluster, or reporting attribute. If richer, more
 // varied prose is wanted later, the safer place for an LLM is at
-// ingest/review time — drafting a blurb from the submitted scan for a
-// human to approve before it's committed — never generated live from
+// ingest/review time - drafting a blurb from the submitted scan for a
+// human to approve before it's committed - never generated live from
 // whatever a page visitor happens to load.
 // Order is deliberate: what it can be commanded to do, then what it
-// senses/reports, then — the newest and most decision-relevant clause —
+// senses/reports, then - the newest and most decision-relevant clause -
 // whether it can directly control something else.
 export function deviceOverview(entries) {
   if (!entries || !entries.length) return [];
@@ -911,10 +927,10 @@ export function deviceOverview(entries) {
   // Returned as one {kind, text} entry per sentence, not a single joined
   // string, so the renderer can attach the Output badge to exactly the
   // control sentence (always last, when present) instead of the whole
-  // paragraph — see deviceOverviewHtml in app.js.
+  // paragraph - see deviceOverviewHtml in app.js.
   //
   // The command sentence is always phrased as "<attribute> can be
-  // controlled by X, or by Y" — never "this device can <verb> things" —
+  // controlled by X, or by Y" - never "this device can <verb> things" -
   // specifically because a real device's on/off Input cluster was once
   // misread from a sentence phrased the second way as "this device
   // controls other devices," which is only true for a declared Output
@@ -944,21 +960,21 @@ export function deviceOverview(entries) {
 }
 
 // -----------------------------------------------------------------------
-// Find the Right Device — Guided Search + deterministic NL interpretation
+// Find the Right Device - Guided Search + deterministic NL interpretation
 // -----------------------------------------------------------------------
 // Everything below answers "what device should I buy/use for X" from a
-// structured query, entirely deterministically — no AI/LLM call anywhere
+// structured query, entirely deterministically - no AI/LLM call anywhere
 // in this file. See the PRD ("Find the Right Device") and the Feasibility
 // Review for the full design; this is Phase 1 (Guided Search) + Phase 2
 // (the rules-first natural-language interpreter) only. Phase 3 (an LLM
 // fallback for queries these rules can't confidently resolve) is a
 // separate, not-yet-built piece that would call into matchGuidedSearch()
-// with the exact same requirements shape — this file has zero dependency
+// with the exact same requirements shape - this file has zero dependency
 // on whether that ever ships.
 //
-// Query shape (deliberately reuses vocabulary this file already teaches —
+// Query shape (deliberately reuses vocabulary this file already teaches -
 // cluster IDs, and the input/output/both role language from
-// groupCapabilitiesByOutcome's `role` field — rather than inventing a
+// groupCapabilitiesByOutcome's `role` field - rather than inventing a
 // second vocabulary):
 //   {
 //     clusters: [{ id: "0x0006", direction: "input"|"output"|"either" }],
@@ -971,10 +987,10 @@ export function deviceOverview(entries) {
 
 // Curated "what are you trying to do" goals for Guided Search Step 1.
 // clusterId is null for goals that don't map to a single command cluster
-// (measuring power needs an OR across two clusters — handled specially in
+// (measuring power needs an OR across two clusters - handled specially in
 // matchGuidedSearch via measuresPower rather than forcing a fake single
 // clusterId here). Color temperature and RGB/color both map to the same
-// Color Control cluster (0x0300) — ZCL doesn't distinguish them at the
+// Color Control cluster (0x0300) - ZCL doesn't distinguish them at the
 // cluster level, so this file doesn't invent a distinction the data can't
 // back up; kept as two separate goal chips anyway since that's how a
 // buyer actually thinks about the choice.
@@ -986,26 +1002,26 @@ export const FIND_GOAL_OPTIONS = [
   { id: "color-rgb", label: "Control colour / RGB", clusterId: "0x0300" },
   { id: "measure-power", label: "Measure electrical power", clusterId: null, measuresPower: true },
 ];
-// These two goals don't produce a structured query at all — they route to
+// These two goals don't produce a structured query at all - they route to
 // tools that already exist on the site rather than reimplementing them.
 // "Find a device with a particular capability" -> the Advanced filters on
 // the main search page; "Compare firmware" -> the Compare firmware
 // section. Kept as data here (not hardcoded in find.js) so the goal list
 // stays one source of truth for the wizard's Step 1 options.
 export const FIND_GOAL_REDIRECTS = [
-  { id: "find-capability", label: "Find a device with a particular capability", href: "index.html#search-section" },
-  { id: "compare-firmware", label: "Compare firmware", href: "index.html#compare-section" },
-  { id: "other-advanced", label: "Other / advanced search", href: "index.html#search-section" },
+  { id: "find-capability", label: "Find a device with a particular capability", href: "devices.html#search-section" },
+  { id: "compare-firmware", label: "Compare firmware", href: "devices.html#compare-section" },
+  { id: "other-advanced", label: "Other / advanced search", href: "devices.html#search-section" },
 ];
 
 const POWER_CLUSTER_IDS = ["0x0b04", "0x0702"]; // Electrical Measurement, Metering
 
 // Battery/mains evidence, derived only from which Power Configuration
-// (0x0001) attributes a real scan actually confirmed — never from a
+// (0x0001) attributes a real scan actually confirmed - never from a
 // manufacturer's product-page claim, same "only state what the scan
 // shows" rule as everything else in this database. Returns "unknown"
 // (not a guessed default) when there's no Power Configuration evidence
-// either way, since coverage for this is sparse today — an "unknown"
+// either way, since coverage for this is sparse today - an "unknown"
 // device should never be silently treated as "not battery" or vice
 // versa. Verified against real data: battery_* attribute names (e.g.
 // battery_voltage, battery_percentage_remaining) confirm battery power;
@@ -1028,12 +1044,12 @@ export function powerSourceEvidence(entries) {
 }
 
 // How many independently-controllable channels/gangs a device has for a
-// given control cluster — deliberately NOT a count of distinct `endpoint`
+// given control cluster - deliberately NOT a count of distinct `endpoint`
 // values in the raw index, which is wrong: verified against a real 3-gang
 // Tuya switch (_TZ3000_pf7swkqp TS0003), which reports endpoints 1, 2, 3
-// (each declaring On/Off as input — the actual 3 gangs) plus endpoint
+// (each declaring On/Off as input - the actual 3 gangs) plus endpoint
 // 242, a Green Power proxy endpoint that is not a 4th gang. This counts
-// only endpoints that themselves declare the given cluster as input —
+// only endpoints that themselves declare the given cluster as input -
 // the actual definition of "one more independently-controllable channel"
 // for that cluster.
 export function channelCount(entries, clusterId = "0x0006") {
@@ -1048,12 +1064,12 @@ function clusterRequirementEvidence(groups, req) {
   const g = groups.find((x) => x.clusterId === req.id);
   if (req.direction === "output") return { met: !!g && (g.role === "output" || g.role === "both"), group: g || null };
   if (req.direction === "input") return { met: !!g && (g.role === "input" || g.role === "both"), group: g || null };
-  return { met: !!g, group: g || null }; // "either" — just needs the cluster to appear at all
+  return { met: !!g, group: g || null }; // "either" - just needs the cluster to appear at all
 }
 
 // The Guided Search matcher: takes the same flat community index every
 // other function here uses, plus a requirements object built by Step 4's
-// "generated requirements" (or, in future, Phase 3's LLM translation —
+// "generated requirements" (or, in future, Phase 3's LLM translation -
 // this function is exactly the deterministic boundary the PRD's whole
 // "AI interprets the question, community evidence answers it" principle
 // depends on), and returns per-device matches with full evidence for why
@@ -1061,7 +1077,7 @@ function clusterRequirementEvidence(groups, req) {
 // checked traces back to a confirmed cluster/attribute exactly like the
 // rest of this file.
 //
-// Returns { full: [...], partial: [...] } — partial matches satisfy every
+// Returns { full: [...], partial: [...] } - partial matches satisfy every
 // *other* requirement but are missing at least one cluster requirement,
 // mirroring the PRD's explicit "show partial matches, don't just say no
 // results" behavior (see notDirectControlSummary's doc comment for the
@@ -1085,12 +1101,12 @@ export function matchGuidedSearch(index, requirements) {
     // Deliberately reuses controlUseCases() rather than a raw "does any
     // cluster have role output/both" check: a naive check like that treats
     // infrastructure clusters a device declares output for (OTA 0x0019,
-    // Poll Control 0x0020/0x0021, etc. — verified against real TRADFRI bulb
+    // Poll Control 0x0020/0x0021, etc. - verified against real TRADFRI bulb
     // records, which all declare these) as if they made the device a
     // controller. controlUseCases() already filters to CONTROLLER_CLUSTER_IDS
-    // (On/Off, Level, Color, Scenes) — the same curated "can genuinely
+    // (On/Off, Level, Color, Scenes) - the same curated "can genuinely
     // control a separate device over a direct bind" signal the device
-    // overview panel shows — so "control another device directly" here
+    // overview panel shows - so "control another device directly" here
     // means exactly what it says, not "declares some output cluster."
     const anyOutputMet = !req.anyOutput || controlUseCases(entries).length > 0;
     const measuresPowerMet =
@@ -1107,7 +1123,7 @@ export function matchGuidedSearch(index, requirements) {
 
     // Requirements outside the cluster list (anyOutput, measuresPower,
     // powerSource, minChannels, manufacturer) are treated as hard filters,
-    // not partial-match material — the PRD's partial-match example is
+    // not partial-match material - the PRD's partial-match example is
     // specifically about a missing *capability* cluster (e.g. "meets
     // On/Off but not confirmed for Level Control"), not "wrong
     // manufacturer" or "no battery evidence." Softening those too would
@@ -1141,7 +1157,7 @@ export function matchGuidedSearch(index, requirements) {
 
 // ---- Phase 2: deterministic, rules-first natural-language interpreter ----
 // Maps common phrases straight to the same requirements shape
-// matchGuidedSearch() consumes — no AI/LLM call. This is deliberately a
+// matchGuidedSearch() consumes - no AI/LLM call. This is deliberately a
 // short, curated table (PRD §6), not an attempt at general NLU: if a
 // phrase isn't recognized, the relevant requirement is simply left
 // unresolved and surfaced back to the person so they can pick it via
@@ -1157,13 +1173,13 @@ const NL_RULES = [
   { pattern: /\bmains\b|\bmains.?powered\b|\bhardwired\b/i, apply: (r) => (r.powerSource = "mains") },
 ];
 // Words this interpreter recognizes but that only make sense once at
-// least one cluster requirement is already implied — e.g. "3-gang"/"3
+// least one cluster requirement is already implied - e.g. "3-gang"/"3
 // button" is meaningless without knowing which cluster's channels to
 // count, so it's resolved as a second pass after the cluster rules run.
 const CHANNEL_COUNT_PATTERN = /\b(\d+)[\s-]?(gang|button|channel)s?\b/i;
 
 // Returns { requirements, resolved: [ruleDescriptions], unresolved:
-// [wordsOrPhrasesNotRecognized] } — `unresolved` is what makes this
+// [wordsOrPhrasesNotRecognized] } - `unresolved` is what makes this
 // safely "fall through to Phase 3" rather than overclaiming a confident
 // interpretation it doesn't actually have. A query this can't resolve at
 // all (no rule matched anything) comes back with an empty `requirements`
@@ -1199,7 +1215,7 @@ export function parseNaturalLanguageQuery(text) {
   return {
     requirements,
     resolved,
-    // A best-effort "did we actually get enough to search with" flag —
+    // A best-effort "did we actually get enough to search with" flag -
     // distinct from `resolved.length` because a query could match e.g.
     // only "battery" (a real signal) without any cluster/goal at all,
     // which isn't really enough to run a useful search on its own.
@@ -1210,12 +1226,12 @@ export function parseNaturalLanguageQuery(text) {
 
 // Interesting Discoveries (PRD v2, Phase 2): a small set of factual,
 // conservatively-gated highlights computed from the whole community index
-// — deliberately NOT percentage or cross-manufacturer comparisons (e.g.
+// - deliberately NOT percentage or cross-manufacturer comparisons (e.g.
 // "manufacturer X's devices report bugs more often"). At the database's
-// current scale — a few dozen devices — a ratio-based claim like that
+// current scale - a few dozen devices - a ratio-based claim like that
 // would be confidently wrong as often as right, exactly the kind of thing
 // the PRD's "conservative over clever" principle rules out. Every
-// discovery here is either a plain fact (newest contribution — no
+// discovery here is either a plain fact (newest contribution - no
 // statistical claim at all) or gated behind a minimum sample size before
 // it's shown; a discovery that doesn't clear its threshold is simply
 // omitted, never shown with a hedge, so the panel never reads as more
@@ -1234,7 +1250,7 @@ export function interestingDiscoveries(index, opts = {}) {
   const byDevice = groupByDevice(index);
 
   // Most-confirmed device: highest total scan_count across every firmware
-  // entry, only surfaced once it clears a minimum — otherwise "most
+  // entry, only surfaced once it clears a minimum - otherwise "most
   // confirmed" would just mean "whichever device happens to have 2 scans
   // instead of 1", not a real signal. manufacturer/model/manufacturerSlug/
   // modelSlug are carried on every discovery below (not just in the text)
@@ -1244,7 +1260,7 @@ export function interestingDiscoveries(index, opts = {}) {
   let mostConfirmed = null;
   byDevice.forEach((entries, deviceKey) => {
     if (!entries[0].manufacturer || !entries[0].model) return;
-    const total = entries.reduce((sum, e) => sum + (e.scan_count || 0), 0);
+    const total = scansOf(entries);
     if (total >= minScansForMostConfirmed && (!mostConfirmed || total > mostConfirmed.total)) {
       mostConfirmed = { deviceKey, manufacturer: entries[0].manufacturer, model: entries[0].model, total };
     }
@@ -1258,7 +1274,7 @@ export function interestingDiscoveries(index, opts = {}) {
     });
   }
 
-  // Most firmware variety observed for one device — only interesting at
+  // Most firmware variety observed for one device - only interesting at
   // several distinct versions, not just any device with two.
   let mostFirmware = null;
   byDevice.forEach((entries, deviceKey) => {
@@ -1278,7 +1294,7 @@ export function interestingDiscoveries(index, opts = {}) {
   }
 
   // A real, observed functional difference between firmware versions of
-  // the same device — but only when every firmware entry involved has at
+  // the same device - but only when every firmware entry involved has at
   // least minScansForFwDependent scans, so a single flaky scan can't
   // manufacture a false "capability changed" discovery.
   let fwDependentExample = null;
@@ -1294,14 +1310,14 @@ export function interestingDiscoveries(index, opts = {}) {
     discoveries.push({
       id: "firmware-dependent-example",
       deviceKey: fwDependentExample.deviceKey,
-      cardNote: "Confirmed capabilities differ by firmware version — see Compare Firmware below.",
-      text: `${fwDependentExample.manufacturer} ${fwDependentExample.model}'s confirmed capabilities actually differ by firmware version (e.g. "${fwDependentExample.names[0]}") — worth checking Compare Firmware before assuming an update is safe.`,
+      cardNote: "Confirmed capabilities differ by firmware version - see Compare Firmware below.",
+      text: `${fwDependentExample.manufacturer} ${fwDependentExample.model}'s confirmed capabilities actually differ by firmware version (e.g. "${fwDependentExample.names[0]}") - worth checking Compare Firmware before assuming an update is safe.`,
     });
   }
 
-  // Freshest contribution — a plain fact, no statistical gating needed,
+  // Freshest contribution - a plain fact, no statistical gating needed,
   // and a nudge that this is a living, actively-growing resource. Skips any
-  // entry missing manufacturer/model (a real data gap — e.g. a device
+  // entry missing manufacturer/model (a real data gap - e.g. a device
   // whose HA registry never had those fields populated) rather than
   // naming it "null null"; the next-newest nameable entry is used instead.
   let newest = null;
@@ -1320,12 +1336,12 @@ export function interestingDiscoveries(index, opts = {}) {
     });
   }
 
-  // Recent activity — a real "is this database actively growing" signal
+  // Recent activity - a real "is this database actively growing" signal
   // instead of relying on a single arbitrary newest-contribution example to
   // carry that whole idea: how many firmware observations (across every
   // device, not just one) were added in the last couple of weeks. Gated
   // behind a minimum so a quiet stretch doesn't get puffed up into a false
-  // "look how active this is" claim — an empty result is just omitted, same
+  // "look how active this is" claim - an empty result is just omitted, same
   // as every other discovery here. Not tied to a single device, so it never
   // gets a per-card note.
   const cutoff = Date.now() - recentActivityWindowDays * 24 * 60 * 60 * 1000;
@@ -1334,7 +1350,7 @@ export function interestingDiscoveries(index, opts = {}) {
     discoveries.push({
       id: "recent-activity",
       deviceKey: null,
-      text: `${recentCount} firmware observations added to the community database in the last ${recentActivityWindowDays} days — this is a living, actively-growing resource.`,
+      text: `${recentCount} firmware observations added to the community database in the last ${recentActivityWindowDays} days - this is a living, actively-growing resource.`,
     });
   }
 
@@ -1342,7 +1358,7 @@ export function interestingDiscoveries(index, opts = {}) {
 }
 
 // Looks up whether a specific manufacturer+model happens to be the subject
-// of one of the global Interesting Discoveries — lets a device card show a
+// of one of the global Interesting Discoveries - lets a device card show a
 // short, concrete "this is that device" note instead of leaving the two
 // panels (global highlights vs. per-device cards) feeling disconnected,
 // which was the real substance behind user feedback that the discoveries
@@ -1357,7 +1373,7 @@ export function discoveryForDevice(discoveries, manufacturerSlug, modelSlug) {
 // date like "20251127", or something from an entirely different ZCL source
 // that isn't a version string at all) so this only ever returns a
 // confident answer when both sides look like comparable numeric-segment
-// version strings — anything else returns null (unorderable) rather than
+// version strings - anything else returns null (unorderable) rather than
 // guessing, per the PRD's "preserve uncertainty" principle. Splits on any
 // non-alphanumeric run, compares segment-by-segment, numerically where
 // both sides parse as digits and as an exact string match otherwise.
@@ -1384,12 +1400,12 @@ export function compareFirmwareStrings(a, b) {
 }
 
 // Compares a device's live-reported firmware (must already be in the same
-// format community submissions use — the Basic cluster's sw_build_id, e.g.
-// "1.0.8" — never Home Assistant's device-registry sw_version, which is
+// format community submissions use - the Basic cluster's sw_build_id, e.g.
+// "1.0.8" - never Home Assistant's device-registry sw_version, which is
 // frequently a different ZCL concept entirely, like a raw OTA file version
 // "0x00001004") against every community entry known for that
 // manufacturer+model. Returns null when there's nothing confidently newer
-// (including when localFirmware isn't in a comparable format at all — see
+// (including when localFirmware isn't in a comparable format at all - see
 // compareFirmwareStrings), or otherwise the newest confidently-newer
 // firmware found plus a diff against the matching local entry, if the
 // community happens to have one for exactly this device's firmware too.
@@ -1411,7 +1427,7 @@ export function newestFirmwareGap(localFirmware, entries) {
 // Diffs two capability entries for the same manufacturer+model but
 // different firmware: commands newly present in B, commands present in A
 // but no longer in B, and attributes that appeared/disappeared. Only
-// compares clusters both entries actually confirmed — a cluster missing
+// compares clusters both entries actually confirmed - a cluster missing
 // from one side entirely is reported separately rather than treated as
 // "every command removed", since that's a different, weaker kind of
 // evidence (never scanned vs. scanned-and-absent).

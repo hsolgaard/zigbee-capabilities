@@ -3,7 +3,7 @@
 // device, as opposed to what its signature declares. Both files are built
 // by the index rebuild; this module only fetches and renders them.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.04";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data`;
 export const BEHAVIOUR_URL = `${RAW}/behaviour.json`;
@@ -108,12 +108,12 @@ export function bindingBadgesHtml(dev) {
 
 export const KIND = {
   contradicts_declaration: {
-    label: "Doesn't do what it declares",
-    help: "The device's own signature says it can do this, but people found it doesn't. Worth reporting to the manufacturer.",
+    label: "Differs from what it declares",
+    help: "Its own signature lists this, but when people tried it, it didn't work. That can be the device, its firmware or the setup; the evidence below shows which homes and firmware.",
   },
   signature_fault: {
-    label: "Fault in its signature",
-    help: "The device's own signature lists something it shouldn't, which affects other devices on the network.",
+    label: "Unexpected entry in its signature",
+    help: "Its own signature lists something that devices like it don't normally list, and that affects other devices on the network.",
   },
   removed_in_update: {
     label: "Removed by an update",
@@ -147,17 +147,19 @@ export function firmwareStoryHtml(i) {
   const parts = [];
   const seen = (i.firmware || []).filter((f) => f.bad > 0).map((f) => f.firmware);
   if (seen.length) parts.push(`Seen on ${fwList(seen)}.`);
+  // Results on different firmware usually come from different homes, so a
+  // difference is an observation, not proof an update fixed or broke it.
   if (i.fixed_in) {
     parts.push(
-      `<span class="fw-fixed">✓ Fixed in <code>${escapeHtml(i.fixed_in.firmware)}</code></span> <span class="muted">(${plural(
+      `<span class="fw-fixed">Worked on <code>${escapeHtml(i.fixed_in.firmware)}</code></span> <span class="muted">(${plural(
         i.fixed_in.reports,
         "report"
-      )} on that firmware)</span>.`
+      )}; earlier firmware didn't. These results come from different homes, so this isn't confirmed as a fix)</span>.`
     );
   }
   if (i.broke_in) {
     parts.push(
-      `<span class="fw-broke">✗ Broke in <code>${escapeHtml(i.broke_in.firmware)}</code></span>` +
+      `<span class="fw-broke">Observed difference: not working on <code>${escapeHtml(i.broke_in.firmware)}</code></span>` +
         (i.worked_on ? ` <span class="muted">(worked on <code>${escapeHtml(i.worked_on.firmware)}</code>)</span>` : "") +
         "."
     );
@@ -176,7 +178,7 @@ export function firmwareStoryHtml(i) {
 /** One issue as a list item; deviceLabel adds the device's name (for the all-issues page). */
 export function issueHtml(i, { deviceLabel = "" } = {}) {
   const kind = KIND[i.kind] || { label: i.kind, help: "" };
-  const strength = i.source === "network" ? "" : i.confirmed ? "seen by 2 or more" : "reported once";
+  const strength = i.source === "network" ? "" : i.confirmed ? "seen by 2 or more" : "seen once";
   const evidence = (i.evidence || [])
     .map((n) => `<a href="${escapeHtml(ISSUE_URL(n))}" target="_blank" rel="noopener">#${n}</a>`)
     .join(" ");
@@ -195,10 +197,10 @@ export function issueHtml(i, { deviceLabel = "" } = {}) {
   </li>`;
 }
 
-/** "Known issues" panel for a device card; empty string when there are none. */
+/** Observed problems panel for a device card; empty string when there are none. */
 export function knownIssuesPanelHtml(entry, key) {
   if (!entry || !entry.issues || !entry.issues.length) return "";
-  return `<div class="issues-panel"><div class="tests-head"><strong>Known issues</strong>
-    <span class="muted">observed by people who own one · <a href="issues.html#${escapeHtml(key)}">all known issues</a></span></div>
+  return `<div class="issues-panel"><div class="tests-head"><strong>Observed problems</strong>
+    <span class="muted">from people who own one · <a href="insights.html#${escapeHtml(key)}">in Real-world insights</a></span></div>
     <ul class="issue-list">${entry.issues.map((i) => issueHtml(i)).join("")}</ul></div>`;
 }

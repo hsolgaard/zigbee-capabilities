@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case studies - Zigbee Capabilities</title>
+<meta name="description" content="How community evidence gave manufacturers specific leads: the SONOFF ZBM5-3C firmware update problem and the SONOFF SNZB-01M single-press behaviour.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=2026.12.04">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a></p>
+    <h1>Case studies</h1>
+    <p class="tagline">How evidence shared here gave the people who can fix a problem something specific to work with.</p>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="find.html">Find the right device</a>
+      <a href="devices.html">Explore devices</a>
+      <a href="insights.html">Real-world insights</a>
+      <a href="manufacturers.html">For manufacturers</a>
+      <a href="contribute.html">Contribute</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap about">
+  <section>
+    <p>This site doesn't fix problems: manufacturers and the Zigbee projects do. What it can do is turn "it doesn't
+      work" into evidence per model and firmware that points at the cause. Each case below says what was observed,
+      what's suspected, and what hasn't happened yet.</p>
+  </section>
+
+  <section id="zbm5-3c" data-device="sonoff/zbm5-3c-80-86">
+    <h2>SONOFF ZBM5-3C: firmware updates time out for nearby devices</h2>
+    <div class="table-scroll"><table class="case">
+      <tbody>
+        <tr><th>Seen by users</th><td>Firmware updates kept timing out for devices near a SONOFF ZBM5-3C 3-gang wall switch, but worked next to the coordinator. Reported on <a href="https://github.com/Koenkk/zigbee2mqtt/issues/33185" target="_blank" rel="noopener">Zigbee2MQTT #33185</a>, with several users confirming.</td></tr>
+        <tr><th>What the scans showed</th><td>On firmware 1.0.6, the 3-gang lists the firmware update server cluster (0x0019) as an input on endpoint 3. The 1-gang and 2-gang on the same firmware don't. A device searching for its update server can pick the switch instead of the coordinator.</td></tr>
+        <tr><th>Confirmed</th><td>On a ZHA network, an affected device's update server attribute pointed at a ZBM5-3C, not the coordinator, and the attribute can't be changed from the coordinator. Removing that switch made the device pick another ZBM5-3C.</td></tr>
+        <tr><th>Suspected</th><td>A shared endpoint table across the ZBM5 range, where only the 3-gang has the endpoint that carries the stray entry.</td></tr>
+        <tr><th>Status</th><td>Evidence shared with SONOFF through the existing issue. No fixed firmware has been released yet. When one is, a scan of it will show whether the entry is gone.</td></tr>
+      </tbody>
+    </table></div>
+    <p><a href="device.html?manufacturer=SONOFF&amp;model=ZBM5-3C-80%2F86">SONOFF ZBM5-3C-80/86 device page</a></p>
+  </section>
+
+  <section id="snzb-01m" data-device="sonoff/snzb-01m">
+    <h2>SONOFF SNZB-01M: the first press sometimes does nothing</h2>
+    <div class="table-scroll"><table class="case">
+      <tbody>
+        <tr><th>Seen by users</th><td>In homes where the same light is also switched another way, a press on the remote sometimes did nothing.</td></tr>
+        <tr><th>What the evidence showed</th><td>A single press doesn't toggle: each button remembers whether it last sent On or Off and sends the opposite. Recorded as an owner answer ("A press sends: On and Off"), alongside a binding test showing group binding works on firmware 1.1.0.</td></tr>
+        <tr><th>Confirmed</th><td>SONOFF said on the <a href="https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097781" target="_blank" rel="noopener">Zigbee2MQTT discussion</a> that they've started work on firmware that lets each button use either Toggle or On/Off, for both Zigbee2MQTT and ZHA.</td></tr>
+        <tr><th>Status</th><td>No release date yet. When the firmware is out, owners' answers on it will show whether the behaviour changed.</td></tr>
+      </tbody>
+    </table></div>
+    <p><a href="device.html?manufacturer=SONOFF&amp;model=SNZB-01M">SONOFF SNZB-01M device page</a></p>
+  </section>
+
+  <section>
+    <h2>Seen something like this?</h2>
+    <p>The more homes report the same thing, with their firmware, the clearer the lead.
+      <a href="contribute.html">How to contribute</a>.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="small">Release 2026.12.04</p>
+    <p class="footer-links"><a href="about.html">Understanding the evidence</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
+    <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
+    <p>Not affiliated with the Connectivity Standards Alliance (Zigbee), Home Assistant, or any device manufacturer.</p>
+  </div>
+</footer>
+</body>
+</html>

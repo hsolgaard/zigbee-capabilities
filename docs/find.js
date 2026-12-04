@@ -1,24 +1,29 @@
 // -----------------------------------------------------------------------
 // Find the Right Device (docs/find.html)
 // -----------------------------------------------------------------------
-// Plain-DOM rendering, no framework — same pattern as app.js/review.js/
+// Plain-DOM rendering, no framework - same pattern as app.js/review.js/
 // clusters.js. Both "Ask in plain English" and "Build your search" funnel
 // into the exact same structured requirements object and the exact same
-// matchGuidedSearch() call from capexplorer.js — per the PRD's core
+// matchGuidedSearch() call from capexplorer.js - per the PRD's core
 // principle ("AI interprets the question. Community scan evidence answers
 // it."), and per this Phase 1/2 build, there is no AI here at all yet:
 // the NL box runs parseNaturalLanguageQuery()'s deterministic rules only.
 // A future Phase 3 (Cloudflare Workers AI fallback for what those rules
 // can't confidently resolve) would replace parseNaturalLanguageQuery()'s
-// role here, not matchGuidedSearch()'s — see the Rollout Plan project doc.
+// role here, not matchGuidedSearch()'s - see the Rollout Plan project doc.
 import {
   fetchCapabilityIndex,
   matchGuidedSearch,
   parseNaturalLanguageQuery,
   FIND_GOAL_OPTIONS,
   FIND_GOAL_REDIRECTS,
-} from "./capexplorer.js";
-import { fetchBehaviour, fetchKnownIssues, bindingBadgesHtml, deviceKeyOf, escapeHtml as esc } from "./issues-data.js";
+  powerSourceEvidence,
+} from "./capexplorer.js?v=2026.12.04";
+import { fetchBehaviour, fetchKnownIssues, bindingBadgesHtml, deviceKeyOf, escapeHtml as esc } from "./issues-data.js?v=2026.12.04";
+import { evidenceCounts, deviceUrl, countsLinksHtml, problemsHtml, ownerRating, ownerRatingHtml } from "./evidence.js?v=2026.12.04";
+import { fetchAnswersDoc } from "./device-answers.js?v=2026.12.04";
+import { deviceType, typeGroup, TYPE_FILTERS } from "./capabilities.js?v=2026.12.04";
+let ANSWERS = {};
 
 // Binding tests and known issues, shown on each match (loaded after the
 // index; matches work without them).
@@ -43,7 +48,7 @@ function formatDate(iso) {
 
 // Plain-English names for the only three clusters either the guided wizard
 // or parseNaturalLanguageQuery's rules ever ask about (see NL_RULES and
-// FIND_GOAL_OPTIONS in capexplorer.js) — kept here, not derived from the
+// FIND_GOAL_OPTIONS in capexplorer.js) - kept here, not derived from the
 // community data, since a requirement chip needs a name before any device
 // evidence exists to name it from.
 const CLUSTER_NAMES = {
@@ -62,12 +67,13 @@ const wizard = {
   powerPref: "dontcare", // "battery" | "mains" | "dontcare"
   channelsPref: "",
   manufacturerPref: "",
+  typePref: "",
 };
 
 // ---- NL mode state ----
 // A plain object (not tied to any input control) so a chip removed after
 // parsing can be edited independently of the text the user actually typed
-// — re-running parseNaturalLanguageQuery() on removal would just resurrect
+// - re-running parseNaturalLanguageQuery() on removal would just resurrect
 // whatever the text still says.
 let nlRequirements = null;
 
@@ -89,7 +95,7 @@ function requirementsToChips(req) {
     const name = CLUSTER_NAMES[c.id] || c.id;
     chips.push({
       key: `cluster:${c.id}`,
-      label: c.direction === "output" ? `${name} — Output (direct control)` : name,
+      label: c.direction === "output" ? `${name} - Output (direct control)` : name,
     });
   });
   if (req.anyOutput) chips.push({ key: "anyOutput", label: "Can control another device directly" });
@@ -99,6 +105,7 @@ function requirementsToChips(req) {
   }
   if (req.minChannels) chips.push({ key: "minChannels", label: `${req.minChannels}+ buttons / channels` });
   if (req.manufacturer) chips.push({ key: "manufacturer", label: `Manufacturer: ${req.manufacturer}` });
+  if (req.deviceType) chips.push({ key: "deviceType", label: (TYPE_FILTERS.find(([id]) => id === req.deviceType) || [, req.deviceType])[1] });
   return chips;
 }
 
@@ -121,6 +128,7 @@ function buildRequirementsFromWizard() {
   if (wizard.powerPref !== "dontcare") req.powerSource = wizard.powerPref;
   if (wizard.channelsPref) req.minChannels = parseInt(wizard.channelsPref, 10);
   if (wizard.manufacturerPref.trim()) req.manufacturer = wizard.manufacturerPref.trim();
+  if (wizard.typePref) req.deviceType = wizard.typePref;
   return req;
 }
 
@@ -131,7 +139,7 @@ function hasAnyHardFilter(req) {
 // ---- Removing a chip ----
 // Guided mode: mutate the underlying wizard state (and sync the visible
 // controls) so the wizard and the chip list can never disagree with each
-// other. NL mode: there's no control to sync — just drop the field from
+// other. NL mode: there's no control to sync - just drop the field from
 // the standalone parsed-requirements object.
 function removeChip(key) {
   if (mode === "guided") {
@@ -148,6 +156,8 @@ function removeChip(key) {
       wizard.channelsPref = "";
     } else if (key === "manufacturer") {
       wizard.manufacturerPref = "";
+    } else if (key === "deviceType") {
+      wizard.typePref = "";
     }
     syncWizardControls();
     renderWizardStep1Selection();
@@ -170,6 +180,7 @@ function syncWizardControls() {
   document.getElementById("find-power-pref").value = wizard.powerPref;
   document.getElementById("find-channels-pref").value = wizard.channelsPref;
   document.getElementById("find-manufacturer-pref").value = wizard.manufacturerPref;
+  document.getElementById("find-type-pref").value = wizard.typePref;
   updateChannelsVisibility();
 }
 
@@ -218,20 +229,30 @@ function renderRequirementsAndMaybeRematch() {
   if (resultsCurrentlyShown) runMatch(req);
 }
 
-function evidenceListHtml(clusterEvidence) {
+// Per requirement: tested and worked, tested and failed, declared only, or not seen.
+function requirementStatus(c, m) {
+  if (!c.met) return { mark: "✗", text: "not seen in any scan", cls: "req-none" };
+  let t = (BEHAVIOUR[deviceKeyOf(m)] || {}).direct_binding;
+  const tc = t && Object.entries(t.by_clusters || {}).filter(([k]) => k.split(",").includes(c.req.id));
+  if (c.req.direction === "output" && tc && tc.length) {
+    const counts = {};
+    tc.forEach(([, v]) => Object.entries(v.counts || {}).forEach(([r, n]) => (counts[r] = (counts[r] || 0) + n)));
+    t = { counts };
+    const total = Object.values(t.counts).reduce((s, n) => s + n, 0);
+    if (t.counts.works) return { mark: "✓", text: `tested: worked (${t.counts.works} of ${total})`, cls: "req-ok" };
+    return { mark: "!", text: `tested: didn't work (${total} test${total === 1 ? "" : "s"})`, cls: "req-bad" };
+  }
+  return { mark: "~", text: `declared, not tested (${c.group.label})`, cls: "req-declared" };
+}
+
+function evidenceListHtml(clusterEvidence, m) {
   if (!clusterEvidence.length) return "";
   return `<ul class="find-evidence-list">${clusterEvidence
     .map((c) => {
       const name = CLUSTER_NAMES[c.req.id] || c.req.id;
-      const wantLabel = c.req.direction === "output" ? `${name} — Output` : name;
-      // "declared", not "confirmed" — an Output match here reflects what
-      // the device's own Zigbee signature declares, not an independently
-      // tested behavior (see CAPABILITY_ROLE_EXPLANATION.output's doc
-      // comment in capexplorer.js for the real case — a Xiaomi/Aqara
-      // contact sensor — that makes this more than a theoretical caveat).
-      return `<li>${c.met ? "✓" : "✗"} ${escapeHtml(wantLabel)} <span class="muted">— ${
-        c.met ? `declared (${escapeHtml(c.group.label)})` : "not observed in community scans"
-      }</span></li>`;
+      const wantLabel = c.req.direction === "output" ? `${name}, sent to another device` : name;
+      const st = requirementStatus(c, m);
+      return `<li class="${st.cls}"><span class="req-mark" aria-hidden="true">${st.mark}</span> ${escapeHtml(wantLabel)} <span class="muted">- ${escapeHtml(st.text)}</span></li>`;
     })
     .join("")}</ul>`;
 }
@@ -241,11 +262,8 @@ function evidenceListHtml(clusterEvidence) {
 function testsLineHtml(m) {
   const key = deviceKeyOf(m);
   const badges = bindingBadgesHtml(BEHAVIOUR[key]);
-  const issues = (KNOWN[key] && KNOWN[key].issues) || [];
-  const warn = issues.length
-    ? `<a class="test-badge test-bad" href="issues.html#${esc(key)}">⚠ ${issues.length} known issue${issues.length === 1 ? "" : "s"}</a>`
-    : "";
-  return badges || warn ? `<p class="find-result-tests">${badges} ${warn}</p>` : "";
+  const problems = problemsHtml(KNOWN[key], deviceUrl(m.manufacturer, m.model));
+  return `${badges ? `<p class="find-result-tests">${badges}</p>` : ""}${problems}`;
 }
 
 function resultCardHtml(m) {
@@ -261,21 +279,23 @@ function resultCardHtml(m) {
     m.channelCount != null ? `<p class="find-result-power muted">Channels confirmed: ${m.channelCount}</p>` : "";
   return `
     <div class="device-card" data-key="${escapeHtml(key)}">
-      <div class="device-card-header">${escapeHtml(m.manufacturer || "—")} ${escapeHtml(m.model || "—")}</div>
-      <div class="trust-panel">
-        ${starsHtml(m.rating)}
-      </div>
-      ${evidenceListHtml(m.clusterEvidence)}
+      <div class="device-card-header"><a href="${escapeHtml(deviceUrl(m.manufacturer, m.model))}">${escapeHtml(m.manufacturer || "-")} ${escapeHtml(m.model || "-")}</a></div>
+      <div class="xr-counts">${countsLinksHtml(evidenceCounts({ entries: m.entries, behaviour: BEHAVIOUR[deviceKeyOf(m)], answers: ANSWERS[deviceKeyOf(m)] }), deviceUrl(m.manufacturer, m.model))}</div>
+      ${ownerRatingHtml(ownerRating(ANSWERS[deviceKeyOf(m)]))}
+      ${evidenceListHtml(m.clusterEvidence, m)}
       ${testsLineHtml(m)}
       ${powerLine}
       ${channelsLine}
-      <a class="btn btn-small" href="index.html?${params.toString()}#search-section">View device &rarr;</a>
+      <a class="btn btn-small" href="${escapeHtml(deviceUrl(m.manufacturer, m.model))}">View device &rarr;</a>
     </div>`;
 }
 
 function runMatch(req) {
   resultsCurrentlyShown = true;
-  const { full, partial } = matchGuidedSearch(INDEX, req);
+  const ofType = (m) => !req.deviceType || typeGroup(deviceType(m.entries, powerSourceEvidence(m.entries), null)) === req.deviceType;
+  const matched = matchGuidedSearch(INDEX, req);
+  const full = matched.full.filter(ofType);
+  const partial = matched.partial.filter(ofType);
   const resultsSection = document.getElementById("find-results-section");
   const countEl = document.getElementById("find-results-count");
   const fullEl = document.getElementById("find-results-full");
@@ -292,10 +312,10 @@ function runMatch(req) {
     noResultsEl.hidden = false;
     noResultsEl.innerHTML = `<div class="empty-search">
       <p>None of the devices currently in the community database have observations confirming all of these requirements.</p>
-      <p class="muted">This does not mean no Zigbee device supports them — only that we don't currently have the
+      <p class="muted">This does not mean no Zigbee device supports them - only that we don't currently have the
         community evidence. Try removing a requirement above, or contribute a scan if you already own a device you
         think should match.</p>
-      <a class="btn" href="index.html#contribute">Contribute</a>
+      <a class="btn" href="contribute.html">Contribute</a>
     </div>`;
     return;
   }
@@ -308,8 +328,7 @@ function runMatch(req) {
   const hasOutputReq = (req.clusters || []).some((c) => c.direction === "output") || req.anyOutput;
   outputCaveatEl.innerHTML = hasOutputReq
     ? `"Output" below reflects what each device's own Zigbee signature declares, not an independently tested
-       behavior — accurate for the large majority of devices, but occasionally a device declares a capability its
-       hardware doesn't actually use. <a href="clusters.html">More on Input vs Output &rarr;</a>`
+       behavior. Each result shows separately whether a binding test or owner report confirmed it. <a href="clusters.html">More on Input vs Output &rarr;</a>`
     : "";
   fullEl.innerHTML = full.map(resultCardHtml).join("");
   if (partial.length) {
@@ -392,6 +411,12 @@ function wireWizardControls() {
     wizard.channelsPref = e.target.value;
     renderRequirementsAndMaybeRematch();
   });
+  const typeSel = document.getElementById("find-type-pref");
+  typeSel.insertAdjacentHTML("beforeend", TYPE_FILTERS.map(([id, label]) => `<option value="${id}">${escapeHtml(label)}</option>`).join(""));
+  typeSel.addEventListener("change", (e) => {
+    wizard.typePref = e.target.value;
+    renderRequirementsAndMaybeRematch();
+  });
   document.getElementById("find-manufacturer-pref").addEventListener("input", (e) => {
     wizard.manufacturerPref = e.target.value;
     renderRequirementsAndMaybeRematch();
@@ -426,7 +451,7 @@ function handleNlSubmit() {
   const parsed = parseNaturalLanguageQuery(text);
   if (!hasAnyHardFilter(parsed.requirements)) {
     feedbackEl.innerHTML = `<p class="hint">We couldn't confidently match anything specific in that description. Try
-      rephrasing with a capability like "dim", "switch on/off", "colour", or "measure power" — or use
+      rephrasing with a capability like "dim", "switch on/off", "colour", or "measure power" - or use
       <button type="button" class="find-linklike" id="find-switch-to-guided">Build your search</button> instead.</p>`;
     document.getElementById("find-switch-to-guided").addEventListener("click", () => setMode("guided"));
     nlRequirements = null;
@@ -436,6 +461,13 @@ function handleNlSubmit() {
     return;
   }
   feedbackEl.innerHTML = "";
+  try {
+    const u = new URL(location.href);
+    u.searchParams.set("q", text.trim());
+    history.replaceState(null, "", u);
+  } catch (e) {
+    /* address bar not updatable here */
+  }
   nlRequirements = parsed.requirements;
   resultsCurrentlyShown = false;
   renderRequirementsAndMaybeRematch();
@@ -453,8 +485,9 @@ async function init() {
     return;
   }
 
-  Promise.all([fetchBehaviour().catch(() => ({})), fetchKnownIssues().catch(() => ({ devices: {} }))]).then(([b, k]) => {
+  Promise.all([fetchBehaviour().catch(() => ({})), fetchKnownIssues().catch(() => ({ devices: {} })), fetchAnswersDoc().catch(() => ({}))]).then(([b, k, a]) => {
     BEHAVIOUR = b || {};
+    ANSWERS = a || {};
     KNOWN = (k && k.devices) || {};
     if (resultsCurrentlyShown) renderRequirementsAndMaybeRematch();
   });
@@ -480,6 +513,11 @@ async function init() {
   });
 
   setMode("nl");
+  const q = new URLSearchParams(location.search).get("q");
+  if (q) {
+    document.getElementById("find-nl-input").value = q;
+    handleNlSubmit();
+  }
 }
 
 init();

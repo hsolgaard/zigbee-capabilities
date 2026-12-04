@@ -151,7 +151,7 @@ tr.detail-row td { background: var(--card-bg); padding-top: 10px; padding-bottom
 }
 .btn:hover { opacity: 0.9; }
 
-/* Device overview — the 2-3 sentence "quick overview" of what a device is
+/* Device overview - the 2-3 sentence "quick overview" of what a device is
    good for (see deviceOverview in capexplorer.js). Shown above the fold,
    not muted like .hint: unlike the legend/caveat text elsewhere on the
    page, this is a fact about the specific device the reader is looking
@@ -170,21 +170,21 @@ tr.detail-row td { background: var(--card-bg); padding-top: 10px; padding-bottom
 .tag-fwdep { background: var(--purple-bg); color: var(--purple); }
 .cap-goodfor { margin-bottom: 8px; }
 
-/* Input/Output role badge — see groupCapabilitiesByOutcome's `role` field
+/* Input/Output role badge - see groupCapabilitiesByOutcome's `role` field
    and CAPABILITY_ROLE_EXPLANATION in capexplorer.js. Reuses the site's
    existing .badge idiom (same pill used for confidence/evidence labels)
    rather than a one-off style, and the same color assignments those
-   already use: green for the higher-signal/notable case (here, Output —
+   already use: green for the higher-signal/notable case (here, Output -
    this device can control something else), muted neutral for the common
-   case (Input), purple — already the site's second accent, used for
-   firmware-dependent tags — for the "both" combination. cursor: help
+   case (Input), purple - already the site's second accent, used for
+   firmware-dependent tags - for the "both" combination. cursor: help
    signals the hover title carries the actual explanation. */
 .badge-input { background: rgba(154, 164, 178, 0.16); color: var(--muted); cursor: help; }
 .badge-output { background: rgba(46, 125, 50, 0.14); color: var(--green); cursor: help; }
 .badge-both { background: var(--purple-bg); color: var(--purple); cursor: help; }
 .badge-unknown { background: rgba(154, 164, 178, 0.16); color: var(--muted); font-style: italic; cursor: help; }
 
-/* External references (PRD: "External Device References") — Blakadder /
+/* External references (PRD: "External Device References") - Blakadder /
    manufacturer links. Deliberately smaller and quieter than trust-panel
    and cap-goodfor above: these are supplementary context about a device,
    not community-observed capability evidence, and the styling should make
@@ -193,7 +193,7 @@ tr.detail-row td { background: var(--card-bg); padding-top: 10px; padding-bottom
 .device-external-refs a { color: var(--accent); text-decoration: none; }
 .device-external-refs a:hover { text-decoration: underline; }
 
-/* Review queue page (docs/review.html) — reuses .device-card/.device-list/
+/* Review queue page (docs/review.html) - reuses .device-card/.device-list/
    .btn/.hint/.muted from above; these are just the review-specific bits. */
 .review-toolbar { margin-bottom: 12px; }
 .review-approve-box { background: var(--accent-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; }
@@ -252,7 +252,7 @@ tr.detail-row td { background: var(--card-bg); padding-top: 10px; padding-bottom
 .unknowns-subhead { font-size: 0.95em; margin: 16px 0 6px; }
 #unknowns-section .table-scroll { margin-bottom: 4px; }
 
-/* Cluster glossary page (docs/clusters.html/.js) — reuses .discoveries,
+/* Cluster glossary page (docs/clusters.html/.js) - reuses .discoveries,
    .hint, .badge, .muted from above for the intro/legend; these are just
    the per-cluster entry cards. */
 #clusters-jump { margin: 0 0 8px; }
@@ -276,7 +276,7 @@ footer.site-footer {
 }
 footer.site-footer p { margin: 4px 0; }
 
-/* Find the right device (docs/find.html/.js) — reuses .chip/.chip-row,
+/* Find the right device (docs/find.html/.js) - reuses .chip/.chip-row,
    .btn/.btn-small, .device-card/.device-list, .hint/.muted, .empty-search
    from above; these are just the wizard/NL-mode-specific bits. */
 .find-mode-toggle { display: flex; gap: 8px; }
@@ -337,7 +337,7 @@ footer.site-footer p { margin: 4px 0; }
 .find-partial-heading { font-weight: 600; margin: 24px 0 10px; color: var(--muted); }
 
 /* Prominent "Find the right device" entry point on the index page (PRD
-   §3) — deliberately louder than a plain nav link or search-example chip:
+   §3) - deliberately louder than a plain nav link or search-example chip:
    this is the primary on-ramp for someone who doesn't know Zigbee
    terminology at all and would otherwise not know Advanced filters or the
    Quick Search chips exist. */
@@ -389,3 +389,182 @@ footer.site-footer p { margin: 4px 0; }
 .example { margin: 8px 0; padding: 8px 12px; border-left: 3px solid var(--accent); background: var(--card-bg); border-radius: 0 8px 8px 0; font-size: 0.93em; }
 .about h2 { margin-top: 28px; }
 pre.code { background: var(--card-bg); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; overflow-x: auto; font-size: 0.85em; }
+
+/* ---- UAT additions (Dec 2026) ---- */
+.uat-tag { display: inline-block; vertical-align: middle; font-size: 0.45em; font-weight: 700; letter-spacing: 0.04em; padding: 2px 8px; border-radius: 6px; background: #5b21b6; color: #fff; }
+.site-name { margin: 0 0 10px; font-size: 1.3em; font-weight: 700; }
+.site-name a { color: inherit; text-decoration: none; }
+.use-icon { display: inline-flex; width: 40px; height: 40px; border-radius: 10px; align-items: center; justify-content: center; background: var(--accent-bg); color: var(--accent); margin-bottom: 8px; }
+.use-card strong { font-size: 1.05em; }
+
+/* Evidence words, never stars */
+.ev { display: inline-block; font-size: 0.82em; font-weight: 600; padding: 2px 10px; border-radius: 10px; white-space: nowrap; }
+.ev-lot { background: rgba(46, 125, 50, 0.14); color: var(--green); }
+.ev-some { background: var(--accent-bg); color: var(--accent); }
+.ev-little, .ev-none { background: rgba(154, 164, 178, 0.18); color: var(--muted); }
+.ev-mixed { background: var(--amber-bg); color: inherit; border: 1px solid var(--amber-border); }
+.ev-counts { font-size: 0.82em; }
+.trust-panel { flex-wrap: wrap; }
+.owner-rating { font-size: 0.9em; display: inline-flex; gap: 6px; align-items: baseline; flex-wrap: wrap; }
+.owner-rating [role="img"] { color: #b7791f; letter-spacing: 1px; }
+.device-card-header a { color: inherit; text-decoration: none; }
+.device-card-header a:hover { text-decoration: underline; }
+
+/* Device page */
+.crumbs { margin: 0 0 12px; }
+.dev-head { display: flex; flex-wrap: wrap; gap: 20px; align-items: flex-start; margin-bottom: 20px; }
+.dev-photo { width: 104px; height: 104px; border-radius: 14px; border: 1px solid var(--border); background: var(--card-bg); object-fit: contain; flex: 0 0 auto; }
+.dev-title { flex: 999 1 360px; min-width: 0; }
+.dev-title h1 { margin: 0 0 4px; font-size: 1.7em; line-height: 1.2; }
+.dev-title p { margin: 0 0 6px; }
+.dev-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: baseline; font-size: 0.92em; }
+.notice { padding: 12px 14px; border-radius: 10px; background: var(--amber-bg); border: 1px solid var(--amber-border); margin-bottom: 16px; }
+.ev-box { padding: 14px 16px; border-radius: 10px; background: var(--card-bg); border: 1px solid var(--border); margin-bottom: 20px; }
+.ev-box p { margin: 6px 0 0; }
+.ev-box-lot { border-left-width: 1px; }
+.sec-head { display: flex; flex-wrap: wrap; gap: 6px 16px; align-items: baseline; justify-content: space-between; }
+.cap-table { border: 1px solid var(--border); border-radius: 10px; overflow: hidden; }
+.cap-row { padding: 10px 14px; border-top: 1px solid var(--border); }
+.cap-row:first-child { border-top: none; }
+.cap-cells { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+.cap-cell { flex: 1 1 220px; min-width: 0; display: flex; flex-direction: column; gap: 3px; align-items: flex-start; }
+.cap-need { padding-top: 2px; }
+.cap-lbl { font-size: 0.72em; color: var(--muted); }
+.chip-ev { display: inline-block; font-size: 0.8em; font-weight: 600; padding: 2px 10px; border-radius: 999px; }
+.chip-good { background: rgba(46, 125, 50, 0.14); color: var(--green); }
+.chip-part { background: var(--accent-bg); color: var(--accent); }
+.chip-warn { background: var(--amber-bg); color: inherit; border: 1px solid var(--amber-border); }
+.chip-bad { background: var(--red-bg); color: var(--red); }
+.chip-none { background: rgba(154, 164, 178, 0.18); color: var(--muted); }
+.cap-how summary { cursor: pointer; font-size: 0.85em; color: var(--accent); margin-top: 6px; }
+.cap-how p { margin: 6px 0 0; padding: 8px 10px; border-radius: 8px; background: var(--card-bg); font-size: 0.88em; }
+.tech summary { cursor: pointer; padding: 8px 0; }
+
+/* Real-world insights */
+.cat-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.cat-tab { padding: 8px 12px; min-height: 40px; border-radius: 8px; border: 1px solid var(--border); background: var(--card-bg); color: var(--fg); font: inherit; font-size: 0.88em; cursor: pointer; }
+.cat-tab.selected { background: var(--accent); border-color: var(--accent); color: #fff; }
+.cat-tab.selected .muted { color: rgba(255, 255, 255, 0.85); }
+.issue-works { border-color: rgba(46, 125, 50, 0.35); }
+.issue-gaps { border-style: dashed; }
+.device-card-header .btn-copy { margin-left: 8px; }
+
+/* Find: per-requirement status */
+.req-mark { display: inline-block; width: 1.2em; font-weight: 700; }
+.req-ok .req-mark { color: var(--green); }
+.req-bad .req-mark { color: var(--red); }
+.req-declared .req-mark { color: var(--accent); }
+.req-none .req-mark { color: var(--muted); }
+
+/* Case studies */
+table.case th { width: 26%; color: var(--fg); font-size: 0.9em; }
+@media (max-width: 600px) {
+  table.case th, table.case td { display: block; width: auto; border-bottom: none; padding-bottom: 2px; }
+  table.case tr { display: block; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+}
+.conf-label { font-size: 0.75em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.ev-counts a { color: var(--accent); }
+.card-line { margin: 2px 0 8px; font-size: 0.92em; }
+.card-problems { margin: 0 0 8px; font-size: 0.88em; }
+.card-problems a { color: var(--red); font-weight: 600; }
+.device-card-simple .btn-small { margin-top: 2px; }
+.sec-nav { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 8px 0 14px; border-bottom: 1px solid var(--border); margin-bottom: 18px; }
+.device-page section { scroll-margin-top: 12px; }
+.fw-table td { font-size: 0.92em; }
+.fw-table .chip-ev { margin: 2px 0; }
+.fw-table .chip-ev { border-radius: 8px; white-space: normal; }
+
+/* ---- UAT 3 ---- */
+.site-nav a[aria-current="page"] { font-weight: 700; text-decoration: none; color: var(--fg); }
+.footer-links a { white-space: nowrap; }
+.chip.selected { background: var(--accent); border-color: var(--accent); color: #fff; }
+
+/* Homepage */
+.home-search { margin-top: 24px; }
+.home-search label { display: block; font-weight: 700; font-size: 1.15em; margin-bottom: 6px; }
+.home-search-row { display: flex; gap: 8px; }
+.home-search-row input, .q-input { flex: 1; width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--bg); color: var(--fg); }
+.home-search-row input:focus, .q-input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.numbers { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; margin-top: 18px; }
+.number { display: block; padding: 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--card-bg); color: inherit; text-decoration: none; text-align: center; }
+a.number:hover { border-color: var(--accent); }
+.number strong { display: block; font-size: 1.6em; line-height: 1.2; }
+.number span { color: var(--muted); font-size: 0.9em; }
+.findings { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+.finding { padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--card-bg); }
+.finding .chip-ev { margin-right: 6px; }
+.finding-device { font-size: 0.9em; }
+.finding strong { display: block; margin-top: 6px; }
+.finding p { margin: 4px 0 0; color: var(--muted); font-size: 0.9em; }
+
+/* Explorer */
+.q-label { display: block; font-weight: 700; margin-bottom: 6px; }
+.need-heading { font-size: 1.05em; margin: 18px 0 6px; }
+.search-example-category .muted { font-weight: 400; }
+.explorer-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin: 14px 0 6px; padding: 8px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.explorer-bar select { font: inherit; }
+.view-switch button { border: 1px solid var(--border); background: var(--bg); color: inherit; cursor: pointer; font: inherit; font-size: 0.85em; padding: 3px 10px; }
+.view-switch button:first-child { border-radius: 6px 0 0 6px; }
+.view-switch button:last-child { border-radius: 0 6px 6px 0; border-left: 0; }
+.view-switch button.selected { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-link { background: none; border: 0; padding: 0; color: var(--accent); cursor: pointer; font: inherit; text-decoration: underline; }
+.load-more { display: block; margin: 14px auto 0; }
+#compare-section details > summary, #unknowns-section details > summary { cursor: pointer; }
+
+.xr-row { display: grid; grid-template-columns: auto 1fr minmax(200px, 34%); gap: 6px 16px; align-items: start; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--card-bg); }
+.xr-row > .device-photo, .xr-row > .device-photo-fallback { width: 48px; height: 48px; object-fit: contain; }
+.xr-title a { font-weight: 700; text-decoration: none; }
+.xr-title a:hover { text-decoration: underline; }
+.xr-type { display: inline-block; margin-left: 6px; font-size: 0.8em; color: var(--muted); border: 1px solid var(--border); border-radius: 999px; padding: 0 8px; }
+.xr-caps { list-style: none; padding: 0; margin: 6px 0 0; display: flex; flex-direction: column; gap: 3px; font-size: 0.9em; }
+.xr-cap { margin-right: 4px; }
+.xr-caps .chip-ev { font-size: 0.75em; padding: 1px 8px; }
+.xr-meta { font-size: 0.88em; display: flex; flex-direction: column; gap: 4px; }
+.xr-counts a { white-space: nowrap; }
+.xr-meta .owner-rating { font-size: 0.95em; }
+.xr-problems { list-style: none; margin: 4px 0 0; padding: 6px 8px; border-radius: 8px; background: var(--amber-bg); border: 1px solid var(--amber-border); font-size: 0.9em; }
+.xr-problems li + li { margin-top: 3px; }
+.xr-problems a { color: inherit; font-weight: 600; }
+
+/* Cards view: same content, laid out as tiles */
+.device-list.view-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.view-cards .xr-row { grid-template-columns: 1fr; }
+.view-cards .xr-row > .device-photo, .view-cards .xr-row > .device-photo-fallback { width: 100%; height: 120px; }
+.view-cards .xr-meta { border-top: 1px solid var(--border); padding-top: 6px; }
+
+/* For manufacturers */
+.maker-pick select { font: inherit; margin-left: 6px; }
+.maker-summary { font-size: 1.05em; }
+.maker-table td { vertical-align: top; }
+
+@media (max-width: 700px) {
+  .numbers { grid-template-columns: repeat(2, 1fr); }
+  .findings { grid-template-columns: 1fr; }
+  .xr-row { grid-template-columns: 1fr; }
+  .xr-row > .device-photo, .xr-row > .device-photo-fallback { display: none; }
+}
+.search-example-category .muted { text-transform: none; letter-spacing: 0; font-size: 1.2em; }
+.load-more[hidden] { display: none; }
+
+/* ---- UAT 4 ---- */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+header.site-header .lead { font-size: 1.3em; font-weight: 600; margin: 4px 0 2px; }
+.ev-tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 12px 0 8px; }
+.maker-tiles { grid-template-columns: repeat(4, 1fr); }
+.ev-tile { display: block; padding: 10px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--card-bg); color: inherit; text-decoration: none; }
+a.ev-tile:hover { border-color: var(--accent); }
+.ev-tile strong { display: block; font-size: 1.25em; }
+.ev-tile span { color: var(--muted); font-size: 0.88em; }
+.ev-tile b { color: var(--fg); }
+.featured { margin: 10px 0; padding: 12px 14px; border-left: 4px solid var(--amber-border); background: var(--amber-bg); border-radius: 0 10px 10px 0; }
+.featured p { margin: 4px 0 0; }
+.help-prompts { margin: 14px 0; padding: 12px 14px; border: 1px dashed var(--accent); border-radius: 10px; background: var(--accent-bg); }
+.help-prompts h2 { font-size: 1.05em; margin: 0 0 6px; }
+.help-prompts ul { margin: 0; padding-left: 18px; }
+.help-prompts li + li { margin-top: 6px; }
+.contribute-grid { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 700px) {
+  .ev-tiles, .maker-tiles, .contribute-grid { grid-template-columns: 1fr 1fr; }
+}
+.site-logo { vertical-align: middle; margin-right: 10px; position: relative; top: -2px; }
+.site-name a { text-decoration: none; color: inherit; font-weight: 700; }

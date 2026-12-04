@@ -1,12 +1,27 @@
 // Homepage: headline numbers and a few findings, all worked out from the
 // same data files as the rest of the site. Nothing here is picked by hand.
-import { fetchCapabilityIndex, scansOf } from "./capexplorer.js";
-import { fetchAnswersDoc } from "./device-answers.js";
-import { fetchBehaviour, fetchKnownIssues } from "./issues-data.js";
-import { escapeHtml as esc, deviceUrl, totalScans } from "./evidence.js";
-import { buildFindings, isFinding } from "./findings.js";
+import { fetchCapabilityIndex, scansOf } from "./capexplorer.js?v=uat4";
+import { fetchAnswersDoc } from "./device-answers.js?v=uat4";
+import { fetchBehaviour, fetchKnownIssues } from "./issues-data.js?v=uat4";
+import { escapeHtml as esc, deviceUrl, totalScans } from "./evidence.js?v=uat4";
+import { buildFindings, isFinding } from "./findings.js?v=uat4";
 
 const $ = (id) => document.getElementById(id);
+
+// Older links went to the homepage, which used to be the device explorer:
+// the ZHA Bindings Manager card's ?manufacturer=&model= links, ?cluster=
+// from the glossary, and #search-section / #compare-section anchors.
+// Send them where that content lives now.
+(function legacyRedirect() {
+  const p = new URLSearchParams(location.search);
+  const hash = location.hash;
+  const m = p.get("manufacturer");
+  const model = p.get("model");
+  if (m && model && hash !== "#compare-section") return location.replace(deviceUrl(m, model));
+  if (m || model || p.get("cluster") || ["#search-section", "#compare-section", "#unknowns-section"].includes(hash)) {
+    location.replace(`devices.html${location.search}${hash}`);
+  }
+})();
 const sum = (o) => Object.values(o || {}).reduce((s, n) => s + n, 0);
 
 const LABEL = {

@@ -1,0 +1,339 @@
+// One device, answer first: what it can do, what the device itself says
+// (scans) next to what was found in homes (binding tests and owner reports),
+// how we know each one, and the raw data one click away.
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.04";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.04";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.04";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.04";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml } from "./issues-data.js?v=2026.12.04";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.04";
+import {
+  escapeHtml as esc,
+  evidenceCounts,
+  countsText,
+  ownerRating,
+  ownerRatingHtml,
+  onlyOlderData,
+  STATIC_PAGES,
+  staticDevicePath,
+} from "./evidence.js?v=2026.12.04";
+
+const $ = (id) => document.getElementById(id);
+const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
+const hexNum = (h) => parseInt(String(h), 16);
+const SCAN_HOW = "Recorded in community scans of the device.";
+
+
+// ---- Rendering ----
+
+function rowHtml(r, i) {
+  return `<div class="cap-row">
+    <div class="cap-cells">
+      <div class="cap-cell cap-need"><strong>${esc(r.need)}</strong></div>
+      <div class="cap-cell"><span class="cap-lbl">The device says</span>${chip(r.says.kind, r.says.chip)}<span class="muted small">${esc(r.says.text)}</span></div>
+      <div class="cap-cell"><span class="cap-lbl">Tested in homes</span>${chip(r.tested.kind, r.tested.chip)}<span class="muted small">${esc(r.tested.text)}</span></div>
+    </div>
+    <details class="cap-how"><summary>How we know</summary>
+      <p>${esc(r.says.how)}${r.tested.how ? ` ${esc(r.tested.how)}` : ""}</p>
+    </details>
+  </div>`;
+}
+
+function technicalHtml(ctx) {
+  const eps = new Map();
+  ctx.entries.forEach((e) => {
+    const k = Number(e.endpoint);
+    if (!eps.has(k)) eps.set(k, { out: new Set(), in: new Set(), scans: 0, fw: new Set() });
+    const x = eps.get(k);
+    (e.out_clusters || []).forEach((c) => x.out.add(c));
+    (e.in_clusters || []).forEach((c) => x.in.add(c));
+    x.scans += e.scan_count || 0;
+    if (e.firmware) x.fw.add(e.firmware);
+  });
+  const name = (c) => `${capabilityOutcomePhrase(c, ((ctx.entries.find((e) => (e.clusters || {})[c]) || {}).clusters || {})[c]?.name, ctx.manufacturer)} ${c}`;
+  const list = (s) => [...s].sort((a, b) => hexNum(a) - hexNum(b)).map(name).join(", ") || "-";
+  const rows = [...eps.entries()].sort((a, b) => a[0] - b[0]).map(([ep, x]) =>
+    `<tr><td>${ep}</td><td>${esc(list(x.out))}</td><td>${esc(list(x.in))}</td><td>${x.scans}</td><td>${esc([...x.fw].join(", ") || "not recorded")}</td></tr>`).join("");
+  return `<p class="hint">Everything the scans recorded, per endpoint. <strong>Sends</strong> means it can control another device with that cluster; <strong>receives</strong> means it can be controlled with it, or reports over it.</p>
+    <div class="table-scroll"><table><thead><tr><th>Endpoint</th><th>Sends</th><th>Receives</th><th>Scans</th><th>Firmware</th></tr></thead><tbody>${rows}</tbody></table></div>`;
+}
+
+function markdownSummary(ctx, rows, c) {
+  const lines = [
+    `**${ctx.manufacturer} ${ctx.model}**, from the [Zigbee Capabilities database](${location.href.split("#")[0]})`,
+    "",
+    `Evidence: ${countsText(c) || "none yet"}.`,
+    "",
+    "| What | The device says | Tested in homes |",
+    "|---|---|---|",
+    ...rows.map((r) => `| ${r.need} | ${r.says.chip} | ${r.tested.chip}${r.tested.untested ? "" : ` (${r.tested.text})`} |`),
+  ];
+  if (ctx.issues.length) {
+    lines.push("", "Observed problems:");
+    ctx.issues.forEach((i) => lines.push(`- ${i.title}: ${i.summary}`));
+  }
+  return lines.join("\n");
+}
+
+
+// ---- By firmware ----
+
+const CONTROL = { "0x0006": "on/off", "0x0008": "dimming", "0x0300": "colour", "0x0005": "scenes", "0x0102": "blinds" };
+
+function firmwareRows(ctx) {
+  const rows = new Map();
+  const row = (fw) => {
+    const k = fw || "";
+    if (!rows.has(k)) rows.set(k, { fw: k, scans: 0, sends: new Map(), tests: [], answers: null, problems: [] });
+    return rows.get(k);
+  };
+  const perFw = new Map();
+  ctx.entries.forEach((e) => {
+    const r = row(e.firmware);
+    perFw.set(r.fw, Math.max(perFw.get(r.fw) || 0, e.scan_count || 0));
+    (e.out_clusters || []).forEach((c) => {
+      if (!CONTROL[c]) return;
+      if (!r.sends.has(c)) r.sends.set(c, new Set());
+      r.sends.get(c).add(Number(e.endpoint));
+    });
+  });
+  perFw.forEach((n, fw) => (row(fw).scans = n));
+  ["direct_binding", "group_binding"].forEach((k) => {
+    Object.entries(((ctx.behaviour || {})[k] || {}).by_firmware || {}).forEach(([fw, counts]) => {
+      const total = Object.values(counts).reduce((a, b) => a + b, 0);
+      const works = counts.works || 0;
+      row(fw).tests.push({ kind: works === total ? "good" : works ? "warn" : "bad", text: `${k === "direct_binding" ? "Direct" : "Group"} binding: ${Object.entries(counts).map(([r, n]) => `${RESULT_LABEL[r] || r} ${n}`).join(", ")}` });
+    });
+  });
+  Object.entries((ctx.answerDoc || {}).by_firmware || {}).forEach(([fw, entry]) => (row(fw).answers = entry));
+  ctx.issues.forEach((i) => (i.firmware || []).filter((f) => f.bad > 0).forEach((f) => row(f.firmware).problems.push(i.title)));
+  return [...rows.values()].sort((a, b) => {
+    if (!a.fw) return 1;
+    if (!b.fw) return -1;
+    const c = compareFirmwareStrings(b.fw, a.fw);
+    return c === null ? String(b.fw).localeCompare(String(a.fw)) : c;
+  });
+}
+
+function answersBrief(ctx, entry) {
+  if (!entry) return "";
+  const parts = [];
+  const totals = {};
+  Object.values(entry.by_use || {}).forEach((u) => Object.entries(u.answers || {}).forEach(([q, counts]) => {
+    totals[q] = totals[q] || {};
+    Object.entries(counts).forEach(([a, n]) => (totals[q][a] = (totals[q][a] || 0) + n));
+  }));
+  ["update_changed", "direct_control", "press_sends", "presses_arrive", "stays_connected"].forEach((q) => {
+    if (!totals[q]) return;
+    const [top] = Object.entries(totals[q]).sort((x, y) => y[1] - x[1]);
+    const qText = ((ctx.Q.questions || []).find((x) => x.id === q) || {}).text || q;
+    parts.push(`${qText} ${answerLabel(ctx.Q, q, top[0])}`);
+  });
+  return `${plural(entry.total || 0, "owner")}: ${parts.join(" · ")}`;
+}
+
+function byFirmwareHtml(ctx) {
+  const rows = firmwareRows(ctx);
+  if (!rows.length) return `<p class="muted">Nothing recorded yet.</p>`;
+  const noFw = rows.find((r) => !r.fw && r.scans);
+  const formats = new Set(rows.filter((r) => r.fw).map((r) => (/^0x/i.test(r.fw) ? "hex" : "dotted")));
+  const notes = [];
+  if (noFw) notes.push(`${plural(noFw.scans, "scan")} of this device didn't record which firmware it was on, so what changed between versions can only come from binding tests and owners' answers. New scans will always record it.`);
+  if (formats.size > 1) notes.push("Firmware is written two ways here (like 1.1.0 and 0x00001100) because different tools report it differently, so one version can appear twice.");
+  notes.push("A difference between rows usually comes from different homes, so it's an observation, not proof the update caused it.");
+  const body = rows.map((r) => {
+    const sends = [...r.sends.entries()].map(([c, eps]) => `${CONTROL[c]} (${[...eps].sort((a, b) => a - b).join(", ")})`).join(", ");
+    return `<tr>
+      <td><strong>${r.fw ? esc(r.fw) : "Not recorded"}</strong></td>
+      <td>${r.scans ? `${plural(r.scans, "scan")}${sends ? `<br><span class="small">Can control others: ${esc(sends)}</span>` : ""}` : `<span class="muted">No scan</span>`}</td>
+      <td>${r.tests.length ? r.tests.map((t) => chip(t.kind, t.text)).join("<br>") : `<span class="muted">None</span>`}</td>
+      <td>${r.answers ? esc(answersBrief(ctx, r.answers)) : `<span class="muted">None</span>`}</td>
+      <td>${r.problems.length ? esc([...new Set(r.problems)].join("; ")) : `<span class="muted">None reported</span>`}</td>
+    </tr>`;
+  }).join("");
+  return `<div class="table-scroll"><table class="fw-table"><thead><tr><th>Firmware</th><th>The device says</th><th>Binding tests</th><th>Owners said</th><th>Problems</th></tr></thead><tbody>${body}</tbody></table></div>
+    <ul class="plain-list small muted">${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
+}
+
+function reportUrl(ctx, what = "") {
+  const p = new URLSearchParams({ template: "site-problem.yml", title: `[Site problem] ${ctx.manufacturer} ${ctx.model}`, page: location.href, device: `${ctx.manufacturer} ${ctx.model}` });
+  if (what) p.set("problem", what);
+  return `https://github.com/${CAPABILITY_DB_REPO}/issues/new?${p.toString()}`;
+}
+
+// What would most improve what we know about this device, worked out from
+// the gaps in its evidence. Each prompt says why and links to how.
+function helpPromptsHtml(ctx, c) {
+  const p = [];
+  const sends = ctx.entries.some((e) => (e.out_clusters || []).includes("0x0006"));
+  const b = ctx.behaviour || {};
+  const fwList = [...new Set(ctx.entries.map((e) => e.firmware).filter(Boolean))];
+  if (sends && !b.direct_binding) p.push(["Direct control hasn't been tested", "Its scan says it can switch other devices directly. A binding test shows whether that works.", "contribute.html#test", "How to share a binding test"]);
+  if (sends && !b.group_binding) p.push(["Group control hasn't been tested", "Nobody has tried controlling a group of lights with it yet.", "contribute.html#test", "How to share a binding test"]);
+  if (!c.reports) p.push(["Do you own one?", "Tell us how it behaves day to day: whether presses arrive, whether it stays connected, what works well.", ISSUE_FORM_URL, "Answer a few questions"]);
+  if (!fwList.length) p.push(["Its scans don't record firmware", c.firmware ? "Tests and owner reports name a firmware, but no scan shows what the device declares on it. A new scan would add that." : "No submission records a firmware version, so firmware differences can't be shown yet. A new scan would add it.", "contribute.html#scan", "How to share a scan"]);
+  if (!p.length) return "";
+  return `<section class="help-prompts" id="help"><h2>Help us learn more about this device</h2>
+    <ul>${p.slice(0, 3).map(([t, why, href, cta]) => `<li><strong>${esc(t)}</strong> <span class="muted">${esc(why)}</span> <a href="${esc(href)}"${href.startsWith("http") ? ' target="_blank" rel="noopener"' : ""}>${esc(cta)} &rarr;</a></li>`).join("")}</ul></section>`;
+}
+
+function render(ctx) {
+  const c = evidenceCounts({ entries: ctx.entries, behaviour: ctx.behaviour, answers: ctx.answerDoc });
+  const rows = buildRows(ctx);
+  const scanFw = new Set(ctx.entries.map((e) => e.firmware).filter(Boolean)).size;
+  const untested = rows.filter((r) => r.tested.untested && r.says.kind !== "none").map((r) => r.need.toLowerCase());
+  const rating = ownerRating(ctx.answerDoc);
+  const fw = new Set([...ctx.entries.map((e) => e.firmware).filter(Boolean), ...Object.keys((ctx.answerDoc || {}).by_firmware || {})]);
+  const typeWords = [ctx.typeLabel, ctx.power === "battery" ? "Battery powered" : ctx.power === "mains" ? "Mains powered" : "", ctx.isRemote && ctx.buttonCount > 1 ? `${ctx.buttonCount} buttons` : ""].filter(Boolean).join(" · ");
+  const img = deviceImageUrl(ctx.model);
+  const fileUrl = `https://github.com/${CAPABILITY_DB_REPO}/blob/main/data/${slugify(ctx.manufacturer)}/${slugify(ctx.model)}.json`;
+  const links = [];
+  ctx.issues.forEach((i) => (i.links || []).forEach((l) => links.push(l)));
+  document.title = `${ctx.manufacturer} ${ctx.model} - Zigbee Capabilities`;
+
+  $("device-body").innerHTML = `
+    <nav class="crumbs small muted"><a href="devices.html">Devices</a> › ${esc(ctx.manufacturer)} › ${esc(ctx.model)}</nav>
+    <header class="dev-head">
+      ${img ? `<img class="dev-photo" src="${esc(img)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('div'),{className:'dev-photo dev-photo-none'}))">` : `<div class="dev-photo dev-photo-none"></div>`}
+      <div class="dev-title">
+        <h1>${esc(ctx.manufacturer)} ${esc(ctx.model)}</h1>
+        ${typeWords ? `<p class="muted">${esc(typeWords)}</p>` : ""}
+        <p class="dev-meta">${ownerRatingHtml(rating) || `<span class="muted">No owner ratings yet</span>`}
+          <span class="muted">${fw.size ? `Firmware seen: ${esc([...fw].join(", "))}` : "Firmware not recorded"}</span></p>
+      </div>
+    </header>
+
+    ${onlyOlderData(ctx.entries) ? `<div class="notice">All we have for this device comes from older scans that don't include firmware details, device type and more. If you have one, please <a href="contribute.html">share a new scan</a> so we can fill these in.</div>` : ""}
+
+    <nav class="sec-nav small"><a href="#summary">Summary</a> <a href="#firmware">By firmware</a> <a href="#scans">Scan details</a> <a href="#owners">Owner reports</a> <a href="#tests">Binding tests</a> <a href="#problems">Problems</a> <a href="#links">Links</a></nav>
+
+    <section class="ev-summary" id="summary">
+      <h2 class="sr-only">Evidence</h2>
+      <div class="ev-tiles">
+        <a class="ev-tile" href="#scans"><strong>${plural(c.scans, "scan")}</strong><span>What it declares it can do${scanFw ? `, on ${plural(scanFw, "firmware version")}` : ", firmware not recorded"}</span></a>
+        <a class="ev-tile" href="#tests"><strong>${plural(c.tests, "binding test")}</strong><span>Whether direct or group control actually worked</span></a>
+        <a class="ev-tile" href="#owners"><strong>${plural(c.reports, "owner report")}</strong><span>How it behaves in everyday use</span></a>
+      </div>
+      ${c.conflicting ? `<p class="notice small">Some scans of this device disagree with each other about what it declares. The scan details below show which.</p>` : ""}
+      <p class="small muted">Each answer below says what it rests on. Few submissions means an answer can still change.</p>
+    </section>
+
+    ${helpPromptsHtml(ctx, c)}
+
+    ${ctx.issues.length ? `<section class="issues-panel"><strong>${plural(ctx.issues.length, "observed problem")}</strong> <a href="#problems">see below</a></section>` : ""}
+
+    <section>
+      <div class="sec-head"><h2>What this device can do</h2><a href="${esc(fileUrl)}" target="_blank" rel="noopener">View the raw data</a></div>
+      <p class="hint"><strong>The device says</strong> is what it reported about itself when it was scanned. <strong>Tested in homes</strong> is what owners and binding tests found. A device can say it supports something that doesn't work in practice, so both matter.</p>
+      ${rows.length ? `<div class="cap-table">${rows.map(rowHtml).join("")}</div>` : `<p class="muted">Nothing recorded yet.</p>`}
+      ${untested.length ? `<p class="hint">Nobody has tested yet: ${esc(untested.join("; "))}. <a href="${esc(ISSUE_FORM_URL)}" target="_blank" rel="noopener">Share what you found</a></p>` : ""}
+    </section>
+
+    <section id="firmware">
+      <h2>By firmware</h2>
+      <p class="hint">What was recorded on each firmware version, newest first.</p>
+      ${byFirmwareHtml(ctx)}
+    </section>
+
+    <section id="scans">
+      <h2>Scan details <span class="muted small">what the device says about itself</span></h2>
+      ${ctx.entries.length ? `${deviceOverviewHtml(ctx.entries)}${goodForHtml(useCaseTags(ctx.entries))}
+        <details class="tech"><summary><strong>Every capability the scans recorded</strong></summary>${capabilitiesGroupsHtml(ctx.entries)}</details>
+        <details class="tech"><summary><strong>Per endpoint</strong></summary>${technicalHtml(ctx)}</details>
+        <p class="small"><a href="${esc(fileUrl)}" target="_blank" rel="noopener">Device data (JSON)</a> · <a href="devices.html?manufacturer=${encodeURIComponent(ctx.manufacturer)}&model=${encodeURIComponent(ctx.model)}#compare-section">Compare two firmware versions command by command</a></p>`
+        : `<p class="muted">Nobody has shared a scan of this device yet. <a href="contribute.html">How to share one</a></p>`}
+    </section>
+
+    <section id="owners">
+      <h2>Owner reports <span class="muted small">what people found using it</span></h2>
+      ${ctx.answerDoc ? deviceAnswersHtml(ctx.answerDoc, ctx.Q) : `<p class="muted">Nobody has answered yet. <a href="${esc(ISSUE_FORM_URL)}" target="_blank" rel="noopener">Be the first</a></p>`}
+    </section>
+
+    <section id="tests">
+      <h2>Binding tests</h2>
+      ${bindingTestsHtml(ctx.behaviour) || `<p class="muted">Nobody has shared a binding test yet. ZHA Bindings Manager's <strong>Set up what this controls...</strong> offers to share one when it finishes.</p>`}
+    </section>
+
+    <section id="problems">
+      <h2>Observed problems</h2>
+      ${ctx.issues.length ? `<ul class="issue-list">${ctx.issues.map((i) => issueHtml(i)).join("")}</ul><p class="small"><a href="insights.html#${esc(ctx.key)}">See this device in Real-world insights</a></p>` : `<p class="muted">Nobody has reported a problem. That doesn't mean there are none.</p>`}
+    </section>
+
+    <section id="links">
+      <h2>Links</h2>
+      ${externalReferencesHtml(ctx.references, ctx.manufacturer) || `<p class="muted small">No Blakadder or manufacturer page found yet.</p>`}
+      ${links.length ? `<p>Related discussions:</p><ul class="plain-list">${links.map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a></li>`).join("")}</ul>` : ""}
+      <p><button type="button" class="btn-copy" id="copy-md">Copy a summary for a bug report</button> <span class="small muted" id="copy-status"></span></p>
+      <p class="small">Something wrong on this page, such as a broken link or wrong information? <a href="${esc(reportUrl(ctx))}" target="_blank" rel="noopener">Report a problem</a></p>
+    </section>`;
+
+  $("copy-md").addEventListener("click", async () => {
+    try {
+      await navigator.clipboard.writeText(markdownSummary(ctx, rows, c));
+      $("copy-status").textContent = "Copied, in Markdown for GitHub.";
+    } catch (e) {
+      $("copy-status").textContent = "Couldn't copy here.";
+    }
+  });
+}
+
+
+// A static device page (d/<maker>/<model>.html) names its device on
+// #device-body; the dynamic page takes it from the address.
+const ROOT = new URL(".", import.meta.url);
+
+// Links in the rendered page are written relative to the site root, so on a
+// static page one or two folders down they're re-pointed at the root.
+function fixRelativeLinks(el) {
+  if (new URL(".", location.href).href === ROOT.href) return;
+  el.querySelectorAll("a[href], img[src]").forEach((n) => {
+    const attr = n.tagName === "IMG" ? "src" : "href";
+    const v = n.getAttribute(attr);
+    if (!v || /^(#|[a-z]+:|\/)/i.test(v)) return;
+    n.setAttribute(attr, new URL(v, ROOT).href);
+  });
+}
+
+async function init() {
+  const p = new URLSearchParams(location.search);
+  const body = $("device-body");
+  const manufacturer = p.get("manufacturer") || body.dataset.manufacturer || "";
+  const model = p.get("model") || body.dataset.model || "";
+  if (STATIC_PAGES && p.get("manufacturer") && p.get("model")) {
+    const link = document.querySelector('link[rel="canonical"]') || document.head.appendChild(Object.assign(document.createElement("link"), { rel: "canonical" }));
+    link.href = new URL(staticDevicePath(p.get("manufacturer"), p.get("model")), ROOT).href;
+  }
+  const key = `${slugify(manufacturer)}/${slugify(model)}`;
+  let index;
+  try {
+    index = await fetchCapabilityIndex();
+  } catch (e) {
+    $("device-body").innerHTML = `<p class="muted">Couldn't load the database (${esc(e.message || e)}). Try reloading.</p>`;
+    return;
+  }
+  const entries = index.filter((e) => e.manufacturer_slug === slugify(manufacturer) && e.model_slug === slugify(model));
+  const [Q, answersAll, behaviourAll, known] = await Promise.all([
+    fetchQuestions().catch(() => null),
+    fetchAnswersDoc().catch(() => ({})),
+    fetchBehaviour().catch(() => ({})),
+    fetchKnownIssues().catch(() => ({ devices: {} })),
+  ]);
+  const answerDoc = answersAll[key] || null;
+  const behaviour = behaviourAll[key] || null;
+  if (!entries.length && !answerDoc && !behaviour) {
+    $("device-body").innerHTML = `<h1>${esc(manufacturer)} ${esc(model)}</h1><p>Nobody has shared anything about this device yet.</p>
+      <p><a class="btn" href="contribute.html">Be the first</a></p>`;
+    fixRelativeLinks(body);
+    return;
+  }
+  const first = entries[0] || answerDoc || behaviour || {};
+  const ctx = makeCtx({ manufacturer: first.manufacturer || manufacturer, model: first.model || model, entries, answerDoc, behaviour, Q });
+  ctx.key = key;
+  ctx.answerDoc = answerDoc;
+  ctx.issues = ((known.devices || {})[key] || {}).issues || [];
+  ctx.references = (entries[0] || {}).references || null;
+  render(ctx);
+  fixRelativeLinks(body);
+}
+
+init();
