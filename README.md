@@ -37,11 +37,30 @@ firmware, since capability can change between firmware versions):
   used (e.g. zha_toolkit version, zigpy version if known), so a record can
   be judged against known fixes rather than treated as timeless truth.
 
+Since schema 2 (ZHA Bindings Manager 1.14.0), every submission (scans,
+binding tests, device answers, network reports) also carries:
+
+- **`installation_id`** — 16 random hex characters, made once per Home
+  Assistant install (per browser without the integration). Not derived from
+  any address; it only links one home's submissions, so the site can count
+  homes rather than submissions.
+- **`environment`** — system (`zha`), Home Assistant and zigpy versions,
+  radio type, the coordinator's make, model and firmware, and the card and
+  integration versions.
+
+Scans also add `identity.registry_firmware` (the firmware Home Assistant's
+device registry holds, used when the scan couldn't read it), `device` (role,
+power source, manufacturer code, quirk class name) and, when known,
+`observed` (a binding summary with counts and the makes and models of bound
+devices only, and whether the device uses the coordinator as its update
+server). See `.github/scripts/context.cjs` for exactly what's kept.
+
 ## What's deliberately excluded
 
-No IEEE address, no entity IDs, no area/room names, no network topology or
-binding data, and nothing else that identifies a specific installation or
-person. This dataset describes what a device *model* can do — never
+No IEEE or network address, no entity IDs, no area/room names, no network
+topology, no names or addresses of bound devices, and nothing else that
+identifies a specific installation or person. The installation ID links one
+home's submissions together but says nothing about the home. This dataset describes what a device *model* can do — never
 anything about a specific device owner's network. Submissions containing
 anything beyond device-capability data will be rejected.
 

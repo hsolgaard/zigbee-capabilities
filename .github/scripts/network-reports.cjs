@@ -10,10 +10,16 @@
 //   network: { devices, routers, end_devices },
 //   devices: [{ id: "d1", manufacturer, model, firmware, power, role,
 //               address_changes, changes: [{ after_hours, seen }] }],
-//   pairs: [{ remote, light, presses, followed, missed }],
+//   pairs: [{ remote, light, presses, followed, missed,
+//             presses_after_change, missed_after_change }],   (schema 2)
 //   misses: [{ remote, light, hours_since_last_ok, address_changed_since_last_ok, binding_in_last_read }] }
+// Schema 2 (1.14.0+) adds installation_id and environment (see context.cjs)
+// and, per pair, the presses made after the light's address had changed
+// since its last followed press, so misses after a change have a denominator.
 // No IEEE or network addresses, names, areas or times of day.
 "use strict";
+
+const { cleanContext } = require("./context.cjs");
 
 const str = (v, n = 80) => (typeof v === "string" ? v.trim().slice(0, n) : "");
 const int = (v, max = 1e6) => (Number.isInteger(v) && v >= 0 && v <= max ? v : null);
@@ -31,7 +37,8 @@ function validate(input) {
   const net = input.network || {};
   const record = {
     kind: "network_report",
-    schema: 1,
+    schema: input.schema === 2 ? 2 : 1,
+    ...cleanContext(input),
     card_version: str(input.card_version, 30),
     period: { days: num((input.period || {}).days) },
     system: str(input.system, 20) || "zha",
@@ -62,7 +69,12 @@ function validate(input) {
   const known = (id) => typeof id === "string" && ids.has(id);
   for (const p of (Array.isArray(input.pairs) ? input.pairs : []).slice(0, 2000)) {
     if (!p || !known(p.remote) || !known(p.light)) continue;
-    record.pairs.push({ remote: p.remote, light: p.light, presses: int(p.presses) || 0, followed: int(p.followed) || 0, missed: int(p.missed) || 0 });
+    const pair = { remote: p.remote, light: p.light, presses: int(p.presses) || 0, followed: int(p.followed) || 0, missed: int(p.missed) || 0 };
+    if (int(p.presses_after_change) != null) {
+      pair.presses_after_change = Math.min(int(p.presses_after_change), pair.presses);
+      pair.missed_after_change = Math.min(int(p.missed_after_change) || 0, pair.presses_after_change);
+    }
+    record.pairs.push(pair);
   }
   for (const m of (Array.isArray(input.misses) ? input.misses : []).slice(0, 500)) {
     if (!m || !known(m.remote) || !known(m.light)) continue;
@@ -85,10 +97,14 @@ function validate(input) {
  *    by_model: { "<manufacturer>|<model>": { devices, devices_with_changes, address_changes,
  *                by_firmware: { fw: { devices, devices_with_changes, address_changes } } } },
  *    misses: { total, address_changed_before: n, binding_in_table: n },
- *    remotes: { "<manufacturer>|<model>": { presses, missed, missed_after_address_change } } }
+ *    remotes: { "<manufacturer>|<model>": { presses, missed, missed_after_address_change,
+ *               presses_after_address_change, homes } } }
+ *  presses_after_address_change only counts schema 2 reports, which record it;
+ *  homes counts distinct installation IDs (schema 2 only).
  */
 function summarise(reports) {
   const out = { reports: 0, by_coordinator: {}, by_model: {}, misses: { total: 0, address_changed_before: 0, binding_in_table: 0 }, remotes: {} };
+  const homeIds = {};
   for (const r of reports || []) {
     if (!r || r.kind !== "network_report") continue;
     out.reports++;
@@ -116,6 +132,8 @@ function summarise(reports) {
       const t = (out.remotes[rk] = out.remotes[rk] || { presses: 0, missed: 0, missed_after_address_change: 0 });
       t.presses += p.presses;
       t.missed += p.missed;
+      if (p.presses_after_change != null) t.presses_after_address_change = (t.presses_after_address_change || 0) + p.presses_after_change;
+      if (r.installation_id) (homeIds[rk] = homeIds[rk] || new Set()).add(r.installation_id);
     }
     for (const x of r.misses) {
       out.misses.total++;
@@ -128,6 +146,7 @@ function summarise(reports) {
       }
     }
   }
+  Object.entries(homeIds).forEach(([rk, ids]) => out.remotes[rk] && (out.remotes[rk].homes = ids.size));
   const sortObj = (o) => Object.fromEntries(Object.keys(o).sort().map((k) => [k, o[k]]));
   out.by_coordinator = sortObj(out.by_coordinator);
   out.by_model = sortObj(out.by_model);

@@ -232,6 +232,28 @@ jobs:
             record.provenance = { ...(record.provenance || {}), source_issue: issue.number };
             if (isDeviceAnswers && !record.provenance.submitted_at) record.provenance.submitted_at = issue.created_at || null;
 
+            // Schema 2 (ZHA Bindings Manager 1.14.0+): keep only the known
+            // context and device fields, cleaned (see .github/scripts/context.cjs).
+            // Device answers are cleaned by their own validator above.
+            if (!isDeviceAnswers) {
+              const ctxLib = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "context.cjs"));
+              const ctx = ctxLib.cleanContext(record);
+              delete record.installation_id;
+              delete record.environment;
+              Object.assign(record, ctx);
+              if (!isBehaviourReport) {
+                const device = ctxLib.cleanDeviceFacts(record.device);
+                const observed = ctxLib.cleanObserved(record.observed);
+                delete record.device;
+                delete record.observed;
+                if (device) record.device = device;
+                if (observed) record.observed = observed;
+                if (record.identity && typeof record.identity.registry_firmware === "string") {
+                  record.identity.registry_firmware = record.identity.registry_firmware.trim().slice(0, 60);
+                }
+              }
+            }
+
             // Load existing file. Older files written before this data
             // model existed are a bare array of entries; treat that as the
             // observations log and let the recompute below build a fresh
@@ -329,12 +351,17 @@ jobs:
             // already used the single-endpoint shape directly (no
             // `endpoints` array) so nothing already on disk needs migrating
             // by hand.
+            // Firmware read from the device during the scan, else (schema 2) the
+            // version Home Assistant's device registry holds for it.
+            const firmwareOf = (o) => (o.identity || {}).sw_build_id || (o.identity || {}).registry_firmware || null;
             const flattenObservation = (o) => {
               if (Array.isArray(o.endpoints)) {
                 return o.endpoints.map((ep) => ({
                   manufacturer: o.manufacturer,
                   model: o.model,
                   identity: o.identity,
+                  installation_id: o.installation_id,
+                  schema: o.schema,
                   endpoint: ep.endpoint,
                   clusters: ep.scanned ? ep.clusters || {} : {},
                   provenance: o.provenance,
@@ -359,7 +386,7 @@ jobs:
             const flatObservations = existing.observations.flatMap(flattenObservation);
 
             const obsKey = (o) =>
-              `${(o.endpoint || {}).id}|${(o.identity || {}).sw_build_id || "unknown"}`;
+              `${(o.endpoint || {}).id}|${firmwareOf(o) || "unknown"}`;
             const keys = [...new Set(flatObservations.map(obsKey))];
 
             // Snapshot before the recompute so the contributor can be told
@@ -444,8 +471,10 @@ jobs:
 
               capabilities[key] = {
                 endpoint: (first.endpoint || {}).id,
-                firmware: (first.identity || {}).sw_build_id || null,
+                firmware: firmwareOf(first),
                 scan_count: matching.length,
+                installations: new Set(matching.map((o) => o.installation_id).filter((v) => /^[0-9a-f]{16}$/.test(v || ""))).size,
+                schema: Math.max(1, ...matching.map((o) => Number(o.schema) || 1)),
                 last_seen: lastSeen,
                 manufacturer: first.manufacturer,
                 model: first.model,
