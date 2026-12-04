@@ -99715,10 +99715,10 @@
     },
     "endpoint": 1,
     "firmware": "1.0.6",
-    "scan_count": 3,
-    "installations": 0,
-    "schema": 1,
-    "last_seen": "2026-08-22T18:30:36.469Z",
+    "scan_count": 4,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-04T23:23:35.608Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
     "in_clusters": [
@@ -99745,10 +99745,10 @@
             "name": "reset_fact_default",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           }
         ],
-        "commands_received_scan_count": 2,
+        "commands_received_scan_count": 3,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -99810,24 +99810,24 @@
             "name": "identify",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 1,
             "name": "identify_query",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 64,
             "name": "Trigger identify effect",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 2,
+        "commands_received_scan_count": 3,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -99849,45 +99849,45 @@
             "name": "add",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 1,
             "name": "view",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 2,
             "name": "get_membership",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 3,
             "name": "remove",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 4,
             "name": "remove_all",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 5,
             "name": "add_if_identifying",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           }
         ],
-        "commands_received_scan_count": 2,
+        "commands_received_scan_count": 3,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -99909,73 +99909,73 @@
             "name": "Add",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 1,
             "name": "View",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 2,
             "name": "Remove",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 3,
             "name": "Remove all",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 4,
             "name": "Store",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 5,
             "name": "Recall",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 6,
             "name": "Get scene membership",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 64,
             "name": "Enhanced add",
             "present": false,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 65,
             "name": "Enhanced view",
             "present": false,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 66,
             "name": "Copy",
             "present": false,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           }
         ],
-        "commands_received_scan_count": 2,
+        "commands_received_scan_count": 3,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100017,45 +100017,45 @@
             "name": "Off",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 1,
             "name": "On",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 2,
             "name": "Toggle",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 64,
             "name": "Off with effect",
             "present": true,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 65,
             "name": "On with recall global scene",
             "present": false,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           },
           {
             "id": 66,
             "name": "On with timed off",
             "present": false,
             "conflicting": false,
-            "scan_count": 2
+            "scan_count": 3
           }
         ],
-        "commands_received_scan_count": 2,
+        "commands_received_scan_count": 3,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100171,7 +100171,7 @@
         "resolved_source": "zigpy"
       }
     },
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "sonoff",
@@ -100191,10 +100191,10 @@
     },
     "endpoint": 2,
     "firmware": "1.0.6",
-    "scan_count": 2,
-    "installations": 0,
-    "schema": 1,
-    "last_seen": "2026-08-22T18:30:36.469Z",
+    "scan_count": 3,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-04T23:23:35.608Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
     "in_clusters": [
@@ -100217,10 +100217,10 @@
             "name": "Reset to factory defaults",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100282,24 +100282,24 @@
             "name": "Identify",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "Identify query",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 64,
             "name": "Trigger identify effect",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100321,45 +100321,45 @@
             "name": "Add to group",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "View group",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 2,
             "name": "Get group membership",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 3,
             "name": "Remove from group",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 4,
             "name": "Remove from all groups",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 5,
             "name": "Add to group if identifying",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100381,73 +100381,73 @@
             "name": "Add",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "View",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 2,
             "name": "Remove",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 3,
             "name": "Remove all",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 4,
             "name": "Store",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 5,
             "name": "Recall",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 6,
             "name": "Get scene membership",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 64,
             "name": "Enhanced add",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 65,
             "name": "Enhanced view",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 66,
             "name": "Copy",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100489,45 +100489,45 @@
             "name": "Off",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "On",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 2,
             "name": "Toggle",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 64,
             "name": "Off with effect",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 65,
             "name": "On with recall global scene",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 66,
             "name": "On with timed off",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100553,7 +100553,7 @@
         "attributes_confirmed": []
       }
     },
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "sonoff",
@@ -100573,10 +100573,10 @@
     },
     "endpoint": 3,
     "firmware": "1.0.6",
-    "scan_count": 2,
-    "installations": 0,
-    "schema": 1,
-    "last_seen": "2026-08-22T18:30:36.469Z",
+    "scan_count": 3,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-04T23:23:35.608Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
     "in_clusters": [
@@ -100600,10 +100600,10 @@
             "name": "Reset to factory defaults",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100665,24 +100665,24 @@
             "name": "Identify",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "Identify query",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 64,
             "name": "Trigger identify effect",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100704,45 +100704,45 @@
             "name": "Add to group",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "View group",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 2,
             "name": "Get group membership",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 3,
             "name": "Remove from group",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 4,
             "name": "Remove from all groups",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 5,
             "name": "Add to group if identifying",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100764,73 +100764,73 @@
             "name": "Add",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "View",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 2,
             "name": "Remove",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 3,
             "name": "Remove all",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 4,
             "name": "Store",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 5,
             "name": "Recall",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 6,
             "name": "Get scene membership",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 64,
             "name": "Enhanced add",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 65,
             "name": "Enhanced view",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 66,
             "name": "Copy",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100872,45 +100872,45 @@
             "name": "Off",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "On",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 2,
             "name": "Toggle",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 64,
             "name": "Off with effect",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 65,
             "name": "On with recall global scene",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 66,
             "name": "On with timed off",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100948,7 +100948,7 @@
         "attributes_confirmed": []
       }
     },
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "sonoff",
@@ -100968,10 +100968,10 @@
     },
     "endpoint": 242,
     "firmware": "1.0.6",
-    "scan_count": 2,
-    "installations": 0,
-    "schema": 1,
-    "last_seen": "2026-08-22T18:30:36.469Z",
+    "scan_count": 3,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-04T23:23:35.608Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
     "in_clusters": [],
@@ -100979,7 +100979,7 @@
       "0x0021"
     ],
     "clusters": {},
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "sonoff",
