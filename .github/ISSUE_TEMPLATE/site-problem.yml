@@ -1,0 +1,31 @@
+name: Report a problem with the website
+description: A broken link, wrong information, or a page that doesn't work on zigbee.solgaard.uk.
+title: "[Site problem] "
+labels: ["site-problem"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The address of the page, if you have it.
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      description: Manufacturer and model, if it's about one device.
+  - type: dropdown
+    id: problem
+    attributes:
+      label: What's wrong?
+      options:
+        - A link is broken or goes to the wrong page
+        - Information about a device looks wrong
+        - The page doesn't work or looks broken
+        - Something else
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What you expected and what you saw. Please don't include addresses, names or anything about your home.

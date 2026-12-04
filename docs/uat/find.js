@@ -1,16 +1,16 @@
 // -----------------------------------------------------------------------
 // Find the Right Device (docs/find.html)
 // -----------------------------------------------------------------------
-// Plain-DOM rendering, no framework — same pattern as app.js/review.js/
+// Plain-DOM rendering, no framework - same pattern as app.js/review.js/
 // clusters.js. Both "Ask in plain English" and "Build your search" funnel
 // into the exact same structured requirements object and the exact same
-// matchGuidedSearch() call from capexplorer.js — per the PRD's core
+// matchGuidedSearch() call from capexplorer.js - per the PRD's core
 // principle ("AI interprets the question. Community scan evidence answers
 // it."), and per this Phase 1/2 build, there is no AI here at all yet:
 // the NL box runs parseNaturalLanguageQuery()'s deterministic rules only.
 // A future Phase 3 (Cloudflare Workers AI fallback for what those rules
 // can't confidently resolve) would replace parseNaturalLanguageQuery()'s
-// role here, not matchGuidedSearch()'s — see the Rollout Plan project doc.
+// role here, not matchGuidedSearch()'s - see the Rollout Plan project doc.
 import {
   fetchCapabilityIndex,
   matchGuidedSearch,
@@ -46,7 +46,7 @@ function formatDate(iso) {
 
 // Plain-English names for the only three clusters either the guided wizard
 // or parseNaturalLanguageQuery's rules ever ask about (see NL_RULES and
-// FIND_GOAL_OPTIONS in capexplorer.js) — kept here, not derived from the
+// FIND_GOAL_OPTIONS in capexplorer.js) - kept here, not derived from the
 // community data, since a requirement chip needs a name before any device
 // evidence exists to name it from.
 const CLUSTER_NAMES = {
@@ -70,7 +70,7 @@ const wizard = {
 // ---- NL mode state ----
 // A plain object (not tied to any input control) so a chip removed after
 // parsing can be edited independently of the text the user actually typed
-// — re-running parseNaturalLanguageQuery() on removal would just resurrect
+// - re-running parseNaturalLanguageQuery() on removal would just resurrect
 // whatever the text still says.
 let nlRequirements = null;
 
@@ -92,7 +92,7 @@ function requirementsToChips(req) {
     const name = CLUSTER_NAMES[c.id] || c.id;
     chips.push({
       key: `cluster:${c.id}`,
-      label: c.direction === "output" ? `${name} — Output (direct control)` : name,
+      label: c.direction === "output" ? `${name} - Output (direct control)` : name,
     });
   });
   if (req.anyOutput) chips.push({ key: "anyOutput", label: "Can control another device directly" });
@@ -134,7 +134,7 @@ function hasAnyHardFilter(req) {
 // ---- Removing a chip ----
 // Guided mode: mutate the underlying wizard state (and sync the visible
 // controls) so the wizard and the chip list can never disagree with each
-// other. NL mode: there's no control to sync — just drop the field from
+// other. NL mode: there's no control to sync - just drop the field from
 // the standalone parsed-requirements object.
 function removeChip(key) {
   if (mode === "guided") {
@@ -244,7 +244,7 @@ function evidenceListHtml(clusterEvidence, m) {
       const name = CLUSTER_NAMES[c.req.id] || c.req.id;
       const wantLabel = c.req.direction === "output" ? `${name}, sent to another device` : name;
       const st = requirementStatus(c, m);
-      return `<li class="${st.cls}"><span class="req-mark" aria-hidden="true">${st.mark}</span> ${escapeHtml(wantLabel)} <span class="muted">— ${escapeHtml(st.text)}</span></li>`;
+      return `<li class="${st.cls}"><span class="req-mark" aria-hidden="true">${st.mark}</span> ${escapeHtml(wantLabel)} <span class="muted">- ${escapeHtml(st.text)}</span></li>`;
     })
     .join("")}</ul>`;
 }
@@ -274,7 +274,7 @@ function resultCardHtml(m) {
     m.channelCount != null ? `<p class="find-result-power muted">Channels confirmed: ${m.channelCount}</p>` : "";
   return `
     <div class="device-card" data-key="${escapeHtml(key)}">
-      <div class="device-card-header"><a href="${escapeHtml(deviceUrl(m.manufacturer, m.model))}">${escapeHtml(m.manufacturer || "—")} ${escapeHtml(m.model || "—")}</a></div>
+      <div class="device-card-header"><a href="${escapeHtml(deviceUrl(m.manufacturer, m.model))}">${escapeHtml(m.manufacturer || "-")} ${escapeHtml(m.model || "-")}</a></div>
       <div class="trust-panel">
         ${evidenceBadgeHtml(evidenceCounts({ entries: m.entries, behaviour: BEHAVIOUR[deviceKeyOf(m)], answers: ANSWERS[deviceKeyOf(m)] }))}
       </div>
@@ -305,7 +305,7 @@ function runMatch(req) {
     noResultsEl.hidden = false;
     noResultsEl.innerHTML = `<div class="empty-search">
       <p>None of the devices currently in the community database have observations confirming all of these requirements.</p>
-      <p class="muted">This does not mean no Zigbee device supports them — only that we don't currently have the
+      <p class="muted">This does not mean no Zigbee device supports them - only that we don't currently have the
         community evidence. Try removing a requirement above, or contribute a scan if you already own a device you
         think should match.</p>
       <a class="btn" href="index.html#contribute">Contribute</a>
@@ -321,7 +321,7 @@ function runMatch(req) {
   const hasOutputReq = (req.clusters || []).some((c) => c.direction === "output") || req.anyOutput;
   outputCaveatEl.innerHTML = hasOutputReq
     ? `"Output" below reflects what each device's own Zigbee signature declares, not an independently tested
-       behavior — accurate for the large majority of devices, but occasionally a device declares a capability its
+       behavior - accurate for the large majority of devices, but occasionally a device declares a capability its
        hardware doesn't actually use. <a href="clusters.html">More on Input vs Output &rarr;</a>`
     : "";
   fullEl.innerHTML = full.map(resultCardHtml).join("");
@@ -439,7 +439,7 @@ function handleNlSubmit() {
   const parsed = parseNaturalLanguageQuery(text);
   if (!hasAnyHardFilter(parsed.requirements)) {
     feedbackEl.innerHTML = `<p class="hint">We couldn't confidently match anything specific in that description. Try
-      rephrasing with a capability like "dim", "switch on/off", "colour", or "measure power" — or use
+      rephrasing with a capability like "dim", "switch on/off", "colour", or "measure power" - or use
       <button type="button" class="find-linklike" id="find-switch-to-guided">Build your search</button> instead.</p>`;
     document.getElementById("find-switch-to-guided").addEventListener("click", () => setMode("guided"));
     nlRequirements = null;
