@@ -303,7 +303,7 @@
       "buy_candidate": null
     },
     "IKEA of Sweden|TRADFRI bulb E14 WS opal 400lm": {
-      "searched_at": "2026-11-05",
+      "searched_at": "2026-12-04",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -348,7 +348,7 @@
       "buy_candidate": null
     },
     "IKEA of Sweden|TRADFRI bulb E27 WS�opal 980lm": {
-      "searched_at": "2026-11-05",
+      "searched_at": "2026-12-04",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -551,7 +551,7 @@
       "buy_candidate": null
     },
     "LEDVANCE|P40 TW Value": {
-      "searched_at": "2026-11-05",
+      "searched_at": "2026-12-04",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -606,7 +606,7 @@
       "buy_candidate": null
     },
     "Nordtronic A/S|BoxDIMZ 98425031": {
-      "searched_at": "2026-11-05",
+      "searched_at": "2026-12-04",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -689,7 +689,7 @@
       "buy_candidate": null
     },
     "Schneider Electric|W599501": {
-      "searched_at": "2026-11-05",
+      "searched_at": "2026-12-04",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -709,7 +709,7 @@
       "buy_candidate": null
     },
     "Shyugj|Dimmer-Switch-ZB3.0": {
-      "searched_at": "2026-11-05",
+      "searched_at": "2026-12-04",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -828,7 +828,7 @@
       "buy_candidate": null
     },
     "SONOFF|SNZB-03PR2": {
-      "searched_at": "2026-11-05",
+      "searched_at": "2026-12-04",
       "manufacturer_candidate": {
         "url": "https://sonoff.tech/en-us/products/sonoff-senseguard-motion-gen2-zigbee-motion-sensor-snzb-03pr2",
         "title": "SONOFF SenseGuard Motion Gen2 Zigbee Motion Sensor - SNZB-03PR2",
@@ -1210,5 +1210,5 @@
     },
     "https://expo.tuya.com/product/897026": null
   },
-  "generated_at": "2026-12-03T22:36:06.208Z"
+  "generated_at": "2026-12-04T23:22:56.346Z"
 }
