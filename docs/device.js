@@ -1,12 +1,12 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.04";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.04";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.04";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.04";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml } from "./issues-data.js?v=2026.12.04";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.04";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.04-2";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.04-2";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.04-2";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.04-2";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml } from "./issues-data.js?v=2026.12.04-2";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.04-2";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -16,7 +16,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=2026.12.04";
+} from "./evidence.js?v=2026.12.04-2";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -181,6 +181,8 @@ function render(ctx) {
   const c = evidenceCounts({ entries: ctx.entries, behaviour: ctx.behaviour, answers: ctx.answerDoc });
   const rows = buildRows(ctx);
   const scanFw = new Set(ctx.entries.map((e) => e.firmware).filter(Boolean)).size;
+  // Schema 2: distinct homes behind anything shared about this device.
+  const homes = Math.max(0, ...ctx.entries.map((e) => e.homes || 0));
   const untested = rows.filter((r) => r.tested.untested && r.says.kind !== "none").map((r) => r.need.toLowerCase());
   const rating = ownerRating(ctx.answerDoc);
   const fw = new Set([...ctx.entries.map((e) => e.firmware).filter(Boolean), ...Object.keys((ctx.answerDoc || {}).by_firmware || {})]);
@@ -203,14 +205,14 @@ function render(ctx) {
       </div>
     </header>
 
-    ${onlyOlderData(ctx.entries) ? `<div class="notice">All we have for this device comes from older scans that don't include firmware details, device type and more. If you have one, please <a href="contribute.html">share a new scan</a> so we can fill these in.</div>` : ""}
+    ${onlyOlderData(ctx.entries) ? `<div class="notice">All we have for this device comes from older scans, which don't record firmware for every device, what it runs on, or how many homes they come from. If you have one, please <a href="contribute.html#scan">share a new scan</a> with ZHA Bindings Manager 1.14 or later so we can fill these in.</div>` : ""}
 
     <nav class="sec-nav small"><a href="#summary">Summary</a> <a href="#firmware">By firmware</a> <a href="#scans">Scan details</a> <a href="#owners">Owner reports</a> <a href="#tests">Binding tests</a> <a href="#problems">Problems</a> <a href="#links">Links</a></nav>
 
     <section class="ev-summary" id="summary">
       <h2 class="sr-only">Evidence</h2>
       <div class="ev-tiles">
-        <a class="ev-tile" href="#scans"><strong>${plural(c.scans, "scan")}</strong><span>What it declares it can do${scanFw ? `, on ${plural(scanFw, "firmware version")}` : ", firmware not recorded"}</span></a>
+        <a class="ev-tile" href="#scans"><strong>${plural(c.scans, "scan")}</strong><span>What it declares it can do${scanFw ? `, on ${plural(scanFw, "firmware version")}` : ", firmware not recorded"}${homes ? `. From at least ${plural(homes, "home")}` : ""}</span></a>
         <a class="ev-tile" href="#tests"><strong>${plural(c.tests, "binding test")}</strong><span>Whether direct or group control actually worked</span></a>
         <a class="ev-tile" href="#owners"><strong>${plural(c.reports, "owner report")}</strong><span>How it behaves in everyday use</span></a>
       </div>
