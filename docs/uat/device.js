@@ -1,10 +1,11 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { fetchCapabilityIndex, slugify, powerSourceEvidence } from "./capexplorer.js";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js";
 import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js";
 import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL } from "./issues-data.js";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml } from "./issues-data.js";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -252,7 +253,7 @@ function technicalHtml(ctx) {
     if (e.firmware) x.fw.add(e.firmware);
   });
   const name = (c) => `${capabilityOutcomePhrase(c, ((ctx.entries.find((e) => (e.clusters || {})[c]) || {}).clusters || {})[c]?.name, ctx.manufacturer)} ${c}`;
-  const list = (s) => [...s].sort((a, b) => hexNum(a) - hexNum(b)).map(name).join(", ") || "—";
+  const list = (s) => [...s].sort((a, b) => hexNum(a) - hexNum(b)).map(name).join(", ") || "-";
   const rows = [...eps.entries()].sort((a, b) => a[0] - b[0]).map(([ep, x]) =>
     `<tr><td>${ep}</td><td>${esc(list(x.out))}</td><td>${esc(list(x.in))}</td><td>${x.scans}</td><td>${esc([...x.fw].join(", ") || "not recorded")}</td></tr>`).join("");
   return `<p class="hint">Everything the scans recorded, per endpoint. <strong>Sends</strong> means it can control another device with that cluster; <strong>receives</strong> means it can be controlled with it, or reports over it.</p>
@@ -276,6 +277,92 @@ function markdownSummary(ctx, rows, c) {
   return lines.join("\n");
 }
 
+
+// ---- By firmware ----
+
+const CONTROL = { "0x0006": "on/off", "0x0008": "dimming", "0x0300": "colour", "0x0005": "scenes", "0x0102": "blinds" };
+
+function firmwareRows(ctx) {
+  const rows = new Map();
+  const row = (fw) => {
+    const k = fw || "";
+    if (!rows.has(k)) rows.set(k, { fw: k, scans: 0, sends: new Map(), tests: [], answers: null, problems: [] });
+    return rows.get(k);
+  };
+  const perFw = new Map();
+  ctx.entries.forEach((e) => {
+    const r = row(e.firmware);
+    perFw.set(r.fw, Math.max(perFw.get(r.fw) || 0, e.scan_count || 0));
+    (e.out_clusters || []).forEach((c) => {
+      if (!CONTROL[c]) return;
+      if (!r.sends.has(c)) r.sends.set(c, new Set());
+      r.sends.get(c).add(Number(e.endpoint));
+    });
+  });
+  perFw.forEach((n, fw) => (row(fw).scans = n));
+  ["direct_binding", "group_binding"].forEach((k) => {
+    Object.entries(((ctx.behaviour || {})[k] || {}).by_firmware || {}).forEach(([fw, counts]) => {
+      const total = Object.values(counts).reduce((a, b) => a + b, 0);
+      const works = counts.works || 0;
+      row(fw).tests.push({ kind: works === total ? "good" : works ? "warn" : "bad", text: `${k === "direct_binding" ? "Direct" : "Group"} binding: ${Object.entries(counts).map(([r, n]) => `${RESULT_LABEL[r] || r} ${n}`).join(", ")}` });
+    });
+  });
+  Object.entries((ctx.answerDoc || {}).by_firmware || {}).forEach(([fw, entry]) => (row(fw).answers = entry));
+  ctx.issues.forEach((i) => (i.firmware || []).filter((f) => f.bad > 0).forEach((f) => row(f.firmware).problems.push(i.title)));
+  return [...rows.values()].sort((a, b) => {
+    if (!a.fw) return 1;
+    if (!b.fw) return -1;
+    const c = compareFirmwareStrings(b.fw, a.fw);
+    return c === null ? String(b.fw).localeCompare(String(a.fw)) : c;
+  });
+}
+
+function answersBrief(ctx, entry) {
+  if (!entry) return "";
+  const parts = [];
+  const totals = {};
+  Object.values(entry.by_use || {}).forEach((u) => Object.entries(u.answers || {}).forEach(([q, counts]) => {
+    totals[q] = totals[q] || {};
+    Object.entries(counts).forEach(([a, n]) => (totals[q][a] = (totals[q][a] || 0) + n));
+  }));
+  ["update_changed", "direct_control", "press_sends", "presses_arrive", "stays_connected"].forEach((q) => {
+    if (!totals[q]) return;
+    const [top] = Object.entries(totals[q]).sort((x, y) => y[1] - x[1]);
+    const qText = ((ctx.Q.questions || []).find((x) => x.id === q) || {}).text || q;
+    parts.push(`${qText} ${answerLabel(ctx.Q, q, top[0])}`);
+  });
+  return `${plural(entry.total || 0, "owner")}: ${parts.join(" · ")}`;
+}
+
+function byFirmwareHtml(ctx) {
+  const rows = firmwareRows(ctx);
+  if (!rows.length) return `<p class="muted">Nothing recorded yet.</p>`;
+  const noFw = rows.find((r) => !r.fw && r.scans);
+  const formats = new Set(rows.filter((r) => r.fw).map((r) => (/^0x/i.test(r.fw) ? "hex" : "dotted")));
+  const notes = [];
+  if (noFw) notes.push(`${plural(noFw.scans, "scan")} of this device didn't record which firmware it was on, so what changed between versions can only come from binding tests and owners' answers. New scans will always record it.`);
+  if (formats.size > 1) notes.push("Firmware is written two ways here (like 1.1.0 and 0x00001100) because different tools report it differently, so one version can appear twice.");
+  notes.push("A difference between rows usually comes from different homes, so it's an observation, not proof the update caused it.");
+  const body = rows.map((r) => {
+    const sends = [...r.sends.entries()].map(([c, eps]) => `${CONTROL[c]} (${[...eps].sort((a, b) => a - b).join(", ")})`).join(", ");
+    return `<tr>
+      <td><strong>${r.fw ? esc(r.fw) : "Not recorded"}</strong></td>
+      <td>${r.scans ? `${plural(r.scans, "scan")}${sends ? `<br><span class="small">Can control others: ${esc(sends)}</span>` : ""}` : `<span class="muted">No scan</span>`}</td>
+      <td>${r.tests.length ? r.tests.map((t) => chip(t.kind, t.text)).join("<br>") : `<span class="muted">None</span>`}</td>
+      <td>${r.answers ? esc(answersBrief(ctx, r.answers)) : `<span class="muted">None</span>`}</td>
+      <td>${r.problems.length ? esc([...new Set(r.problems)].join("; ")) : `<span class="muted">None reported</span>`}</td>
+    </tr>`;
+  }).join("");
+  return `<div class="table-scroll"><table class="fw-table"><thead><tr><th>Firmware</th><th>The device says</th><th>Binding tests</th><th>Owners said</th><th>Problems</th></tr></thead><tbody>${body}</tbody></table></div>
+    <ul class="plain-list small muted">${notes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul>`;
+}
+
+function reportUrl(ctx, what = "") {
+  const p = new URLSearchParams({ template: "site-problem.yml", title: `[Site problem] ${ctx.manufacturer} ${ctx.model}`, page: location.href, device: `${ctx.manufacturer} ${ctx.model}` });
+  if (what) p.set("problem", what);
+  return `https://github.com/${CAPABILITY_DB_REPO}/issues/new?${p.toString()}`;
+}
+
 function render(ctx) {
   const c = evidenceCounts({ entries: ctx.entries, behaviour: ctx.behaviour, answers: ctx.answerDoc });
   const lvl = evidenceLevel(c);
@@ -288,7 +375,7 @@ function render(ctx) {
   const fileUrl = `https://github.com/${CAPABILITY_DB_REPO}/blob/main/data/${slugify(ctx.manufacturer)}/${slugify(ctx.model)}.json`;
   const links = [];
   ctx.issues.forEach((i) => (i.links || []).forEach((l) => links.push(l)));
-  document.title = `${ctx.manufacturer} ${ctx.model} — Zigbee Capabilities`;
+  document.title = `${ctx.manufacturer} ${ctx.model} - Zigbee Capabilities`;
 
   $("device-body").innerHTML = `
     <nav class="crumbs small muted"><a href="index.html">Devices</a> › ${esc(ctx.manufacturer)} › ${esc(ctx.model)}</nav>
@@ -304,12 +391,15 @@ function render(ctx) {
 
     ${onlyOlderData(ctx.entries) ? `<div class="notice">All we have for this device comes from older scans that don't include firmware details, device type and more. If you have one, please <a href="index.html#contribute">share a new scan</a> so we can fill these in.</div>` : ""}
 
-    <section class="ev-box ev-box-${lvl.key}">
-      <strong>${esc(lvl.words)}</strong> <span class="muted">${esc(countsText(c) || "no submissions yet")}</span>
-      <p class="small muted">${c.reports + c.tests + c.scans < 4 ? "So far this comes from very few submissions. More scans and reports from other homes make the answers below more reliable." : "Answers below show how many submissions each one rests on."} <a href="index.html#contribute">Add what you've seen</a></p>
+    <nav class="sec-nav small"><a href="#summary">Summary</a> <a href="#firmware">By firmware</a> <a href="#scans">Scan details</a> <a href="#owners">Owner reports</a> <a href="#tests">Binding tests</a> <a href="#problems">Problems</a> <a href="#links">Links</a></nav>
+
+    <section class="ev-box ev-box-${lvl.key}" id="summary">
+      <span class="conf-label">Confidence</span> <strong>${esc(lvl.words)}</strong>
+      <span class="ev-counts">${[c.scans ? `<a href="#scans">${plural(c.scans, "scan")}</a>` : "", c.firmware ? `<a href="#firmware">${plural(c.firmware, "firmware version")}</a>` : "", c.tests ? `<a href="#tests">${plural(c.tests, "binding test")}</a>` : "", c.reports ? `<a href="#owners">${plural(c.reports, "owner report")}</a>` : ""].filter(Boolean).join(" · ") || "no submissions yet"}</span>
+      <p class="small muted">${c.reports + c.tests + c.scans < 4 ? "So far this comes from very few submissions. More scans and reports from other homes make the answers below more reliable." : "Each answer below shows how many submissions it rests on."} <a href="index.html#contribute">Add what you've seen</a></p>
     </section>
 
-    ${ctx.issues.length ? `<section class="issues-panel"><strong>${plural(ctx.issues.length, "observed problem")}</strong> <a href="insights.html#${esc(ctx.key)}">see them in Real-world insights</a></section>` : ""}
+    ${ctx.issues.length ? `<section class="issues-panel"><strong>${plural(ctx.issues.length, "observed problem")}</strong> <a href="#problems">see below</a></section>` : ""}
 
     <section>
       <div class="sec-head"><h2>What this device can do</h2><a href="${esc(fileUrl)}" target="_blank" rel="noopener">View the raw data</a></div>
@@ -318,16 +408,42 @@ function render(ctx) {
       ${untested.length ? `<p class="hint">Nobody has tested yet: ${esc(untested.join("; "))}. <a href="${esc(ISSUE_FORM_URL)}" target="_blank" rel="noopener">Share what you found</a></p>` : ""}
     </section>
 
-    ${links.length ? `<section><h2>Related discussions</h2><ul class="plain-list">${links.map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a></li>`).join("")}</ul></section>` : ""}
+    <section id="firmware">
+      <h2>By firmware</h2>
+      <p class="hint">What was recorded on each firmware version, newest first.</p>
+      ${byFirmwareHtml(ctx)}
+    </section>
 
-    <section>
-      <details class="tech"><summary><strong>All technical details</strong></summary>${technicalHtml(ctx)}
-        <p class="small"><a href="${esc(fileUrl)}" target="_blank" rel="noopener">Device data (JSON)</a> ·
-          <a href="https://github.com/${CAPABILITY_DB_REPO}/blob/main/data/answers.json" target="_blank" rel="noopener">Owner reports</a> ·
-          <a href="https://github.com/${CAPABILITY_DB_REPO}/blob/main/data/behaviour.json" target="_blank" rel="noopener">Binding tests</a> ·
-          <a href="index.html?manufacturer=${encodeURIComponent(ctx.manufacturer)}&model=${encodeURIComponent(ctx.model)}#compare-section">Compare firmware</a></p>
-      </details>
+    <section id="scans">
+      <h2>Scan details <span class="muted small">what the device says about itself</span></h2>
+      ${ctx.entries.length ? `${deviceOverviewHtml(ctx.entries)}${goodForHtml(useCaseTags(ctx.entries))}
+        <details class="tech"><summary><strong>Every capability the scans recorded</strong></summary>${capabilitiesGroupsHtml(ctx.entries)}</details>
+        <details class="tech"><summary><strong>Per endpoint</strong></summary>${technicalHtml(ctx)}</details>
+        <p class="small"><a href="${esc(fileUrl)}" target="_blank" rel="noopener">Device data (JSON)</a> · <a href="index.html?manufacturer=${encodeURIComponent(ctx.manufacturer)}&model=${encodeURIComponent(ctx.model)}#compare-section">Compare two firmware versions command by command</a></p>`
+        : `<p class="muted">Nobody has shared a scan of this device yet. <a href="index.html#contribute">How to share one</a></p>`}
+    </section>
+
+    <section id="owners">
+      <h2>Owner reports <span class="muted small">what people found using it</span></h2>
+      ${ctx.answerDoc ? deviceAnswersHtml(ctx.answerDoc, ctx.Q) : `<p class="muted">Nobody has answered yet. <a href="${esc(ISSUE_FORM_URL)}" target="_blank" rel="noopener">Be the first</a></p>`}
+    </section>
+
+    <section id="tests">
+      <h2>Binding tests</h2>
+      ${bindingTestsHtml(ctx.behaviour) || `<p class="muted">Nobody has shared a binding test yet. ZHA Bindings Manager's <strong>Set up what this controls...</strong> offers to share one when it finishes.</p>`}
+    </section>
+
+    <section id="problems">
+      <h2>Observed problems</h2>
+      ${ctx.issues.length ? `<ul class="issue-list">${ctx.issues.map((i) => issueHtml(i)).join("")}</ul><p class="small"><a href="insights.html#${esc(ctx.key)}">See this device in Real-world insights</a></p>` : `<p class="muted">Nobody has reported a problem. That doesn't mean there are none.</p>`}
+    </section>
+
+    <section id="links">
+      <h2>Links</h2>
+      ${externalReferencesHtml(ctx.references, ctx.manufacturer) || `<p class="muted small">No Blakadder or manufacturer page found yet.</p>`}
+      ${links.length ? `<p>Related discussions:</p><ul class="plain-list">${links.map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a></li>`).join("")}</ul>` : ""}
       <p><button type="button" class="btn-copy" id="copy-md">Copy a summary for a bug report</button> <span class="small muted" id="copy-status"></span></p>
+      <p class="small">Something wrong on this page, such as a broken link or wrong information? <a href="${esc(reportUrl(ctx))}" target="_blank" rel="noopener">Report a problem</a></p>
     </section>`;
 
   $("copy-md").addEventListener("click", async () => {
@@ -393,6 +509,7 @@ async function init() {
     answers: answerTotals(answerDoc),
     behaviour,
     issues: ((known.devices || {})[key] || {}).issues || [],
+    references: (entries[0] || {}).references || null,
     power,
     isRemote,
     buttonCount: outOnOff.length,

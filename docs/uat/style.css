@@ -151,7 +151,7 @@ tr.detail-row td { background: var(--card-bg); padding-top: 10px; padding-bottom
 }
 .btn:hover { opacity: 0.9; }
 
-/* Device overview — the 2-3 sentence "quick overview" of what a device is
+/* Device overview - the 2-3 sentence "quick overview" of what a device is
    good for (see deviceOverview in capexplorer.js). Shown above the fold,
    not muted like .hint: unlike the legend/caveat text elsewhere on the
    page, this is a fact about the specific device the reader is looking
@@ -170,21 +170,21 @@ tr.detail-row td { background: var(--card-bg); padding-top: 10px; padding-bottom
 .tag-fwdep { background: var(--purple-bg); color: var(--purple); }
 .cap-goodfor { margin-bottom: 8px; }
 
-/* Input/Output role badge — see groupCapabilitiesByOutcome's `role` field
+/* Input/Output role badge - see groupCapabilitiesByOutcome's `role` field
    and CAPABILITY_ROLE_EXPLANATION in capexplorer.js. Reuses the site's
    existing .badge idiom (same pill used for confidence/evidence labels)
    rather than a one-off style, and the same color assignments those
-   already use: green for the higher-signal/notable case (here, Output —
+   already use: green for the higher-signal/notable case (here, Output -
    this device can control something else), muted neutral for the common
-   case (Input), purple — already the site's second accent, used for
-   firmware-dependent tags — for the "both" combination. cursor: help
+   case (Input), purple - already the site's second accent, used for
+   firmware-dependent tags - for the "both" combination. cursor: help
    signals the hover title carries the actual explanation. */
 .badge-input { background: rgba(154, 164, 178, 0.16); color: var(--muted); cursor: help; }
 .badge-output { background: rgba(46, 125, 50, 0.14); color: var(--green); cursor: help; }
 .badge-both { background: var(--purple-bg); color: var(--purple); cursor: help; }
 .badge-unknown { background: rgba(154, 164, 178, 0.16); color: var(--muted); font-style: italic; cursor: help; }
 
-/* External references (PRD: "External Device References") — Blakadder /
+/* External references (PRD: "External Device References") - Blakadder /
    manufacturer links. Deliberately smaller and quieter than trust-panel
    and cap-goodfor above: these are supplementary context about a device,
    not community-observed capability evidence, and the styling should make
@@ -193,7 +193,7 @@ tr.detail-row td { background: var(--card-bg); padding-top: 10px; padding-bottom
 .device-external-refs a { color: var(--accent); text-decoration: none; }
 .device-external-refs a:hover { text-decoration: underline; }
 
-/* Review queue page (docs/review.html) — reuses .device-card/.device-list/
+/* Review queue page (docs/review.html) - reuses .device-card/.device-list/
    .btn/.hint/.muted from above; these are just the review-specific bits. */
 .review-toolbar { margin-bottom: 12px; }
 .review-approve-box { background: var(--accent-bg); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; }
@@ -252,7 +252,7 @@ tr.detail-row td { background: var(--card-bg); padding-top: 10px; padding-bottom
 .unknowns-subhead { font-size: 0.95em; margin: 16px 0 6px; }
 #unknowns-section .table-scroll { margin-bottom: 4px; }
 
-/* Cluster glossary page (docs/clusters.html/.js) — reuses .discoveries,
+/* Cluster glossary page (docs/clusters.html/.js) - reuses .discoveries,
    .hint, .badge, .muted from above for the intro/legend; these are just
    the per-cluster entry cards. */
 #clusters-jump { margin: 0 0 8px; }
@@ -276,7 +276,7 @@ footer.site-footer {
 }
 footer.site-footer p { margin: 4px 0; }
 
-/* Find the right device (docs/find.html/.js) — reuses .chip/.chip-row,
+/* Find the right device (docs/find.html/.js) - reuses .chip/.chip-row,
    .btn/.btn-small, .device-card/.device-list, .hint/.muted, .empty-search
    from above; these are just the wizard/NL-mode-specific bits. */
 .find-mode-toggle { display: flex; gap: 8px; }
@@ -337,7 +337,7 @@ footer.site-footer p { margin: 4px 0; }
 .find-partial-heading { font-weight: 600; margin: 24px 0 10px; color: var(--muted); }
 
 /* Prominent "Find the right device" entry point on the index page (PRD
-   §3) — deliberately louder than a plain nav link or search-example chip:
+   §3) - deliberately louder than a plain nav link or search-example chip:
    this is the primary on-ramp for someone who doesn't know Zigbee
    terminology at all and would otherwise not know Advanced filters or the
    Quick Search chips exist. */
@@ -462,3 +462,14 @@ table.case th { width: 26%; color: var(--fg); font-size: 0.9em; }
   table.case th, table.case td { display: block; width: auto; border-bottom: none; padding-bottom: 2px; }
   table.case tr { display: block; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
 }
+.conf-label { font-size: 0.75em; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.ev-counts a { color: var(--accent); }
+.card-line { margin: 2px 0 8px; font-size: 0.92em; }
+.card-problems { margin: 0 0 8px; font-size: 0.88em; }
+.card-problems a { color: var(--red); font-weight: 600; }
+.device-card-simple .btn-small { margin-top: 2px; }
+.sec-nav { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 8px 0 14px; border-bottom: 1px solid var(--border); margin-bottom: 18px; }
+.device-page section { scroll-margin-top: 12px; }
+.fw-table td { font-size: 0.92em; }
+.fw-table .chip-ev { margin: 2px 0; }
+.fw-table .chip-ev { border-radius: 8px; white-space: normal; }
