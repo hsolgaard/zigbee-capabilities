@@ -19,7 +19,7 @@ import {
   FIND_GOAL_REDIRECTS,
 } from "./capexplorer.js";
 import { fetchBehaviour, fetchKnownIssues, bindingBadgesHtml, deviceKeyOf, escapeHtml as esc } from "./issues-data.js";
-import { evidenceCounts, evidenceBadgeHtml, deviceUrl } from "./evidence.js";
+import { evidenceCounts, deviceUrl, countsLinksHtml, problemsHtml, ownerRating, ownerRatingHtml } from "./evidence.js";
 import { fetchAnswersDoc } from "./device-answers.js";
 let ANSWERS = {};
 
@@ -254,11 +254,8 @@ function evidenceListHtml(clusterEvidence, m) {
 function testsLineHtml(m) {
   const key = deviceKeyOf(m);
   const badges = bindingBadgesHtml(BEHAVIOUR[key]);
-  const issues = (KNOWN[key] && KNOWN[key].issues) || [];
-  const warn = issues.length
-    ? `<a class="test-badge test-bad" href="issues.html#${esc(key)}">⚠ ${issues.length} known issue${issues.length === 1 ? "" : "s"}</a>`
-    : "";
-  return badges || warn ? `<p class="find-result-tests">${badges} ${warn}</p>` : "";
+  const problems = problemsHtml(KNOWN[key], deviceUrl(m.manufacturer, m.model));
+  return `${badges ? `<p class="find-result-tests">${badges}</p>` : ""}${problems}`;
 }
 
 function resultCardHtml(m) {
@@ -275,9 +272,8 @@ function resultCardHtml(m) {
   return `
     <div class="device-card" data-key="${escapeHtml(key)}">
       <div class="device-card-header"><a href="${escapeHtml(deviceUrl(m.manufacturer, m.model))}">${escapeHtml(m.manufacturer || "-")} ${escapeHtml(m.model || "-")}</a></div>
-      <div class="trust-panel">
-        ${evidenceBadgeHtml(evidenceCounts({ entries: m.entries, behaviour: BEHAVIOUR[deviceKeyOf(m)], answers: ANSWERS[deviceKeyOf(m)] }))}
-      </div>
+      <div class="xr-counts">${countsLinksHtml(evidenceCounts({ entries: m.entries, behaviour: BEHAVIOUR[deviceKeyOf(m)], answers: ANSWERS[deviceKeyOf(m)] }), deviceUrl(m.manufacturer, m.model))}</div>
+      ${ownerRatingHtml(ownerRating(ANSWERS[deviceKeyOf(m)]))}
       ${evidenceListHtml(m.clusterEvidence, m)}
       ${testsLineHtml(m)}
       ${powerLine}
