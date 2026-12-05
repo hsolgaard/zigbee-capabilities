@@ -7,8 +7,10 @@
 //     only links submissions from the same home, so the site can count homes
 //     instead of submissions. Never derived from an address.
 //   environment: { system, ha_version, zigpy_version, radio_type,
-//     coordinator: { manufacturer, model, firmware }, card_version,
-//     integration_version }
+//     stack_version, coordinator: { manufacturer, model, firmware },
+//     card_version, integration_version }
+//   stack_version is the Zigbee system's own version where it isn't zigpy
+//   (Zigbee2MQTT's version, from Zigbee Network Manager).
 //
 // Anything else is dropped; strings are trimmed and capped.
 "use strict";
@@ -28,6 +30,7 @@ function cleanContext(input) {
       ha_version: str(e.ha_version, 30),
       zigpy_version: str(e.zigpy_version, 30),
       radio_type: str(e.radio_type, 30),
+      stack_version: str(e.stack_version, 30),
       coordinator: { manufacturer: str(c.manufacturer), model: str(c.model), firmware: str(c.firmware, 60) },
       card_version: str(e.card_version, 30),
       integration_version: str(e.integration_version, 30),
