@@ -1,0 +1,214 @@
+{
+  "kind": "network_report",
+  "schema": 1,
+  "card_version": "1.13.5",
+  "period": {
+    "days": 26
+  },
+  "system": "zha",
+  "coordinator": {
+    "manufacturer": "",
+    "model": "Generic Zigbee Coordinator (EZSP)",
+    "firmware": ""
+  },
+  "network": {
+    "devices": 16,
+    "routers": 4,
+    "end_devices": 11
+  },
+  "devices": [
+    {
+      "id": "d1",
+      "manufacturer": "",
+      "model": "Generic Zigbee Coordinator (EZSP)",
+      "firmware": "",
+      "power": "mains",
+      "role": "coordinator",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d2",
+      "manufacturer": "_TZ3000_zl1kmjqx",
+      "model": "",
+      "firmware": "0x10013001",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d3",
+      "manufacturer": "eWeLink",
+      "model": "MS01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d4",
+      "manufacturer": "eWeLink",
+      "model": "MS01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d5",
+      "manufacturer": "eWeLink",
+      "model": "SNZB-01P",
+      "firmware": "0x00002200",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 574.4,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d6",
+      "manufacturer": "_TZ3000_wkai4ga5",
+      "model": "TS0044",
+      "firmware": "0x00000042",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 4,
+      "changes": [
+        {
+          "after_hours": 299.6,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 300,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 466.8,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 466.8,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d7",
+      "manufacturer": "_TZE204_upagmta9",
+      "model": "TS0601",
+      "firmware": "0x00000049",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d8",
+      "manufacturer": "_TZE284_rccxox8p",
+      "model": "TS0601",
+      "firmware": "0x0000004d",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d9",
+      "manufacturer": "_TZE284_aao3yzhs",
+      "model": "TS0601",
+      "firmware": "0x0000004d",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d10",
+      "manufacturer": "_TZE204_upagmta9",
+      "model": "TS0601",
+      "firmware": "0x00000049",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d11",
+      "manufacturer": "eWeLink",
+      "model": "WB01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d12",
+      "manufacturer": "eWeLink",
+      "model": "WB01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d13",
+      "manufacturer": "SONOFF",
+      "model": "S61SZBTPB",
+      "firmware": "0x00001003",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d14",
+      "manufacturer": "SONOFF",
+      "model": "SNZB-06P",
+      "firmware": "0x00001006",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 605.6,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d15",
+      "manufacturer": "_TZ3000_hyarhbyx",
+      "model": "TS0001",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d16",
+      "manufacturer": "_TZ3000_afhrm3tu",
+      "model": "TS0001",
+      "firmware": "0x00000056",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    }
+  ],
+  "pairs": [],
+  "misses": [],
+  "provenance": {
+    "source_issue": 586,
+    "submitted_at": "2026-12-05T14:58:57Z"
+  }
+}
