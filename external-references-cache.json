@@ -163,7 +163,7 @@
       "buy_candidate": null
     },
     "Aqara|lumi.light.agl003": {
-      "searched_at": "2026-11-06",
+      "searched_at": "2026-12-05",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -188,7 +188,7 @@
       "buy_candidate": null
     },
     "CentraLite|Motion Sensor-A": {
-      "searched_at": "2026-11-06",
+      "searched_at": "2026-12-05",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -318,7 +318,7 @@
       "buy_candidate": null
     },
     "IKEA of Sweden|TRADFRI bulb E26 CWS globe 800lm": {
-      "searched_at": "2026-11-06",
+      "searched_at": "2026-12-05",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -714,7 +714,7 @@
       "buy_candidate": null
     },
     "Sinope Technologies|SP2600ZB": {
-      "searched_at": "2026-11-06",
+      "searched_at": "2026-12-05",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1210,5 +1210,5 @@
     },
     "https://expo.tuya.com/product/897026": null
   },
-  "generated_at": "2026-12-04T23:22:56.346Z"
+  "generated_at": "2026-12-05T16:27:42.626Z"
 }
