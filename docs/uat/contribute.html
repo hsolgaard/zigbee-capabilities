@@ -43,9 +43,9 @@
 
   <section id="scan">
     <h2>Share device data</h2>
-    <p>A scan records what a device declares it can do: which commands it sends and accepts, on which firmware. It's the starting point for every device page.</p>
-    <p>With <a href="https://github.com/hsolgaard/zha-bindings-manager-integration" target="_blank" rel="noopener">ZHA Bindings Manager</a>: in a device's side panel, <strong>Show endpoints&hellip;</strong> &rarr; <strong>Check all endpoints</strong> &rarr; <strong>Share scan to community database</strong>.</p>
-    <p class="hint">Without it: see the <a href="https://github.com/hsolgaard/zigbee-capabilities#readme" target="_blank" rel="noopener">submission format</a>. A Zigbee2MQTT tool is planned.</p>
+    <p>A scan records what a device declares it can do: its clusters and attributes, and where the system can ask, which commands it accepts, on which firmware. It's the starting point for every device page.</p>
+    <p>The quickest way is <a href="https://github.com/hsolgaard/zigbee-capabilities-scanner" target="_blank" rel="noopener">Zigbee Capabilities Scanner</a>: a small card for Home Assistant that does only this. It works with ZHA and Zigbee2MQTT, lists your devices, shows which models the database doesn't have yet, and checks and shares one with a click.</p>
+    <p class="hint">Already using <a href="https://github.com/hsolgaard/zha-bindings-manager-integration" target="_blank" rel="noopener">ZHA Bindings Manager</a> or <a href="https://github.com/hsolgaard/zigbee-network-manager" target="_blank" rel="noopener">Zigbee Network Manager</a>? In a device's side panel, <strong>Check and share capabilities&hellip;</strong> does the same. Without Home Assistant: see the <a href="https://github.com/hsolgaard/zigbee-capabilities#readme" target="_blank" rel="noopener">submission format</a>.</p>
   </section>
 
   <section id="network">
