@@ -1,10 +1,10 @@
 {
-  "reports": 6,
+  "reports": 7,
   "by_coordinator": {
     "Generic Zigbee Coordinator (EZSP)|unknown": {
-      "reports": 1,
-      "devices": 110,
-      "address_changes": 3
+      "reports": 2,
+      "devices": 125,
+      "address_changes": 9
     },
     "Nabu Casa Home Assistant Connect ZBT-1|unknown": {
       "reports": 1,
@@ -822,6 +822,18 @@
         }
       }
     },
+    "SONOFF|S61SZBTPB": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00001003": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "SONOFF|SNZB-02LD": {
       "devices": 2,
       "devices_with_changes": 0,
@@ -831,6 +843,18 @@
           "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
+        }
+      }
+    },
+    "SONOFF|SNZB-06P": {
+      "devices": 1,
+      "devices_with_changes": 1,
+      "address_changes": 1,
+      "by_firmware": {
+        "0x00001006": {
+          "devices": 1,
+          "devices_with_changes": 1,
+          "address_changes": 1
         }
       }
     },
@@ -964,6 +988,18 @@
         }
       }
     },
+    "_TZ3000_afhrm3tu|TS0001": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000056": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "_TZ3000_bb6xaihh|SNZB-03": {
       "devices": 6,
       "devices_with_changes": 0,
@@ -1006,6 +1042,18 @@
       "address_changes": 0,
       "by_firmware": {
         "0x00000050": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "_TZ3000_hyarhbyx|TS0001": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "unknown": {
           "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
@@ -1097,11 +1145,28 @@
       }
     },
     "_TZ3000_wkai4ga5|TS0044": {
+      "devices": 2,
+      "devices_with_changes": 1,
+      "address_changes": 4,
+      "by_firmware": {
+        "unknown": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        },
+        "0x00000042": {
+          "devices": 1,
+          "devices_with_changes": 1,
+          "address_changes": 4
+        }
+      }
+    },
+    "_TZ3000_zl1kmjqx|": {
       "devices": 1,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
-        "unknown": {
+        "0x10013001": {
           "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
@@ -1257,6 +1322,18 @@
         }
       }
     },
+    "_TZE204_upagmta9|TS0601": {
+      "devices": 2,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000049": {
+          "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "_TZE204_ya4ft0w4|TS0601": {
       "devices": 1,
       "devices_with_changes": 0,
@@ -1282,12 +1359,12 @@
       }
     },
     "_TZE284_aao3yzhs|TS0601": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x0000004d": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1299,6 +1376,18 @@
       "address_changes": 0,
       "by_firmware": {
         "0x00000050": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "_TZE284_rccxox8p|TS0601": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x0000004d": {
           "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
@@ -1352,14 +1441,26 @@
       }
     },
     "eWeLink|MS01": {
-      "devices": 2,
+      "devices": 4,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "unknown": {
-          "devices": 2,
+          "devices": 4,
           "devices_with_changes": 0,
           "address_changes": 0
+        }
+      }
+    },
+    "eWeLink|SNZB-01P": {
+      "devices": 1,
+      "devices_with_changes": 1,
+      "address_changes": 1,
+      "by_firmware": {
+        "0x00002200": {
+          "devices": 1,
+          "devices_with_changes": 1,
+          "address_changes": 1
         }
       }
     },
@@ -1372,6 +1473,18 @@
           "devices": 7,
           "devices_with_changes": 1,
           "address_changes": 2
+        }
+      }
+    },
+    "eWeLink|WB01": {
+      "devices": 2,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "unknown": {
+          "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
         }
       }
     },
