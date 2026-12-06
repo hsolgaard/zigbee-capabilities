@@ -7,6 +7,7 @@ import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./c
 import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat5";
 import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml } from "./issues-data.js?v=uat5";
 import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat5";
+import { changesBetween, findingsHtml } from "./firmware-updates.js?v=uat5";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -132,6 +133,53 @@ function answersBrief(ctx, entry) {
   return `${plural(entry.total || 0, "owner")}: ${parts.join(" · ")}`;
 }
 
+// ---- What each update changed ----
+// Consecutive firmware versions that both have scans, compared endpoint by
+// endpoint with the same rules ZHA Bindings Manager uses before an update
+// (firmware-updates.js): only what both versions were checked for.
+
+function updateSteps(ctx) {
+  const ordered = [...new Set(ctx.entries.map((e) => e.firmware).filter((f) => f && !/^0x/i.test(f)))].sort((a, b) => {
+    const c = compareFirmwareStrings(a, b);
+    return c === null ? String(a).localeCompare(String(b)) : c;
+  });
+  const steps = [];
+  for (let i = 1; i < ordered.length; i++) {
+    if (compareFirmwareStrings(ordered[i - 1], ordered[i]) !== -1) continue;
+    steps.push({ from: ordered[i - 1], to: ordered[i], findings: changesBetween(ctx.entries, ctx.issues, ordered[i - 1], ordered[i]) });
+  }
+  return steps.reverse();
+}
+
+function stepSummary(s) {
+  const plain = s.findings.filter((f) => !f.technical);
+  if (!plain.length) return "brings technical changes only";
+  const good = plain.filter((f) => f.good).length;
+  const bad = plain.filter((f) => f.bad).length;
+  const other = plain.length - good - bad;
+  const parts = [];
+  if (good) parts.push(`${good} improvement${good === 1 ? "" : "s"}`);
+  if (bad) parts.push(`${bad} thing${bad === 1 ? "" : "s"} to watch`);
+  if (other) parts.push(`${other} other change${other === 1 ? "" : "s"}`);
+  return `brings ${parts.join(", ")}`;
+}
+
+function updatesHtml(steps) {
+  return `${steps
+    .map(
+      (s) => `<div class="fw-step">
+        <h3>${esc(s.from)} → ${esc(s.to)}</h3>
+        ${
+          s.findings.length
+            ? findingsHtml(s.findings, esc)
+            : `<p class="muted">Scans of both found no difference in what it can do.</p>`
+        }
+      </div>`
+    )
+    .join("")}
+    <p class="small muted">From scans of both versions: a command or setting counts as new only if the older version was checked for it too. Endpoint 242 (Green Power) is left out. ZHA Bindings Manager 1.16 shows this before you install an update.</p>`;
+}
+
 function byFirmwareHtml(ctx) {
   const rows = firmwareRows(ctx);
   if (!rows.length) return `<p class="muted">Nothing recorded yet.</p>`;
@@ -192,6 +240,8 @@ function render(ctx) {
   const links = [];
   ctx.issues.forEach((i) => (i.links || []).forEach((l) => links.push(l)));
   document.title = `${ctx.manufacturer} ${ctx.model} - Zigbee Capabilities`;
+  const steps = updateSteps(ctx);
+  const latest = steps.find((s) => s.findings.length) || null;
 
   $("device-body").innerHTML = `
     <nav class="crumbs small muted"><a href="devices.html">Devices</a> › ${esc(ctx.manufacturer)} › ${esc(ctx.model)}</nav>
@@ -207,7 +257,7 @@ function render(ctx) {
 
     ${onlyOlderData(ctx.entries) ? `<div class="notice">All we have for this device comes from older scans, which don't record firmware for every device, what it runs on, or how many homes they come from. If you have one, please <a href="contribute.html#scan">share a new scan</a> with ZHA Bindings Manager 1.14 or later so we can fill these in.</div>` : ""}
 
-    <nav class="sec-nav small"><a href="#summary">Summary</a> <a href="#firmware">By firmware</a> <a href="#scans">Scan details</a> <a href="#owners">Owner reports</a> <a href="#tests">Binding tests</a> <a href="#problems">Problems</a> <a href="#links">Links</a></nav>
+    <nav class="sec-nav small"><a href="#summary">Summary</a> ${steps.length ? `<a href="#updates">Updates</a> ` : ""}<a href="#firmware">By firmware</a> <a href="#scans">Scan details</a> <a href="#owners">Owner reports</a> <a href="#tests">Binding tests</a> <a href="#problems">Problems</a> <a href="#links">Links</a></nav>
 
     <section class="ev-summary" id="summary">
       <h2 class="sr-only">Evidence</h2>
@@ -220,6 +270,8 @@ function render(ctx) {
       <p class="small muted">Each answer below says what it rests on. Few submissions means an answer can still change.</p>
     </section>
 
+    ${latest ? `<section class="notice fw-callout"><strong>Firmware ${esc(latest.to)}</strong> ${esc(stepSummary(latest))} compared with ${esc(latest.from)}. <a href="#updates">What changed</a></section>` : ""}
+
     ${helpPromptsHtml(ctx, c)}
 
     ${ctx.issues.length ? `<section class="issues-panel"><strong>${plural(ctx.issues.length, "observed problem")}</strong> <a href="#problems">see below</a></section>` : ""}
@@ -230,6 +282,11 @@ function render(ctx) {
       ${rows.length ? `<div class="cap-table">${rows.map(rowHtml).join("")}</div>` : `<p class="muted">Nothing recorded yet.</p>`}
       ${untested.length ? `<p class="hint">Nobody has tested yet: ${esc(untested.join("; "))}. <a href="${esc(ISSUE_FORM_URL)}" target="_blank" rel="noopener">Share what you found</a></p>` : ""}
     </section>
+
+    ${steps.length ? `<section id="updates">
+      <h2>What each update changed</h2>
+      ${updatesHtml(steps)}
+    </section>` : ""}
 
     <section id="firmware">
       <h2>By firmware</h2>
