@@ -4698,5 +4698,43 @@
       "url": "https://sonoff.tech/en-eu/products/sonoff-switchman-zigbee-smart-wall-switch-zbm5-80-86-type",
       "confidence": "high"
     }
-  }
+  },
+  "behaviour_reports": [
+    {
+      "kind": "behaviour_report",
+      "schema": 2,
+      "behaviour": "group_binding",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-2C-80/86",
+      "firmware": {
+        "sw_build_id": null,
+        "registry_sw_version": "0x00001004"
+      },
+      "endpoint": 1,
+      "clusters": [
+        "0x0006"
+      ],
+      "target_count": 2,
+      "result": "stored_ignored",
+      "card_version": "1.16.0",
+      "provenance": {
+        "submitted_at": "2026-12-06T22:53:54.615Z",
+        "source_issue": 605
+      },
+      "installation_id": "699535ec27245636",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.11.2",
+        "zigpy_version": "2.4.1",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "SONOFF",
+          "model": "Dongle-M",
+          "firmware": "7.4.5.0 build 0"
+        },
+        "card_version": "1.16.0",
+        "integration_version": "1.16.0"
+      }
+    }
+  ]
 }
