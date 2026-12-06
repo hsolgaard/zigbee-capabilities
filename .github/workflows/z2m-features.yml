@@ -1,0 +1,76 @@
+# Regenerates data/z2m-features.json (see .github/scripts/z2m-features.cjs):
+# what Zigbee2MQTT says changes between the firmware versions the database
+# has seen, for each model. Shown on the website and in ZHA Bindings Manager
+# as Zigbee2MQTT's claim, until an owner confirms it.
+#
+# Runs after the capability index is rebuilt (new firmware versions), every
+# week (new Zigbee2MQTT releases), and on demand from the Actions tab.
+name: Update Zigbee2MQTT firmware features
+
+on:
+  workflow_run:
+    workflows: ["Rebuild capability index"]
+    types: [completed]
+  schedule:
+    - cron: "41 4 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: z2m-features
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Install the latest zigbee-herdsman-converters
+        run: |
+          mkdir -p /tmp/zhc
+          cd /tmp/zhc
+          npm init -y > /dev/null
+          npm install --no-audit --no-fund zigbee-herdsman-converters@latest
+
+      - name: Test the builder
+        run: node --test .github/scripts/z2m-features.test.cjs
+
+      - name: Build data/z2m-features.json
+        run: NODE_PATH=/tmp/zhc/node_modules node .github/scripts/z2m-features.cjs data/z2m-features.json
+
+      - name: Show what it found for a few models
+        run: |
+          node -e '
+            const d = require("./data/z2m-features.json");
+            const keys = Object.keys(d.models);
+            console.log(`zigbee-herdsman-converters ${d.source_version}: ${keys.length} models`);
+            for (const k of keys.filter((k) => k.startsWith("sonoff/")).slice(0, 10)) {
+              const m = d.models[k];
+              for (const c of m.changes) console.log(k, c.from, "->", c.to, "+", c.added.map((f) => f.id).join(","), "-", c.removed.map((f) => f.id).join(","));
+              if (m.newer) console.log(k, m.newer.from, "-> newer +", m.newer.added.map((f) => f.id).join(","));
+            }
+          '
+
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet -- data/z2m-features.json && git ls-files --error-unmatch data/z2m-features.json > /dev/null 2>&1; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/z2m-features.json
+          version=$(node -e 'console.log(require("./data/z2m-features.json").source_version)')
+          git commit -m "Update Zigbee2MQTT firmware features (zigbee-herdsman-converters ${version})"
+          git pull --rebase origin main
+          git push origin HEAD:main

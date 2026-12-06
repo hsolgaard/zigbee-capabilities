@@ -577,3 +577,4 @@ a.ev-tile:hover { border-color: var(--accent); }
 .fw-callout { margin: 12px 0; }
 .fw-tech { margin: 4px 0 8px; }
 .fw-tech summary { cursor: pointer; color: var(--muted, #666); font-size: 0.9em; }
+.fw-z2m { margin-top: 8px; padding-left: 10px; border-left: 3px solid #cfd8e3; }

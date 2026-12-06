@@ -1,13 +1,13 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat6";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat6";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat6";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat6";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml } from "./issues-data.js?v=uat6";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat6";
-import { changesBetween, findingsHtml } from "./firmware-updates.js?v=uat6";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat7";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat7";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat7";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat7";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml } from "./issues-data.js?v=uat7";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat7";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml } from "./firmware-updates.js?v=uat7";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -17,7 +17,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=uat6";
+} from "./evidence.js?v=uat7";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -146,12 +146,26 @@ function updateSteps(ctx) {
   const steps = [];
   for (let i = 1; i < ordered.length; i++) {
     if (compareFirmwareStrings(ordered[i - 1], ordered[i]) !== -1) continue;
-    steps.push({ from: ordered[i - 1], to: ordered[i], findings: changesBetween(ctx.entries, ctx.issues, ordered[i - 1], ordered[i]) });
+    steps.push({
+      from: ordered[i - 1],
+      to: ordered[i],
+      findings: changesBetween(ctx.entries, ctx.issues, ordered[i - 1], ordered[i]),
+      z2m: z2mChanges(ctx.z2m, ctx.key, ordered[i - 1], ordered[i]),
+    });
   }
   return steps.reverse();
 }
 
-function stepSummary(s) {
+/** What Zigbee2MQTT offers on firmware newer than any scan. */
+function newerThanScans(ctx) {
+  const m = ctx.z2m && ctx.z2m.models && ctx.z2m.models[ctx.key];
+  if (!m || !m.newer) return null;
+  return { from: m.newer.from, z2m: z2mChanges(ctx.z2m, ctx.key, m.newer.from, null) };
+}
+
+const ownersOn = (ctx, fw) => !!((ctx.answerDoc || {}).by_firmware || {})[fw];
+
+function stepSummaryScans(s) {
   const plain = s.findings.filter((f) => !f.technical);
   if (!plain.length) return "brings technical changes only";
   const good = plain.filter((f) => f.good).length;
@@ -164,8 +178,14 @@ function stepSummary(s) {
   return `brings ${parts.join(", ")}`;
 }
 
-function updatesHtml(steps) {
-  return `${steps
+function updatesHtml(steps, newer, ctx) {
+  return `${
+    newer && newer.z2m
+      ? `<div class="fw-step"><h3>After ${esc(newer.from)}</h3>
+          <p class="muted">Nobody has shared a scan of newer firmware yet. <a href="contribute.html#scan">Be the first</a></p>
+          ${z2mHtml(newer.z2m, esc, { newerText: `firmware newer than ${newer.from}` })}</div>`
+      : ""
+  }${steps
     .map(
       (s) => `<div class="fw-step">
         <h3>${esc(s.from)} → ${esc(s.to)}</h3>
@@ -174,6 +194,7 @@ function updatesHtml(steps) {
             ? findingsHtml(s.findings, esc)
             : `<p class="muted">Scans of both found no difference in what it can do.</p>`
         }
+        ${z2mHtml(s.z2m, esc, { confirmed: ownersOn(ctx, s.to) })}
       </div>`
     )
     .join("")}
@@ -241,6 +262,7 @@ function render(ctx) {
   ctx.issues.forEach((i) => (i.links || []).forEach((l) => links.push(l)));
   document.title = `${ctx.manufacturer} ${ctx.model} - Zigbee Capabilities`;
   const steps = updateSteps(ctx);
+  const newer = newerThanScans(ctx);
   const latest = steps.find((s) => s.findings.length) || null;
 
   $("device-body").innerHTML = `
@@ -257,7 +279,7 @@ function render(ctx) {
 
     ${onlyOlderData(ctx.entries) ? `<div class="notice">All we have for this device comes from older scans, which don't record firmware for every device, what it runs on, or how many homes they come from. If you have one, please <a href="contribute.html#scan">share a new scan</a> with ZHA Bindings Manager 1.14 or later so we can fill these in.</div>` : ""}
 
-    <nav class="sec-nav small"><a href="#summary">Summary</a> ${steps.length ? `<a href="#updates">Updates</a> ` : ""}<a href="#firmware">By firmware</a> <a href="#scans">Scan details</a> <a href="#owners">Owner reports</a> <a href="#tests">Binding tests</a> <a href="#problems">Problems</a> <a href="#links">Links</a></nav>
+    <nav class="sec-nav small"><a href="#summary">Summary</a> ${steps.length || newer ? `<a href="#updates">Updates</a> ` : ""}<a href="#firmware">By firmware</a> <a href="#scans">Scan details</a> <a href="#owners">Owner reports</a> <a href="#tests">Binding tests</a> <a href="#problems">Problems</a> <a href="#links">Links</a></nav>
 
     <section class="ev-summary" id="summary">
       <h2 class="sr-only">Evidence</h2>
@@ -270,7 +292,9 @@ function render(ctx) {
       <p class="small muted">Each answer below says what it rests on. Few submissions means an answer can still change.</p>
     </section>
 
-    ${latest ? `<section class="notice fw-callout"><strong>Firmware ${esc(latest.to)}</strong> ${esc(stepSummary(latest))} compared with ${esc(latest.from)}. <a href="#updates">What changed</a></section>` : ""}
+    ${latest ? `<section class="notice fw-callout"><strong>Firmware ${esc(latest.to)}</strong> ${esc(stepSummaryScans(latest))} compared with ${esc(latest.from)}${
+      latest.z2m && latest.z2m.added.length ? `, and Zigbee2MQTT says it adds ${esc(latest.z2m.added.map((f) => f.label).join(", "))}` : ""
+    }. <a href="#updates">What changed</a></section>` : ""}
 
     ${helpPromptsHtml(ctx, c)}
 
@@ -283,9 +307,9 @@ function render(ctx) {
       ${untested.length ? `<p class="hint">Nobody has tested yet: ${esc(untested.join("; "))}. <a href="${esc(ISSUE_FORM_URL)}" target="_blank" rel="noopener">Share what you found</a></p>` : ""}
     </section>
 
-    ${steps.length ? `<section id="updates">
+    ${steps.length || newer ? `<section id="updates">
       <h2>What each update changed</h2>
-      ${updatesHtml(steps)}
+      ${updatesHtml(steps, newer, ctx)}
     </section>` : ""}
 
     <section id="firmware">
@@ -371,11 +395,14 @@ async function init() {
     return;
   }
   const entries = index.filter((e) => e.manufacturer_slug === slugify(manufacturer) && e.model_slug === slugify(model));
-  const [Q, answersAll, behaviourAll, known] = await Promise.all([
+  const [Q, answersAll, behaviourAll, known, z2m] = await Promise.all([
     fetchQuestions().catch(() => null),
     fetchAnswersDoc().catch(() => ({})),
     fetchBehaviour().catch(() => ({})),
     fetchKnownIssues().catch(() => ({ devices: {} })),
+    fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/z2m-features.json`, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null),
   ]);
   const answerDoc = answersAll[key] || null;
   const behaviour = behaviourAll[key] || null;
@@ -391,6 +418,7 @@ async function init() {
   ctx.answerDoc = answerDoc;
   ctx.issues = ((known.devices || {})[key] || {}).issues || [];
   ctx.references = (entries[0] || {}).references || null;
+  ctx.z2m = z2m;
   render(ctx);
   fixRelativeLinks(body);
 }

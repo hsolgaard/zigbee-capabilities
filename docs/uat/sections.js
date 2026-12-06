@@ -1,8 +1,8 @@
 // Device detail sections shared by the device page: owner answers, external
 // references, the plain-English overview and the per-cluster capability list.
-import { groupCapabilitiesByOutcome, deviceOverview, CAPABILITY_ROLE_LABEL, CAPABILITY_ROLE_EXPLANATION } from "./capexplorer.js?v=uat6";
-import { summaryLines, answerCountsText, ISSUE_FORM_URL } from "./device-answers.js?v=uat6";
-import { escapeHtml } from "./evidence.js?v=uat6";
+import { groupCapabilitiesByOutcome, deviceOverview, CAPABILITY_ROLE_LABEL, CAPABILITY_ROLE_EXPLANATION } from "./capexplorer.js?v=uat7";
+import { summaryLines, answerCountsText, ISSUE_FORM_URL } from "./device-answers.js?v=uat7";
+import { escapeHtml } from "./evidence.js?v=uat7";
 
 const GENERIC_TUYA_LABEL = "Generic Tuya";
 const isGenericTuyaManufacturer = (m) => /^_T[A-Z0-9]+_/i.test(String(m || ""));
