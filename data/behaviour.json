@@ -343,6 +343,34 @@
       "homes": 0
     }
   },
+  "ikea-of-sweden/vallhorn-wireless-motion-sensor": {
+    "manufacturer": "IKEA of Sweden",
+    "model": "VALLHORN Wireless Motion Sensor",
+    "direct_binding": {
+      "counts": {
+        "works": 1
+      },
+      "by_firmware": {
+        "0x01000064": {
+          "works": 1
+        }
+      },
+      "by_clusters": {
+        "0x0006": {
+          "counts": {
+            "works": 1
+          },
+          "by_firmware": {
+            "0x01000064": {
+              "works": 1
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-06T15:42:00.162Z",
+      "homes": 1
+    }
+  },
   "inovelli/vzm31-sn": {
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
