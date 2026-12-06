@@ -47,6 +47,43 @@
         "submitted_at": "2026-12-01T17:55:17.394Z",
         "source_issue": 551
       }
+    },
+    {
+      "kind": "behaviour_report",
+      "schema": 2,
+      "behaviour": "group_binding",
+      "manufacturer": "Philips",
+      "model": "RWL021",
+      "firmware": {
+        "sw_build_id": null,
+        "registry_sw_version": "0x43007401"
+      },
+      "endpoint": 1,
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "target_count": 3,
+      "result": "works",
+      "card_version": "1.14.0",
+      "provenance": {
+        "submitted_at": "2026-12-06T10:00:33.928Z",
+        "source_issue": 590
+      },
+      "installation_id": "aaf35b30befc8a44",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.0",
+        "zigpy_version": "2.5.2",
+        "radio_type": "deconz",
+        "coordinator": {
+          "manufacturer": "dresden elektronik",
+          "model": "Conbee II",
+          "firmware": "0x26580700"
+        },
+        "card_version": "1.14.0",
+        "integration_version": "1.14.0"
+      }
     }
   ]
 }
