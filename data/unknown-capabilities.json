@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:48:54.162Z",
+  "generated_at": "2026-12-06T21:00:01.083Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -424,6 +424,11 @@
         },
         {
           "manufacturer": "SONOFF",
+          "model": "ZBM5-1C-80/86",
+          "count": 2
+        },
+        {
+          "manufacturer": "SONOFF",
           "model": "ZBM5-2C-80/86",
           "count": 2
         },
@@ -441,11 +446,6 @@
           "manufacturer": "SONOFF",
           "model": "TRVZB",
           "count": 1
-        },
-        {
-          "manufacturer": "SONOFF",
-          "model": "ZBM5-1C-80/86",
-          "count": 1
         }
       ]
     },
@@ -460,6 +460,11 @@
         },
         {
           "manufacturer": "SONOFF",
+          "model": "ZBM5-1C-80/86",
+          "count": 2
+        },
+        {
+          "manufacturer": "SONOFF",
           "model": "ZBM5-2C-80/86",
           "count": 2
         },
@@ -467,11 +472,6 @@
           "manufacturer": "SONOFF",
           "model": "ZBMINIR2",
           "count": 2
-        },
-        {
-          "manufacturer": "SONOFF",
-          "model": "ZBM5-1C-80/86",
-          "count": 1
         }
       ]
     },
@@ -486,6 +486,11 @@
         },
         {
           "manufacturer": "SONOFF",
+          "model": "ZBM5-1C-80/86",
+          "count": 2
+        },
+        {
+          "manufacturer": "SONOFF",
           "model": "ZBM5-2C-80/86",
           "count": 2
         },
@@ -493,11 +498,6 @@
           "manufacturer": "SONOFF",
           "model": "ZBMINIR2",
           "count": 2
-        },
-        {
-          "manufacturer": "SONOFF",
-          "model": "ZBM5-1C-80/86",
-          "count": 1
         }
       ]
     },
@@ -1817,6 +1817,22 @@
       ]
     },
     {
+      "cluster_id_hex": "0xfc11",
+      "id_hex": "0x002b",
+      "seen_on": [
+        {
+          "manufacturer": "SONOFF",
+          "model": "ZBM5-3C-80/86",
+          "count": 3
+        },
+        {
+          "manufacturer": "SONOFF",
+          "model": "ZBM5-1C-80/86",
+          "count": 1
+        }
+      ]
+    },
+    {
       "cluster_id_hex": "0xfcc0",
       "id_hex": "0x0016",
       "seen_on": [
@@ -1981,17 +1997,6 @@
           "manufacturer": "SONOFF",
           "model": "TRVZB",
           "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc11",
-      "id_hex": "0x002b",
-      "seen_on": [
-        {
-          "manufacturer": "SONOFF",
-          "model": "ZBM5-3C-80/86",
-          "count": 3
         }
       ]
     },
