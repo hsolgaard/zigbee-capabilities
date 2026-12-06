@@ -469,13 +469,15 @@
             {
               "firmware": "0x43007401",
               "bad": 1,
-              "good": 0
+              "good": 1
             }
           ],
           "fixed_in": null,
           "broke_in": null,
           "worked_on": null,
-          "mixed": [],
+          "mixed": [
+            "0x43007401"
+          ],
           "different_on": [],
           "newer_untested": [],
           "ordered": true,
