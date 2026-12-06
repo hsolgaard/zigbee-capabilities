@@ -6,7 +6,7 @@ labels: [device-answers]
 body:
   - type: markdown
     attributes:
-      value: "Answer for **one device you own**. Every question is optional apart from the device, its firmware and what you use it for. Choose \"Doesn't apply\" for anything that doesn't fit. Answers are kept per firmware version and shown as counts, never as a verdict. Don't include names, places or addresses: free text is reviewed before it's shown.\n\nUsing ZHA Bindings Manager? Its device side panel asks only the questions that apply and fills in the firmware for you."
+      value: "Answer for **one device you own**. Every question is optional apart from the device, its firmware and what you use it for. Choose \"Doesn't apply\" for anything that doesn't fit. Answers are kept per firmware version and shown as counts, never as a verdict. Don't include names, places or addresses: free text is reviewed before it's shown.\n\nUsing ZHA Bindings Manager? Its device side panel asks only the questions that apply and fills in the firmware for you.\n\nBy submitting, you dedicate your answers to the public domain under CC0 1.0, so they can be published as open data (see the [licence](https://github.com/hsolgaard/zigbee-capabilities#licence))."
   - type: input
     attributes:
       label: "Manufacturer"

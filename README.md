@@ -110,6 +110,8 @@ pre-filled GitHub issue with your scan data for you to review and submit.
 manufacturer, model, firmware version, and the cluster/command/attribute
 data you've confirmed.
 
+By submitting, you dedicate your submission to the public domain under CC0 1.0 (see [Licence](#licence)).
+
 Submissions are reviewed before being merged into `data/` — there may be a
 delay between submitting and the data actually appearing here. This is a
 manual process for now; it may become more automated as submission volume
@@ -155,7 +157,7 @@ Device answers fill that gap: people who own a device answer a few questions abo
 - **Storage:** each submission is kept in the device's file under `device_answers`. The index rebuild summarises them
   into `data/answers.json`, keyed `<manufacturer_slug>/<model_slug>`, then by firmware and use, with counts per
   answer. `scan_linked` says whether a capability scan for the same firmware is in the database.
-- No names, areas or addresses are collected. Like everything here, answers are CC0.
+- No names, areas or addresses are collected. Like everything shared, answers are contributed under CC0 and published as open data (see [Licence](#licence)).
 
 ## Network reports
 
@@ -209,43 +211,14 @@ Every record is a plain static JSON file, fetchable directly (e.g. via
 `raw.githubusercontent.com`) with no authentication and no API rate limits.
 Point any tool at the file for the device you care about.
 
-## License
+## Licence
 
-Dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
-No attribution required — use it in any project, commercial or otherwise.
+**From 7 December 2026, the data is published under [Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) (CC BY 4.0)** ([LICENSE](LICENSE)). Use it in any project, commercial or otherwise, as long as you credit the source, for example:
 
-```
-SONOFF ZBMINIR2        ->  data/sonoff/zbminir2.json
-IKEA of Sweden Vallhorn ->  data/ikea-of-sweden/vallhorn.json
-```
+> Data: Zigbee Capabilities (zigbee.solgaard.uk), CC BY 4.0
 
-A single file can contain multiple firmware entries (as an array keyed by
-build/firmware version) rather than one file per firmware — that makes it
-easy to see how a device's capabilities changed across versions in one
-place.
+**Data published before 7 December 2026 stays dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/)** ([LICENSE-CC0](LICENSE-CC0)). A CC0 dedication can't be withdrawn, so anything you took from the repository before that date remains free to use without credit.
 
-## Contributing
+**Contributions.** When you share a scan, a binding test, device answers or a network report, you dedicate your submission to the public domain under CC0 1.0. That lets the project publish the combined data under CC BY 4.0, and share it with other open projects on the terms they need. What you share stays open either way.
 
-**Automatically:** if you're using a tool that supports it (e.g.
-zha-bindings-manager's "Share this scan" feature), it will generate a
-pre-filled GitHub issue with your scan data for you to review and submit.
-
-**Manually:** open a new issue labeled `device-submission` with your
-manufacturer, model, firmware version, and the cluster/command/attribute
-data you've confirmed.
-
-Submissions are reviewed before being merged into `data/` — there may be a
-delay between submitting and the data actually appearing here. This is a
-manual process for now; it may become more automated as submission volume
-grows.
-
-## Using this data
-
-Every record is a plain static JSON file, fetchable directly (e.g. via
-`raw.githubusercontent.com`) with no authentication and no API rate limits.
-Point any tool at the file for the device you care about.
-
-## License
-
-Dedicated to the public domain under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
-No attribution required — use it in any project, commercial or otherwise.
+Want to use the data in another project and need different terms? Open an issue or e-mail lab@solgaard.uk.
