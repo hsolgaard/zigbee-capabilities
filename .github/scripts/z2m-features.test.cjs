@@ -63,3 +63,18 @@ test("what newer firmware than any scan would add", async () => {
   assert.strictEqual(m.newer.from, "1.0.6");
   assert.strictEqual(m.newer.added.length, 3);
 });
+
+test("one setting per endpoint is one feature, and camel-case labels read as words", () => {
+  const f = zf.flattenExposes([
+    { type: "switch", endpoint: "l1", features: [{ name: "state", access: 7 }] },
+    { type: "switch", endpoint: "l2", features: [{ name: "state", access: 7 }] },
+    { name: "single_press_only_l1", label: "Single press only l1", access: 7 },
+    { name: "single_press_only_l2", label: "Single press only l2", access: 7 },
+    { name: "auxDetectionLevel", label: "AuxDetectionLevel", access: 7 },
+  ]);
+  const sp = f.filter((x) => x.id === "single_press_only");
+  assert.strictEqual(sp.length, 1);
+  assert.strictEqual(sp[0].label, "Single press only");
+  assert.deepStrictEqual(sp[0].endpoints, ["l1", "l2"]);
+  assert.strictEqual(f.find((x) => x.id === "auxDetectionLevel").label, "Aux detection level");
+});

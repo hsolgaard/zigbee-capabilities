@@ -38,6 +38,9 @@ const ACTION_WORDS = {
 };
 
 const human = (s) => String(s || "").replace(/_/g, " ");
+/** "AuxDetectionLevel" → "Aux detection level"; anything else as it is. */
+const readable = (s) =>
+  /^[A-Z][a-z]+(?:[A-Z][a-z0-9]+)+$/.test(s) ? s.replace(/([a-z0-9])([A-Z])/g, "$1 $2").replace(/ (\w)/g, (_, c) => ` ${c.toLowerCase()}`) : s;
 
 /** Version names the database uses that Zigbee2MQTT can compare: dotted
  *  numbers ("1.0.6"), oldest first. Hex file versions are left out. */
@@ -94,7 +97,18 @@ function flattenExposes(list) {
     }
     if (x.name === "linkquality") continue;
     const kind = typeof x.access === "number" && x.access & SET ? "setting" : "reading";
-    add(kind, x.name, x.label || human(x.name), x.description, x.endpoint);
+    // One setting per endpoint ("single_press_only_l1") is one feature with
+    // those endpoints.
+    let id = x.name;
+    let label = x.label || human(x.name);
+    let ep = x.endpoint;
+    const m = id.match(/^(.*)_([^_]+)$/);
+    if (m && endpointNames.has(m[2])) {
+      id = m[1];
+      ep = ep || m[2];
+      label = label.replace(new RegExp(`[ _]${m[2]}$`, "i"), "");
+    }
+    add(kind, id, readable(label), x.description, ep);
   }
   for (const f of byKey.values()) f.endpoints.sort();
   return [...byKey.values()].sort((a, b) => a.kind.localeCompare(b.kind) || a.id.localeCompare(b.id));
@@ -200,7 +214,7 @@ async function main(out) {
   console.log(`${Object.keys(models).length} models whose features depend on firmware; ${failed} couldn't be checked.`);
 }
 
-module.exports = { orderVersions, flattenExposes, diffFeatures, fakeDevice, build, NEWEST };
+module.exports = { readable, orderVersions, flattenExposes, diffFeatures, fakeDevice, build, NEWEST };
 
 if (require.main === module) {
   main(process.argv[2] || "data/z2m-features.json").catch((e) => {
