@@ -4,7 +4,7 @@
   "totals": {
     "devices": 13,
     "issues": 23,
-    "fixed": 1,
+    "fixed": 2,
     "broke": 2
   },
   "devices": {
@@ -686,9 +686,17 @@
               "firmware": "1.0.6",
               "bad": 1,
               "good": 0
+            },
+            {
+              "firmware": "1.1.0",
+              "bad": 0,
+              "good": 1
             }
           ],
-          "fixed_in": null,
+          "fixed_in": {
+            "firmware": "1.1.0",
+            "reports": 1
+          },
           "broke_in": null,
           "worked_on": null,
           "mixed": [],

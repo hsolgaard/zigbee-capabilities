@@ -3506,12 +3506,16 @@
                 {
                   "id": 1,
                   "name": "1",
-                  "access": "READ|WRITE|REPORT"
+                  "access": "READ|WRITE|REPORT",
+                  "resolved_name": "network_led",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 16,
                   "name": "16",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "fault_code",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 24,
@@ -3541,7 +3545,9 @@
                 {
                   "id": 40,
                   "name": "40",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "detach_relay_action_event",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 43,
@@ -3551,7 +3557,9 @@
                 {
                   "id": 65533,
                   "name": "65533",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "cluster_revision",
+                  "resolved_source": "zcl-spec"
                 }
               ]
             },
@@ -3940,22 +3948,30 @@
                 {
                   "id": 1,
                   "name": "1",
-                  "access": "READ|WRITE|REPORT"
+                  "access": "READ|WRITE|REPORT",
+                  "resolved_name": "network_led",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 16,
                   "name": "16",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "fault_code",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 24,
                   "name": "24",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "device_work_mode",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 25,
                   "name": "25",
-                  "access": "READ|WRITE|REPORT"
+                  "access": "READ|WRITE|REPORT",
+                  "resolved_name": "detach_relay_mode2",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 26,
@@ -3975,7 +3991,9 @@
                 {
                   "id": 40,
                   "name": "40",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "detach_relay_action_event",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 43,
@@ -3985,7 +4003,9 @@
                 {
                   "id": 65533,
                   "name": "65533",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "cluster_revision",
+                  "resolved_source": "zcl-spec"
                 }
               ]
             },
@@ -4374,22 +4394,30 @@
                 {
                   "id": 1,
                   "name": "1",
-                  "access": "READ|WRITE|REPORT"
+                  "access": "READ|WRITE|REPORT",
+                  "resolved_name": "network_led",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 16,
                   "name": "16",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "fault_code",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 24,
                   "name": "24",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "device_work_mode",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 25,
                   "name": "25",
-                  "access": "READ|WRITE|REPORT"
+                  "access": "READ|WRITE|REPORT",
+                  "resolved_name": "detach_relay_mode2",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 26,
@@ -4409,7 +4437,9 @@
                 {
                   "id": 40,
                   "name": "40",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "detach_relay_action_event",
+                  "resolved_source": "zigbee-herdsman-converters"
                 },
                 {
                   "id": 43,
@@ -4419,7 +4449,9 @@
                 {
                   "id": 65533,
                   "name": "65533",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "cluster_revision",
+                  "resolved_source": "zcl-spec"
                 }
               ]
             },
@@ -4943,13 +4975,17 @@
               "resolved_name": "cluster_revision",
               "resolved_source": "zcl-spec"
             }
-          ]
+          ],
+          "resolved_name": "customClusterEwelink",
+          "resolved_source": "zigbee-herdsman-converters"
         },
         "0xfc57": {
           "name": "Cluster 0xfc57",
           "commands_received": [],
           "commands_received_scan_count": 0,
-          "attributes_confirmed": []
+          "attributes_confirmed": [],
+          "resolved_name": "WorksWithAllHubs (WWAH)",
+          "resolved_source": "zigpy"
         }
       }
     },
@@ -6126,12 +6162,16 @@
             {
               "id": 1,
               "name": "1",
-              "access": "READ|WRITE|REPORT"
+              "access": "READ|WRITE|REPORT",
+              "resolved_name": "network_led",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 16,
               "name": "16",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "fault_code",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 24,
@@ -6161,7 +6201,9 @@
             {
               "id": 40,
               "name": "40",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "detach_relay_action_event",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 43,
@@ -6171,7 +6213,9 @@
             {
               "id": 65533,
               "name": "65533",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "cluster_revision",
+              "resolved_source": "zcl-spec"
             }
           ]
         },
@@ -6560,22 +6604,30 @@
             {
               "id": 1,
               "name": "1",
-              "access": "READ|WRITE|REPORT"
+              "access": "READ|WRITE|REPORT",
+              "resolved_name": "network_led",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 16,
               "name": "16",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "fault_code",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 24,
               "name": "24",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "device_work_mode",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 25,
               "name": "25",
-              "access": "READ|WRITE|REPORT"
+              "access": "READ|WRITE|REPORT",
+              "resolved_name": "detach_relay_mode2",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 26,
@@ -6595,7 +6647,9 @@
             {
               "id": 40,
               "name": "40",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "detach_relay_action_event",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 43,
@@ -6605,9 +6659,13 @@
             {
               "id": 65533,
               "name": "65533",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "cluster_revision",
+              "resolved_source": "zcl-spec"
             }
-          ]
+          ],
+          "resolved_name": "customClusterEwelink",
+          "resolved_source": "zigbee-herdsman-converters"
         },
         "0xfc57": {
           "name": "WorksWithAllHubs",
@@ -6994,22 +7052,30 @@
             {
               "id": 1,
               "name": "1",
-              "access": "READ|WRITE|REPORT"
+              "access": "READ|WRITE|REPORT",
+              "resolved_name": "network_led",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 16,
               "name": "16",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "fault_code",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 24,
               "name": "24",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "device_work_mode",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 25,
               "name": "25",
-              "access": "READ|WRITE|REPORT"
+              "access": "READ|WRITE|REPORT",
+              "resolved_name": "detach_relay_mode2",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 26,
@@ -7029,7 +7095,9 @@
             {
               "id": 40,
               "name": "40",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "detach_relay_action_event",
+              "resolved_source": "zigbee-herdsman-converters"
             },
             {
               "id": 43,
@@ -7039,9 +7107,13 @@
             {
               "id": 65533,
               "name": "65533",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "cluster_revision",
+              "resolved_source": "zcl-spec"
             }
-          ]
+          ],
+          "resolved_name": "customClusterEwelink",
+          "resolved_source": "zigbee-herdsman-converters"
         },
         "0xfc57": {
           "name": "WorksWithAllHubs",
