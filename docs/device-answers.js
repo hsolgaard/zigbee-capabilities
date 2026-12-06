@@ -4,8 +4,8 @@
 // database, so any tool can ask and show them. Pure logic only; the card
 // shows them in the device side panel.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.04-2";
-import { slugify } from "./capexplorer.js?v=2026.12.04-2";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.06";
+import { slugify } from "./capexplorer.js?v=2026.12.06";
 
 export const QUESTIONS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/questions.json`;
 export const ANSWERS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/answers.json`;

@@ -1,10 +1,10 @@
 // What a device can do, as rows of "the device says" next to "tested in
 // homes". Shared by the device page, the explorer and the manufacturer page,
 // so every view says the same thing.
-import { capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.04-2";
-import { powerSourceEvidence } from "./capexplorer.js?v=2026.12.04-2";
-import { RESULT_LABEL } from "./issues-data.js?v=2026.12.04-2";
-import { escapeHtml as esc } from "./evidence.js?v=2026.12.04-2";
+import { capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.06";
+import { powerSourceEvidence } from "./capexplorer.js?v=2026.12.06";
+import { RESULT_LABEL } from "./issues-data.js?v=2026.12.06";
+import { escapeHtml as esc } from "./evidence.js?v=2026.12.06";
 
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 const SCAN_HOW = "Recorded in community scans of the device.";
