@@ -7,9 +7,9 @@
 // and prefers whatever resolved name the community data itself carries
 // over the curated fallback name - same "real evidence wins" rule as the
 // rest of the site.
-import { fetchCapabilityIndex } from "./capexplorer.js?v=2026.12.07b";
-import { capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.07b";
-import { CLUSTER_GLOSSARY, UNCURATED_CLUSTER_NOTE } from "./cluster-glossary-data.js?v=2026.12.07b";
+import { fetchCapabilityIndex } from "./capexplorer.js?v=2026.12.07c";
+import { capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.07c";
+import { CLUSTER_GLOSSARY, UNCURATED_CLUSTER_NOTE } from "./cluster-glossary-data.js?v=2026.12.07c";
 
 function escapeHtml(s) {
   return String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({
