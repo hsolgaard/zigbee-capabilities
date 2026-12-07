@@ -6,7 +6,7 @@
 // link to GitHub (to merge the standing PR, or to open a device file in
 // GitHub's own editor) or a "copy" button that puts the exact JSON to
 // paste into clipboard — it never writes anything back itself.
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.06";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.07";
 
 const REVIEW_BRANCH = "automation/external-references-review";
 const REVIEW_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/${REVIEW_BRANCH}/references-review.json`;

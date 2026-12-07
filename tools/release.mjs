@@ -69,6 +69,7 @@ const redirect = (to, title) => `<!doctype html>
 <link rel="canonical" href="${to}">
 <meta http-equiv="refresh" content="0; url=${to}">
 <script>location.replace("${to}" + location.hash);</script>
+<script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body><p>This page has moved to <a href="${to}">${title}</a>.</p></body>
 </html>
@@ -97,6 +98,7 @@ fs.writeFileSync(
     if (m) location.replace("/device.html?manufacturer=" + encodeURIComponent(m[1]) + "&model=" + encodeURIComponent(m[2]));
   })();
 </script>
+<script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <main class="wrap" style="padding:40px 20px">

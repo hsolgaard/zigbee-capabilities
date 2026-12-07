@@ -1,10 +1,10 @@
 // What a device can do, as rows of "the device says" next to "tested in
 // homes". Shared by the device page, the explorer and the manufacturer page,
 // so every view says the same thing.
-import { capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.06";
-import { powerSourceEvidence } from "./capexplorer.js?v=2026.12.06";
-import { RESULT_LABEL } from "./issues-data.js?v=2026.12.06";
-import { escapeHtml as esc } from "./evidence.js?v=2026.12.06";
+import { capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.07";
+import { powerSourceEvidence } from "./capexplorer.js?v=2026.12.07";
+import { RESULT_LABEL } from "./issues-data.js?v=2026.12.07";
+import { escapeHtml as esc } from "./evidence.js?v=2026.12.07";
 
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 const SCAN_HOW = "Recorded in community scans of the device.";
@@ -107,10 +107,28 @@ function fromTests(ctx, key) {
   };
 }
 
+/** Tested-in-homes result from binding results in layers (1.17.0), or null.
+ *  part: "binding" (it controls) or "controlled_by"; mode: "direct" | "group". */
+function fromLayers(ctx, part, mode) {
+  const l = ctx.behaviour && ctx.behaviour[part] && ctx.behaviour[part][mode];
+  if (!l) return null;
+  const w = l.works || {};
+  const tried = (w.yes || 0) + (w.some || 0) + (w.no || 0);
+  const kind = !l.accepted && l.refused ? "bad" : tried ? (w.yes === tried && !l.refused ? "good" : w.yes || w.some ? "warn" : "bad") : "part";
+  const chip = kind === "good" ? "Works" : kind === "warn" ? "Mixed results" : kind === "bad" ? (tried ? "Didn't work" : "Refused") : "Accepted, not tried";
+  const homes = l.homes ? `, ${plural(l.homes, "home")}` : "";
+  return {
+    kind,
+    chip,
+    text: `${plural(l.reports || 0, "binding report")}${homes}`,
+    how: `Accepted by the device ${l.accepted || 0}, refused ${l.refused || 0}. When tried: works ${w.yes || 0}, some of the time ${w.some || 0}, doesn't ${w.no || 0}.`,
+  };
+}
+
 function combineTested(...results) {
   const got = results.filter(Boolean);
   if (!got.length) return { kind: "none", chip: "Not tested yet", text: "Nobody has tried this yet.", how: "", untested: true };
-  const order = { bad: 0, warn: 1, good: 2, none: 3 };
+  const order = { bad: 0, warn: 1, part: 1.5, good: 2, none: 3 };
   const lead = got.slice().sort((a, b) => order[a.kind] - order[b.kind])[0];
   return { kind: lead.kind, chip: lead.chip, text: got.map((g) => g.text).join(" · "), how: got.map((g) => g.how).join(" ") };
 }
@@ -154,7 +172,7 @@ export function buildRows(ctx) {
   const isController = endpointsWith(ctx.entries, "out_clusters", "0x0006").length > 0;
 
   add(sendsRow(ctx, "0x0006", "Switch other lights directly, even with Home Assistant off", () =>
-    combineTested(fromTests(ctx, "direct_binding"), fromAnswers(ctx, "direct_control"))));
+    combineTested(fromLayers(ctx, "binding", "direct") || fromTests(ctx, "direct_binding"), fromAnswers(ctx, "direct_control"))));
   add(sendsRow(ctx, "0x0008", "Dim other lights directly", () => combineTested(fromAnswers(ctx, "hold_to_dim"))));
   if (isController) {
     const grp = endpointsWith(ctx.entries, "out_clusters", "0x0004");
@@ -163,7 +181,7 @@ export function buildRows(ctx) {
       says: grp.length
         ? { kind: "part", chip: `Lists group commands on ${epWords(ctx, grp)}`, text: "Group binding doesn't strictly need this, so only a test can tell.", how: `${epWords(ctx, grp)} list Groups (0x0004) as a cluster they send. ${SCAN_HOW}` }
         : cantTell("A scan can't show whether binding to a group works."),
-      tested: combineTested(fromTests(ctx, "group_binding")),
+      tested: combineTested(fromLayers(ctx, "binding", "group") || fromTests(ctx, "group_binding")),
     });
     add({
       need: "A single press toggles the light",
@@ -174,7 +192,8 @@ export function buildRows(ctx) {
   add(sendsRow(ctx, "0x0005", "Recall scenes"));
   add(sendsRow(ctx, "0x0102", "Open or close blinds directly"));
 
-  add(receivesRow(ctx, "0x0006", "Can be switched on and off", () => combineTested(fromAnswers(ctx, "responds_to_bindings"))));
+  add(receivesRow(ctx, "0x0006", "Can be switched on and off", () =>
+    combineTested(fromLayers(ctx, "controlled_by", "direct"), fromLayers(ctx, "controlled_by", "group"), fromAnswers(ctx, "responds_to_bindings"))));
   add(receivesRow(ctx, "0x0008", "Can be dimmed"));
   add(receivesRow(ctx, "0x0300", "Colour or colour temperature can be changed", () => combineTested(fromAnswers(ctx, "remembers_colour"))));
   add(receivesRow(ctx, "0x0102", "Blind or curtain position can be set", () => combineTested(fromAnswers(ctx, "position_accurate"))));
