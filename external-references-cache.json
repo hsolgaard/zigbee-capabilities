@@ -183,7 +183,7 @@
       "buy_candidate": null
     },
     "BSEED|EC-GL86ZPCS21": {
-      "searched_at": "2026-11-08",
+      "searched_at": "2026-12-07",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -423,7 +423,7 @@
       "buy_candidate": null
     },
     "IKEA of Sweden|TRADFRIbulbT120E27WSopal470lm": {
-      "searched_at": "2026-11-08",
+      "searched_at": "2026-12-07",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -800,7 +800,7 @@
       "buy_candidate": null
     },
     "SONOFF|S26R2ZB": {
-      "searched_at": "2026-11-08",
+      "searched_at": "2026-12-07",
       "manufacturer_candidate": {
         "url": "https://sonoff.tech/en-us/products/sonoff-zigbee-bridge-ultra",
         "title": "SONOFF Zigbee Bridge Ultra - ZBBridge-U",
@@ -1215,5 +1215,5 @@
     },
     "https://expo.tuya.com/product/897026": null
   },
-  "generated_at": "2026-12-06T16:50:58.610Z"
+  "generated_at": "2026-12-07T07:14:44.075Z"
 }
