@@ -5,7 +5,7 @@
 // Until submissions carry an installation ID (schema 2), the site can't tell
 // homes apart, so these levels use scans, binding tests and owner reports.
 
-import { scansOf, slugify } from "./capexplorer.js?v=uat9";
+import { scansOf, slugify } from "./capexplorer.js?v=uat10";
 
 export const CURRENT_SCHEMA = 2; // ZHA Bindings Manager 1.14.0+ sends schema 2
 
@@ -37,7 +37,13 @@ export function evidenceCounts({ entries = [], behaviour = null, answers = null 
   const firmware = new Set(entries.map((e) => e.firmware).filter(Boolean));
   if (answers && answers.by_firmware) Object.keys(answers.by_firmware).forEach((f) => firmware.add(f));
   let tests = 0;
-  if (behaviour) {
+  if (behaviour && (behaviour.binding || behaviour.controlled_by)) {
+    // 1.17.0: binding results for both ends, older tests included. A
+    // binding counts once for this device whichever end it's on.
+    ["binding", "controlled_by"].forEach((part) =>
+      Object.values(behaviour[part] || {}).forEach((b) => (tests += (b && b.reports) || 0))
+    );
+  } else if (behaviour) {
     ["direct_binding", "group_binding"].forEach((k) => {
       const c = behaviour[k] && behaviour[k].counts;
       if (c) tests += Object.values(c).reduce((s, n) => s + n, 0);
@@ -64,7 +70,7 @@ export function countsText(c) {
   const parts = [];
   if (c.scans) parts.push(plural(c.scans, "scan"));
   if (c.firmware) parts.push(plural(c.firmware, "firmware version"));
-  if (c.tests) parts.push(plural(c.tests, "binding test"));
+  if (c.tests) parts.push(plural(c.tests, "binding result"));
   if (c.reports) parts.push(plural(c.reports, "owner report"));
   return parts.join(" · ");
 }
@@ -128,7 +134,7 @@ export function totalScans(index) {
 /** Scans, binding tests and owner reports, each linking to its part of the device page. */
 export function countsLinksHtml(c, url) {
   const link = (n, one, anchor) => (n ? `<a href="${escapeHtml(url)}#${anchor}">${n} ${n === 1 ? one : one + "s"}</a>` : "");
-  return [link(c.scans, "scan", "scans"), link(c.tests, "binding test", "tests"), link(c.reports, "owner report", "owners")].filter(Boolean).join(" · ");
+  return [link(c.scans, "scan", "scans"), link(c.tests, "binding result", "tests"), link(c.reports, "owner report", "owners")].filter(Boolean).join(" · ");
 }
 
 

@@ -1,13 +1,13 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat9";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat9";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat9";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat9";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat9";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat9";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml } from "./firmware-updates.js?v=uat9";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat10";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat10";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat10";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat10";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat10";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat10";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml } from "./firmware-updates.js?v=uat10";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -17,7 +17,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=uat9";
+} from "./evidence.js?v=uat10";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -299,7 +299,7 @@ function render(ctx) {
       <h2 class="sr-only">Evidence</h2>
       <div class="ev-tiles">
         <a class="ev-tile" href="#scans"><strong>${plural(c.scans, "scan")}</strong><span>What it declares it can do${scanFw ? `, on ${plural(scanFw, "firmware version")}` : ", firmware not recorded"}${homes ? `. From at least ${plural(homes, "home")}` : ""}</span></a>
-        <a class="ev-tile" href="#tests"><strong>${plural(c.tests, "binding test")}</strong><span>Whether direct or group control actually worked</span></a>
+        <a class="ev-tile" href="#tests"><strong>${plural(c.tests, "binding result")}</strong><span>Whether the device accepted a binding, and whether it worked: controlling others or being controlled</span></a>
         <a class="ev-tile" href="#owners"><strong>${plural(c.reports, "owner report")}</strong><span>How it behaves in everyday use</span></a>
       </div>
       ${c.conflicting ? `<p class="notice small">Some scans of this device disagree with each other about what it declares. The scan details below show which.</p>` : ""}
@@ -316,7 +316,7 @@ function render(ctx) {
 
     <section>
       <div class="sec-head"><h2>What this device can do</h2><a href="${esc(fileUrl)}" target="_blank" rel="noopener">View the raw data</a></div>
-      <p class="hint"><strong>The device says</strong> is what it reported about itself when it was scanned. <strong>Tested in homes</strong> is what owners and binding tests found. A device can say it supports something that doesn't work in practice, so both matter.</p>
+      <p class="hint"><strong>The device says</strong> is what it reported about itself when it was scanned. <strong>Tested in homes</strong> is what owners and binding results found. A device can say it supports something that doesn't work in practice, so both matter.</p>
       ${rows.length ? `<div class="cap-table">${rows.map(rowHtml).join("")}</div>` : `<p class="muted">Nothing recorded yet.</p>`}
       ${untested.length ? `<p class="hint">Nobody has tested yet: ${esc(untested.join("; "))}. <a href="${esc(ISSUE_FORM_URL)}" target="_blank" rel="noopener">Share what you found</a></p>` : ""}
     </section>
