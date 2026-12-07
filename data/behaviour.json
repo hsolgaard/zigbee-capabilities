@@ -1642,10 +1642,10 @@
         "accepted": 3,
         "refused": 0,
         "works": {
-          "yes": 2,
+          "yes": 3,
           "some": 0,
           "no": 0,
-          "not_sure": 1
+          "not_sure": 0
         },
         "seen": {
           "presses": 441,
@@ -1659,10 +1659,10 @@
             "accepted": 3,
             "refused": 0,
             "works": {
-              "yes": 2,
+              "yes": 3,
               "some": 0,
               "no": 0,
-              "not_sure": 1
+              "not_sure": 0
             },
             "seen": {
               "presses": 441,
@@ -1676,10 +1676,10 @@
             "accepted": 2,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 2,
               "some": 0,
               "no": 0,
-              "not_sure": 1
+              "not_sure": 0
             },
             "seen": {
               "presses": 441,
@@ -1711,10 +1711,10 @@
             "accepted": 2,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 2,
               "some": 0,
               "no": 0,
-              "not_sure": 1
+              "not_sure": 0
             },
             "seen": {
               "presses": 441,
@@ -1953,21 +1953,21 @@
     },
     "direct_binding": {
       "counts": {
-        "works": 1
+        "works": 2
       },
       "by_firmware": {
         "0x00001006": {
-          "works": 1
+          "works": 2
         }
       },
       "by_clusters": {
         "0x0006": {
           "counts": {
-            "works": 1
+            "works": 2
           },
           "by_firmware": {
             "0x00001006": {
-              "works": 1
+              "works": 2
             }
           }
         }
@@ -2033,10 +2033,10 @@
         "accepted": 2,
         "refused": 0,
         "works": {
-          "yes": 1,
+          "yes": 2,
           "some": 0,
           "no": 0,
-          "not_sure": 1
+          "not_sure": 0
         },
         "seen": {
           "presses": 441,
@@ -2050,10 +2050,10 @@
             "accepted": 2,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 2,
               "some": 0,
               "no": 0,
-              "not_sure": 1
+              "not_sure": 0
             },
             "seen": {
               "presses": 441,
@@ -2067,10 +2067,10 @@
             "accepted": 2,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 2,
               "some": 0,
               "no": 0,
-              "not_sure": 1
+              "not_sure": 0
             },
             "seen": {
               "presses": 441,
@@ -2087,10 +2087,10 @@
             "accepted": 2,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 2,
               "some": 0,
               "no": 0,
-              "not_sure": 1
+              "not_sure": 0
             },
             "seen": {
               "presses": 441,
