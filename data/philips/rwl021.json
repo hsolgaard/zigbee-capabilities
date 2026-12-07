@@ -84,6 +84,43 @@
         "card_version": "1.14.0",
         "integration_version": "1.14.0"
       }
+    },
+    {
+      "kind": "behaviour_report",
+      "schema": 2,
+      "behaviour": "group_binding",
+      "manufacturer": "Philips",
+      "model": "RWL021",
+      "firmware": {
+        "sw_build_id": null,
+        "registry_sw_version": "0x42006f9d"
+      },
+      "endpoint": 1,
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "target_count": 2,
+      "result": "works",
+      "card_version": "1.16.0",
+      "provenance": {
+        "submitted_at": "2026-12-07T18:09:57.781Z",
+        "source_issue": 611
+      },
+      "installation_id": "ed367391f556bd19",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.0",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "SONOFF",
+          "model": "ZBDongle-E",
+          "firmware": "8.0.2.0 build 397"
+        },
+        "card_version": "1.16.0",
+        "integration_version": "1.16.0"
+      }
     }
   ]
 }
