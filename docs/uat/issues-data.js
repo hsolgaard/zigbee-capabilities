@@ -3,7 +3,7 @@
 // device, as opposed to what its signature declares. Both files are built
 // by the index rebuild; this module only fetches and renders them.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat7";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat8";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data`;
 export const BEHAVIOUR_URL = `${RAW}/behaviour.json`;
@@ -65,9 +65,73 @@ export function bindingSentence(behaviour, b) {
   return `${total} tests ${t.phrase}: it ${countsText(b.counts)}.`;
 }
 
+// ---- Binding evidence in layers (1.17.0) ----
+// dev.binding.direct|group: when this device controls others; dev.controlled_by.direct|group:
+// when others control it. Each: { accepted, refused, works: {yes, some, no, not_sure}, reports,
+// homes, by_firmware: {fw: same layers}, models: {"mfr/model": n}, seen: {presses, followed, missed} }.
+
+const MODE_TEXT = {
+  binding: { direct: "Controls other devices directly", group: "Controls a group" },
+  controlled_by: { direct: "Controlled directly by another device", group: "Controlled through a group" },
+};
+
+/** "accepted 12 · refused 1" and "works 7 · some of the time 1 · doesn't 2 · not sure 2". */
+export function layerTexts(l) {
+  const acc = [l.accepted ? `accepted ${l.accepted}` : "", l.refused ? `refused ${l.refused}` : ""].filter(Boolean).join(" · ");
+  const w = l.works || {};
+  const works = [w.yes ? `works ${w.yes}` : "", w.some ? `some of the time ${w.some}` : "", w.no ? `doesn't ${w.no}` : "", w.not_sure ? `not tried ${w.not_sure}` : ""]
+    .filter(Boolean)
+    .join(" · ");
+  return { acc, works };
+}
+
+/** A verdict for a set of layers: good, warn, bad or part (accepted, not tried). */
+export function layerKind(l) {
+  const w = l.works || {};
+  const tried = (w.yes || 0) + (w.some || 0) + (w.no || 0);
+  if (!l.accepted && l.refused) return "bad";
+  if (tried) return w.yes === tried && !l.refused ? "good" : w.yes || w.some ? "warn" : "bad";
+  return l.accepted ? "part" : "none";
+}
+
+const modelName = (k) => k.split("/").slice(1).join("/").replace(/-/g, " ").toUpperCase();
+
+function layeredRow(part, mode, l) {
+  const { acc, works } = layerTexts(l);
+  const kind = layerKind(l);
+  const cls = { good: "test-ok", warn: "test-mixed", bad: "test-bad", part: "test-mixed", none: "test-mixed" }[kind];
+  const fws = Object.entries(l.by_firmware || {})
+    .map(([fw, f]) => {
+      const t = layerTexts(f);
+      return `${escapeHtml(fw)}: ${escapeHtml([t.acc, t.works].filter(Boolean).join("; "))}`;
+    })
+    .join("<br>");
+  const others = Object.entries(l.models || {})
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 6)
+    .map(([k, n]) => `${escapeHtml((l.model_names || {})[k] || modelName(k))}${n > 1 ? ` (${n})` : ""}`)
+    .join(", ");
+  const homes = l.homes ? `, from ${plural(l.homes, "home")}` : "";
+  return `<li><span class="test-badge ${cls}">${escapeHtml(MODE_TEXT[part][mode])}</span>
+    <div><strong>Accepted by the device:</strong> ${escapeHtml(acc || "no reports")}</div>
+    <div><strong>Works when tried:</strong> ${escapeHtml(works || "nobody has said yet")}</div>
+    <div class="muted small">${plural(l.reports || 0, "report")}${homes}${l.seen && l.seen.presses ? `. Lost-binding watching saw ${l.seen.followed} of ${l.seen.presses} presses followed` : ""}.</div>
+    ${others ? `<div class="muted small">${part === "binding" ? "Bound to" : "From"}: ${others}</div>` : ""}
+    ${fws ? `<details class="small"><summary>By firmware</summary>${fws}</details>` : ""}</li>`;
+}
+
 /** "Tested by users" panel for a device card; empty string when nobody has tested it. */
 export function bindingTestsHtml(dev) {
   if (!dev) return "";
+  if (dev.binding || dev.controlled_by) {
+    const rows = [];
+    for (const part of ["binding", "controlled_by"])
+      for (const mode of ["direct", "group"]) if (dev[part] && dev[part][mode]) rows.push(layeredRow(part, mode, dev[part][mode]));
+    if (rows.length)
+      return `<div class="tests-panel"><div class="tests-head"><strong>Binding results</strong>
+        <span class="muted">two kinds of evidence: whether the device accepted the binding (read from its own binding table), and whether it worked when owners tried it</span></div>
+        <ul class="layered-tests">${rows.join("")}</ul></div>`;
+  }
   const rows = Object.keys(BEHAVIOUR_TEXT)
     .filter((k) => dev[k] && dev[k].counts)
     .map((k) => {

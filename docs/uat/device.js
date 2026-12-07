@@ -1,13 +1,13 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat7";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat7";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat7";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat7";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml } from "./issues-data.js?v=uat7";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat7";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml } from "./firmware-updates.js?v=uat7";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat8";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat8";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat8";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat8";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat8";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat8";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml } from "./firmware-updates.js?v=uat8";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -17,7 +17,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=uat7";
+} from "./evidence.js?v=uat8";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -99,7 +99,21 @@ function firmwareRows(ctx) {
     });
   });
   perFw.forEach((n, fw) => (row(fw).scans = n));
-  ["direct_binding", "group_binding"].forEach((k) => {
+  const layered = ctx.behaviour && (ctx.behaviour.binding || ctx.behaviour.controlled_by);
+  if (layered) {
+    for (const part of ["binding", "controlled_by"])
+      for (const mode of ["direct", "group"]) {
+        const l = ctx.behaviour[part] && ctx.behaviour[part][mode];
+        if (!l) continue;
+        Object.entries(l.by_firmware || {}).forEach(([fw, f]) => {
+          const t = layerTexts(f);
+          const k = layerKind(f);
+          const label = `${part === "binding" ? (mode === "direct" ? "Controls directly" : "Controls a group") : mode === "direct" ? "Controlled directly" : "Controlled via a group"}`;
+          row(fw).tests.push({ kind: k === "part" ? "warn" : k, text: `${label}: ${[t.acc, t.works].filter(Boolean).join("; ")}` });
+        });
+      }
+  }
+  if (!layered) ["direct_binding", "group_binding"].forEach((k) => {
     Object.entries(((ctx.behaviour || {})[k] || {}).by_firmware || {}).forEach(([fw, counts]) => {
       const total = Object.values(counts).reduce((a, b) => a + b, 0);
       const works = counts.works || 0;
@@ -237,8 +251,8 @@ function helpPromptsHtml(ctx, c) {
   const sends = ctx.entries.some((e) => (e.out_clusters || []).includes("0x0006"));
   const b = ctx.behaviour || {};
   const fwList = [...new Set(ctx.entries.map((e) => e.firmware).filter(Boolean))];
-  if (sends && !b.direct_binding) p.push(["Direct control hasn't been tested", "Its scan says it can switch other devices directly. A binding test shows whether that works.", "contribute.html#test", "How to share a binding test"]);
-  if (sends && !b.group_binding) p.push(["Group control hasn't been tested", "Nobody has tried controlling a group of lights with it yet.", "contribute.html#test", "How to share a binding test"]);
+  if (sends && !b.direct_binding && !(b.binding && b.binding.direct)) p.push(["Direct control hasn't been tested", "Its scan says it can switch other devices directly. A binding test shows whether that works.", "contribute.html#test", "How to share a binding test"]);
+  if (sends && !b.group_binding && !(b.binding && b.binding.group)) p.push(["Group control hasn't been tested", "Nobody has tried controlling a group of lights with it yet.", "contribute.html#test", "How to share a binding test"]);
   if (!c.reports) p.push(["Do you own one?", "Tell us how it behaves day to day: whether presses arrive, whether it stays connected, what works well.", ISSUE_FORM_URL, "Answer a few questions"]);
   if (!fwList.length) p.push(["Its scans don't record firmware", c.firmware ? "Tests and owner reports name a firmware, but no scan shows what the device declares on it. A new scan would add that." : "No submission records a firmware version, so firmware differences can't be shown yet. A new scan would add it.", "contribute.html#scan", "How to share a scan"]);
   if (!p.length) return "";
@@ -279,7 +293,7 @@ function render(ctx) {
 
     ${onlyOlderData(ctx.entries) ? `<div class="notice">All we have for this device comes from older scans, which don't record firmware for every device, what it runs on, or how many homes they come from. If you have one, please <a href="contribute.html#scan">share a new scan</a> with ZHA Bindings Manager 1.14 or later so we can fill these in.</div>` : ""}
 
-    <nav class="sec-nav small"><a href="#summary">Summary</a> ${steps.length || newer ? `<a href="#updates">Updates</a> ` : ""}<a href="#firmware">By firmware</a> <a href="#scans">Scan details</a> <a href="#owners">Owner reports</a> <a href="#tests">Binding tests</a> <a href="#problems">Problems</a> <a href="#links">Links</a></nav>
+    <nav class="sec-nav small"><a href="#summary">Summary</a> ${steps.length || newer ? `<a href="#updates">Updates</a> ` : ""}<a href="#firmware">By firmware</a> <a href="#scans">Scan details</a> <a href="#owners">Owner reports</a> <a href="#tests">Binding results</a> <a href="#problems">Problems</a> <a href="#links">Links</a></nav>
 
     <section class="ev-summary" id="summary">
       <h2 class="sr-only">Evidence</h2>
@@ -333,8 +347,9 @@ function render(ctx) {
     </section>
 
     <section id="tests">
-      <h2>Binding tests</h2>
-      ${bindingTestsHtml(ctx.behaviour) || `<p class="muted">Nobody has shared a binding test yet. ZHA Bindings Manager's <strong>Set up what this controls...</strong> offers to share one when it finishes.</p>`}
+      <h2>Binding results</h2>
+      ${bindingTestsHtml(ctx.behaviour) || `<p class="muted">Nobody has shared a binding result yet.</p>`}
+      <p class="small muted">Have a binding with this device, made any way, either end? ZHA Bindings Manager and Zigbee Network Manager offer to share your bindings: whether each device accepted it, and whether it works. <a href="contribute.html#test">How to share</a></p>
     </section>
 
     <section id="problems">

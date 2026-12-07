@@ -7,13 +7,13 @@
 <title>Contribute - Zigbee Capabilities</title>
 <meta name="description" content="What Zigbee devices really do - observed on real devices by the people who own them, not taken from manufacturer claims.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=uat7">
+<link rel="stylesheet" href="style.css?v=uat8">
 <script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
-    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a> <span class="uat-tag" title="Test version 7, 6 Dec 2026">UAT 7</span></p>
+    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a> <span class="uat-tag" title="Test version 8, 8 Dec 2026">UAT 8</span></p>
     <h1>Contribute</h1>
     <p class="tagline">Everything on this site comes from what owners share. You don't need to know anything about Zigbee to help: telling us how a device behaves is as useful as a technical scan.</p>
     <nav class="site-nav" aria-label="Site">
@@ -36,10 +36,14 @@
   </section>
 
   <section id="test">
-    <h2>Share a test result</h2>
-    <p>A binding test shows whether a remote or switch really can control a light or group directly, so Home Assistant doesn't have to handle each press. This is the evidence that matters most when choosing a device, and the one we have least of.</p>
-    <p>With <a href="https://github.com/hsolgaard/zha-bindings-manager-integration" target="_blank" rel="noopener">ZHA Bindings Manager</a>: run <strong>Set up what this controls&hellip;</strong> for a remote. When its test finishes, it asks whether to share the result.</p>
-    <p class="hint">Not available for Zigbee2MQTT yet.</p>
+    <h2>Share your bindings</h2>
+    <p>Whether a switch or remote really controls a light or group directly, so it keeps working without Home Assistant or the coordinator, is the evidence that matters most when choosing a device, and the one we have least of. Every binding helps, whichever end of it the device is on: the more homes report the same pair of devices, the clearer the answer.</p>
+    <p>Each binding is shared with two kinds of evidence, kept apart:</p>
+    <ul>
+      <li><strong>Accepted by the device:</strong> the binding is in the device's own binding table, or the device refused it. Read automatically.</li>
+      <li><strong>Works when tried:</strong> your answer: it works, some of the time, it doesn't, or you're not sure yet.</li>
+    </ul>
+    <p>With <a href="https://github.com/hsolgaard/zha-bindings-manager-integration" target="_blank" rel="noopener">ZHA Bindings Manager</a> or <a href="https://github.com/hsolgaard/zigbee-network-manager-integration" target="_blank" rel="noopener">Zigbee Network Manager</a> (1.17 or later): when you have bindings you haven't shared, a notice at the top offers to share them. You can also share from the <strong>Bindings</strong> tab (each binding has a <strong>Share</strong> button), a device's side panel, or the Zigbee Capability Explorer. Bindings made any way count, not only ones made with <strong>Set up what this controls&hellip;</strong>. You review everything before it's shared: models, firmware and clusters only, no names or addresses.</p>
   </section>
 
   <section id="scan">
@@ -72,7 +76,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="small">UAT version 7 (6 Dec 2026)</p>
+    <p class="small">UAT version 8 (8 Dec 2026)</p>
     <p class="footer-links"><a href="about.html">Understanding the evidence</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
     <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
     <p>Data is community-submitted and openly licensed - see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository for the full dataset, schema, and license.</p>

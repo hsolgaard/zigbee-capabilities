@@ -1,0 +1,215 @@
+// Binding reports (ZHA Bindings Manager / Zigbee Network Manager 1.17.0+):
+// many bindings in one submission, each with both ends and two kinds of
+// evidence kept apart:
+//   accepted: "accepted" (in the device's own binding table) or "refused"
+//             (a bind the device answered and didn't store);
+//   works:    the owner's answer: "yes" | "some" | "no" | "not_sure"
+//             (null when refused), plus what lost-binding watching saw.
+// Stored one file per issue under data/binding-reports/ by
+// ingest-submission.yml, and counted into data/behaviour.json by
+// rebuild-capability-index.yml, together with the older one-binding
+// behaviour reports in device files (source side only).
+//
+// Record: { kind: "binding_report", schema: 1, installation_id, environment,
+//   card_version, bindings: [{ report_id, mode: "direct"|"group",
+//     source: { manufacturer, model, firmware: { sw_build_id, registry_sw_version }, endpoint },
+//     target: { manufacturer, model, firmware, endpoint }                (direct)
+//           | { group_members: [{ manufacturer, model, firmware, count }], member_count }, (group)
+//     clusters: ["0x0006"], accepted, works, seen: { presses, followed, missed }, how }] }
+// No names, areas or addresses.
+//
+// Counting: a report id is one binding in one home; sharing it again (an
+// answer added later) replaces the earlier report rather than adding to
+// it. Homes are distinct installation ids.
+"use strict";
+
+const { cleanContext } = require("./context.cjs");
+
+const str = (v, n = 80) => (typeof v === "string" ? v.trim().slice(0, n) : "");
+const int = (v, max = 1e6) => (Number.isInteger(v) && v >= 0 && v <= max ? v : null);
+const HEX = /^0x[0-9a-f]{4}$/;
+const RID = /^[0-9a-f]{16}$/;
+const WORKS = ["yes", "some", "no", "not_sure"];
+
+const slugify = (s) =>
+  (s || "unknown")
+    .toString()
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-+|-+$/g, "") || "unknown";
+
+const cleanFw = (f) => ({ sw_build_id: str((f || {}).sw_build_id, 60) || null, registry_sw_version: str((f || {}).registry_sw_version, 60) || null });
+const cleanEnd = (e) => ({ manufacturer: str((e || {}).manufacturer), model: str((e || {}).model), firmware: cleanFw((e || {}).firmware) });
+
+function validate(input) {
+  const errors = [];
+  if (!input || typeof input !== "object" || input.kind !== "binding_report") return { record: null, errors: ["Not a binding report."] };
+  const record = {
+    kind: "binding_report",
+    schema: 1,
+    ...cleanContext(input),
+    card_version: str(input.card_version, 30),
+    bindings: [],
+  };
+  const list = Array.isArray(input.bindings) ? input.bindings : [];
+  if (!list.length) errors.push("No bindings in the report.");
+  if (list.length > 500) errors.push("More than 500 bindings in one report.");
+  const ids = new Set();
+  list.slice(0, 500).forEach((b, n) => {
+    if (!b || typeof b !== "object") return errors.push(`Binding ${n + 1} isn't an object.`);
+    if (!RID.test(b.report_id || "") || ids.has(b.report_id)) return errors.push(`Binding ${n + 1} has a missing or repeated report_id.`);
+    ids.add(b.report_id);
+    if (!["direct", "group"].includes(b.mode)) return errors.push(`Binding ${n + 1}: mode must be direct or group.`);
+    if (!["accepted", "refused"].includes(b.accepted)) return errors.push(`Binding ${n + 1}: accepted must be accepted or refused.`);
+    const works = b.accepted === "refused" ? null : WORKS.includes(b.works) ? b.works : "not_sure";
+    const source = { ...cleanEnd(b.source), endpoint: int((b.source || {}).endpoint, 255) };
+    if (!source.manufacturer && !source.model) return errors.push(`Binding ${n + 1} has no source model.`);
+    const clusters = [...new Set((Array.isArray(b.clusters) ? b.clusters : []).map((c) => String(c).toLowerCase()).filter((c) => HEX.test(c)))].slice(0, 20);
+    if (!clusters.length) return errors.push(`Binding ${n + 1} has no clusters.`);
+    let target;
+    if (b.mode === "direct") target = { ...cleanEnd(b.target), endpoint: int((b.target || {}).endpoint, 255) };
+    else {
+      const t = b.target || {};
+      target = {
+        group_members: (Array.isArray(t.group_members) ? t.group_members : [])
+          .slice(0, 30)
+          .map((m) => ({ ...cleanEnd(m), count: int(m && m.count, 1000) || 1 }))
+          .filter((m) => m.manufacturer || m.model),
+        member_count: int(t.member_count, 1000) || 0,
+      };
+    }
+    const out = { report_id: b.report_id, mode: b.mode, source, target, clusters, accepted: b.accepted, works, how: b.how === "made" ? "made" : "existing" };
+    const s = b.seen;
+    if (s && int(s.presses) > 0) out.seen = { presses: int(s.presses), followed: int(s.followed) || 0, missed: int(s.missed) || 0 };
+    record.bindings.push(out);
+  });
+  return { record, errors };
+}
+
+/** One normalised event per binding, from a new report or an old
+ *  behaviour report (source side only, no target). */
+function eventsFromReport(r) {
+  const at = (r.provenance && r.provenance.submitted_at) || null;
+  return (r.bindings || []).map((b) => ({
+    report_id: b.report_id,
+    home: r.installation_id || null,
+    at,
+    mode: b.mode,
+    source: b.source,
+    targets: b.mode === "direct" ? [b.target] : (b.target.group_members || []),
+    clusters: b.clusters,
+    accepted: b.accepted,
+    works: b.works,
+    seen: b.seen || null,
+  }));
+}
+
+const OLD = {
+  works: { accepted: "accepted", works: "yes" },
+  partial: { accepted: "accepted", works: "some" },
+  stored_ignored: { accepted: "accepted", works: "no" },
+  rejected: { accepted: "refused", works: null },
+};
+function eventFromBehaviourReport(r, n) {
+  const m = OLD[r.result];
+  if (!m || !["group_binding", "direct_binding"].includes(r.behaviour)) return null;
+  return {
+    report_id: `old-${(r.provenance && r.provenance.source_issue) || n}`,
+    home: r.installation_id || null,
+    at: (r.provenance && r.provenance.submitted_at) || null,
+    mode: r.behaviour === "group_binding" ? "group" : "direct",
+    source: { manufacturer: r.manufacturer, model: r.model, firmware: r.firmware || {}, endpoint: r.endpoint },
+    targets: [],
+    clusters: (r.clusters || []).map((c) => String(c).toLowerCase()),
+    ...m,
+    seen: null,
+  };
+}
+
+/** Keeps the latest event per report id (a binding shared again). */
+function latestPerReport(events) {
+  const by = new Map();
+  for (const e of events) {
+    const prev = by.get(e.report_id);
+    if (!prev || String(e.at || "") >= String(prev.at || "")) by.set(e.report_id, e);
+  }
+  return [...by.values()];
+}
+
+const fwName = (f) => (f && (f.sw_build_id || f.registry_sw_version)) || "unknown";
+const keyOf = (e) => `${slugify(e.manufacturer)}/${slugify(e.model)}`;
+const other = (e) => ({ key: keyOf(e), name: [e.manufacturer, e.model].filter(Boolean).join(" ") || keyOf(e) });
+
+function emptyLayers() {
+  return { accepted: 0, refused: 0, works: { yes: 0, some: 0, no: 0, not_sure: 0 }, seen: { presses: 0, followed: 0, missed: 0 } };
+}
+function addLayers(l, e) {
+  l[e.accepted === "refused" ? "refused" : "accepted"] += 1;
+  if (e.works && l.works[e.works] != null) l.works[e.works] += 1;
+  if (e.seen) {
+    l.seen.presses += e.seen.presses || 0;
+    l.seen.followed += e.seen.followed || 0;
+    l.seen.missed += e.seen.missed || 0;
+  }
+}
+function layerBlock() {
+  return { ...emptyLayers(), reports: 0, homes: 0, by_firmware: {}, by_clusters: {}, models: {}, model_names: {}, last_reported: null, _homes: new Set() };
+}
+function addTo(block, e, fw, other) {
+  addLayers(block, e);
+  block.reports += 1;
+  if (e.home) block._homes.add(e.home);
+  const f = (block.by_firmware[fw] = block.by_firmware[fw] || emptyLayers());
+  addLayers(f, e);
+  const ck = [...new Set(e.clusters)].sort().join(",") || "unknown";
+  const c = (block.by_clusters[ck] = block.by_clusters[ck] || emptyLayers());
+  addLayers(c, e);
+  for (const o of [].concat(other || [])) {
+    block.models[o.key] = (block.models[o.key] || 0) + 1;
+    block.model_names[o.key] = o.name;
+  }
+  if (e.at && (!block.last_reported || e.at > block.last_reported)) block.last_reported = e.at;
+}
+function finish(block) {
+  block.homes = block._homes.size;
+  delete block._homes;
+  return block;
+}
+
+/**
+ * Binding evidence per device: `binding.direct|group` for the device that
+ * controls (by its own firmware), `controlled_by.direct|group` for the
+ * device controlled (by its firmware, with which models controlled it).
+ * Returns { [mfr/model]: { manufacturer, model, binding, controlled_by } }.
+ */
+function summarise(events) {
+  const out = {};
+  const dev = (e) => {
+    const k = keyOf(e);
+    return (out[k] = out[k] || { manufacturer: e.manufacturer || null, model: e.model || null });
+  };
+  for (const e of latestPerReport(events)) {
+    const s = dev(e.source);
+    s.binding = s.binding || {};
+    const sb = (s.binding[e.mode] = s.binding[e.mode] || layerBlock());
+    const tg = new Map(e.targets.map((t) => [keyOf(t), other(t)]));
+    addTo(sb, e, fwName(e.source.firmware), [...tg.values()]);
+    const seenTargets = new Set();
+    for (const t of e.targets) {
+      const k = keyOf(t);
+      if (seenTargets.has(k)) continue;
+      seenTargets.add(k);
+      const d = dev(t);
+      d.controlled_by = d.controlled_by || {};
+      const tb = (d.controlled_by[e.mode] = d.controlled_by[e.mode] || layerBlock());
+      addTo(tb, e, fwName(t.firmware), other(e.source));
+    }
+  }
+  for (const d of Object.values(out)) {
+    for (const part of ["binding", "controlled_by"]) for (const b of Object.values(d[part] || {})) finish(b);
+  }
+  return out;
+}
+
+module.exports = { validate, eventsFromReport, eventFromBehaviourReport, latestPerReport, summarise, slugify };

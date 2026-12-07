@@ -75,6 +75,7 @@ jobs:
                 if (entry.isDirectory()) {
                   // Network reports aren't device files (summarised below).
                   if (full === path.join("data", "network-reports")) continue;
+                  if (full === path.join("data", "binding-reports")) continue;
                   out = out.concat(walkDataFiles(full));
                 } else if (
                   entry.isFile() &&
@@ -393,6 +394,10 @@ jobs:
             // firmware and per set of clusters bound. Read by ZHA Bindings
             // Manager's "Set up what this controls" flow.
             const behaviourDoc = {};
+            // 1.17.0: binding evidence in two layers (accepted by the device,
+            // works when tested), for both ends: see .github/scripts/binding-reports.cjs.
+            const bindingLib = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "binding-reports.cjs"));
+            const bindingEvents = [];
             // data/answers.json — device answers (questions.json) per device,
             // firmware and use; built by .github/scripts/device-answers.cjs.
             const answersFiles = [];
@@ -456,8 +461,10 @@ jobs:
                 if (Array.isArray(existing.device_answers) && existing.device_answers.length) {
                   answersFiles.push({ key: `${manufacturerSlug}/${modelSlug}`, file: existing });
                 }
-                (Array.isArray(existing.behaviour_reports) ? existing.behaviour_reports : []).forEach((r) => {
+                (Array.isArray(existing.behaviour_reports) ? existing.behaviour_reports : []).forEach((r, n) => {
                   if (!r || !r.behaviour || !r.result) return;
+                  const ev = bindingLib.eventFromBehaviourReport({ ...r, manufacturer: r.manufacturer, model: r.model }, `${manufacturerSlug}/${modelSlug}/${n}`);
+                  if (ev) bindingEvents.push(ev);
                   const key = `${manufacturerSlug}/${modelSlug}`;
                   const dev = (behaviourDoc[key] = behaviourDoc[key] || { manufacturer: r.manufacturer, model: r.model });
                   const b = (dev[r.behaviour] = dev[r.behaviour] || { counts: {}, by_firmware: {}, by_clusters: {}, last_reported: null });
@@ -539,6 +546,42 @@ jobs:
             const unknownChanged = stripTimestamp(prevUnknown) !== stripTimestamp(nextUnknown);
             if (unknownChanged) fs.writeFileSync("data/unknown-capabilities.json", nextUnknown);
 
+            // Binding reports (one file per issue), then everything summarised.
+            const newEvents = (fs.existsSync("data/binding-reports") ? fs.readdirSync("data/binding-reports").filter((f) => f.endsWith(".json")).sort() : []).flatMap((f) => {
+              try {
+                return bindingLib.eventsFromReport(JSON.parse(fs.readFileSync(path.join("data/binding-reports", f), "utf8")));
+              } catch (e) {
+                console.log(`Skipping data/binding-reports/${f}: ${e.message}`);
+                return [];
+              }
+            });
+            // Older cards read the one-result counts: new reports count there
+            // too, where they map onto them (an answer of "not sure" doesn't).
+            const OLD_RESULT = (e) => (e.accepted === "refused" ? "rejected" : { yes: "works", some: "partial", no: "stored_ignored" }[e.works] || null);
+            bindingLib.latestPerReport(newEvents).forEach((e) => {
+              const result = OLD_RESULT(e);
+              if (!result) return;
+              const key = `${bindingLib.slugify(e.source.manufacturer)}/${bindingLib.slugify(e.source.model)}`;
+              const kind = e.mode === "group" ? "group_binding" : "direct_binding";
+              const dev = (behaviourDoc[key] = behaviourDoc[key] || { manufacturer: e.source.manufacturer, model: e.source.model });
+              const b = (dev[kind] = dev[kind] || { counts: {}, by_firmware: {}, by_clusters: {}, last_reported: null, homes: 0 });
+              const fw = (e.source.firmware && (e.source.firmware.sw_build_id || e.source.firmware.registry_sw_version)) || "unknown";
+              b.counts[result] = (b.counts[result] || 0) + 1;
+              b.by_firmware[fw] = b.by_firmware[fw] || {};
+              b.by_firmware[fw][result] = (b.by_firmware[fw][result] || 0) + 1;
+              const ck = [...new Set(e.clusters)].sort().join(",") || "unknown";
+              const bc = (b.by_clusters[ck] = b.by_clusters[ck] || { counts: {}, by_firmware: {} });
+              bc.counts[result] = (bc.counts[result] || 0) + 1;
+              bc.by_firmware[fw] = bc.by_firmware[fw] || {};
+              bc.by_firmware[fw][result] = (bc.by_firmware[fw][result] || 0) + 1;
+              if (e.at && (!b.last_reported || e.at > b.last_reported)) b.last_reported = e.at;
+            });
+            const layered = bindingLib.summarise([...bindingEvents, ...newEvents]);
+            for (const [key, v] of Object.entries(layered)) {
+              const dev = (behaviourDoc[key] = behaviourDoc[key] || { manufacturer: v.manufacturer, model: v.model });
+              if (v.binding) dev.binding = v.binding;
+              if (v.controlled_by) dev.controlled_by = v.controlled_by;
+            }
             const sortedBehaviour = Object.fromEntries(Object.keys(behaviourDoc).sort().map((k) => [k, behaviourDoc[k]]));
             const nextBehaviour = JSON.stringify(sortedBehaviour, null, 2) + "\n";
             const prevBehaviour = fs.existsSync("data/behaviour.json") ? fs.readFileSync("data/behaviour.json", "utf8") : null;

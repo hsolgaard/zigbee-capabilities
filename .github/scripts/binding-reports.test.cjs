@@ -1,0 +1,83 @@
+"use strict";
+const test = require("node:test");
+const assert = require("node:assert");
+const br = require("./binding-reports.cjs");
+
+const binding = (over = {}) => ({
+  report_id: "0123456789abcdef",
+  mode: "direct",
+  source: { manufacturer: "SONOFF", model: "ZBM5-3C-80/86", firmware: { sw_build_id: "1.0.6", registry_sw_version: "0x00001006" }, endpoint: 1 },
+  target: { manufacturer: "SONOFF", model: "ZBMINIR2", firmware: { registry_sw_version: "0x00001008" }, endpoint: 1 },
+  clusters: ["0x0006"],
+  accepted: "accepted",
+  works: "yes",
+  seen: { presses: 10, followed: 9, missed: 1 },
+  ...over,
+});
+const report = (bindings, home = "00ff00ff00ff00ff", at = "2026-12-08T10:00:00Z") => ({
+  kind: "binding_report",
+  installation_id: home,
+  bindings,
+  provenance: { submitted_at: at },
+});
+
+test("validate keeps known fields and refuses bad ones", () => {
+  const { record, errors } = br.validate({ ...report([binding({ source: { ...binding().source, ieee: "aa:bb" }, extra: 1 })]), card_version: "1.17.0" });
+  assert.deepStrictEqual(errors, []);
+  assert.strictEqual(record.installation_id, "00ff00ff00ff00ff");
+  assert.ok(!JSON.stringify(record).includes("aa:bb"));
+  assert.ok(!("extra" in record.bindings[0]));
+  assert.ok(br.validate(report([binding({ report_id: "x" })])).errors.length);
+  assert.ok(br.validate(report([binding({ clusters: ["nope"] })])).errors.length);
+  assert.strictEqual(br.validate(report([binding({ accepted: "refused", works: "yes" })])).record.bindings[0].works, null);
+});
+
+test("counts both ends, by firmware, with homes", () => {
+  const events = [
+    ...br.eventsFromReport(br.validate(report([binding()])).record),
+    ...br.eventsFromReport(br.validate(report([binding({ report_id: "1111111111111111", works: "no" })], "1111111111111111")).record),
+  ].map((e) => ({ ...e, at: "2026-12-08" }));
+  const s = br.summarise(events);
+  const src = s["sonoff/zbm5-3c-80-86"].binding.direct;
+  assert.strictEqual(src.accepted, 2);
+  assert.deepStrictEqual(src.works, { yes: 1, some: 0, no: 1, not_sure: 0 });
+  assert.strictEqual(src.homes, 2);
+  assert.strictEqual(src.by_firmware["1.0.6"].accepted, 2);
+  assert.deepStrictEqual(src.models, { "sonoff/zbminir2": 2 });
+  assert.strictEqual(src.model_names["sonoff/zbminir2"], "SONOFF ZBMINIR2");
+  const tgt = s["sonoff/zbminir2"].controlled_by.direct;
+  assert.strictEqual(tgt.reports, 2);
+  assert.strictEqual(tgt.by_firmware["0x00001008"].works.yes, 1);
+  assert.deepStrictEqual(tgt.models, { "sonoff/zbm5-3c-80-86": 2 });
+  assert.strictEqual(tgt.seen.presses, 20);
+});
+
+test("a binding shared again replaces its earlier report", () => {
+  const a = br.eventsFromReport(br.validate(report([binding({ works: "not_sure" })], undefined, "2026-12-01")).record);
+  const b = br.eventsFromReport(br.validate(report([binding({ works: "yes" })], undefined, "2026-12-08")).record);
+  const s = br.summarise([...a, ...b]);
+  const src = s["sonoff/zbm5-3c-80-86"].binding.direct;
+  assert.strictEqual(src.reports, 1);
+  assert.strictEqual(src.works.yes, 1);
+  assert.strictEqual(src.works.not_sure, 0);
+});
+
+test("old behaviour reports count for the source", () => {
+  const e = br.eventFromBehaviourReport(
+    { behaviour: "group_binding", result: "stored_ignored", manufacturer: "IKEA of Sweden", model: "TRADFRI on/off switch", firmware: { sw_build_id: null, registry_sw_version: "0x22010631" }, clusters: ["0x0006"], provenance: { source_issue: 5 } },
+    0
+  );
+  const s = br.summarise([e]);
+  const g = s["ikea-of-sweden/tradfri-on-off-switch"].binding.group;
+  assert.strictEqual(g.accepted, 1);
+  assert.strictEqual(g.works.no, 1);
+  assert.strictEqual(g.by_firmware["0x22010631"].accepted, 1);
+});
+
+test("group bindings count each member model once", () => {
+  const g = binding({ mode: "group", target: { group_members: [{ manufacturer: "IKEA of Sweden", model: "TRADFRI bulb", firmware: {}, count: 3 }, { manufacturer: "SONOFF", model: "ZBMINIR2", firmware: {}, count: 1 }], member_count: 4 } });
+  const s = br.summarise(br.eventsFromReport(br.validate(report([g])).record));
+  assert.strictEqual(s["ikea-of-sweden/tradfri-bulb"].controlled_by.group.reports, 1);
+  assert.strictEqual(s["sonoff/zbminir2"].controlled_by.group.reports, 1);
+  assert.deepStrictEqual(s["sonoff/zbm5-3c-80-86"].binding.group.models, { "ikea-of-sweden/tradfri-bulb": 1, "sonoff/zbminir2": 1 });
+});
