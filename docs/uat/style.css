@@ -584,3 +584,32 @@ a.ev-tile:hover { border-color: var(--accent); }
 .layered-tests li > div { margin-top: 2px; }
 .partners { margin: 2px 0 0 0; padding-left: 18px; }
 .partners li { margin: 2px 0; }
+
+/* Works together (works-together.html) */
+.wt-grid-wrap { overflow-x: auto; }
+table.wt-grid { border-collapse: separate; border-spacing: 6px; width: 100%; }
+table.wt-grid th { font-size: 0.85em; text-align: left; font-weight: 600; vertical-align: bottom; }
+table.wt-grid tbody th { vertical-align: middle; white-space: nowrap; padding-right: 6px; }
+.wt-cell { width: 100%; min-height: 64px; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border); background: var(--card-bg); color: var(--fg); font: inherit; font-size: 0.9em; cursor: pointer; text-align: left; }
+.wt-cell:hover { border-color: var(--accent); }
+.wt-cell.selected { outline: 2px solid var(--accent); outline-offset: 1px; }
+.wt-cell.wt-good { background: rgba(46, 125, 50, 0.14); border-color: rgba(46, 125, 50, 0.35); }
+.wt-cell.wt-warn { background: var(--amber-bg); border-color: var(--amber-border); }
+.wt-cell.wt-part { background: var(--accent-bg); }
+.wt-cell.wt-bad { background: var(--red-bg); }
+.wt-cell.wt-empty { color: var(--muted); align-items: center; }
+.wt-proven { font-size: 0.85em; }
+.wt-legend .chip-ev { margin: 0 2px; }
+.wt-friendly { list-style: none; padding: 0; margin: 0 0 8px; display: grid; gap: 6px; }
+.wt-friendly li { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; background: var(--card-bg); }
+.wt-filters .q-input { margin-bottom: 8px; }
+.wt-filters .chip-row { align-items: center; }
+.wt-maker { font-size: 0.9em; }
+.wt-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+.wt-list > p, .wt-list > .load-more { grid-column: 1 / -1; }
+.wt-pair-head { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 6px; }
+.wt-pair-devices { font-weight: 600; margin-bottom: 6px; display: flex; flex-wrap: wrap; gap: 4px 8px; align-items: baseline; }
+.wt-arrow { color: var(--muted); }
+.wt-scroll { overflow-x: auto; }
+table.wt-models td { text-align: center; }
+.wt-share { margin-top: 28px; padding-top: 12px; border-top: 1px solid var(--border); }

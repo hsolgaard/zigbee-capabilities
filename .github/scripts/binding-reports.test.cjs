@@ -89,3 +89,32 @@ test("firmware is named by the scans' pairing, so a version isn't counted under 
   const s = br.summarise(ev, { pairsByKey: { "sonoff/zbminir2": new Map([[0x1008, "1.0.8"]]) } });
   assert.deepStrictEqual(Object.keys(s["sonoff/zbminir2"].controlled_by.direct.by_firmware), ["1.0.8"]);
 });
+
+test("pairs: one entry per source, target and mode, with firmware on both sides", () => {
+  const ev = [
+    ...br.eventsFromReport(br.validate(report([binding()])).record),
+    ...br.eventsFromReport(br.validate(report([binding({ report_id: "1111111111111111", works: "some" })], "1111222233334444")).record),
+    ...br.eventsFromReport(br.validate(report([binding({ report_id: "2222222222222222", mode: "group", target: { group_members: [{ manufacturer: "IKEA of Sweden", model: "TRADFRI bulb", firmware: {}, count: 2 }, { manufacturer: "SONOFF", model: "ZBMINIR2", firmware: {} }], member_count: 3 } })])).record),
+  ];
+  const { pairs } = br.pairs(ev, { pairsByKey: { "sonoff/zbminir2": new Map([[0x1008, "1.0.8"]]) } });
+  const direct = pairs.filter((p) => p.mode === "direct");
+  assert.strictEqual(direct.length, 1);
+  assert.strictEqual(direct[0].reports, 2);
+  assert.strictEqual(direct[0].homes, 2);
+  assert.deepStrictEqual(direct[0].works, { yes: 1, some: 1, no: 0, not_sure: 0 });
+  assert.strictEqual(direct[0].seen.followed, 18);
+  assert.deepStrictEqual(Object.keys(direct[0].by_firmware), ["1.0.6|1.0.8"]);
+  assert.strictEqual(direct[0].source.key, "sonoff/zbm5-3c-80-86");
+  const group = pairs.filter((p) => p.mode === "group").map((p) => p.target.model).sort();
+  assert.deepStrictEqual(group, ["TRADFRI bulb", "ZBMINIR2"]);
+});
+
+test("pairs: a shared-again binding replaces the earlier one", () => {
+  const ev = [
+    ...br.eventsFromReport(br.validate(report([binding({ works: "no" })], undefined, "2026-12-01T00:00:00Z")).record),
+    ...br.eventsFromReport(br.validate(report([binding({ works: "yes" })], undefined, "2026-12-08T00:00:00Z")).record),
+  ];
+  const { pairs } = br.pairs(ev);
+  assert.strictEqual(pairs.length, 1);
+  assert.deepStrictEqual(pairs[0].works, { yes: 1, some: 0, no: 0, not_sure: 0 });
+});

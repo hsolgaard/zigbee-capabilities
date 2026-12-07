@@ -82,6 +82,7 @@ jobs:
                   entry.name.endsWith(".json") &&
                   full !== path.join("data", "index.json") &&
                   full !== path.join("data", "behaviour.json") &&
+                  full !== path.join("data", "pairs.json") &&
                   full !== path.join("data", "answers.json") &&
                   full !== path.join("data", "questions.json") &&
                   full !== path.join("data", "network-reports.json") &&
@@ -599,6 +600,13 @@ jobs:
             const behaviourChanged = prevBehaviour !== nextBehaviour;
             if (behaviourChanged) fs.writeFileSync("data/behaviour.json", nextBehaviour);
 
+            // data/pairs.json — every pair of devices bound together (both
+            // firmware versions), for the site's "Works together" page.
+            const nextPairs = JSON.stringify(bindingLib.pairs([...bindingEvents, ...newEvents], { pairsByKey }), null, 2) + "\n";
+            const prevPairs = fs.existsSync("data/pairs.json") ? fs.readFileSync("data/pairs.json", "utf8") : null;
+            const pairsChanged = prevPairs !== nextPairs;
+            if (pairsChanged) fs.writeFileSync("data/pairs.json", nextPairs);
+
             const answersLib = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "device-answers.cjs"));
             const answersDoc = answersLib.summarise(answersFiles, answersLib.loadQuestions(process.env.GITHUB_WORKSPACE));
             answersFiles.forEach(({ key, file }) => answersDoc[key] && (answersDoc[key].homes = ctxLib.homes(file.device_answers)));
@@ -647,7 +655,7 @@ jobs:
             const knownChanged = prevKnown !== nextKnown;
             if (knownChanged) fs.writeFileSync("data/known-issues.json", nextKnown);
 
-            if (changedFiles === 0 && !indexChanged && !unknownChanged && !behaviourChanged && !answersChanged && !reportsChanged && !knownChanged) {
+            if (changedFiles === 0 && !indexChanged && !unknownChanged && !behaviourChanged && !pairsChanged && !answersChanged && !reportsChanged && !knownChanged) {
               console.log(`Nothing to rebuild — every file's capabilities cache, data/index.json, and data/unknown-capabilities.json were already up to date (${index.length} records).`);
               return;
             }
@@ -662,7 +670,7 @@ jobs:
             await exec.exec("git", [
               "commit",
               "-m",
-              `Rebuild capability index (${index.length} records, ${changedFiles} file(s) recomputed${unknownChanged ? ", unknown-capabilities.json updated" : ""}${behaviourChanged ? ", behaviour.json updated" : ""}${answersChanged ? ", answers.json updated" : ""}${reportsChanged ? ", network-reports.json updated" : ""}${knownChanged ? ", known-issues.json updated" : ""})`,
+              `Rebuild capability index (${index.length} records, ${changedFiles} file(s) recomputed${unknownChanged ? ", unknown-capabilities.json updated" : ""}${behaviourChanged ? ", behaviour.json updated" : ""}${pairsChanged ? ", pairs.json updated" : ""}${answersChanged ? ", answers.json updated" : ""}${reportsChanged ? ", network-reports.json updated" : ""}${knownChanged ? ", known-issues.json updated" : ""})`,
             ]);
             await exec.exec("git", ["push", "origin", "HEAD:main"]);
             console.log(`Committed: ${index.length} records in data/index.json, ${changedFiles} file(s) recomputed, ${unknownDoc.unresolved_clusters.length} unresolved cluster(s) and ${unknownDoc.unresolved_attributes.length} unresolved attribute(s) tracked.`);

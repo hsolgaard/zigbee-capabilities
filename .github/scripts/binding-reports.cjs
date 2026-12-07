@@ -219,4 +219,50 @@ function summarise(events, { pairsByKey = {} } = {}) {
   return out;
 }
 
-module.exports = { validate, eventsFromReport, eventFromBehaviourReport, latestPerReport, summarise, slugify };
+/**
+ * Every pair of devices bound together, for the "Works together" page:
+ * { generated_at, pairs: [{ mode, source, target, reports, homes, accepted,
+ * refused, works, seen, clusters, by_firmware: { "srcFw|tgtFw": {source,
+ * target, ...layers} }, last_reported }] }, strongest evidence first.
+ */
+function pairs(events, { pairsByKey = {} } = {}) {
+  PAIRS = pairsByKey;
+  const by = new Map();
+  for (const e of latestPerReport(events)) {
+    const src = other(e.source);
+    const seenTargets = new Set();
+    for (const t of e.targets) {
+      const tgt = other(t);
+      if (!tgt.model) continue;
+      if (seenTargets.has(tgt.key)) continue;
+      seenTargets.add(tgt.key);
+      const id = `${e.mode}|${src.key}|${tgt.key}`;
+      let p = by.get(id);
+      if (!p) {
+        p = { mode: e.mode, source: src, target: tgt, reports: 0, homes: 0, ...emptyLayers(), clusters: [], by_firmware: {}, last_reported: null, _homes: new Set(), _cl: new Set() };
+        by.set(id, p);
+      }
+      p.reports += 1;
+      addLayers(p, e);
+      if (e.home) p._homes.add(e.home);
+      (e.clusters || []).forEach((c) => p._cl.add(c));
+      const sf = fwName(e.source.firmware, src.key);
+      const tf = fwName(t.firmware, tgt.key);
+      const f = (p.by_firmware[`${sf}|${tf}`] = p.by_firmware[`${sf}|${tf}`] || { source: sf, target: tf, ...emptyLayers() });
+      addLayers(f, e);
+      if (e.at && (!p.last_reported || e.at > p.last_reported)) p.last_reported = e.at;
+    }
+  }
+  const list = [...by.values()].map((p) => {
+    p.homes = p._homes.size;
+    p.clusters = [...p._cl].sort();
+    delete p._homes;
+    delete p._cl;
+    return p;
+  });
+  const strength = (p) => p.works.yes * 3 + p.works.some + p.accepted - p.works.no * 2 - p.refused * 2 + Math.min(p.seen.followed, 500) / 50;
+  list.sort((a, b) => strength(b) - strength(a) || b.reports - a.reports || a.source.key.localeCompare(b.source.key) || a.target.key.localeCompare(b.target.key));
+  return { pairs: list };
+}
+
+module.exports = { validate, eventsFromReport, eventFromBehaviourReport, latestPerReport, summarise, pairs, slugify };

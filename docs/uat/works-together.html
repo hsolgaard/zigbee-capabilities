@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Works together - Zigbee Capabilities</title>
+<meta name="description" content="Zigbee devices owners have bound together, and whether it worked: switches, remotes and sensors controlling lights, relays, plugs and blinds directly, without the hub.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=uat11">
+<script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a> <span class="uat-tag" title="Test version 11, 7 Dec 2026">UAT 11</span></p>
+    <h1>Works together</h1>
+    <p class="tagline">Devices owners have bound together, so one controls the other directly, without Home Assistant or the coordinator. Each pair shows whether the device accepted the binding and whether it worked when tried.</p>
+    <p class="stats" id="stats">Loading the community database&hellip;</p>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="find.html">Find the right device</a>
+      <a href="devices.html">Explore devices</a>
+      <a href="works-together.html" aria-current="page">Works together</a>
+      <a href="insights.html">Real-world insights</a>
+      <a href="manufacturers.html">For manufacturers</a>
+      <a href="contribute.html">Contribute</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="wt-grid-section">
+    <h2>What do you want to control, and with what?</h2>
+    <p class="hint">Pick a square to see the pairs behind it.</p>
+    <div id="wt-grid" class="wt-grid-wrap">Loading&hellip;</div>
+  </section>
+
+  <section id="wt-friendly-section" hidden>
+    <h2>Plays well with others</h2>
+    <p class="hint">The devices proven with the most different partners. A device that binds reliably to lots of things is a safe choice.</p>
+    <ul id="wt-friendly" class="wt-friendly"></ul>
+  </section>
+
+  <section id="wt-list-section">
+    <h2 id="wt-list-heading">Every pair</h2>
+    <div class="wt-filters">
+      <input type="search" id="wt-q" class="q-input" placeholder="Includes a device I have, for example ZBMINIR2 or Hue" autocomplete="off" aria-label="Includes a device">
+      <div class="chip-row" role="group" aria-label="Filters">
+        <button type="button" class="chip" data-filter="works">Works only</button>
+        <button type="button" class="chip" data-filter="direct">Direct</button>
+        <button type="button" class="chip" data-filter="group">Through a group</button>
+        <label class="wt-maker">Manufacturer <select id="wt-maker"><option value="">Any</option></select></label>
+        <button type="button" class="btn-link" id="wt-clear">Clear all</button>
+      </div>
+    </div>
+    <p class="hint" id="wt-count" aria-live="polite"></p>
+    <div id="wt-maker-grid"></div>
+    <div id="wt-list" class="wt-list"></div>
+  </section>
+
+  <section class="wt-share">
+    <h2>Got a binding that works?</h2>
+    <p>Every pair here comes from an owner who shared it from ZHA Bindings Manager or Zigbee Network Manager. One report is a start; several homes saying the same thing is what makes a pair worth trusting. <a href="contribute.html#test">How to share your bindings</a>.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="small">UAT version 11 (7 Dec 2026)</p>
+    <p class="footer-links"><a href="about.html">Understanding the evidence</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
+    <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
+    <p>Built automatically from the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> data every time it changes.</p>
+    <p>Not affiliated with the Connectivity Standards Alliance (Zigbee), Home Assistant, or any device manufacturer.</p>
+  </div>
+</footer>
+
+<script type="module" src="works-together.js?v=uat11"></script>
+</body>
+</html>

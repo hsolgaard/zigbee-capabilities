@@ -116,7 +116,7 @@ for (const [key, entries] of byDevice) {
   urls.push({ loc: `${SITE}/${rel}`, lastmod: last ? String(last).slice(0, 10) : null });
 }
 
-const pages = ["", "find.html", "devices.html", "insights.html", "manufacturers.html", "contribute.html", "about.html", "case-studies.html", "clusters.html"];
+const pages = ["", "find.html", "devices.html", "insights.html", "works-together.html", "manufacturers.html", "contribute.html", "about.html", "case-studies.html", "clusters.html"];
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages.map((p) => `  <url><loc>${SITE}/${p}</loc></url>`).join("\n")}

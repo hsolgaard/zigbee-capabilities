@@ -3,7 +3,7 @@
 // device, as opposed to what its signature declares. Both files are built
 // by the index rebuild; this module only fetches and renders them.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat10";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat11";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data`;
 export const BEHAVIOUR_URL = `${RAW}/behaviour.json`;
@@ -126,6 +126,14 @@ function layeredRow(part, mode, l) {
     ${fws ? `<details class="small"><summary>By firmware</summary>${fws}</details>` : ""}</li>`;
 }
 
+/** Link to the "Works together" page, filtered to this device, when it has partners. */
+function worksWithLink(dev) {
+  const any = ["binding", "controlled_by"].some((part) => Object.values(dev[part] || {}).some((b) => Object.keys(b.partners || {}).length));
+  if (!any || !dev.model) return "";
+  const q = new URLSearchParams({ manufacturer: dev.manufacturer || "", model: dev.model });
+  return `<p class="small"><a href="works-together.html?${escapeHtml(q.toString())}">See every device it's been bound with, side by side</a></p>`;
+}
+
 /** "Tested by users" panel for a device card; empty string when nobody has tested it. */
 export function bindingTestsHtml(dev) {
   if (!dev) return "";
@@ -136,7 +144,7 @@ export function bindingTestsHtml(dev) {
     if (rows.length)
       return `<div class="tests-panel"><div class="tests-head"><strong>Binding results</strong>
         <span class="muted">two kinds of evidence: whether the device accepted the binding (read from its own binding table), and whether it worked when owners tried it</span></div>
-        <ul class="layered-tests">${rows.join("")}</ul></div>`;
+        <ul class="layered-tests">${rows.join("")}</ul>${worksWithLink(dev)}</div>`;
   }
   const rows = Object.keys(BEHAVIOUR_TEXT)
     .filter((k) => dev[k] && dev[k].counts)
