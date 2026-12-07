@@ -5,7 +5,7 @@
     "devices": 14,
     "issues": 24,
     "fixed": 2,
-    "broke": 2
+    "broke": 3
   },
   "devices": {
     "ewelink/snzb-01p": {
@@ -470,11 +470,22 @@
               "firmware": "0x43007401",
               "bad": 1,
               "good": 1
+            },
+            {
+              "firmware": "0x42006f9d",
+              "bad": 0,
+              "good": 1
             }
           ],
           "fixed_in": null,
-          "broke_in": null,
-          "worked_on": null,
+          "broke_in": {
+            "firmware": "0x43007401",
+            "reports": 1
+          },
+          "worked_on": {
+            "firmware": "0x42006f9d",
+            "reports": 1
+          },
           "mixed": [
             "0x43007401"
           ],

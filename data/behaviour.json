@@ -405,11 +405,14 @@
     "group_binding": {
       "counts": {
         "stored_ignored": 1,
-        "works": 1
+        "works": 2
       },
       "by_firmware": {
         "0x43007401": {
           "stored_ignored": 1,
+          "works": 1
+        },
+        "0x42006f9d": {
           "works": 1
         }
       },
@@ -417,18 +420,21 @@
         "0x0006,0x0008": {
           "counts": {
             "stored_ignored": 1,
-            "works": 1
+            "works": 2
           },
           "by_firmware": {
             "0x43007401": {
               "stored_ignored": 1,
               "works": 1
+            },
+            "0x42006f9d": {
+              "works": 1
             }
           }
         }
       },
-      "last_reported": "2026-12-06T10:00:33.928Z",
-      "homes": 1
+      "last_reported": "2026-12-07T18:09:57.781Z",
+      "homes": 2
     },
     "direct_binding": {
       "counts": {
