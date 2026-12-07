@@ -141,7 +141,16 @@ jobs:
               }
               return [];
             };
+            const fwNames = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "firmware-names.cjs"));
             const recomputeCapabilities = (observations) => {
+              // One name per version: a scan with only Home Assistant's number
+              // ("0x00001007") is grouped with the scans that named it ("1.0.7").
+              const pairs = fwNames.pairsFromObservations(observations);
+              const firmwareOf = (o) => {
+                const id = o.identity || {};
+                if (id.sw_build_id) return id.sw_build_id;
+                return id.registry_firmware ? fwNames.firmwareName(String(id.registry_firmware), pairs) : null;
+              };
               const flatObservations = observations.flatMap(flattenObservation);
               const obsKey = (o) =>
                 `${(o.endpoint || {}).id}|${firmwareOf(o) || "unknown"}`;
@@ -398,6 +407,7 @@ jobs:
             // works when tested), for both ends: see .github/scripts/binding-reports.cjs.
             const bindingLib = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "binding-reports.cjs"));
             const bindingEvents = [];
+            const pairsByKey = {};
             // data/answers.json — device answers (questions.json) per device,
             // firmware and use; built by .github/scripts/device-answers.cjs.
             const answersFiles = [];
@@ -458,6 +468,7 @@ jobs:
                 // above — those only ever look at `existing.observations`.
                 const references = existing.references || null;
                 knownIssueDevices.push({ key: `${manufacturerSlug}/${modelSlug}`, file: existing });
+                pairsByKey[`${manufacturerSlug}/${modelSlug}`] = fwNames.pairsFromObservations(existing.observations);
                 if (Array.isArray(existing.device_answers) && existing.device_answers.length) {
                   answersFiles.push({ key: `${manufacturerSlug}/${modelSlug}`, file: existing });
                 }
@@ -469,7 +480,7 @@ jobs:
                   const dev = (behaviourDoc[key] = behaviourDoc[key] || { manufacturer: r.manufacturer, model: r.model });
                   const b = (dev[r.behaviour] = dev[r.behaviour] || { counts: {}, by_firmware: {}, by_clusters: {}, last_reported: null });
                   b.counts[r.result] = (b.counts[r.result] || 0) + 1;
-                  const fw = (r.firmware && (r.firmware.sw_build_id || r.firmware.registry_sw_version)) || "unknown";
+                  const fw = fwNames.firmwareName(r.firmware, fwNames.pairsFromObservations(existing.observations));
                   b.by_firmware[fw] = b.by_firmware[fw] || {};
                   b.by_firmware[fw][r.result] = (b.by_firmware[fw][r.result] || 0) + 1;
                   // The same counts per set of clusters the report bound
@@ -565,7 +576,7 @@ jobs:
               const kind = e.mode === "group" ? "group_binding" : "direct_binding";
               const dev = (behaviourDoc[key] = behaviourDoc[key] || { manufacturer: e.source.manufacturer, model: e.source.model });
               const b = (dev[kind] = dev[kind] || { counts: {}, by_firmware: {}, by_clusters: {}, last_reported: null, homes: 0 });
-              const fw = (e.source.firmware && (e.source.firmware.sw_build_id || e.source.firmware.registry_sw_version)) || "unknown";
+              const fw = fwNames.firmwareName(e.source.firmware, pairsByKey[key]);
               b.counts[result] = (b.counts[result] || 0) + 1;
               b.by_firmware[fw] = b.by_firmware[fw] || {};
               b.by_firmware[fw][result] = (b.by_firmware[fw][result] || 0) + 1;
@@ -576,7 +587,7 @@ jobs:
               bc.by_firmware[fw][result] = (bc.by_firmware[fw][result] || 0) + 1;
               if (e.at && (!b.last_reported || e.at > b.last_reported)) b.last_reported = e.at;
             });
-            const layered = bindingLib.summarise([...bindingEvents, ...newEvents]);
+            const layered = bindingLib.summarise([...bindingEvents, ...newEvents], { pairsByKey });
             for (const [key, v] of Object.entries(layered)) {
               const dev = (behaviourDoc[key] = behaviourDoc[key] || { manufacturer: v.manufacturer, model: v.model });
               if (v.binding) dev.binding = v.binding;

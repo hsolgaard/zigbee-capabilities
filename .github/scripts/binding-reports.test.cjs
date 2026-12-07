@@ -83,3 +83,9 @@ test("group bindings count each member model once", () => {
   assert.strictEqual(s["sonoff/zbminir2"].controlled_by.group.reports, 1);
   assert.deepStrictEqual(Object.keys(s["sonoff/zbm5-3c-80-86"].binding.group.partners).sort(), ["ikea-of-sweden/tradfri-bulb", "sonoff/zbminir2"]);
 });
+
+test("firmware is named by the scans' pairing, so a version isn't counted under two names", () => {
+  const ev = br.eventsFromReport(br.validate(report([binding()])).record);
+  const s = br.summarise(ev, { pairsByKey: { "sonoff/zbminir2": new Map([[0x1008, "1.0.8"]]) } });
+  assert.deepStrictEqual(Object.keys(s["sonoff/zbminir2"].controlled_by.direct.by_firmware), ["1.0.8"]);
+});

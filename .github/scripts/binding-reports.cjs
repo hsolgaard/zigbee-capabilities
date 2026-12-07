@@ -24,6 +24,7 @@
 "use strict";
 
 const { cleanContext } = require("./context.cjs");
+const { firmwareName } = require("./firmware-names.cjs");
 
 const str = (v, n = 80) => (typeof v === "string" ? v.trim().slice(0, n) : "");
 const int = (v, max = 1e6) => (Number.isInteger(v) && v >= 0 && v <= max ? v : null);
@@ -137,7 +138,9 @@ function latestPerReport(events) {
   return [...by.values()];
 }
 
-const fwName = (f) => (f && (f.sw_build_id || f.registry_sw_version)) || "unknown";
+// pairsByKey: { "mfr/model": Map<int, name> } from scans (firmware-names.cjs).
+let PAIRS = {};
+const fwName = (f, key) => firmwareName(f, PAIRS[key]);
 const keyOf = (e) => `${slugify(e.manufacturer)}/${slugify(e.model)}`;
 const other = (e) => ({ key: keyOf(e), manufacturer: e.manufacturer || null, model: e.model || null });
 
@@ -186,7 +189,8 @@ function finish(block) {
  * device controlled (by its firmware, with which models controlled it).
  * Returns { [mfr/model]: { manufacturer, model, binding, controlled_by } }.
  */
-function summarise(events) {
+function summarise(events, { pairsByKey = {} } = {}) {
+  PAIRS = pairsByKey;
   const out = {};
   const dev = (e) => {
     const k = keyOf(e);
@@ -197,7 +201,7 @@ function summarise(events) {
     s.binding = s.binding || {};
     const sb = (s.binding[e.mode] = s.binding[e.mode] || layerBlock());
     const tg = new Map(e.targets.map((t) => [keyOf(t), other(t)]));
-    addTo(sb, e, fwName(e.source.firmware), [...tg.values()]);
+    addTo(sb, e, fwName(e.source.firmware, keyOf(e.source)), [...tg.values()]);
     const seenTargets = new Set();
     for (const t of e.targets) {
       const k = keyOf(t);
@@ -206,7 +210,7 @@ function summarise(events) {
       const d = dev(t);
       d.controlled_by = d.controlled_by || {};
       const tb = (d.controlled_by[e.mode] = d.controlled_by[e.mode] || layerBlock());
-      addTo(tb, e, fwName(t.firmware), other(e.source));
+      addTo(tb, e, fwName(t.firmware, k), other(e.source));
     }
   }
   for (const d of Object.values(out)) {

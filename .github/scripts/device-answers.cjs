@@ -262,11 +262,12 @@ function summarise(devices, q) {
       (file.observations || []).map((o) => String(((o && o.identity) || {}).sw_build_id || "")).filter(Boolean)
     );
     const dev = (out[key] = { manufacturer: list[0].manufacturer, model: list[0].model, total: 0, by_firmware: {} });
+    const pairs = require("./firmware-names.cjs").pairsFromObservations(file.observations);
     for (const r of list) {
       if (!r || r.kind !== "device_answers") continue;
-      const fw = firmwareKey(r.firmware);
+      const fw = require("./firmware-names.cjs").firmwareName(r.firmware, pairs);
       const f = (dev.by_firmware[fw] = dev.by_firmware[fw] || {
-        scan_linked: scannedFw.has(String((r.firmware || {}).sw_build_id || "")),
+        scan_linked: scannedFw.has(fw),
         total: 0,
         by_use: {},
       });
