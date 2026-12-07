@@ -47,6 +47,43 @@
         "submitted_at": "2026-11-22T14:27:30.835Z",
         "source_issue": 500
       }
+    },
+    {
+      "kind": "behaviour_report",
+      "schema": 2,
+      "behaviour": "direct_binding",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "RWL022",
+      "firmware": {
+        "sw_build_id": null,
+        "registry_sw_version": "0x02005501"
+      },
+      "endpoint": 1,
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "target_count": 3,
+      "result": "stored_ignored",
+      "card_version": "1.16.0",
+      "provenance": {
+        "submitted_at": "2026-12-07T18:13:16.079Z",
+        "source_issue": 613
+      },
+      "installation_id": "ed367391f556bd19",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.0",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "SONOFF",
+          "model": "ZBDongle-E",
+          "firmware": "8.0.2.0 build 397"
+        },
+        "card_version": "1.16.0",
+        "integration_version": "1.16.0"
+      }
     }
   ]
 }
