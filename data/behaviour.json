@@ -1399,7 +1399,7 @@
         "works": 1
       },
       "by_firmware": {
-        "0x00000017": {
+        "1.0.5": {
           "works": 1
         }
       },
@@ -1409,7 +1409,7 @@
             "works": 1
           },
           "by_firmware": {
-            "0x00000017": {
+            "1.0.5": {
               "works": 1
             }
           }
@@ -1436,7 +1436,7 @@
         "reports": 1,
         "homes": 0,
         "by_firmware": {
-          "0x00000017": {
+          "1.0.5": {
             "accepted": 1,
             "refused": 0,
             "works": {
@@ -1655,7 +1655,7 @@
         "reports": 3,
         "homes": 1,
         "by_firmware": {
-          "0x00001007": {
+          "1.0.7": {
             "accepted": 3,
             "refused": 0,
             "works": {
@@ -2111,7 +2111,7 @@
         "works": 1
       },
       "by_firmware": {
-        "0x00001100": {
+        "1.1.0": {
           "works": 1
         }
       },
@@ -2121,7 +2121,7 @@
             "works": 1
           },
           "by_firmware": {
-            "0x00001100": {
+            "1.1.0": {
               "works": 1
             }
           }
@@ -2132,51 +2132,51 @@
     },
     "binding": {
       "direct": {
-        "accepted": 1,
+        "accepted": 2,
         "refused": 0,
         "works": {
           "yes": 1,
           "some": 0,
           "no": 0,
-          "not_sure": 0
+          "not_sure": 1
         },
         "seen": {
-          "presses": 2,
-          "followed": 2,
+          "presses": 3,
+          "followed": 3,
           "missed": 0
         },
-        "reports": 1,
+        "reports": 2,
         "homes": 1,
         "by_firmware": {
-          "0x00001100": {
-            "accepted": 1,
+          "1.1.0": {
+            "accepted": 2,
             "refused": 0,
             "works": {
               "yes": 1,
               "some": 0,
               "no": 0,
-              "not_sure": 0
+              "not_sure": 1
             },
             "seen": {
-              "presses": 2,
-              "followed": 2,
+              "presses": 3,
+              "followed": 3,
               "missed": 0
             }
           }
         },
         "by_clusters": {
           "0x0006": {
-            "accepted": 1,
+            "accepted": 2,
             "refused": 0,
             "works": {
               "yes": 1,
               "some": 0,
               "no": 0,
-              "not_sure": 0
+              "not_sure": 1
             },
             "seen": {
-              "presses": 2,
-              "followed": 2,
+              "presses": 3,
+              "followed": 3,
               "missed": 0
             }
           }
@@ -2185,23 +2185,23 @@
           "sonoff/zbminir2": {
             "manufacturer": "SONOFF",
             "model": "ZBMINIR2",
-            "reports": 1,
-            "accepted": 1,
+            "reports": 2,
+            "accepted": 2,
             "refused": 0,
             "works": {
               "yes": 1,
               "some": 0,
               "no": 0,
-              "not_sure": 0
+              "not_sure": 1
             },
             "seen": {
-              "presses": 2,
-              "followed": 2,
+              "presses": 3,
+              "followed": 3,
               "missed": 0
             }
           }
         },
-        "last_reported": "2026-12-07T21:56:50Z"
+        "last_reported": "2026-12-07T22:16:45Z"
       }
     }
   },
@@ -2289,51 +2289,51 @@
     },
     "controlled_by": {
       "direct": {
-        "accepted": 1,
+        "accepted": 2,
         "refused": 0,
         "works": {
           "yes": 1,
           "some": 0,
           "no": 0,
-          "not_sure": 0
+          "not_sure": 1
         },
         "seen": {
-          "presses": 2,
-          "followed": 2,
+          "presses": 3,
+          "followed": 3,
           "missed": 0
         },
-        "reports": 1,
+        "reports": 2,
         "homes": 1,
         "by_firmware": {
-          "0x00001100": {
-            "accepted": 1,
+          "1.1.0": {
+            "accepted": 2,
             "refused": 0,
             "works": {
               "yes": 1,
               "some": 0,
               "no": 0,
-              "not_sure": 0
+              "not_sure": 1
             },
             "seen": {
-              "presses": 2,
-              "followed": 2,
+              "presses": 3,
+              "followed": 3,
               "missed": 0
             }
           }
         },
         "by_clusters": {
           "0x0006": {
-            "accepted": 1,
+            "accepted": 2,
             "refused": 0,
             "works": {
               "yes": 1,
               "some": 0,
               "no": 0,
-              "not_sure": 0
+              "not_sure": 1
             },
             "seen": {
-              "presses": 2,
-              "followed": 2,
+              "presses": 3,
+              "followed": 3,
               "missed": 0
             }
           }
@@ -2342,23 +2342,23 @@
           "sonoff/zbm5-3c-80-86": {
             "manufacturer": "SONOFF",
             "model": "ZBM5-3C-80/86",
-            "reports": 1,
-            "accepted": 1,
+            "reports": 2,
+            "accepted": 2,
             "refused": 0,
             "works": {
               "yes": 1,
               "some": 0,
               "no": 0,
-              "not_sure": 0
+              "not_sure": 1
             },
             "seen": {
-              "presses": 2,
-              "followed": 2,
+              "presses": 3,
+              "followed": 3,
               "missed": 0
             }
           }
         },
-        "last_reported": "2026-12-07T21:56:50Z"
+        "last_reported": "2026-12-07T22:16:45Z"
       }
     }
   },

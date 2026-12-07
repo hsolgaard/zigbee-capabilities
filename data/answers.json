@@ -327,8 +327,8 @@
     "model": "MINI-ZBDIM",
     "total": 1,
     "by_firmware": {
-      "0x00001007": {
-        "scan_linked": false,
+      "1.0.7": {
+        "scan_linked": true,
         "total": 1,
         "by_use": {
           "lamp": {
