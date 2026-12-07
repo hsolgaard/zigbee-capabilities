@@ -737,6 +737,60 @@
         "card_version": "0.20.1",
         "source_issue": 97
       }
+    },
+    {
+      "kind": "binding_report",
+      "schema": 1,
+      "card_version": "1.17.0",
+      "bindings": [
+        {
+          "report_id": "aee7236bf179b9b3",
+          "mode": "direct",
+          "source": {
+            "manufacturer": "SONOFF",
+            "model": "SNZB-01M",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x00001100"
+            },
+            "endpoint": 1
+          },
+          "clusters": [
+            "0x0006",
+            "0x0008"
+          ],
+          "accepted": "accepted",
+          "works": "yes",
+          "how": "existing",
+          "target": {
+            "manufacturer": "SONOFF",
+            "model": "MINI-ZBDIM",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x00001007"
+            },
+            "endpoint": 1
+          }
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-07T22:01:11.987Z",
+        "source_issue": 629
+      },
+      "installation_id": "699535ec27245636",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.11.2",
+        "zigpy_version": "2.4.1",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "SONOFF",
+          "model": "Dongle-M",
+          "firmware": "7.4.5.0 build 0"
+        },
+        "card_version": "1.17.0",
+        "integration_version": "1.17.0"
+      }
     }
   ],
   "capabilities": {
