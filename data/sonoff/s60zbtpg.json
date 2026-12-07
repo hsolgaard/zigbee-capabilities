@@ -3839,5 +3839,51 @@
       "source": "vendor_search"
     },
     "blakadder_submitted": "2026-10-25"
-  }
+  },
+  "device_answers": [
+    {
+      "kind": "device_answers",
+      "schema": 1,
+      "questions_version": 2,
+      "manufacturer": "SONOFF",
+      "model": "S60ZBTPG",
+      "firmware": {
+        "registry_sw_version": "0x00002103"
+      },
+      "device_type": "plug",
+      "use": "other",
+      "answers": {
+        "power_on": "last_state",
+        "stays_connected": "always",
+        "pairing": "first_time",
+        "responds_to_bindings": "not_bound",
+        "ota": "worked"
+      },
+      "other": {
+        "use": "Christmas Lights"
+      },
+      "rating": 4,
+      "context": {
+        "system": "zha",
+        "coordinator": "ti",
+        "owned_for": "lt_month"
+      },
+      "installation_id": "02a4250a0f0b7574",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.0",
+        "coordinator": {
+          "manufacturer": "Texas Instruments",
+          "model": "CC2652",
+          "firmware": ""
+        },
+        "card_version": "1.14.0"
+      },
+      "card_version": "1.14.0",
+      "provenance": {
+        "submitted_at": "2026-12-07T17:02:30.317Z",
+        "source_issue": 609
+      }
+    }
+  ]
 }
