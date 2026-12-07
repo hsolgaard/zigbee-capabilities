@@ -95695,10 +95695,10 @@
     },
     "endpoint": 1,
     "firmware": "0x00002103",
-    "scan_count": 1,
-    "installations": 1,
+    "scan_count": 2,
+    "installations": 2,
     "schema": 2,
-    "last_seen": "2026-12-06T18:48:10.524Z",
+    "last_seen": "2026-12-07T16:56:44.066Z",
     "manufacturer": "SONOFF",
     "model": "S60ZBTPG",
     "in_clusters": [
@@ -95715,7 +95715,8 @@
     ],
     "out_clusters": [
       "0x000a",
-      "0x0019"
+      "0x0019",
+      "0x0003"
     ],
     "clusters": {
       "0x0000": {
@@ -96225,10 +96226,10 @@
     },
     "endpoint": 242,
     "firmware": "0x00002103",
-    "scan_count": 1,
-    "installations": 1,
+    "scan_count": 2,
+    "installations": 2,
     "schema": 2,
-    "last_seen": "2026-12-06T18:48:10.524Z",
+    "last_seen": "2026-12-07T16:56:44.066Z",
     "manufacturer": "SONOFF",
     "model": "S60ZBTPG",
     "in_clusters": [],
