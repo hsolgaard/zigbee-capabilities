@@ -1639,52 +1639,52 @@
     "model": "MINI-ZBDIM",
     "controlled_by": {
       "direct": {
-        "accepted": 2,
+        "accepted": 3,
         "refused": 0,
         "works": {
           "yes": 2,
           "some": 0,
           "no": 0,
-          "not_sure": 0
+          "not_sure": 1
         },
         "seen": {
-          "presses": 164,
-          "followed": 164,
-          "missed": 0
+          "presses": 441,
+          "followed": 439,
+          "missed": 2
         },
-        "reports": 2,
+        "reports": 3,
         "homes": 1,
         "by_firmware": {
           "0x00001007": {
-            "accepted": 2,
+            "accepted": 3,
             "refused": 0,
             "works": {
               "yes": 2,
               "some": 0,
               "no": 0,
-              "not_sure": 0
+              "not_sure": 1
             },
             "seen": {
-              "presses": 164,
-              "followed": 164,
-              "missed": 0
+              "presses": 441,
+              "followed": 439,
+              "missed": 2
             }
           }
         },
         "by_clusters": {
           "0x0006": {
-            "accepted": 1,
+            "accepted": 2,
             "refused": 0,
             "works": {
               "yes": 1,
               "some": 0,
               "no": 0,
-              "not_sure": 0
+              "not_sure": 1
             },
             "seen": {
-              "presses": 164,
-              "followed": 164,
-              "missed": 0
+              "presses": 441,
+              "followed": 439,
+              "missed": 2
             }
           },
           "0x0006,0x0008": {
@@ -1707,19 +1707,19 @@
           "sonoff/zbm5-2c-80-86": {
             "manufacturer": "SONOFF",
             "model": "ZBM5-2C-80/86",
-            "reports": 1,
-            "accepted": 1,
+            "reports": 2,
+            "accepted": 2,
             "refused": 0,
             "works": {
               "yes": 1,
               "some": 0,
               "no": 0,
-              "not_sure": 0
+              "not_sure": 1
             },
             "seen": {
-              "presses": 164,
-              "followed": 164,
-              "missed": 0
+              "presses": 441,
+              "followed": 439,
+              "missed": 2
             }
           },
           "sonoff/snzb-01m": {
@@ -2030,6 +2030,108 @@
         "last_reported": "2026-12-06T22:53:54.615Z"
       },
       "direct": {
+        "accepted": 2,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 1
+        },
+        "seen": {
+          "presses": 441,
+          "followed": 439,
+          "missed": 2
+        },
+        "reports": 2,
+        "homes": 1,
+        "by_firmware": {
+          "0x00001006": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 1
+            },
+            "seen": {
+              "presses": 441,
+              "followed": 439,
+              "missed": 2
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 1
+            },
+            "seen": {
+              "presses": 441,
+              "followed": 439,
+              "missed": 2
+            }
+          }
+        },
+        "partners": {
+          "sonoff/mini-zbdim": {
+            "manufacturer": "SONOFF",
+            "model": "MINI-ZBDIM",
+            "reports": 2,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 1
+            },
+            "seen": {
+              "presses": 441,
+              "followed": 439,
+              "missed": 2
+            }
+          }
+        },
+        "last_reported": "2026-12-07T21:58:30Z"
+      }
+    }
+  },
+  "sonoff/zbm5-3c-80-86": {
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-3C-80/86",
+    "direct_binding": {
+      "counts": {
+        "works": 1
+      },
+      "by_firmware": {
+        "0x00001100": {
+          "works": 1
+        }
+      },
+      "by_clusters": {
+        "0x0006": {
+          "counts": {
+            "works": 1
+          },
+          "by_firmware": {
+            "0x00001100": {
+              "works": 1
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-07T21:56:50Z",
+      "homes": 0
+    },
+    "binding": {
+      "direct": {
         "accepted": 1,
         "refused": 0,
         "works": {
@@ -2039,14 +2141,14 @@
           "not_sure": 0
         },
         "seen": {
-          "presses": 164,
-          "followed": 164,
+          "presses": 2,
+          "followed": 2,
           "missed": 0
         },
         "reports": 1,
         "homes": 1,
         "by_firmware": {
-          "0x00001006": {
+          "0x00001100": {
             "accepted": 1,
             "refused": 0,
             "works": {
@@ -2056,8 +2158,8 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 164,
-              "followed": 164,
+              "presses": 2,
+              "followed": 2,
               "missed": 0
             }
           }
@@ -2073,16 +2175,16 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 164,
-              "followed": 164,
+              "presses": 2,
+              "followed": 2,
               "missed": 0
             }
           }
         },
         "partners": {
-          "sonoff/mini-zbdim": {
+          "sonoff/zbminir2": {
             "manufacturer": "SONOFF",
-            "model": "MINI-ZBDIM",
+            "model": "ZBMINIR2",
             "reports": 1,
             "accepted": 1,
             "refused": 0,
@@ -2093,13 +2195,13 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 164,
-              "followed": 164,
+              "presses": 2,
+              "followed": 2,
               "missed": 0
             }
           }
         },
-        "last_reported": "2026-12-07T21:58:30Z"
+        "last_reported": "2026-12-07T21:56:50Z"
       }
     }
   },
@@ -2183,6 +2285,80 @@
         },
         "partners": {},
         "last_reported": "2026-11-11T23:05:06.306Z"
+      }
+    },
+    "controlled_by": {
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 2,
+          "followed": 2,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "0x00001100": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 2,
+              "followed": 2,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 2,
+              "followed": 2,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {
+          "sonoff/zbm5-3c-80-86": {
+            "manufacturer": "SONOFF",
+            "model": "ZBM5-3C-80/86",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 2,
+              "followed": 2,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-07T21:56:50Z"
       }
     }
   },
