@@ -3427,5 +3427,51 @@
       "source": "vendor_search"
     },
     "blakadder_submitted": "2026-10-25"
-  }
+  },
+  "device_answers": [
+    {
+      "kind": "device_answers",
+      "schema": 1,
+      "questions_version": 2,
+      "manufacturer": "SONOFF",
+      "model": "MINI-ZBDIM",
+      "firmware": {
+        "registry_sw_version": "0x00001007"
+      },
+      "device_type": "plug",
+      "use": "lamp",
+      "answers": {
+        "power_on": "last_state",
+        "stays_connected": "always",
+        "rejoins": "never_dropped",
+        "pairing": "first_time",
+        "responds_to_bindings": "always",
+        "router_quality": "good",
+        "ota": "worked"
+      },
+      "rating": 4,
+      "context": {
+        "system": "zha"
+      },
+      "installation_id": "699535ec27245636",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.11.2",
+        "zigpy_version": "2.4.1",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "SONOFF",
+          "model": "Dongle-M",
+          "firmware": "7.4.5.0 build 0"
+        },
+        "card_version": "1.16.0",
+        "integration_version": "1.16.0"
+      },
+      "card_version": "1.16.0",
+      "provenance": {
+        "submitted_at": "2026-12-07T21:16:22.157Z",
+        "source_issue": 617
+      }
+    }
+  ]
 }
