@@ -272,6 +272,19 @@ jobs:
               answerWarnings = checked.warnings;
             }
 
+            // A record of a kind this workflow doesn't know (say, from a newer
+            // card before this workflow learned it) must never be filed as a
+            // device scan under data/unknown/unknown.json (it happened with the
+            // first binding reports, #619-#629). Leave it for a re-run.
+            if (record && record.kind && !isDeviceAnswers && !isBehaviourReport) {
+              await github.rest.issues.createComment({
+                ...context.repo,
+                issue_number: issue.number,
+                body: `This is a \`${String(record.kind).slice(0, 40)}\` submission, which this database doesn't import yet, so nothing was imported. It can be imported later with the "Ingest device submission" workflow.`,
+              });
+              return;
+            }
+
             const manufacturer = slugify(record.manufacturer);
             const model = slugify(record.model);
             const filePath = `data/${manufacturer}/${model}.json`;
