@@ -25,6 +25,61 @@
       },
       "last_reported": "2026-11-07T03:25:43.315Z",
       "homes": 0
+    },
+    "binding": {
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 0,
+          "some": 0,
+          "no": 1,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x00002200": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-07T03:25:43.315Z"
+      }
     }
   },
   "feibit/fzt56-zrc09fb1-7": {
@@ -53,6 +108,61 @@
       },
       "last_reported": "2026-11-03T15:54:57.648Z",
       "homes": 0
+    },
+    "binding": {
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x00000084": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-03T15:54:57.648Z"
+      }
     }
   },
   "ikea-of-sweden/remote-control-n2": {
@@ -113,6 +223,129 @@
       },
       "last_reported": "2026-11-07T20:14:04.288Z",
       "homes": 0
+    },
+    "binding": {
+      "group": {
+        "accepted": 3,
+        "refused": 0,
+        "works": {
+          "yes": 2,
+          "some": 0,
+          "no": 1,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 3,
+        "homes": 0,
+        "by_firmware": {
+          "0x00010024": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x02040016": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-17T15:44:02.979Z"
+      },
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x02040016": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-07T20:14:04.288Z"
+      }
     }
   },
   "ikea-of-sweden/rodret-wireless-dimmer": {
@@ -141,6 +374,61 @@
       },
       "last_reported": "2026-11-01T20:57:23.510Z",
       "homes": 0
+    },
+    "binding": {
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x01000057": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-01T20:57:23.510Z"
+      }
     }
   },
   "ikea-of-sweden/tradfri-on-off-switch": {
@@ -209,6 +497,144 @@
       },
       "last_reported": "2026-11-25T13:00:58.508Z",
       "homes": 0
+    },
+    "binding": {
+      "group": {
+        "accepted": 1,
+        "refused": 1,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 2,
+        "homes": 0,
+        "by_firmware": {
+          "0x24040006": {
+            "accepted": 0,
+            "refused": 1,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x22010631": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 1,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-25T13:03:30.840Z"
+      },
+      "direct": {
+        "accepted": 2,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 1,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 2,
+        "homes": 0,
+        "by_firmware": {
+          "0x24040006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x22010631": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-25T13:00:58.508Z"
+      }
     }
   },
   "ikea-of-sweden/tradfri-open-close-remote": {
@@ -261,6 +687,114 @@
       },
       "last_reported": "2026-11-07T19:53:00.522Z",
       "homes": 0
+    },
+    "binding": {
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 0,
+          "some": 0,
+          "no": 1,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "24.4.6": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-07T19:54:46.841Z"
+      },
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 0,
+          "some": 0,
+          "no": 1,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "24.4.6": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-07T19:53:00.522Z"
+      }
     }
   },
   "ikea-of-sweden/tradfri-remote-control": {
@@ -289,6 +823,61 @@
       },
       "last_reported": "2026-11-16T17:25:14.962Z",
       "homes": 0
+    },
+    "binding": {
+      "group": {
+        "accepted": 0,
+        "refused": 1,
+        "works": {
+          "yes": 0,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x24040005": {
+            "accepted": 0,
+            "refused": 1,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 0,
+            "refused": 1,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-16T17:25:14.962Z"
+      }
     }
   },
   "ikea-of-sweden/tradfri-shortcut-button": {
@@ -341,6 +930,114 @@
       },
       "last_reported": "2026-11-07T20:10:41.499Z",
       "homes": 0
+    },
+    "binding": {
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 0,
+          "some": 1,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x24040006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 1,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 1,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-07T20:07:31.775Z"
+      },
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 0,
+          "some": 0,
+          "no": 1,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x24040006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-07T20:10:41.499Z"
+      }
     }
   },
   "ikea-of-sweden/vallhorn-wireless-motion-sensor": {
@@ -369,6 +1066,61 @@
       },
       "last_reported": "2026-12-06T15:42:00.162Z",
       "homes": 1
+    },
+    "binding": {
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "0x01000064": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-12-06T15:42:00.162Z"
+      }
     }
   },
   "inovelli/vzm31-sn": {
@@ -397,6 +1149,61 @@
       },
       "last_reported": "2026-11-06T22:57:40.306Z",
       "homes": 0
+    },
+    "binding": {
+      "group": {
+        "accepted": 3,
+        "refused": 0,
+        "works": {
+          "yes": 3,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 3,
+        "homes": 0,
+        "by_firmware": {
+          "0x01020304": {
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 3,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 3,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-06T22:57:40.306Z"
+      }
     }
   },
   "philips/rwl021": {
@@ -459,6 +1266,129 @@
       },
       "last_reported": "2026-12-01T17:55:17.394Z",
       "homes": 0
+    },
+    "binding": {
+      "group": {
+        "accepted": 3,
+        "refused": 0,
+        "works": {
+          "yes": 2,
+          "some": 0,
+          "no": 1,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 3,
+        "homes": 2,
+        "by_firmware": {
+          "0x43007401": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x42006f9d": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-12-07T18:09:57.781Z"
+      },
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 0,
+          "some": 0,
+          "no": 1,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x43007401": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-12-01T17:55:17.394Z"
+      }
     }
   },
   "repenic-ltd/rs-r03azg": {
@@ -487,6 +1417,61 @@
       },
       "last_reported": "2026-11-07T23:29:30.053Z",
       "homes": 0
+    },
+    "binding": {
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x00000017": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-07T23:29:30.053Z"
+      }
     }
   },
   "signify-netherlands-b-v/rwl022": {
@@ -539,6 +1524,114 @@
       },
       "last_reported": "2026-12-07T18:13:16.079Z",
       "homes": 1
+    },
+    "binding": {
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x02002c00": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-07T19:54:37.566Z"
+      },
+      "direct": {
+        "accepted": 2,
+        "refused": 0,
+        "works": {
+          "yes": 0,
+          "some": 0,
+          "no": 2,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 2,
+        "homes": 1,
+        "by_firmware": {
+          "0x02005501": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 2,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 2,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-12-07T18:13:16.079Z"
+      }
     }
   },
   "sonoff/snzb-01m": {
@@ -567,6 +1660,61 @@
       },
       "last_reported": "2026-11-13T18:21:42.013Z",
       "homes": 0
+    },
+    "binding": {
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x00001100": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-13T18:21:42.013Z"
+      }
     }
   },
   "sonoff/zbm5-2c-80-86": {
@@ -595,6 +1743,61 @@
       },
       "last_reported": "2026-12-06T22:53:54.615Z",
       "homes": 1
+    },
+    "binding": {
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 0,
+          "some": 0,
+          "no": 1,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "0x00001004": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-12-06T22:53:54.615Z"
+      }
     }
   },
   "sonoff/zbminir2": {
@@ -623,6 +1826,61 @@
       },
       "last_reported": "2026-11-11T23:05:06.306Z",
       "homes": 0
+    },
+    "binding": {
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 0,
+          "some": 0,
+          "no": 1,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x00001008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-11T23:05:06.306Z"
+      }
     }
   },
   "third-reality-inc/3rsb22bz": {
@@ -651,6 +1909,61 @@
       },
       "last_reported": "2026-11-30T20:00:29.683Z",
       "homes": 0
+    },
+    "binding": {
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 0,
+        "by_firmware": {
+          "0x0000002f": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {},
+        "last_reported": "2026-11-30T20:00:29.683Z"
+      }
     }
   }
 }
