@@ -1,0 +1,1201 @@
+{
+  "kind": "network_report",
+  "schema": 1,
+  "card_version": "1.13.4",
+  "period": {
+    "days": 4.2
+  },
+  "system": "zha",
+  "coordinator": {
+    "manufacturer": "",
+    "model": "Generic Zigbee Coordinator (EZSP)",
+    "firmware": ""
+  },
+  "network": {
+    "devices": 111,
+    "routers": 80,
+    "end_devices": 30
+  },
+  "devices": [
+    {
+      "id": "d1",
+      "manufacturer": "",
+      "model": "Generic Zigbee Coordinator (EZSP)",
+      "firmware": "",
+      "power": "mains",
+      "role": "coordinator",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d2",
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.cagl02",
+      "firmware": "0x00000019",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d3",
+      "manufacturer": "IKEA of Sweden",
+      "model": "RODRET Dimmer",
+      "firmware": "0x01000047",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d4",
+      "manufacturer": "IKEA of Sweden",
+      "model": "RODRET Dimmer",
+      "firmware": "0x01000047",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d5",
+      "manufacturer": "IKEA of Sweden",
+      "model": "RODRET wireless dimmer",
+      "firmware": "0x01000057",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d6",
+      "manufacturer": "Philips",
+      "model": "RWL021",
+      "firmware": "0x42006f9d",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d7",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "RWL022",
+      "firmware": "0x02002c00",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d8",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "RWL022",
+      "firmware": "0x02002d02",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d9",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "RWL022",
+      "firmware": "0x02002d02",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d10",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "RWL022",
+      "firmware": "0x02002d02",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d11",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "RWL022",
+      "firmware": "0x02002d02",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d12",
+      "manufacturer": "Philips",
+      "model": "SML001",
+      "firmware": "0x42006bb7",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d13",
+      "manufacturer": "Philips",
+      "model": "SML001",
+      "firmware": "0x42006bb7",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d14",
+      "manufacturer": "Philips",
+      "model": "SML001",
+      "firmware": "0x42006bb7",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d15",
+      "manufacturer": "Philips",
+      "model": "SML001",
+      "firmware": "0x42006bb7",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d16",
+      "manufacturer": "Philips",
+      "model": "SML002",
+      "firmware": "0x42006bb7",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d17",
+      "manufacturer": "Philips",
+      "model": "SML002",
+      "firmware": "0x42006bb7",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d18",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "SML003",
+      "firmware": "0x02003506",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d19",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "SML003",
+      "firmware": "0x02003506",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d20",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "SML003",
+      "firmware": "0x02003506",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d21",
+      "manufacturer": "SONOFF",
+      "model": "SNZB-02LD",
+      "firmware": "0x00001100",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d22",
+      "manufacturer": "SONOFF",
+      "model": "SNZB-02LD",
+      "firmware": "0x00001100",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d23",
+      "manufacturer": "IKEA of Sweden",
+      "model": "SOMRIG shortcut button",
+      "firmware": "0x01000020",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d24",
+      "manufacturer": "_TZ3210_j4pdtz9v",
+      "model": "TS0001",
+      "firmware": "0x00000062",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d25",
+      "manufacturer": "_TZ3000_gzvniqjb",
+      "model": "TS0011",
+      "firmware": "0x00000050",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d26",
+      "manufacturer": "_TZ3000_nrfkrgf4",
+      "model": "TS0046",
+      "firmware": "0x00000043",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d27",
+      "manufacturer": "_TZE200_a8sdabtg",
+      "model": "TS0601",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d28",
+      "manufacturer": "_TZE200_icka1clh",
+      "model": "TS0601",
+      "firmware": "0x00000041",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d29",
+      "manufacturer": "_TZE284_hodyryli",
+      "model": "TS0601",
+      "firmware": "0x00000050",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d30",
+      "manufacturer": "IKEA of Sweden",
+      "model": "VALLHORN Wireless Motion Sensor",
+      "firmware": "0x01000064",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d31",
+      "manufacturer": "HOBEIAN",
+      "model": "ZG-227Z",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d32",
+      "manufacturer": "",
+      "model": "",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d33",
+      "manufacturer": "eWeLink",
+      "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
+      "firmware": "0x00001306",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d34",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-C-008P",
+      "firmware": "0x0000000a",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d35",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-C-008P",
+      "firmware": "0x15013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d36",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-C-008P",
+      "firmware": "0x0000000a",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d37",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-C-008P",
+      "firmware": "0x15013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 96.3,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d38",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-C-008P",
+      "firmware": "0x15013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d39",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-D-005P",
+      "firmware": "0x15013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d40",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-D-005P",
+      "firmware": "0x15013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d41",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-D-005P",
+      "firmware": "0x15013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d42",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-D-005P",
+      "firmware": "0x15013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d43",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-D-015P",
+      "firmware": "0x25013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d44",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-S-006P",
+      "firmware": "0x15013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d45",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-S-006P",
+      "firmware": "0x15013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d46",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-S-006P",
+      "firmware": "0x15013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d47",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-S-006P",
+      "firmware": "0x22013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d48",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-S-006P",
+      "firmware": "0x22013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d49",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-S-006P",
+      "firmware": "0x22013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d50",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-S-006P",
+      "firmware": "0x22013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d51",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-S-006P",
+      "firmware": "0x25013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d52",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-S-006P",
+      "firmware": "0x15013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d53",
+      "manufacturer": "Philips",
+      "model": "Hue white ambiance E27 with Bluetooth",
+      "firmware": "0x01002508",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d54",
+      "manufacturer": "Philips",
+      "model": "Hue white ambiance E27 with Bluetooth",
+      "firmware": "0x01002508",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 73.9,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d55",
+      "manufacturer": "IKEA of Sweden",
+      "model": "JETSTROM 40100",
+      "firmware": "0x02040005",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d56",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "LCG008",
+      "firmware": "0x01000d08",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d57",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "LCG008",
+      "firmware": "0x01000d08",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d58",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "LTA004",
+      "firmware": "0x01001416",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d59",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "LTA004",
+      "firmware": "0x01001416",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d60",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb E27 WS globe 1055lm",
+      "firmware": "0x03000021",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d61",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d62",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 96.7,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d63",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d64",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d65",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d66",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d67",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d68",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d69",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d70",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d71",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d72",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d73",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d74",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 63.2,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d75",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d76",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 74.2,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d77",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 2,
+      "changes": [
+        {
+          "after_hours": 47.6,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 96.5,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d78",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WS 400lm",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d79",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WW 400lm",
+      "firmware": "0x21022631",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d80",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WW 400lm",
+      "firmware": "0x21022631",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 97.4,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d81",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WW 400lm",
+      "firmware": "0x21022631",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d82",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb GU10 WW 400lm",
+      "firmware": "0x21022631",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d83",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI control outlet",
+      "firmware": "0x20022623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 81.5,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d84",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI control outlet",
+      "firmware": "0x20024623",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d85",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRIbulbGU10WS345lm",
+      "firmware": "0x00010012",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d86",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRIbulbGU10WS345lm",
+      "firmware": "0x00010012",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d87",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRIbulbGU10WS345lm",
+      "firmware": "0x00010012",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 97.4,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d88",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRIbulbGU10WS345lm",
+      "firmware": "0x00010012",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d89",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRIbulbGU10WS345lm",
+      "firmware": "0x00010012",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d90",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRIbulbGU10WS345lm",
+      "firmware": "0x00010012",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 18,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d91",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRIbulbGU10WS345lm",
+      "firmware": "0x00010012",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d92",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRIbulbGU10WS345lm",
+      "firmware": "0x00010012",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d93",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRIbulbGU10WS345lm",
+      "firmware": "0x00010012",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 25.4,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d94",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRETAKT Smart plug",
+      "firmware": "0x02040004",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d95",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRETAKT Smart plug",
+      "firmware": "0x02040004",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d96",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRETAKT Smart plug",
+      "firmware": "0x02040004",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d97",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRETAKT Smart plug",
+      "firmware": "0x02040004",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 80.3,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d98",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRETAKT Smart plug",
+      "firmware": "0x02040004",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d99",
+      "manufacturer": "_TZ3000_npzfdcof",
+      "model": "TS0001",
+      "firmware": "0x0000004a",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d100",
+      "manufacturer": "_TZ3000_imaccztn",
+      "model": "TS0004",
+      "firmware": "0x00000052",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d101",
+      "manufacturer": "_TZ3000_u3oupgdy",
+      "model": "TS0004",
+      "firmware": "0x00000050",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d102",
+      "manufacturer": "_TZ3218_7fiyo3kv",
+      "model": "TS000F",
+      "firmware": "0x00000051",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d103",
+      "manufacturer": "_TZ3000_qeuvnohg",
+      "model": "TS011F",
+      "firmware": "0x00000045",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d104",
+      "manufacturer": "_TZ3000_qeuvnohg",
+      "model": "TS011F",
+      "firmware": "0x00000045",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d105",
+      "manufacturer": "_TZ3000_qeuvnohg",
+      "model": "TS011F",
+      "firmware": "0x00000045",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d106",
+      "manufacturer": "_TZ3000_qeuvnohg",
+      "model": "TS011F",
+      "firmware": "0x00000045",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d107",
+      "manufacturer": "_TZ3000_qqjaziws",
+      "model": "TS0505B",
+      "firmware": "0x00000042",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d108",
+      "manufacturer": "_TZ3000_jtmhndw2",
+      "model": "TS0505B",
+      "firmware": "0x00000052",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d109",
+      "manufacturer": "_TZ3000_jtmhndw2",
+      "model": "TS0505B",
+      "firmware": "0x00000052",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d110",
+      "manufacturer": "_TZE204_ya4ft0w4",
+      "model": "TS0601",
+      "firmware": "0x0000004a",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d111",
+      "manufacturer": "_TZE204_t1blo2bj",
+      "model": "TS0601",
+      "firmware": "0x0000004a",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    }
+  ],
+  "pairs": [],
+  "misses": [],
+  "provenance": {
+    "source_issue": 557,
+    "submitted_at": "2026-12-02T17:06:20Z"
+  }
+}
