@@ -1639,10 +1639,10 @@
     "model": "MINI-ZBDIM",
     "controlled_by": {
       "direct": {
-        "accepted": 3,
+        "accepted": 5,
         "refused": 0,
         "works": {
-          "yes": 3,
+          "yes": 5,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -1652,14 +1652,14 @@
           "followed": 439,
           "missed": 2
         },
-        "reports": 3,
+        "reports": 5,
         "homes": 1,
         "by_firmware": {
           "1.0.7": {
-            "accepted": 3,
+            "accepted": 5,
             "refused": 0,
             "works": {
-              "yes": 3,
+              "yes": 5,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -1688,10 +1688,10 @@
             }
           },
           "0x0006,0x0008": {
-            "accepted": 1,
+            "accepted": 3,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 3,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -1725,11 +1725,11 @@
           "sonoff/snzb-01m": {
             "manufacturer": "SONOFF",
             "model": "SNZB-01M",
-            "reports": 1,
-            "accepted": 1,
+            "reports": 3,
+            "accepted": 3,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 3,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -1741,7 +1741,7 @@
             }
           }
         },
-        "last_reported": "2026-12-07T22:01:11.987Z"
+        "last_reported": "2026-12-07T22:16:27Z"
       }
     }
   },
@@ -1774,26 +1774,36 @@
     },
     "direct_binding": {
       "counts": {
-        "works": 1
+        "works": 5
       },
       "by_firmware": {
         "0x00001100": {
-          "works": 1
+          "works": 5
         }
       },
       "by_clusters": {
         "0x0006,0x0008": {
           "counts": {
-            "works": 1
+            "works": 3
           },
           "by_firmware": {
             "0x00001100": {
-              "works": 1
+              "works": 3
+            }
+          }
+        },
+        "0x0006": {
+          "counts": {
+            "works": 2
+          },
+          "by_firmware": {
+            "0x00001100": {
+              "works": 2
             }
           }
         }
       },
-      "last_reported": "2026-12-07T22:01:11.987Z",
+      "last_reported": "2026-12-07T22:16:27Z",
       "homes": 0
     },
     "binding": {
@@ -1851,10 +1861,10 @@
         "last_reported": "2026-11-13T18:21:42.013Z"
       },
       "direct": {
-        "accepted": 1,
+        "accepted": 5,
         "refused": 0,
         "works": {
-          "yes": 1,
+          "yes": 5,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -1864,14 +1874,14 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 1,
+        "reports": 5,
         "homes": 1,
         "by_firmware": {
           "0x00001100": {
-            "accepted": 1,
+            "accepted": 5,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 5,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -1885,10 +1895,25 @@
         },
         "by_clusters": {
           "0x0006,0x0008": {
-            "accepted": 1,
+            "accepted": 3,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 3,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x0006": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -1904,11 +1929,29 @@
           "sonoff/mini-zbdim": {
             "manufacturer": "SONOFF",
             "model": "MINI-ZBDIM",
-            "reports": 1,
-            "accepted": 1,
+            "reports": 3,
+            "accepted": 3,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 3,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "sonoff/zbminir2": {
+            "manufacturer": "SONOFF",
+            "model": "ZBMINIR2",
+            "reports": 2,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -1920,7 +1963,7 @@
             }
           }
         },
-        "last_reported": "2026-12-07T22:01:11.987Z"
+        "last_reported": "2026-12-07T22:16:27Z"
       }
     }
   },
@@ -2289,10 +2332,10 @@
     },
     "controlled_by": {
       "direct": {
-        "accepted": 2,
+        "accepted": 4,
         "refused": 0,
         "works": {
-          "yes": 1,
+          "yes": 3,
           "some": 0,
           "no": 0,
           "not_sure": 1
@@ -2302,7 +2345,7 @@
           "followed": 3,
           "missed": 0
         },
-        "reports": 2,
+        "reports": 4,
         "homes": 1,
         "by_firmware": {
           "1.1.0": {
@@ -2319,14 +2362,29 @@
               "followed": 3,
               "missed": 0
             }
+          },
+          "0x00001008": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
           }
         },
         "by_clusters": {
           "0x0006": {
-            "accepted": 2,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 3,
               "some": 0,
               "no": 0,
               "not_sure": 1
@@ -2354,6 +2412,24 @@
             "seen": {
               "presses": 3,
               "followed": 3,
+              "missed": 0
+            }
+          },
+          "sonoff/snzb-01m": {
+            "manufacturer": "SONOFF",
+            "model": "SNZB-01M",
+            "reports": 2,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
               "missed": 0
             }
           }
