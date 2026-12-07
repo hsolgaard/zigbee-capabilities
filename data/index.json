@@ -99909,7 +99909,7 @@
         "attributes_confirmed": []
       }
     },
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "sonoff",
@@ -100291,7 +100291,7 @@
         "attributes_confirmed": []
       }
     },
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "sonoff",
@@ -100322,7 +100322,7 @@
       "0x0021"
     ],
     "clusters": {},
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "sonoff",
@@ -100798,7 +100798,7 @@
         "resolved_source": "zigpy"
       }
     },
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "sonoff",
@@ -101180,7 +101180,7 @@
         "attributes_confirmed": []
       }
     },
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "sonoff",
@@ -101211,7 +101211,7 @@
       "0x0021"
     ],
     "clusters": {},
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "sonoff",
