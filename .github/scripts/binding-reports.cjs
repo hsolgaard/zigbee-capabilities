@@ -139,7 +139,7 @@ function latestPerReport(events) {
 
 const fwName = (f) => (f && (f.sw_build_id || f.registry_sw_version)) || "unknown";
 const keyOf = (e) => `${slugify(e.manufacturer)}/${slugify(e.model)}`;
-const other = (e) => ({ key: keyOf(e), name: [e.manufacturer, e.model].filter(Boolean).join(" ") || keyOf(e) });
+const other = (e) => ({ key: keyOf(e), manufacturer: e.manufacturer || null, model: e.model || null });
 
 function emptyLayers() {
   return { accepted: 0, refused: 0, works: { yes: 0, some: 0, no: 0, not_sure: 0 }, seen: { presses: 0, followed: 0, missed: 0 } };
@@ -154,7 +154,7 @@ function addLayers(l, e) {
   }
 }
 function layerBlock() {
-  return { ...emptyLayers(), reports: 0, homes: 0, by_firmware: {}, by_clusters: {}, models: {}, model_names: {}, last_reported: null, _homes: new Set() };
+  return { ...emptyLayers(), reports: 0, homes: 0, by_firmware: {}, by_clusters: {}, partners: {}, last_reported: null, _homes: new Set() };
 }
 function addTo(block, e, fw, other) {
   addLayers(block, e);
@@ -165,9 +165,12 @@ function addTo(block, e, fw, other) {
   const ck = [...new Set(e.clusters)].sort().join(",") || "unknown";
   const c = (block.by_clusters[ck] = block.by_clusters[ck] || emptyLayers());
   addLayers(c, e);
+  // Which devices it was bound with, each with its own evidence, so a page
+  // can show (and link to) the devices it's been proven to work with.
   for (const o of [].concat(other || [])) {
-    block.models[o.key] = (block.models[o.key] || 0) + 1;
-    block.model_names[o.key] = o.name;
+    const p = (block.partners[o.key] = block.partners[o.key] || { manufacturer: o.manufacturer, model: o.model, reports: 0, ...emptyLayers() });
+    p.reports += 1;
+    addLayers(p, e);
   }
   if (e.at && (!block.last_reported || e.at > block.last_reported)) block.last_reported = e.at;
 }

@@ -3,7 +3,7 @@
 // device, as opposed to what its signature declares. Both files are built
 // by the index rebuild; this module only fetches and renders them.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat8";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat9";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data`;
 export const BEHAVIOUR_URL = `${RAW}/behaviour.json`;
@@ -94,7 +94,6 @@ export function layerKind(l) {
   return l.accepted ? "part" : "none";
 }
 
-const modelName = (k) => k.split("/").slice(1).join("/").replace(/-/g, " ").toUpperCase();
 
 function layeredRow(part, mode, l) {
   const { acc, works } = layerTexts(l);
@@ -106,17 +105,24 @@ function layeredRow(part, mode, l) {
       return `${escapeHtml(fw)}: ${escapeHtml([t.acc, t.works].filter(Boolean).join("; "))}`;
     })
     .join("<br>");
-  const others = Object.entries(l.models || {})
-    .sort((a, b) => b[1] - a[1])
-    .slice(0, 6)
-    .map(([k, n]) => `${escapeHtml((l.model_names || {})[k] || modelName(k))}${n > 1 ? ` (${n})` : ""}`)
-    .join(", ");
+  // The devices it was bound with, each with its own verdict, linked to its page.
+  const partners = Object.entries(l.partners || {})
+    .sort((a, b) => (b[1].works.yes || 0) - (a[1].works.yes || 0) || b[1].reports - a[1].reports)
+    .slice(0, 12)
+    .map(([, p]) => {
+      const k = layerKind(p);
+      const chip = { good: "works", warn: "mixed", bad: p.accepted ? "doesn't work" : "refused", part: "accepted, not tried", none: "" }[k];
+      const cls = { good: "test-ok", warn: "test-mixed", bad: "test-bad", part: "test-mixed", none: "test-mixed" }[k];
+      const href = `device.html?manufacturer=${encodeURIComponent(p.manufacturer || "")}&model=${encodeURIComponent(p.model || "")}`;
+      return `<li><a href="${href}">${escapeHtml([p.manufacturer, p.model].filter(Boolean).join(" "))}</a> <span class="test-badge ${cls}">${escapeHtml(chip)}</span> <span class="muted small">${escapeHtml(plural(p.reports, "report"))}</span></li>`;
+    })
+    .join("");
   const homes = l.homes ? `, from ${plural(l.homes, "home")}` : "";
   return `<li><span class="test-badge ${cls}">${escapeHtml(MODE_TEXT[part][mode])}</span>
-    <div><strong>Accepted by the device:</strong> ${escapeHtml(acc || "no reports")}</div>
+    <div><strong>${part === "binding" ? "Accepted by the device" : "Accepted by the device controlling it"}:</strong> ${escapeHtml(acc || "no reports")}</div>
     <div><strong>Works when tried:</strong> ${escapeHtml(works || "nobody has said yet")}</div>
     <div class="muted small">${plural(l.reports || 0, "report")}${homes}${l.seen && l.seen.presses ? `. Lost-binding watching saw ${l.seen.followed} of ${l.seen.presses} presses followed` : ""}.</div>
-    ${others ? `<div class="muted small">${part === "binding" ? "Bound to" : "From"}: ${others}</div>` : ""}
+    ${partners ? `<div class="small"><strong>${part === "binding" ? "Bound to" : "Bound from"}:</strong><ul class="partners">${partners}</ul></div>` : ""}
     ${fws ? `<details class="small"><summary>By firmware</summary>${fws}</details>` : ""}</li>`;
 }
 

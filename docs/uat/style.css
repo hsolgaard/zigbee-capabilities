@@ -582,3 +582,5 @@ a.ev-tile:hover { border-color: var(--accent); }
 /* Binding results in layers (1.17.0) */
 .layered-tests li { margin-bottom: 10px; }
 .layered-tests li > div { margin-top: 2px; }
+.partners { margin: 2px 0 0 0; padding-left: 18px; }
+.partners li { margin: 2px 0; }

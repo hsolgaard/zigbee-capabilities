@@ -43,12 +43,14 @@ test("counts both ends, by firmware, with homes", () => {
   assert.deepStrictEqual(src.works, { yes: 1, some: 0, no: 1, not_sure: 0 });
   assert.strictEqual(src.homes, 2);
   assert.strictEqual(src.by_firmware["1.0.6"].accepted, 2);
-  assert.deepStrictEqual(src.models, { "sonoff/zbminir2": 2 });
-  assert.strictEqual(src.model_names["sonoff/zbminir2"], "SONOFF ZBMINIR2");
+  const p = src.partners["sonoff/zbminir2"];
+  assert.strictEqual(p.model, "ZBMINIR2");
+  assert.strictEqual(p.reports, 2);
+  assert.deepStrictEqual(p.works, { yes: 1, some: 0, no: 1, not_sure: 0 });
   const tgt = s["sonoff/zbminir2"].controlled_by.direct;
   assert.strictEqual(tgt.reports, 2);
   assert.strictEqual(tgt.by_firmware["0x00001008"].works.yes, 1);
-  assert.deepStrictEqual(tgt.models, { "sonoff/zbm5-3c-80-86": 2 });
+  assert.deepStrictEqual(Object.keys(tgt.partners), ["sonoff/zbm5-3c-80-86"]);
   assert.strictEqual(tgt.seen.presses, 20);
 });
 
@@ -79,5 +81,5 @@ test("group bindings count each member model once", () => {
   const s = br.summarise(br.eventsFromReport(br.validate(report([g])).record));
   assert.strictEqual(s["ikea-of-sweden/tradfri-bulb"].controlled_by.group.reports, 1);
   assert.strictEqual(s["sonoff/zbminir2"].controlled_by.group.reports, 1);
-  assert.deepStrictEqual(s["sonoff/zbm5-3c-80-86"].binding.group.models, { "ikea-of-sweden/tradfri-bulb": 1, "sonoff/zbminir2": 1 });
+  assert.deepStrictEqual(Object.keys(s["sonoff/zbm5-3c-80-86"].binding.group.partners).sort(), ["ikea-of-sweden/tradfri-bulb", "sonoff/zbminir2"]);
 });
