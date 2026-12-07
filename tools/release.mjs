@@ -54,6 +54,11 @@ if (mode === "uat") {
 for (const f of fs.readdirSync(UAT)) {
   const src = path.join(UAT, f);
   if (!fs.statSync(src).isFile()) continue;
+  // Pictures (the guide's screenshots) are copied as they are.
+  if (/\.(png|jpe?g|webp|gif|ico)$/i.test(f)) {
+    fs.copyFileSync(src, path.join(ROOT, f));
+    continue;
+  }
   let text = fs.readFileSync(src, "utf8");
   if (f.endsWith(".html")) text = makeLive(text);
   if (f === "evidence.js") text = text.replace("export const STATIC_PAGES = false;", "export const STATIC_PAGES = true;");
@@ -75,6 +80,7 @@ const redirect = (to, title) => `<!doctype html>
 </html>
 `;
 fs.writeFileSync(path.join(ROOT, "issues.html"), redirect("insights.html", "Real-world insights"));
+fs.writeFileSync(path.join(ROOT, "about.html"), redirect("guide.html", "Guide"));
 for (const old of ["issues.js"]) {
   const p = path.join(ROOT, old);
   if (fs.existsSync(p)) fs.unlinkSync(p);

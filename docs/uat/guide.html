@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Guide - Zigbee Capabilities</title>
+<meta name="description" content="How to use Zigbee Capabilities: choosing a device, checking one before you buy, bind or update it, finding devices that work together, finding out why something stopped working, and how to read the evidence.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=uat11">
+<script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a> <span class="uat-tag" title="Test version 11, 7 Dec 2026">UAT 11</span></p>
+    <h1>Guide</h1>
+    <p class="tagline">What this site is for, how to get an answer quickly, and how far to trust it.</p>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="find.html">Find the right device</a>
+      <a href="devices.html">Explore devices</a>
+      <a href="works-together.html">Works together</a>
+      <a href="insights.html">Real-world insights</a>
+      <a href="manufacturers.html">For manufacturers</a>
+      <a href="contribute.html">Contribute</a>
+      <a href="guide.html" aria-current="page">Guide</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap about guide">
+  <nav class="guide-toc small" aria-label="On this page">
+    <a href="#built-for">What it's built for</a>
+    <a href="#find">Find the right device</a>
+    <a href="#explore">Explore a device</a>
+    <a href="#together">Works together</a>
+    <a href="#insights">Real-world insights</a>
+    <a href="#manufacturers">For manufacturers</a>
+    <a href="#evidence">Reading the evidence</a>
+    <a href="#limits">What it can't tell you</a>
+    <a href="#help">Add what you know</a>
+    <a href="#developers">For developers</a>
+    <a href="#privacy">Privacy</a>
+  </nav>
+
+  <section id="built-for">
+    <h2>What this site is built for</h2>
+    <p>Zigbee Capabilities answers the questions a box or a product page doesn't. Can this remote dim a light on its own?
+      Does it work with a group? What does the new firmware change? Does it drop off the network? It's free, open and not
+      tied to any one app. Four ideas run through every page:</p>
+    <div class="guide-principles">
+      <div><strong>What owners found, not what the box says.</strong>
+        <span>A device's own description of itself is one kind of evidence. What happened when people used it is another.
+        The site always keeps the two apart, so you can see when they disagree.</span></div>
+      <div><strong>Firmware by firmware.</strong>
+        <span>The same model can behave differently after an update. Every result is kept with the firmware it came
+        from, and each update shows what it changed.</span></div>
+      <div><strong>Direct binding: can it, and does it work?</strong>
+        <span>Binding lets one device control another with Home Assistant or the coordinator off. The site records
+        whether the device accepted a binding, and separately whether it worked when owners tried it.</span></div>
+      <div><strong>Shared by owners, because it's useful to them.</strong>
+        <span>Every record comes from someone who owns the device. The more useful the site is, the more people share,
+        and the better every answer gets.</span></div>
+    </div>
+  </section>
+
+  <section id="find">
+    <h2>Find the right device <span class="muted small">"I want to buy something that does this"</span></h2>
+    <p>Start from what you need, not a brand or model number. <a href="find.html">Find the right device</a> lets you
+      type it in plain words ("dim a light without Home Assistant", "a remote with 4 buttons") or pick it step by step.
+      You get a shortlist, and for each requirement it says whether owners <em>tested it and it works</em>, the device
+      only <em>declares</em> it, or it <em>failed</em>. Gaps are shown, not hidden.</p>
+    <figure class="guide-shot"><img src="guide-find.png" alt="Find the right device: requirements as chips above a shortlist of matching devices" loading="lazy"></figure>
+    <p class="example"><strong>Tip.</strong> A device that only <em>declares</em> what you need isn't a bad choice, it's an
+      untested one. If two devices match, pick the one with more evidence, then check it on its own page.</p>
+  </section>
+
+  <section id="explore">
+    <h2>Explore a device <span class="muted small">"Before I buy, bind or update this"</span></h2>
+    <p><a href="devices.html">Explore devices</a> finds any device by name, model or what it does. Each device has a
+      page that reads top to bottom:</p>
+    <ul class="plain-list">
+      <li><strong>"We know a lot / some / a little about this device"</strong> says how much evidence there is: scans,
+        firmware versions, binding results and owner reports. It isn't a quality rating. Stars only ever mean owners' own
+        ratings.</li>
+      <li><strong>What this device can do</strong> puts what the device says next to what owners found, with "How we know"
+        under each line.</li>
+      <li><strong>What each update changed</strong> lists what a newer firmware adds or removes, found by comparing scans.
+        Where Zigbee2MQTT says an update adds something nobody has confirmed yet, it's shown as
+        <em>Not confirmed by an owner yet</em>. ZHA Bindings Manager uses the same information to tell you whether an
+        update is worth installing.</li>
+      <li><strong>Binding results</strong> keep the two layers apart: <em>accepted by the device</em> (read from its own
+        binding table) and <em>works when tried</em> (the owner's answer), with how many presses were watched and
+        followed, and which devices it was bound with.</li>
+    </ul>
+    <figure class="guide-shot"><img src="guide-device.png" alt="A device page: evidence summary and what the device can do, with what owners found" loading="lazy"></figure>
+    <figure class="guide-shot"><img src="guide-updates.png" alt="What each update changed, with changes not yet confirmed by an owner marked" loading="lazy"></figure>
+    <p>To compare two firmware versions command by command, use <a href="devices.html#compare-section">Compare firmware</a>
+      on Explore devices.</p>
+    <p class="example"><strong>Example.</strong> Two SONOFF remotes that look much alike: the SNZB-01M was bound to a group
+      and it worked, while the SNZB-01P accepted a group binding but its presses never reached the lights. That's
+      something no product page would tell you.</p>
+  </section>
+
+  <section id="together">
+    <h2>Works together <span class="muted small">"Will these two devices work together?"</span></h2>
+    <p><a href="works-together.html">Works together</a> lists pairs of devices owners have bound, so one controls the
+      other directly. Three ways in:</p>
+    <ul class="plain-list">
+      <li><strong>By job.</strong> The grid crosses what does the controlling (remotes, wall switches, sensors) with what
+        gets controlled (lights, relays and plugs, blinds). Pick a square to see the pairs behind it.</li>
+      <li><strong>Plays well with others.</strong> The devices proven with the most different partners: a safe choice when
+        you don't know yet what you'll pair it with.</li>
+      <li><strong>From a device you have.</strong> Type it in the search box, or follow "See every device it's been bound
+        with" from its own page.</li>
+    </ul>
+    <figure class="guide-shot"><img src="guide-together.png" alt="Works together: a grid of device types with the number of proven pairs in each square" loading="lazy"></figure>
+    <p>Each pair shows its result (<span class="chip-ev chip-good">Works</span>
+      <span class="chip-ev chip-warn">Mixed</span> <span class="chip-ev chip-part">Accepted, not tried yet</span>
+      <span class="chip-ev chip-bad">Doesn't work</span>), how many reports and homes it comes from, and the firmware on
+      both sides. One report is a start; several homes saying the same thing is what makes a pair worth trusting.</p>
+  </section>
+
+  <section id="insights">
+    <h2>Real-world insights <span class="muted small">"Is it the device or my setup?"</span></h2>
+    <p>Check <a href="insights.html">Real-world insights</a> for your model and firmware: problems others have hit, what
+      works as declared, and what changed between firmware versions. If others have seen the same thing, it may be the
+      device. It may also be something several homes share, such as the same coordinator or software, so the site
+      doesn't decide who's at fault. If nobody has seen it, that's useful too: your report helps the next person.</p>
+    <figure class="guide-shot"><img src="guide-insights.png" alt="Real-world insights: findings per device, with the firmware they were seen on" loading="lazy"></figure>
+    <p>The home page's <strong>What the community has found</strong> only shows findings backed by 2 or more
+      observations. Single reports appear in Real-world insights as signals worth watching, not conclusions.</p>
+    <p class="example"><strong>Example.</strong> The IKEA TRÅDFRI on/off switch: on one firmware a direct binding was
+      accepted but ignored and on a newer one it worked, but a group binding went the other way. The results came from
+      different homes, so it isn't settled, but it shows why checking your firmware matters. The site only says
+      <strong>fixed in</strong> when the same home saw something fail before an update and work after it.</p>
+  </section>
+
+  <section id="manufacturers">
+    <h2>For manufacturers, and for reporting a problem to one</h2>
+    <p><a href="manufacturers.html">For manufacturers</a> shows how a maker's products behave in real installations:
+      unexpected behaviour and firmware differences, with the evidence behind each one. A forum post saying "my remote
+      stopped working" is easy to dismiss; records per model and firmware from different people's devices are not.
+      Every insight links to the submissions behind it, each device page has <strong>Copy a summary for a bug
+      report</strong>, and each device's data is a single file you can link to.</p>
+    <figure class="guide-shot"><img src="guide-manufacturers.png" alt="For manufacturers: one maker's devices with their findings" loading="lazy"></figure>
+    <p>The evidence is independent and stays as submitted; it isn't edited or removed on request.</p>
+    <p class="example"><strong>Example.</strong> Firmware updates kept timing out for devices near a SONOFF ZBM5-3C wall
+      switch. Its scan showed that on firmware 1.0.6 it advertised itself as a firmware update server, so nearby devices
+      asked it for their updates. That gave SONOFF a specific lead, and firmware 1.1.0 fixed it. See
+      <a href="case-studies.html">case studies</a>.</p>
+  </section>
+
+  <section id="evidence">
+    <h2>Reading the evidence</h2>
+    <p>There are two kinds of evidence, and the site always keeps them apart:</p>
+    <ul class="plain-list">
+      <li><strong>What the device says.</strong> A scan records what a device declares about itself: which commands it can
+        send to other devices and which it accepts. That's the device's own claim, not proof that it works.</li>
+      <li><strong>What owners found.</strong> Binding results and owners' answers record what happened when people used
+        it.</li>
+    </ul>
+    <div class="table-scroll"><table>
+      <thead><tr><th>Shared as</th><th>What it tells you</th><th>Where you see it</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Device scan</strong></td><td>What the device declares on each endpoint, on one firmware: commands it can send to other devices and commands it accepts. Scans of two firmware versions show what an update changed.</td><td>Device pages, Compare firmware, Find the right device</td></tr>
+        <tr><td><strong>Binding result</strong></td><td>Whether the device accepted a binding (read from its own binding table), whether it worked when tried, how many presses were watched and followed, and which device it was bound to.</td><td>Device pages, Works together, Real-world insights</td></tr>
+        <tr><td><strong>Device answers</strong></td><td>What a scan can't show: does it stay connected, do presses arrive, does it keep its bindings, battery life, plus a rating out of 5.</td><td>Device pages, Real-world insights</td></tr>
+        <tr><td><strong>Network report</strong></td><td>Anonymous counts of network address changes and presses a bound light didn't follow, to find out why some remotes stop working.</td><td>Real-world insights</td></tr>
+      </tbody>
+    </table></div>
+    <h3>The colours</h3>
+    <p><span class="chip-ev chip-good">Green</span> tested by owners and it works. <span class="chip-ev chip-part">Blue</span>
+      the device declares it, or accepted it, but nobody has said yet whether it works.
+      <span class="chip-ev chip-warn">Amber</span> mixed results. <span class="chip-ev chip-bad">Red</span> refused or didn't
+      work. <span class="chip-ev chip-none">Grey</span> no evidence either way.</p>
+  </section>
+
+  <section id="limits">
+    <h2>What the data can't tell you</h2>
+    <ul class="plain-list">
+      <li><strong>Missing isn't the same as "no".</strong> A device or result that isn't here means nobody has shared it
+        yet.</li>
+      <li><strong>Declared isn't the same as tested.</strong> A command the device lists is its own claim. Binding results
+        and answers show what people saw.</li>
+      <li><strong>Several reports aren't proof of a fault.</strong> They make a result stronger, but homes can share a
+        cause, such as the same coordinator or software.</li>
+      <li><strong>More reports aren't always more homes.</strong> Newer submissions carry an anonymous home number, so the
+        site counts homes where it can. Older ones can't be told apart.</li>
+      <li><strong>Who shares isn't everyone.</strong> People with a problem are more likely to report it, and a few homes
+        share a lot. The data describes the people who shared, not every device sold.</li>
+      <li><strong>Firmware matters.</strong> Where versions are written in ways that can't be put in order, the site won't
+        say which is newer. A version that shows as a number such as 0x00001006 is waiting for a scan to give it its
+        readable name.</li>
+      <li><strong>Mostly from ZHA so far.</strong> Most submissions come from Home Assistant's ZHA through ZHA Bindings
+        Manager. Zigbee2MQTT users can share through Zigbee Network Manager, currently in beta.</li>
+    </ul>
+  </section>
+
+  <section id="help">
+    <h2>Add what you know</h2>
+    <p>Every page above gets better with more submissions, including when things work. ZHA Bindings Manager and Zigbee
+      Network Manager can share scans, binding results and device answers in a couple of clicks, and remind you
+      when you have bindings you haven't shared yet. See <a href="contribute.html">how to contribute</a>: most
+      take about a minute. Submissions are made through GitHub, so your GitHub username is public, but the data never
+      includes addresses, names or rooms.</p>
+  </section>
+
+  <section id="developers">
+    <h2>For developers and other projects</h2>
+    <p>Every record is a plain JSON file in the
+      <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a>
+      repository, readable without an account:</p>
+    <pre class="code">https://raw.githubusercontent.com/hsolgaard/zigbee-capabilities/main/data/&lt;manufacturer&gt;/&lt;model&gt;.json</pre>
+    <p>That avoids GitHub's API limits, but it's still GitHub's hosting, so heavy use can be throttled: cache what you
+      fetch. Manufacturer and model are lower-case, with anything that isn't a letter or digit turned into a hyphen:
+      SONOFF ZBM5-3C-80/86 is <code>data/sonoff/zbm5-3c-80-86.json</code>. Summary files in <code>data/</code>:</p>
+    <ul class="plain-list">
+      <li><code>index.json</code>: one row per device, endpoint and firmware, with its clusters and commands.</li>
+      <li><code>behaviour.json</code>: binding results per device and firmware, for the device controlling and the device controlled.</li>
+      <li><code>pairs.json</code>: every pair of devices bound together, with the firmware on both sides.</li>
+      <li><code>answers.json</code> and <code>questions.json</code>: device answers, and the questions they answer.</li>
+      <li><code>known-issues.json</code>: observed problems, with the firmware they were seen on.</li>
+      <li><code>z2m-features.json</code>: what Zigbee2MQTT says each firmware version adds.</li>
+      <li><code>network-reports.json</code>: network reports, summarised.</li>
+    </ul>
+    <p>The data is open: published under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> from 7 December 2026, so you can use it in any project, commercial or otherwise, if you credit "Zigbee Capabilities (zigbee.solgaard.uk)". Data published before then stays CC0. The <a href="https://github.com/hsolgaard/zigbee-capabilities#readme" target="_blank" rel="noopener">README</a>
+      describes each file.</p>
+  </section>
+
+  <section id="privacy">
+    <h2>Privacy</h2>
+    <ul class="plain-list">
+      <li><strong>What's collected:</strong> the device's make, model and firmware, what it declares, binding results and
+        your answers, and an anonymous home number so reports from the same home aren't counted twice. Network reports add
+        counts of address changes and missed presses.</li>
+      <li><strong>What's never collected:</strong> device addresses, names, rooms, floor plans, or the names you gave what a
+        device is bound to.</li>
+      <li><strong>Everything is public</strong>, as a GitHub issue under your account, and you see it before it's sent.</li>
+      <li><strong>Network reports</strong> are summarised per model and coordinator; individual press times aren't kept.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="small">UAT version 11 (7 Dec 2026)</p>
+    <p class="footer-links"><a href="guide.html">Guide</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
+    <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
+    <p>Data is community-submitted and openly licensed - see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository.</p>
+    <p>Not affiliated with the Connectivity Standards Alliance (Zigbee), Home Assistant, or any device manufacturer.</p>
+  </div>
+</footer>
+</body>
+</html>
