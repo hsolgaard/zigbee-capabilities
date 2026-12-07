@@ -9,7 +9,7 @@
 // Its only import is capexplorer-constants.js, which is equally standalone
 // - the two files together are the complete data layer the docs/ site
 // (see build.js) copies verbatim and imports directly.
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.07";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.07b";
 
 // Client-side mirror of the ingest workflow's slugify (zigbee-capabilities
 // repo, .github/workflows/ingest-submission.yml) - must stay behaviorally
