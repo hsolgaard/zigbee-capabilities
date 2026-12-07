@@ -512,27 +512,27 @@
     },
     "direct_binding": {
       "counts": {
-        "stored_ignored": 1
+        "stored_ignored": 2
       },
       "by_firmware": {
         "0x02005501": {
-          "stored_ignored": 1
+          "stored_ignored": 2
         }
       },
       "by_clusters": {
         "0x0006,0x0008": {
           "counts": {
-            "stored_ignored": 1
+            "stored_ignored": 2
           },
           "by_firmware": {
             "0x02005501": {
-              "stored_ignored": 1
+              "stored_ignored": 2
             }
           }
         }
       },
-      "last_reported": "2026-11-22T14:27:30.835Z",
-      "homes": 0
+      "last_reported": "2026-12-07T18:13:16.079Z",
+      "homes": 1
     }
   },
   "sonoff/snzb-01m": {

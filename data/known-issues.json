@@ -494,16 +494,17 @@
           "source": "binding",
           "kind": "not_scanned",
           "title": "Direct binding accepted but ignored",
-          "summary": "1 binding test (On/Off + Level Control): accepted but ignored. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
-          "reports": 1,
+          "summary": "2 binding tests (On/Off + Level Control): accepted but ignored, accepted but ignored. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
+          "reports": 2,
           "evidence": [
-            500
+            500,
+            613
           ],
-          "confirmed": false,
+          "confirmed": true,
           "firmware": [
             {
               "firmware": "0x02005501",
-              "bad": 1,
+              "bad": 2,
               "good": 0
             }
           ],
