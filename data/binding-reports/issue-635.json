@@ -1,0 +1,722 @@
+{
+  "kind": "binding_report",
+  "schema": 1,
+  "installation_id": "699535ec27245636",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.11.2",
+    "zigpy_version": "2.4.1",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "SONOFF",
+      "model": "Dongle-M",
+      "firmware": "7.4.5.0 build 0"
+    },
+    "card_version": "1.17.0",
+    "integration_version": "1.17.0"
+  },
+  "card_version": "1.17.0",
+  "bindings": [
+    {
+      "report_id": "b4c0e1e812cb14bf",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001006"
+        },
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001006"
+        },
+        "endpoint": 2
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 88,
+        "followed": 88,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "2843a3941fd44b60",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001006"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001006"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 167,
+        "followed": 167,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "972f8c26358e7474",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001008"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 20,
+        "followed": 19,
+        "missed": 1
+      }
+    },
+    {
+      "report_id": "79d0cd62edeedb78",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001008"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 2,
+        "followed": 2,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "d3df7319e366d6e3",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 3
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIL2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001102"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 209,
+        "followed": 202,
+        "missed": 7
+      }
+    },
+    {
+      "report_id": "cf3fc2dc2c09fb73",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-1C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIL2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001102"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 30,
+        "followed": 29,
+        "missed": 1
+      }
+    },
+    {
+      "report_id": "618d1034453473cf",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-1C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001008"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 15,
+        "followed": 14,
+        "missed": 1
+      }
+    },
+    {
+      "report_id": "f0924d209635eea3",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-1C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "S60ZBTPG",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00002103"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "5dad120ea0360881",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 55,
+        "followed": 0,
+        "missed": 55
+      }
+    },
+    {
+      "report_id": "397993c099e96038",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001006"
+        },
+        "endpoint": 2
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 83,
+        "followed": 83,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "66384d3a96a51952",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 3
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 40,
+        "followed": 0,
+        "missed": 40
+      }
+    },
+    {
+      "report_id": "c76b0c80a75ad665",
+      "mode": "group",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001006"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "SONOFF",
+            "model": "ZBMINIR2",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x00001008"
+            },
+            "count": 2
+          }
+        ],
+        "member_count": 2
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "not_sure",
+      "how": "existing"
+    },
+    {
+      "report_id": "bc143b36dd3540d0",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001006"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZB2GS-L",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001004"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "not_sure",
+      "how": "existing",
+      "seen": {
+        "presses": 3,
+        "followed": 0,
+        "missed": 3
+      }
+    },
+    {
+      "report_id": "e7bc297e598f3e0e",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001006"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZB2GS-L",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001004"
+        },
+        "endpoint": 2
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "not_sure",
+      "how": "existing",
+      "seen": {
+        "presses": 3,
+        "followed": 0,
+        "missed": 3
+      }
+    },
+    {
+      "report_id": "633ed05bdec25968",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 4
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "fff9b92687298d47",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "ac49f2aab5610888",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "5a12d4b023e321b2",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 3
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "4ea37aa354e8d7db",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "RODRET wireless dimmer",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000057"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001008"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "b356e9b2043f44d6",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "RODRET wireless dimmer",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000057"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001008"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 21,
+        "followed": 9,
+        "missed": 1
+      }
+    },
+    {
+      "report_id": "e863406ebc32b8e2",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "Repenic Ltd.",
+        "model": "RS-R03AZG",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000017"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "no",
+      "how": "existing",
+      "seen": {
+        "presses": 26,
+        "followed": 0,
+        "missed": 26
+      }
+    },
+    {
+      "report_id": "42fbd6fedfe18e11",
+      "mode": "group",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "endpoint": 1
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Repenic Ltd.",
+            "model": "RS-R03AZG",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x00000017"
+            },
+            "count": 2
+          }
+        ],
+        "member_count": 2
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "no",
+      "how": "existing"
+    }
+  ],
+  "provenance": {
+    "source_issue": 635,
+    "submitted_at": "2026-12-07T22:48:58Z"
+  }
+}
