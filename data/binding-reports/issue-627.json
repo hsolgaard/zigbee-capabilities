@@ -1,0 +1,58 @@
+{
+  "kind": "binding_report",
+  "schema": 1,
+  "installation_id": "699535ec27245636",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.11.2",
+    "zigpy_version": "2.4.1",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "SONOFF",
+      "model": "Dongle-M",
+      "firmware": "7.4.5.0 build 0"
+    },
+    "card_version": "1.17.0",
+    "integration_version": "1.17.0"
+  },
+  "card_version": "1.17.0",
+  "bindings": [
+    {
+      "report_id": "811ab376d0dc666c",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001006"
+        },
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 164,
+        "followed": 164,
+        "missed": 0
+      }
+    }
+  ],
+  "provenance": {
+    "source_issue": 627,
+    "submitted_at": "2026-12-07T21:58:30Z"
+  }
+}
