@@ -322,6 +322,63 @@
     },
     "homes": 0
   },
+  "sonoff/s60zbtpg": {
+    "manufacturer": "SONOFF",
+    "model": "S60ZBTPG",
+    "total": 1,
+    "by_firmware": {
+      "0x00002103": {
+        "scan_linked": false,
+        "total": 1,
+        "by_use": {
+          "other": {
+            "count": 1,
+            "ratings": {
+              "4": 1
+            },
+            "rating_average": null,
+            "answers": {
+              "power_on": {
+                "last_state": 1
+              },
+              "stays_connected": {
+                "always": 1
+              },
+              "pairing": {
+                "first_time": 1
+              },
+              "responds_to_bindings": {
+                "not_bound": 1
+              },
+              "ota": {
+                "worked": 1
+              }
+            },
+            "context": {
+              "system": {
+                "zha": 1
+              },
+              "coordinator": {
+                "ti": 1
+              },
+              "owned_for": {
+                "lt_month": 1
+              }
+            },
+            "tips": [
+              {
+                "text": "Christmas Lights",
+                "kind": "other",
+                "question": "use",
+                "submitted_at": "2026-12-07T17:02:30.317Z"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "homes": 1
+  },
   "sonoff/snzb-01m": {
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",

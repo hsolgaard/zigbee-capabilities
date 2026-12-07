@@ -96207,7 +96207,7 @@
         ]
       }
     },
-    "homes": 1
+    "homes": 2
   },
   {
     "manufacturer_slug": "sonoff",
@@ -96234,7 +96234,7 @@
     "in_clusters": [],
     "out_clusters": [],
     "clusters": {},
-    "homes": 1
+    "homes": 2
   },
   {
     "manufacturer_slug": "sonoff",
@@ -96767,7 +96767,7 @@
         ]
       }
     },
-    "homes": 1
+    "homes": 2
   },
   {
     "manufacturer_slug": "sonoff",
@@ -96796,7 +96796,7 @@
       "0x0021"
     ],
     "clusters": {},
-    "homes": 1
+    "homes": 2
   },
   {
     "manufacturer_slug": "sonoff",
