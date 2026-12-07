@@ -1,10 +1,10 @@
 {
-  "reports": 7,
+  "reports": 8,
   "by_coordinator": {
     "Generic Zigbee Coordinator (EZSP)|unknown": {
-      "reports": 2,
-      "devices": 125,
-      "address_changes": 9
+      "reports": 3,
+      "devices": 235,
+      "address_changes": 22
     },
     "Nabu Casa Home Assistant Connect ZBT-1|unknown": {
       "reports": 1,
@@ -96,9 +96,9 @@
       }
     },
     "GLEDOPTO|GL-C-008P": {
-      "devices": 8,
-      "devices_with_changes": 0,
-      "address_changes": 0,
+      "devices": 13,
+      "devices_with_changes": 1,
+      "address_changes": 1,
       "by_firmware": {
         "0x30013001": {
           "devices": 1,
@@ -111,58 +111,58 @@
           "address_changes": 0
         },
         "0x0000000a": {
-          "devices": 2,
+          "devices": 4,
           "devices_with_changes": 0,
           "address_changes": 0
         },
         "0x15013001": {
-          "devices": 3,
-          "devices_with_changes": 0,
-          "address_changes": 0
+          "devices": 6,
+          "devices_with_changes": 1,
+          "address_changes": 1
         }
       }
     },
     "GLEDOPTO|GL-D-005P": {
-      "devices": 4,
+      "devices": 8,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x15013001": {
-          "devices": 4,
+          "devices": 8,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
     "GLEDOPTO|GL-D-015P": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x25013001": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
     "GLEDOPTO|GL-S-006P": {
-      "devices": 9,
+      "devices": 18,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x15013001": {
-          "devices": 4,
+          "devices": 8,
           "devices_with_changes": 0,
           "address_changes": 0
         },
         "0x22013001": {
-          "devices": 4,
+          "devices": 8,
           "devices_with_changes": 0,
           "address_changes": 0
         },
         "0x25013001": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -229,12 +229,12 @@
       }
     },
     "HOBEIAN|ZG-227Z": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "unknown": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -277,36 +277,36 @@
       }
     },
     "IKEA of Sweden|JETSTROM 40100": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x02040005": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
     "IKEA of Sweden|RODRET Dimmer": {
-      "devices": 3,
+      "devices": 5,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x01000047": {
-          "devices": 3,
+          "devices": 5,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
     "IKEA of Sweden|RODRET wireless dimmer": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x01000057": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -325,12 +325,12 @@
       }
     },
     "IKEA of Sweden|SOMRIG shortcut button": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x01000020": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -385,12 +385,12 @@
       }
     },
     "IKEA of Sweden|TRADFRI bulb E27 WS globe 1055lm": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x03000021": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -421,14 +421,14 @@
       }
     },
     "IKEA of Sweden|TRADFRI bulb GU10 WS 400lm": {
-      "devices": 18,
-      "devices_with_changes": 1,
-      "address_changes": 1,
+      "devices": 36,
+      "devices_with_changes": 5,
+      "address_changes": 6,
       "by_firmware": {
         "0x20022623": {
-          "devices": 18,
-          "devices_with_changes": 1,
-          "address_changes": 1
+          "devices": 36,
+          "devices_with_changes": 5,
+          "address_changes": 6
         }
       }
     },
@@ -445,21 +445,21 @@
       }
     },
     "IKEA of Sweden|TRADFRI bulb GU10 WW 400lm": {
-      "devices": 4,
-      "devices_with_changes": 0,
-      "address_changes": 0,
+      "devices": 8,
+      "devices_with_changes": 1,
+      "address_changes": 1,
       "by_firmware": {
         "0x21022631": {
-          "devices": 4,
-          "devices_with_changes": 0,
-          "address_changes": 0
+          "devices": 8,
+          "devices_with_changes": 1,
+          "address_changes": 1
         }
       }
     },
     "IKEA of Sweden|TRADFRI control outlet": {
-      "devices": 8,
-      "devices_with_changes": 3,
-      "address_changes": 4,
+      "devices": 10,
+      "devices_with_changes": 4,
+      "address_changes": 5,
       "by_firmware": {
         "0x23089631": {
           "devices": 6,
@@ -467,12 +467,12 @@
           "address_changes": 4
         },
         "0x20022623": {
-          "devices": 1,
-          "devices_with_changes": 0,
-          "address_changes": 0
+          "devices": 2,
+          "devices_with_changes": 1,
+          "address_changes": 1
         },
         "0x20024623": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -573,14 +573,14 @@
       }
     },
     "IKEA of Sweden|TRADFRIbulbGU10WS345lm": {
-      "devices": 21,
-      "devices_with_changes": 7,
-      "address_changes": 9,
+      "devices": 30,
+      "devices_with_changes": 10,
+      "address_changes": 12,
       "by_firmware": {
         "0x00010012": {
-          "devices": 21,
-          "devices_with_changes": 7,
-          "address_changes": 9
+          "devices": 30,
+          "devices_with_changes": 10,
+          "address_changes": 12
         }
       }
     },
@@ -609,14 +609,14 @@
       }
     },
     "IKEA of Sweden|TRETAKT Smart plug": {
-      "devices": 8,
-      "devices_with_changes": 0,
-      "address_changes": 0,
+      "devices": 13,
+      "devices_with_changes": 1,
+      "address_changes": 1,
       "by_firmware": {
         "0x02040004": {
-          "devices": 7,
-          "devices_with_changes": 0,
-          "address_changes": 0
+          "devices": 12,
+          "devices_with_changes": 1,
+          "address_changes": 1
         },
         "0x02040025": {
           "devices": 1,
@@ -626,12 +626,12 @@
       }
     },
     "IKEA of Sweden|VALLHORN Wireless Motion Sensor": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x01000064": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -686,7 +686,7 @@
       }
     },
     "LUMI|lumi.remote.cagl02": {
-      "devices": 2,
+      "devices": 3,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
@@ -696,7 +696,7 @@
           "address_changes": 0
         },
         "0x00000019": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -763,48 +763,48 @@
       }
     },
     "Philips|Hue white ambiance E27 with Bluetooth": {
-      "devices": 2,
-      "devices_with_changes": 0,
-      "address_changes": 0,
+      "devices": 4,
+      "devices_with_changes": 1,
+      "address_changes": 1,
       "by_firmware": {
         "0x01002508": {
-          "devices": 2,
-          "devices_with_changes": 0,
-          "address_changes": 0
+          "devices": 4,
+          "devices_with_changes": 1,
+          "address_changes": 1
         }
       }
     },
     "Philips|RWL021": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x42006f9d": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
     "Philips|SML001": {
-      "devices": 4,
+      "devices": 8,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x42006bb7": {
-          "devices": 4,
+          "devices": 8,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
     "Philips|SML002": {
-      "devices": 2,
+      "devices": 4,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x42006bb7": {
-          "devices": 2,
+          "devices": 4,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -835,12 +835,12 @@
       }
     },
     "SONOFF|SNZB-02LD": {
-      "devices": 2,
+      "devices": 4,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x00001100": {
-          "devices": 2,
+          "devices": 4,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -871,48 +871,48 @@
       }
     },
     "Signify Netherlands B.V.|LCG008": {
-      "devices": 2,
+      "devices": 4,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x01000d08": {
-          "devices": 2,
-          "devices_with_changes": 0,
-          "address_changes": 0
-        }
-      }
-    },
-    "Signify Netherlands B.V.|LTA004": {
-      "devices": 2,
-      "devices_with_changes": 0,
-      "address_changes": 0,
-      "by_firmware": {
-        "0x01001416": {
-          "devices": 2,
-          "devices_with_changes": 0,
-          "address_changes": 0
-        }
-      }
-    },
-    "Signify Netherlands B.V.|RWL022": {
-      "devices": 5,
-      "devices_with_changes": 0,
-      "address_changes": 0,
-      "by_firmware": {
-        "0x02002c00": {
-          "devices": 1,
-          "devices_with_changes": 0,
-          "address_changes": 0
-        },
-        "0x02002d02": {
           "devices": 4,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
+    "Signify Netherlands B.V.|LTA004": {
+      "devices": 4,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x01001416": {
+          "devices": 4,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "Signify Netherlands B.V.|RWL022": {
+      "devices": 10,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x02002c00": {
+          "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        },
+        "0x02002d02": {
+          "devices": 8,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "Signify Netherlands B.V.|SML003": {
-      "devices": 6,
+      "devices": 9,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
@@ -922,7 +922,7 @@
           "address_changes": 0
         },
         "0x02003506": {
-          "devices": 3,
+          "devices": 6,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1037,12 +1037,12 @@
       }
     },
     "_TZ3000_gzvniqjb|TS0011": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x00000050": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1061,18 +1061,6 @@
       }
     },
     "_TZ3000_imaccztn|TS0004": {
-      "devices": 1,
-      "devices_with_changes": 0,
-      "address_changes": 0,
-      "by_firmware": {
-        "0x00000052": {
-          "devices": 1,
-          "devices_with_changes": 0,
-          "address_changes": 0
-        }
-      }
-    },
-    "_TZ3000_jtmhndw2|TS0505B": {
       "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
@@ -1084,61 +1072,73 @@
         }
       }
     },
-    "_TZ3000_npzfdcof|TS0001": {
-      "devices": 1,
-      "devices_with_changes": 0,
-      "address_changes": 0,
-      "by_firmware": {
-        "0x0000004a": {
-          "devices": 1,
-          "devices_with_changes": 0,
-          "address_changes": 0
-        }
-      }
-    },
-    "_TZ3000_nrfkrgf4|TS0046": {
-      "devices": 1,
-      "devices_with_changes": 0,
-      "address_changes": 0,
-      "by_firmware": {
-        "0x00000043": {
-          "devices": 1,
-          "devices_with_changes": 0,
-          "address_changes": 0
-        }
-      }
-    },
-    "_TZ3000_qeuvnohg|TS011F": {
+    "_TZ3000_jtmhndw2|TS0505B": {
       "devices": 4,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
-        "0x00000045": {
+        "0x00000052": {
           "devices": 4,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
+    "_TZ3000_npzfdcof|TS0001": {
+      "devices": 2,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x0000004a": {
+          "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "_TZ3000_nrfkrgf4|TS0046": {
+      "devices": 2,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000043": {
+          "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "_TZ3000_qeuvnohg|TS011F": {
+      "devices": 8,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000045": {
+          "devices": 8,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "_TZ3000_qqjaziws|TS0505B": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x00000042": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
     "_TZ3000_u3oupgdy|TS0004": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x00000050": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1174,12 +1174,12 @@
       }
     },
     "_TZ3210_j4pdtz9v|TS0001": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x00000062": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1234,24 +1234,24 @@
       }
     },
     "_TZ3218_7fiyo3kv|TS000F": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x00000051": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
     "_TZE200_a8sdabtg|TS0601": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "unknown": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1275,12 +1275,12 @@
       }
     },
     "_TZE200_icka1clh|TS0601": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x00000041": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1311,12 +1311,12 @@
       }
     },
     "_TZE204_t1blo2bj|TS0601": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x0000004a": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1335,12 +1335,12 @@
       }
     },
     "_TZE204_ya4ft0w4|TS0601": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x0000004a": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1371,12 +1371,12 @@
       }
     },
     "_TZE284_hodyryli|TS0601": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x00000050": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1407,7 +1407,7 @@
       }
     },
     "eWeLink|CK-BL702-AL-01(7009_Z102LG03-1)": {
-      "devices": 10,
+      "devices": 11,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
@@ -1422,7 +1422,7 @@
           "address_changes": 0
         },
         "0x00001306": {
-          "devices": 4,
+          "devices": 5,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1554,12 +1554,12 @@
       }
     },
     "|": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "unknown": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
