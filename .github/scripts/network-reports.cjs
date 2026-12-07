@@ -101,11 +101,36 @@ function validate(input) {
  *               presses_after_address_change, homes } } }
  *  presses_after_address_change only counts schema 2 reports, which record it;
  *  homes counts distinct installation IDs (schema 2 only).
+ *  Only the latest report from each home counts: a card's counts run on from
+ *  when it started watching, so a later report from the same home already
+ *  includes the earlier one. superseded says how many were left out. Reports
+ *  without a home number (before 1.14.0) can't be matched and all count.
  */
-function summarise(reports) {
-  const out = { reports: 0, by_coordinator: {}, by_model: {}, misses: { total: 0, address_changed_before: 0, binding_in_table: 0 }, remotes: {} };
-  const homeIds = {};
+function latestPerHome(reports) {
+  const latest = new Map();
+  const rest = [];
   for (const r of reports || []) {
+    if (!r || r.kind !== "network_report") continue;
+    if (!r.installation_id) {
+      rest.push(r);
+      continue;
+    }
+    const when = (x) => [String((x.provenance && x.provenance.submitted_at) || ""), Number((x.provenance && x.provenance.source_issue) || 0)];
+    const prev = latest.get(r.installation_id);
+    const [a, ai] = when(r);
+    const [b, bi] = prev ? when(prev) : ["", -1];
+    if (!prev || a > b || (a === b && ai > bi)) latest.set(r.installation_id, r);
+  }
+  return [...rest, ...latest.values()];
+}
+
+function summarise(reports) {
+  const out = { reports: 0, superseded: 0, by_coordinator: {}, by_model: {}, misses: { total: 0, address_changed_before: 0, binding_in_table: 0 }, remotes: {} };
+  const homeIds = {};
+  const all = (reports || []).filter((r) => r && r.kind === "network_report");
+  const counted = latestPerHome(all);
+  out.superseded = all.length - counted.length;
+  for (const r of counted) {
     if (!r || r.kind !== "network_report") continue;
     out.reports++;
     const ck = `${r.coordinator.manufacturer} ${r.coordinator.model}`.trim() + `|${r.coordinator.firmware || "unknown"}`;
@@ -154,4 +179,4 @@ function summarise(reports) {
   return out;
 }
 
-module.exports = { validate, summarise };
+module.exports = { validate, summarise, latestPerHome };

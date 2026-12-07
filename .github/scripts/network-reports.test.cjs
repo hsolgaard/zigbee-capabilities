@@ -39,3 +39,12 @@ test("summarises by model, coordinator and remote", () => {
   assert.deepStrictEqual(s.remotes["IKEA of Sweden|TRADFRI on/off switch"], { presses: 20, missed: 4, missed_after_address_change: 2 });
   assert.deepStrictEqual(s.misses, { total: 2, address_changed_before: 2, binding_in_table: 2 });
 });
+
+test("only the latest report from each home counts", () => {
+  const { record } = validate(report);
+  const home = (id, at, n) => ({ ...record, installation_id: id, provenance: { submitted_at: at, source_issue: n } });
+  const s = summarise([home("aaaaaaaaaaaaaaaa", "2026-12-01T00:00:00Z", 1), home("aaaaaaaaaaaaaaaa", "2026-12-05T00:00:00Z", 2), home("bbbbbbbbbbbbbbbb", "2026-12-02T00:00:00Z", 3), record]);
+  assert.strictEqual(s.reports, 3);
+  assert.strictEqual(s.superseded, 1);
+  assert.strictEqual(s.by_coordinator["SONOFF Dongle-M|8.0.2"].reports, 3);
+});
