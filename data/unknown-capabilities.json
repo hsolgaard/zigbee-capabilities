@@ -1,9 +1,14 @@
 {
-  "generated_at": "2026-12-07T20:51:26.853Z",
+  "generated_at": "2026-12-08T22:33:14.449Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
       "seen_on": [
+        {
+          "manufacturer": "IKEA of Sweden",
+          "model": "TRADFRI bulb E27 WS globe 1055lm",
+          "count": 2
+        },
         {
           "manufacturer": "IKEA of Sweden",
           "model": "BADRING Water Leakage Sensor",
@@ -87,11 +92,6 @@
         {
           "manufacturer": "IKEA of Sweden",
           "model": "TRADFRI bulb E27 CWS opal 600lm",
-          "count": 1
-        },
-        {
-          "manufacturer": "IKEA of Sweden",
-          "model": "TRADFRI bulb E27 WS globe 1055lm",
           "count": 1
         },
         {
