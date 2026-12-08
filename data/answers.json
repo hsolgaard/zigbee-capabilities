@@ -1,4 +1,63 @@
 {
+  "centralite/motion-sensor-a": {
+    "manufacturer": "CentraLite",
+    "model": "Motion Sensor-A",
+    "total": 1,
+    "by_firmware": {
+      "0x1e005310": {
+        "scan_linked": false,
+        "total": 1,
+        "by_use": {
+          "lighting": {
+            "count": 1,
+            "ratings": {
+              "5": 1
+            },
+            "rating_average": null,
+            "answers": {
+              "stays_connected": {
+                "always": 1
+              },
+              "routers": {
+                "any": 1
+              },
+              "rejoins": {
+                "never_dropped": 1
+              },
+              "ota": {
+                "never_offered": 1
+              },
+              "reports_promptly": {
+                "instant": 1
+              },
+              "pairing": {
+                "first_time": 1
+              },
+              "battery_life": {
+                "gt_1y": 1
+              },
+              "battery_report": {
+                "accurate": 1
+              }
+            },
+            "context": {
+              "system": {
+                "zha": 1
+              }
+            },
+            "tips": [
+              {
+                "text": "motion never reports anything, occupancy acts like motion with configured delay",
+                "kind": "tip",
+                "submitted_at": "2026-12-08T00:45:20.109Z"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "homes": 1
+  },
   "ikea-of-sweden/rodret-wireless-dimmer": {
     "manufacturer": "IKEA of Sweden",
     "model": "RODRET wireless dimmer",

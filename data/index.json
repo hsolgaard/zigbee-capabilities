@@ -17175,7 +17175,7 @@
         ]
       }
     },
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "centralite",
@@ -17199,7 +17199,7 @@
       "0x0003"
     ],
     "clusters": {},
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "ewelink",
