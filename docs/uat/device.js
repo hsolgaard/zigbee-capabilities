@@ -1,13 +1,13 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat11";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat11";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat11";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat11";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat11";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat11";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml } from "./firmware-updates.js?v=uat11";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat12";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat12";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat12";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat12";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat12";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat12";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=uat12";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -17,7 +17,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=uat11";
+} from "./evidence.js?v=uat12";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -287,7 +287,7 @@ function render(ctx) {
         <h1>${esc(ctx.manufacturer)} ${esc(ctx.model)}</h1>
         ${typeWords ? `<p class="muted">${esc(typeWords)}</p>` : ""}
         <p class="dev-meta">${ownerRatingHtml(rating) || `<span class="muted">No owner ratings yet</span>`}
-          <span class="muted">${fw.size ? `Firmware seen: ${esc([...fw].join(", "))}` : "Firmware not recorded"}</span></p>
+          <span class="muted"${ctx.fwReadFrom && ctx.fwReadFrom.length && ctx.fwRule ? ` title="${esc(`Read from the number (${ctx.fwReadFrom.join(", ")}): ${ctx.fwRule.pairs} scans of this maker's devices that recorded both show its versions are numbered this way.`)}"` : ""}>${fw.size ? `Firmware seen: ${esc([...fw].join(", "))}` : "Firmware not recorded"}</span></p>
       </div>
     </header>
 
@@ -409,8 +409,8 @@ async function init() {
     $("device-body").innerHTML = `<p class="muted">Couldn't load the database (${esc(e.message || e)}). Try reloading.</p>`;
     return;
   }
-  const entries = index.filter((e) => e.manufacturer_slug === slugify(manufacturer) && e.model_slug === slugify(model));
-  const [Q, answersAll, behaviourAll, known, z2m] = await Promise.all([
+  let entries = index.filter((e) => e.manufacturer_slug === slugify(manufacturer) && e.model_slug === slugify(model));
+  const [Q, answersAll, behaviourAll, known, z2m, formats] = await Promise.all([
     fetchQuestions().catch(() => null),
     fetchAnswersDoc().catch(() => ({})),
     fetchBehaviour().catch(() => ({})),
@@ -418,7 +418,27 @@ async function init() {
     fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/z2m-features.json`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null),
+    fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/firmware-formats.json`, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null),
   ]);
+  // A version still known only by Home Assistant's number (0x00001100) is
+  // shown by name (1.1.0) where every scan of this maker's devices that
+  // recorded both says that's how it numbers them (data/firmware-formats.json).
+  const maker = (entries[0] || {}).manufacturer || manufacturer;
+  const readFw = (f) => {
+    const n = /^0x/i.test(String(f || "")) ? fileVersionInt(f) : null;
+    return (n != null && formatName(formats, maker, n)) || f;
+  };
+  const readKeys = (o) => (o && typeof o === "object" ? Object.fromEntries(Object.entries(o).map(([k, v]) => [readFw(k), v])) : o);
+  const readFrom = new Set();
+  entries = entries.map((e) => {
+    const name = readFw(e.firmware);
+    if (name === e.firmware) return e;
+    readFrom.add(`${name} = ${e.firmware}`);
+    return { ...e, firmware: name, firmware_number: e.firmware };
+  });
+  if (answersAll[key] && answersAll[key].by_firmware) answersAll[key] = { ...answersAll[key], by_firmware: readKeys(answersAll[key].by_firmware) };
   const answerDoc = answersAll[key] || null;
   const behaviour = behaviourAll[key] || null;
   if (!entries.length && !answerDoc && !behaviour) {
@@ -434,6 +454,8 @@ async function init() {
   ctx.issues = ((known.devices || {})[key] || {}).issues || [];
   ctx.references = (entries[0] || {}).references || null;
   ctx.z2m = z2m;
+  ctx.fwReadFrom = [...readFrom];
+  ctx.fwRule = formats && formats[slugify(maker)];
   render(ctx);
   fixRelativeLinks(body);
 }

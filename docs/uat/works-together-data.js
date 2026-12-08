@@ -1,7 +1,7 @@
 // "Works together" (docs/works-together.html): pure helpers over
 // data/pairs.json, kept apart from the page so they can be tested.
 
-import { layerKind } from "./issues-data.js?v=uat11";
+import { layerKind } from "./issues-data.js?v=uat12";
 
 /** Rows: what does the controlling. Columns: what gets controlled. */
 export const FROM_TYPES = [
