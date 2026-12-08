@@ -1033,5 +1033,53 @@
       ],
       "clusters": {}
     }
-  }
+  },
+  "device_answers": [
+    {
+      "kind": "device_answers",
+      "schema": 1,
+      "questions_version": 2,
+      "manufacturer": "CentraLite",
+      "model": "Motion Sensor-A",
+      "firmware": {
+        "registry_sw_version": "0x1e005310"
+      },
+      "device_type": "sensor",
+      "use": "lighting",
+      "answers": {
+        "stays_connected": "always",
+        "routers": "any",
+        "rejoins": "never_dropped",
+        "ota": "never_offered",
+        "reports_promptly": "instant",
+        "pairing": "first_time",
+        "battery_life": "gt_1y",
+        "battery_report": "accurate"
+      },
+      "rating": 5,
+      "tip": "motion never reports anything, occupancy acts like motion with configured delay",
+      "context": {
+        "system": "zha"
+      },
+      "installation_id": "cbe156957a7a3b8c",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.0",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "",
+          "model": "Generic Zigbee Coordinator (EZSP)",
+          "firmware": "6.10.9.0 build 464"
+        },
+        "card_version": "1.14.0",
+        "integration_version": "1.14.0"
+      },
+      "card_version": "1.14.0",
+      "provenance": {
+        "submitted_at": "2026-12-08T00:45:20.109Z",
+        "source_issue": 638
+      }
+    }
+  ]
 }
