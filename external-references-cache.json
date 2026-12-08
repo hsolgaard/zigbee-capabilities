@@ -143,7 +143,7 @@
       "buy_candidate": null
     },
     "Adeo|ZBEK-5": {
-      "searched_at": "2026-11-09",
+      "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -188,7 +188,7 @@
       "buy_candidate": null
     },
     "CentraLite|4257050-RZHAC": {
-      "searched_at": "2026-11-09",
+      "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -215,6 +215,17 @@
     "gjrubzje|TS0001-ZTU": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "GLEDOPTO|GL-C-008P": {
+      "searched_at": "2026-12-08",
+      "manufacturer_candidate": {
+        "url": "https://www.gledopto.com/GL-C-008P.html",
+        "title": "(GL-C-008P) RGBCCT LED Controller",
+        "shop": true,
+        "evidence": "page mentions \"glc008p\"",
+        "method": "sitemap of gledopto.com"
+      },
       "buy_candidate": null
     },
     "Heiman|DOOR_TPV13": {
@@ -278,7 +289,7 @@
       "buy_candidate": null
     },
     "IKEA of Sweden|TRADFRI bulb E12 CWS 450lm": {
-      "searched_at": "2026-11-09",
+      "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -526,17 +537,17 @@
       "buy_candidate": null
     },
     "Keen Home Inc|SV01-410-MP-1.0": {
-      "searched_at": "2026-11-09",
+      "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
     "Keen Home Inc|SV01-410-MP-1.1": {
-      "searched_at": "2026-11-09",
+      "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
     "Keen Home Inc|SV02-410-MP-1.3": {
-      "searched_at": "2026-11-09",
+      "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -656,7 +667,7 @@
       "buy_candidate": null
     },
     "Samjin|button": {
-      "searched_at": "2026-11-09",
+      "searched_at": "2026-12-08",
       "manufacturer_candidate": {
         "url": "https://partners.smartthings.com/explore/a-magic-button-for-extra-convenience",
         "title": "A magic button for extra convenience",
@@ -667,7 +678,7 @@
       "buy_candidate": null
     },
     "Samjin|multi": {
-      "searched_at": "2026-11-09",
+      "searched_at": "2026-12-08",
       "manufacturer_candidate": {
         "url": "https://partners.smartthings.com/partners/ezmultipli",
         "title": "EZMultiPli",
@@ -678,7 +689,7 @@
       "buy_candidate": null
     },
     "Samjin|water": {
-      "searched_at": "2026-11-09",
+      "searched_at": "2026-12-08",
       "manufacturer_candidate": {
         "url": "https://partners.smartthings.com/partners/watergate",
         "title": "Watergate",
@@ -886,7 +897,7 @@
       "buy_candidate": null
     },
     "Third Reality, Inc|3RWS18BZ": {
-      "searched_at": "2026-11-09",
+      "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1215,5 +1226,5 @@
     },
     "https://expo.tuya.com/product/897026": null
   },
-  "generated_at": "2026-12-07T07:14:44.075Z"
+  "generated_at": "2026-12-08T06:00:24.882Z"
 }
