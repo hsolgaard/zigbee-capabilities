@@ -546,6 +546,110 @@
       "last_reported": "2026-12-07T22:48:58Z"
     },
     {
+      "mode": "group",
+      "source": {
+        "key": "ikea-of-sweden/remote-control-n2",
+        "manufacturer": "IKEA of Sweden",
+        "model": "Remote Control N2"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tradfri-bulb-e26-cws-800lm",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E26 CWS 800lm"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x00010024|0x10021655": {
+          "source": "0x00010024",
+          "target": "0x10021655",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "last_reported": "2026-12-08T16:38:24Z"
+    },
+    {
+      "mode": "group",
+      "source": {
+        "key": "ikea-of-sweden/remote-control-n2",
+        "manufacturer": "IKEA of Sweden",
+        "model": "Remote Control N2"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tradfri-bulb-e26-cws-globe-800lm",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E26 CWS globe 800lm"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x00010024|0x01000038": {
+          "source": "0x00010024",
+          "target": "0x01000038",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "last_reported": "2026-12-08T16:38:24Z"
+    },
+    {
       "mode": "direct",
       "source": {
         "key": "sonoff/zbm5-1c-80-86",
