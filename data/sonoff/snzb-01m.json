@@ -758,6 +758,356 @@
         "card_version": "1.10.7",
         "source_issue": 468
       }
+    },
+    {
+      "schema": 2,
+      "manufacturer": "SONOFF",
+      "model": "SNZB-01M",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "0x00001100"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0020",
+              "0xfc12"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0x0008",
+              "0x0019",
+              "0x1000"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "profile": "0x0104",
+            "device_type": "0x0001",
+            "in_clusters": [
+              "0x0000",
+              "0xfc12"
+            ],
+            "out_clusters": [
+              "0x0006",
+              "0x0008"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "Basic",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "zcl_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 1,
+                  "name": "app_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 2,
+                  "name": "stack_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 3,
+                  "name": "hw_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 4,
+                  "name": "manufacturer",
+                  "access": "READ"
+                },
+                {
+                  "id": 5,
+                  "name": "model",
+                  "access": "READ"
+                },
+                {
+                  "id": 6,
+                  "name": "date_code",
+                  "access": "READ"
+                },
+                {
+                  "id": 7,
+                  "name": "power_source",
+                  "access": "READ"
+                },
+                {
+                  "id": 16384,
+                  "name": "sw_build_id",
+                  "access": "READ"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision",
+                  "access": "READ"
+                }
+              ]
+            },
+            "0xfc12": {
+              "name": "SonoffButtonCluster",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "key_action_event",
+                  "access": "READ|REPORT"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 3,
+            "profile": "0x0104",
+            "device_type": "0x0001",
+            "in_clusters": [
+              "0x0000",
+              "0xfc12"
+            ],
+            "out_clusters": [
+              "0x0006",
+              "0x0008"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "Basic",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "zcl_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 1,
+                  "name": "app_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 2,
+                  "name": "stack_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 3,
+                  "name": "hw_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 4,
+                  "name": "manufacturer",
+                  "access": "READ"
+                },
+                {
+                  "id": 5,
+                  "name": "model",
+                  "access": "READ"
+                },
+                {
+                  "id": 6,
+                  "name": "date_code",
+                  "access": "READ"
+                },
+                {
+                  "id": 7,
+                  "name": "power_source",
+                  "access": "READ"
+                },
+                {
+                  "id": 16384,
+                  "name": "sw_build_id",
+                  "access": "READ"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision",
+                  "access": "READ"
+                }
+              ]
+            },
+            "0xfc12": {
+              "name": "SonoffButtonCluster",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "key_action_event",
+                  "access": "READ|REPORT"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 4,
+            "profile": "0x0104",
+            "device_type": "0x0001",
+            "in_clusters": [
+              "0x0000",
+              "0xfc12"
+            ],
+            "out_clusters": [
+              "0x0006",
+              "0x0008"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "Basic",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "zcl_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 1,
+                  "name": "app_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 2,
+                  "name": "stack_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 3,
+                  "name": "hw_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 4,
+                  "name": "manufacturer",
+                  "access": "READ"
+                },
+                {
+                  "id": 5,
+                  "name": "model",
+                  "access": "READ"
+                },
+                {
+                  "id": 6,
+                  "name": "date_code",
+                  "access": "READ"
+                },
+                {
+                  "id": 7,
+                  "name": "power_source",
+                  "access": "READ"
+                },
+                {
+                  "id": 16384,
+                  "name": "sw_build_id",
+                  "access": "READ"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision",
+                  "access": "READ"
+                }
+              ]
+            },
+            "0xfc12": {
+              "name": "SonoffButtonCluster",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "key_action_event",
+                  "access": "READ|REPORT"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-08T08:34:04.285Z",
+        "card_version": "1.17.0",
+        "source_issue": 646
+      },
+      "installation_id": "699535ec27245636",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.11.2",
+        "zigpy_version": "2.4.1",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "SONOFF",
+          "model": "Dongle-M",
+          "firmware": "7.4.5.0 build 0"
+        },
+        "card_version": "1.17.0",
+        "integration_version": "1.17.0"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 4742,
+        "quirk": "snzb01m:(SONOFF / SNZB-01M)"
+      },
+      "observed": {
+        "bindings": {
+          "count": 10,
+          "to": {
+            "device": 2,
+            "group": 0,
+            "coordinator": 8
+          },
+          "clusters": {
+            "0x0020": 1,
+            "0x0001": 1,
+            "0x0008": 3,
+            "0x0005": 1,
+            "0x0006": 4
+          },
+          "target_models": [
+            {
+              "manufacturer": "SONOFF",
+              "model": "ZBMINIR2"
+            }
+          ]
+        }
+      }
     }
   ],
   "capabilities": {
@@ -1114,6 +1464,300 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-13T17:31:14.654Z",
+      "manufacturer": "SONOFF",
+      "model": "SNZB-01M",
+      "in_clusters": [
+        "0x0000",
+        "0xfc12"
+      ],
+      "out_clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "Basic",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "zcl_version",
+              "access": "READ"
+            },
+            {
+              "id": 1,
+              "name": "app_version",
+              "access": "READ"
+            },
+            {
+              "id": 2,
+              "name": "stack_version",
+              "access": "READ"
+            },
+            {
+              "id": 3,
+              "name": "hw_version",
+              "access": "READ"
+            },
+            {
+              "id": 4,
+              "name": "manufacturer",
+              "access": "READ"
+            },
+            {
+              "id": 5,
+              "name": "model",
+              "access": "READ"
+            },
+            {
+              "id": 6,
+              "name": "date_code",
+              "access": "READ"
+            },
+            {
+              "id": 7,
+              "name": "power_source",
+              "access": "READ"
+            },
+            {
+              "id": 16384,
+              "name": "sw_build_id",
+              "access": "READ"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision",
+              "access": "READ"
+            }
+          ]
+        },
+        "0xfc12": {
+          "name": "SonoffButtonCluster",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "key_action_event",
+              "access": "READ|REPORT"
+            }
+          ]
+        }
+      }
+    },
+    "1|0x00001100": {
+      "endpoint": 1,
+      "firmware": "0x00001100",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-08T08:34:04.285Z",
+      "manufacturer": "SONOFF",
+      "model": "SNZB-01M",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0020",
+        "0xfc12"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0x0008",
+        "0x0019",
+        "0x1000"
+      ],
+      "clusters": {}
+    },
+    "2|0x00001100": {
+      "endpoint": 2,
+      "firmware": "0x00001100",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-08T08:34:04.285Z",
+      "manufacturer": "SONOFF",
+      "model": "SNZB-01M",
+      "in_clusters": [
+        "0x0000",
+        "0xfc12"
+      ],
+      "out_clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "Basic",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "zcl_version",
+              "access": "READ"
+            },
+            {
+              "id": 1,
+              "name": "app_version",
+              "access": "READ"
+            },
+            {
+              "id": 2,
+              "name": "stack_version",
+              "access": "READ"
+            },
+            {
+              "id": 3,
+              "name": "hw_version",
+              "access": "READ"
+            },
+            {
+              "id": 4,
+              "name": "manufacturer",
+              "access": "READ"
+            },
+            {
+              "id": 5,
+              "name": "model",
+              "access": "READ"
+            },
+            {
+              "id": 6,
+              "name": "date_code",
+              "access": "READ"
+            },
+            {
+              "id": 7,
+              "name": "power_source",
+              "access": "READ"
+            },
+            {
+              "id": 16384,
+              "name": "sw_build_id",
+              "access": "READ"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision",
+              "access": "READ"
+            }
+          ]
+        },
+        "0xfc12": {
+          "name": "SonoffButtonCluster",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "key_action_event",
+              "access": "READ|REPORT"
+            }
+          ]
+        }
+      }
+    },
+    "3|0x00001100": {
+      "endpoint": 3,
+      "firmware": "0x00001100",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-08T08:34:04.285Z",
+      "manufacturer": "SONOFF",
+      "model": "SNZB-01M",
+      "in_clusters": [
+        "0x0000",
+        "0xfc12"
+      ],
+      "out_clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "Basic",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "zcl_version",
+              "access": "READ"
+            },
+            {
+              "id": 1,
+              "name": "app_version",
+              "access": "READ"
+            },
+            {
+              "id": 2,
+              "name": "stack_version",
+              "access": "READ"
+            },
+            {
+              "id": 3,
+              "name": "hw_version",
+              "access": "READ"
+            },
+            {
+              "id": 4,
+              "name": "manufacturer",
+              "access": "READ"
+            },
+            {
+              "id": 5,
+              "name": "model",
+              "access": "READ"
+            },
+            {
+              "id": 6,
+              "name": "date_code",
+              "access": "READ"
+            },
+            {
+              "id": 7,
+              "name": "power_source",
+              "access": "READ"
+            },
+            {
+              "id": 16384,
+              "name": "sw_build_id",
+              "access": "READ"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision",
+              "access": "READ"
+            }
+          ]
+        },
+        "0xfc12": {
+          "name": "SonoffButtonCluster",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "key_action_event",
+              "access": "READ|REPORT"
+            }
+          ]
+        }
+      }
+    },
+    "4|0x00001100": {
+      "endpoint": 4,
+      "firmware": "0x00001100",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-08T08:34:04.285Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-01M",
       "in_clusters": [
