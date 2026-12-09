@@ -17,14 +17,14 @@
       "accepted": 8,
       "refused": 0,
       "works": {
-        "yes": 7,
+        "yes": 8,
         "some": 0,
         "no": 0,
-        "not_sure": 1
+        "not_sure": 0
       },
       "seen": {
-        "presses": 92,
-        "followed": 50,
+        "presses": 94,
+        "followed": 52,
         "missed": 42
       },
       "clusters": [
@@ -37,14 +37,14 @@
           "accepted": 6,
           "refused": 0,
           "works": {
-            "yes": 5,
+            "yes": 6,
             "some": 0,
             "no": 0,
-            "not_sure": 1
+            "not_sure": 0
           },
           "seen": {
-            "presses": 70,
-            "followed": 29,
+            "presses": 72,
+            "followed": 31,
             "missed": 41
           }
         },
@@ -66,7 +66,7 @@
           }
         }
       },
-      "last_reported": "2026-12-09T11:15:56Z"
+      "last_reported": "2026-12-09T19:13:02Z"
     },
     {
       "mode": "direct",
