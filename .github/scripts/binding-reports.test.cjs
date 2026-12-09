@@ -170,3 +170,25 @@ test("a binding shared again as withdrawn is removed", () => {
   assert.deepStrictEqual(br.summarise(ev), {});
   assert.deepStrictEqual(br.pairs(ev).pairs, []);
 });
+
+test("schema 3: settings keep their endpoint, and a binding counts its own endpoint's setting", () => {
+  const src = (ep) => ({
+    ...binding().source,
+    endpoint: ep,
+    quirk: { name: "zbm5", builtin: null },
+    settings: [
+      { key: "detach_relay_id", label: "Detach relay 1", kind: "on_off", value: "on", endpoint: 1 },
+      { key: "detach_relay_id", label: "Detach relay 2", kind: "on_off", value: "off", endpoint: 2 },
+      { key: "detach_relay_id", label: "Detach relay 2", kind: "on_off", value: "on", endpoint: 2 },
+    ],
+  });
+  const r = { ...report([binding({ report_id: "1111111111111111", source: src(1) }), binding({ report_id: "2222222222222222", source: src(2), works: "no" })]), schema: 3 };
+  const { record, errors } = br.validate(r);
+  assert.deepStrictEqual(errors, []);
+  assert.strictEqual(record.schema, 3);
+  assert.strictEqual(record.bindings[0].source.settings.length, 2);
+  const b = br.summarise(br.eventsFromReport(record))["sonoff/zbm5-3c-80-86"].binding.direct;
+  assert.strictEqual(b.by_setting.detach_relay_id.label, "Detach relay");
+  assert.strictEqual(b.by_setting.detach_relay_id.values.on.works.yes, 1);
+  assert.strictEqual(b.by_setting.detach_relay_id.values.off.works.no, 1);
+});

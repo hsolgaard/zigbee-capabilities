@@ -56,12 +56,22 @@ function cleanSetup(e, out) {
     out.quirk = { name: str(e.quirk.name, 60) || null, builtin: typeof e.quirk.builtin === "boolean" ? e.quirk.builtin : null };
   } else if ("quirk" in e) out.quirk = null;
   if (Array.isArray(e.settings)) {
+    // Schema 3 (card 1.18.2): a setting can carry the endpoint it belongs to
+    // (a ZBM5-3C has a Detach relay per relay). One per key and endpoint.
     const seen = new Set();
+    const ep = (x) => (Number.isInteger(x.endpoint) && x.endpoint >= 0 && x.endpoint <= 255 ? x.endpoint : null);
     out.settings = e.settings
       .filter((x) => x && KEY.test(x.key || "") && ["on_off", "choice"].includes(x.kind) && typeof x.value === "string")
-      .filter((x) => !seen.has(x.key) && seen.add(x.key))
-      .slice(0, 30)
-      .map((x) => ({ key: x.key, label: str(x.label, 60) || x.key.replace(/_/g, " "), kind: x.kind, value: str(x.value, 40) }));
+      .filter((x) => {
+        const k = `${x.key}|${ep(x)}`;
+        return !seen.has(k) && seen.add(k);
+      })
+      .slice(0, 40)
+      .map((x) => {
+        const o = { key: x.key, label: str(x.label, 60) || x.key.replace(/_/g, " "), kind: x.kind, value: str(x.value, 40) };
+        if (ep(x) != null) o.endpoint = ep(x);
+        return o;
+      });
   }
   return out;
 }
@@ -72,7 +82,7 @@ function validate(input) {
   if (!input || typeof input !== "object" || input.kind !== "binding_report") return { record: null, errors: ["Not a binding report."] };
   const record = {
     kind: "binding_report",
-    schema: input.schema === 2 ? 2 : 1,
+    schema: [2, 3].includes(input.schema) ? input.schema : 1,
     ...cleanContext(input),
     card_version: str(input.card_version, 30),
     bindings: [],
@@ -206,8 +216,14 @@ function addSetup(block, e, end) {
     const qb = (block.by_quirk[qk] = block.by_quirk[qk] || { builtin: q ? q.builtin : null, ...counted() });
     addCounted(qb, e);
   }
+  // Only the settings of the endpoint this binding uses (or settings with
+  // no endpoint): a binding from relay 2 counts relay 2's Detach relay. The
+  // label loses its endpoint number ("Detach relay 2" → "Detach relay").
+  const ep = end.endpoint;
   for (const st of end.settings || []) {
-    const sb = (block.by_setting[st.key] = block.by_setting[st.key] || { label: st.label, kind: st.kind, quirks: {}, values: {} });
+    if (st.endpoint != null && ep != null && st.endpoint !== ep) continue;
+    const label = st.endpoint != null ? String(st.label || "").replace(/\s+\d+$/, "") : st.label;
+    const sb = (block.by_setting[st.key] = block.by_setting[st.key] || { label, kind: st.kind, quirks: {}, values: {} });
     const v = (sb.values[st.value] = sb.values[st.value] || counted());
     addCounted(v, e);
     const qn = end.quirk && end.quirk.name ? end.quirk.name : "none";
