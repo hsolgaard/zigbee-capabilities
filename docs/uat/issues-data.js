@@ -194,7 +194,7 @@ function worksWithLink(dev) {
   const any = ["binding", "controlled_by"].some((part) => Object.values(dev[part] || {}).some((b) => Object.keys(b.partners || {}).length));
   if (!any || !dev.model) return "";
   const q = new URLSearchParams({ manufacturer: dev.manufacturer || "", model: dev.model });
-  return `<p class="small"><a href="works-together.html?${escapeHtml(q.toString())}">See every device it's been bound with, side by side</a></p>`;
+  return `<p class="small"><a href="works-together.html?${escapeHtml(q.toString())}">See everything it works with &rarr;</a></p>`;
 }
 
 /** "Tested by users" panel for a device card; empty string when nobody has tested it. */

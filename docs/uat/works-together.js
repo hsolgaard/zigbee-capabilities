@@ -21,6 +21,9 @@ import {
   friendliest,
   makerGrid,
   clusterText,
+  groupPairs,
+  deviceView,
+  matchingDevices,
 } from "./works-together-data.js?v=uat14";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
@@ -115,27 +118,39 @@ function firmwareText(p) {
     })
     .join("");
 }
-function pairHtml(p) {
+const worksWithBtn = (d) =>
+  `<button type="button" class="btn-link small wt-ww" data-device-m="${esc(d.manufacturer)}" data-device-model="${esc(d.model)}" title="Everything ${esc(deviceName(d))} works with">works with&hellip;</button>`;
+
+/** One way two models were bound (direct, or through a group). */
+function modeHtml(p) {
   const kind = pairKind(p);
   const { acc, works } = layerTexts(p);
-  const seen = p.seen && p.seen.presses ? `<div class="small"><strong>Watched in use:</strong> ${p.seen.followed} of ${p.seen.presses} presses followed</div>` : "";
+  const seen = p.seen && p.seen.presses ? ` · watched in use: ${p.seen.followed} of ${p.seen.presses} presses followed` : "";
   const homes = p.homes ? `, from ${plural(p.homes, "home")}` : "";
   const fws = firmwareText(p);
-  return `<div class="device-card wt-pair">
-    <div class="wt-pair-head">
-      <span class="chip-ev ${KIND_CHIP[kind]}">${esc(KIND_TEXT[kind])}</span>
-      <span class="muted small">${p.mode === "group" ? "Through a group" : "Direct binding"}${p.clusters.length ? ` · ${esc(clusterText(p.clusters))}` : ""}</span>
-    </div>
-    <div class="wt-pair-devices">
-      <a href="${esc(deviceUrl(p.source.manufacturer, p.source.model))}">${esc(deviceName(p.source))}</a>
-      <span class="wt-arrow" aria-label="controls">&rarr;</span>
-      <a href="${esc(deviceUrl(p.target.manufacturer, p.target.model))}">${esc(deviceName(p.target))}</a>
-    </div>
-    <div class="small"><strong>Accepted by the device:</strong> ${esc(acc || "no reports")}</div>
-    <div class="small"><strong>Works when tried:</strong> ${esc(works || "nobody has said yet")}</div>
-    ${seen}
+  return `<div class="wt-mode">
+    <div class="wt-mode-head"><span class="chip-ev ${KIND_CHIP[kind]}">${esc(KIND_TEXT[kind])}</span>
+      <strong>${p.mode === "group" ? "Through a group" : "Direct binding"}</strong>${p.clusters.length ? ` <span class="muted small">${esc(clusterText(p.clusters))}</span>` : ""}</div>
+    <div class="small">Accepted by the device: ${esc(acc || "no reports")} · Works when tried: ${esc(works || "nobody has said yet")}${esc(seen)}</div>
     <div class="small muted">${plural(p.reports, "report")}${homes}</div>
     ${fws ? `<details class="small"><summary>By firmware (controller &rarr; controlled)</summary><ul class="partners">${fws}</ul></details>` : ""}
+  </div>`;
+}
+
+/** A pair of models, with one line per way they were bound. */
+function pairHtml(g, focus = null) {
+  const ww = (d) => (focus && d.key === focus ? "" : worksWithBtn(d));
+  const kinds = new Set(g.modes.map((m) => pairKind(m)));
+  const depends = g.modes.length > 1 && kinds.size > 1 ? `<span class="muted small">depends on how they're bound</span>` : "";
+  const self = g.source.key === g.target.key;
+  return `<div class="device-card wt-pair">
+    <div class="wt-pair-head"><span class="chip-ev ${KIND_CHIP[g.kind]}">${esc(g.kind === "good" ? "Proven" : KIND_TEXT[g.kind])}</span> ${depends}</div>
+    <div class="wt-pair-devices">
+      <span><a href="${esc(deviceUrl(g.source.manufacturer, g.source.model))}">${esc(deviceName(g.source))}</a> ${ww(g.source)}</span>
+      <span class="wt-arrow" aria-label="controls">&rarr;</span>
+      ${self ? `<span class="muted">itself (another of its own relays or buttons)</span>` : `<span><a href="${esc(deviceUrl(g.target.manufacturer, g.target.model))}">${esc(deviceName(g.target))}</a> ${ww(g.target)}</span>`}
+    </div>
+    ${g.modes.map(modeHtml).join("")}
   </div>`;
 }
 
@@ -163,25 +178,53 @@ function renderMakerGrid() {
     </table></div></details>`;
 }
 
+function renderSuggest() {
+  const box = document.getElementById("wt-suggest");
+  const list = !state.device && state.q ? matchingDevices(PAIRS, state.q) : [];
+  box.innerHTML = list
+    .map((d) => `<button type="button" class="chip" data-device-m="${esc(d.manufacturer)}" data-device-model="${esc(d.model)}">Everything ${esc(deviceName(d))} works with</button>`)
+    .join("");
+  box.hidden = !list.length;
+}
+
+function renderDevice(list, body) {
+  const d = state.device;
+  const view = deviceView(list, d);
+  const any = [...view.controls, ...view.controlledBy][0];
+  const focusKey = any ? (deviceName(any.source) === deviceName(d) ? any.source.key : any.target.key) : null;
+  const proven = [...view.controls, ...view.controlledBy].filter((g) => g.kind === "good").length;
+  document.getElementById("wt-count").innerHTML = `Controls ${plural(view.controls.length, "model")}, controlled by ${plural(view.controlledBy.length, "model")}${
+    proven ? `, ${proven} proven` : ""
+  }. <a href="${esc(deviceUrl(d.manufacturer, d.model))}">Device page</a> · <button type="button" class="btn-link" id="wt-all">Show every pair</button>`;
+  const part = (title, hint, groups) =>
+    `<h3>${esc(title)}</h3><p class="hint">${esc(hint)}</p>${groups.length ? groups.map((g) => pairHtml(g, focusKey)).join("") : `<p class="muted">Nobody has shared one yet.</p>`}`;
+  body.innerHTML =
+    part(`It controls`, `${deviceName(d)} as the switch or remote, bound to these.`, view.controls) +
+    part(`It's controlled by`, `These bound to ${deviceName(d)}, switching it.`, view.controlledBy);
+}
+
 function renderList() {
   const list = filterPairs(PAIRS, state, typeOf);
   const heading = document.getElementById("wt-list-heading");
   const bits = [];
   if (state.from || state.to) bits.push(`${label([...FROM_TYPES, OTHER], state.from || "other")} controlling ${label([...TO_TYPES, OTHER], state.to || "other").toLowerCase()}`);
-  if (state.device) bits.push(`with ${deviceName(state.device)}`);
-  heading.textContent = bits.length ? bits.join(", ") : "Every pair";
+  heading.textContent = state.device ? `What ${deviceName(state.device)} works with` : bits.length ? bits.join(", ") : "Every pair";
   heading.textContent = heading.textContent.charAt(0).toUpperCase() + heading.textContent.slice(1);
+  renderSuggest();
 
-  document.getElementById("wt-count").innerHTML = list.length
-    ? `${plural(list.length, "pair")}, strongest evidence first.`
-    : "";
   const body = document.getElementById("wt-list");
-  if (!list.length) {
-    const single = (FROM_TYPES.find(([k]) => k === state.from) || OTHER)[2];
-    const what = state.from || state.to ? `a ${single} controlling ${label([...TO_TYPES, OTHER], state.to).toLowerCase()}` : "a pair like that";
-    body.innerHTML = `<p class="muted">Nobody has shared ${esc(what)} yet. If you have one working, <a href="contribute.html#test">share it</a> and it shows here.</p>`;
+  if (state.device) {
+    renderDevice(list, body);
   } else {
-    body.innerHTML = list.slice(0, state.shown).map(pairHtml).join("") + (list.length > state.shown ? `<button type="button" class="btn load-more" id="wt-more">Show more</button>` : "");
+    const groups = groupPairs(list);
+    document.getElementById("wt-count").innerHTML = groups.length ? `${plural(groups.length, "pair")} of models, strongest evidence first.` : "";
+    if (!groups.length) {
+      const single = (FROM_TYPES.find(([k]) => k === state.from) || OTHER)[2];
+      const what = state.from || state.to ? `a ${single} controlling ${label([...TO_TYPES, OTHER], state.to).toLowerCase()}` : "a pair like that";
+      body.innerHTML = `<p class="muted">Nobody has shared ${esc(what)} yet. If you have one working, <a href="contribute.html#test">share it</a> and it shows here.</p>`;
+    } else {
+      body.innerHTML = groups.slice(0, state.shown).map((g) => pairHtml(g)).join("") + (groups.length > state.shown ? `<button type="button" class="btn load-more" id="wt-more">Show more</button>` : "");
+    }
   }
 
   document.querySelectorAll(".wt-filters .chip[data-filter]").forEach((b) => b.classList.toggle("selected", !!state[b.dataset.filter]));
@@ -209,16 +252,20 @@ function wire() {
     render();
     if (!same) document.getElementById("wt-list-section").scrollIntoView({ behavior: "smooth", block: "start" });
   });
-  document.getElementById("wt-friendly").addEventListener("click", (ev) => {
+  // "works with…" anywhere on the page drills down to that device.
+  const drill = (ev) => {
     const b = ev.target.closest("[data-device-model]");
-    if (!b) return;
+    if (!b) return false;
     state.device = { manufacturer: b.dataset.deviceM, model: b.dataset.deviceModel };
     state.q = "";
     state.from = state.to = "";
     state.shown = PAGE;
     render();
     document.getElementById("wt-list-section").scrollIntoView({ behavior: "smooth", block: "start" });
-  });
+    return true;
+  };
+  document.getElementById("wt-friendly").addEventListener("click", drill);
+  document.getElementById("wt-suggest").addEventListener("click", drill);
   document.querySelectorAll(".wt-filters .chip[data-filter]").forEach((b) =>
     b.addEventListener("click", () => {
       state[b.dataset.filter] = !state[b.dataset.filter];
@@ -242,9 +289,16 @@ function wire() {
     render();
   });
   document.getElementById("wt-list").addEventListener("click", (ev) => {
+    if (drill(ev)) return;
     if (ev.target.id !== "wt-more") return;
     state.shown += PAGE;
     renderList();
+  });
+  document.getElementById("wt-count").addEventListener("click", (ev) => {
+    if (ev.target.id !== "wt-all") return;
+    state.device = null;
+    state.shown = PAGE;
+    render();
   });
 }
 
