@@ -581,6 +581,108 @@
       "last_reported": "2026-12-09T08:38:12Z"
     },
     {
+      "mode": "direct",
+      "source": {
+        "key": "sonoff/zbm5-3c-80-86",
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86"
+      },
+      "target": {
+        "key": "sonoff/zbminil2",
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIL2"
+      },
+      "reports": 2,
+      "homes": 1,
+      "accepted": 2,
+      "refused": 0,
+      "works": {
+        "yes": 2,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 1,
+        "followed": 1,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "1.1.0|1.1.2": {
+          "source": "1.1.0",
+          "target": "1.1.2",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 1,
+            "followed": 1,
+            "missed": 0
+          }
+        }
+      },
+      "last_reported": "2026-12-09T23:15:38Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "sonoff/zbm5-1c-80-86",
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-1C-80/86"
+      },
+      "target": {
+        "key": "sonoff/zbminil2",
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIL2"
+      },
+      "reports": 2,
+      "homes": 1,
+      "accepted": 2,
+      "refused": 0,
+      "works": {
+        "yes": 2,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "1.1.0|1.1.2": {
+          "source": "1.1.0",
+          "target": "1.1.2",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "last_reported": "2026-12-09T23:15:38Z"
+    },
+    {
       "mode": "group",
       "source": {
         "key": "ikea-of-sweden/remote-control-n2",
@@ -789,57 +891,6 @@
     {
       "mode": "direct",
       "source": {
-        "key": "sonoff/zbm5-1c-80-86",
-        "manufacturer": "SONOFF",
-        "model": "ZBM5-1C-80/86"
-      },
-      "target": {
-        "key": "sonoff/zbminil2",
-        "manufacturer": "SONOFF",
-        "model": "ZBMINIL2"
-      },
-      "reports": 1,
-      "homes": 1,
-      "accepted": 1,
-      "refused": 0,
-      "works": {
-        "yes": 1,
-        "some": 0,
-        "no": 0,
-        "not_sure": 0
-      },
-      "seen": {
-        "presses": 0,
-        "followed": 0,
-        "missed": 0
-      },
-      "clusters": [
-        "0x0006"
-      ],
-      "by_firmware": {
-        "1.1.0|0x00001102": {
-          "source": "1.1.0",
-          "target": "0x00001102",
-          "accepted": 1,
-          "refused": 0,
-          "works": {
-            "yes": 1,
-            "some": 0,
-            "no": 0,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 0,
-            "followed": 0,
-            "missed": 0
-          }
-        }
-      },
-      "last_reported": "2026-12-09T20:07:06Z"
-    },
-    {
-      "mode": "direct",
-      "source": {
         "key": "sonoff/zbm5-2c-80-86",
         "manufacturer": "SONOFF",
         "model": "ZBM5-2C-80/86"
@@ -922,57 +973,6 @@
         "1.1.0|1.1.0": {
           "source": "1.1.0",
           "target": "1.1.0",
-          "accepted": 1,
-          "refused": 0,
-          "works": {
-            "yes": 1,
-            "some": 0,
-            "no": 0,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 0,
-            "followed": 0,
-            "missed": 0
-          }
-        }
-      },
-      "last_reported": "2026-12-09T20:07:06Z"
-    },
-    {
-      "mode": "direct",
-      "source": {
-        "key": "sonoff/zbm5-3c-80-86",
-        "manufacturer": "SONOFF",
-        "model": "ZBM5-3C-80/86"
-      },
-      "target": {
-        "key": "sonoff/zbminil2",
-        "manufacturer": "SONOFF",
-        "model": "ZBMINIL2"
-      },
-      "reports": 1,
-      "homes": 1,
-      "accepted": 1,
-      "refused": 0,
-      "works": {
-        "yes": 1,
-        "some": 0,
-        "no": 0,
-        "not_sure": 0
-      },
-      "seen": {
-        "presses": 0,
-        "followed": 0,
-        "missed": 0
-      },
-      "clusters": [
-        "0x0006"
-      ],
-      "by_firmware": {
-        "1.1.0|0x00001102": {
-          "source": "1.1.0",
-          "target": "0x00001102",
           "accepted": 1,
           "refused": 0,
           "works": {
