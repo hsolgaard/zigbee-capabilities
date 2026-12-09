@@ -1,6 +1,6 @@
 {
  "source": "zigbee-herdsman-converters (Zigbee2MQTT device definitions, MIT licence)",
- "source_version": "26.140.0",
+ "source_version": "26.141.0",
  "note": "What Zigbee2MQTT offers a device on each firmware version. Zigbee2MQTT's claim, not scan evidence.",
  "models": {
   "inovelli/vzm31-sn": {
@@ -302,22 +302,26 @@
   "sonoff/zbminil2": {
    "z2m_model": "ZBMINIL2",
    "versions": [
-    "1.0.14"
+    "1.0.14",
+    "1.1.2"
    ],
-   "changes": [],
-   "newer": {
-    "from": "1.0.14",
-    "added": [
-     {
-      "kind": "setting",
-      "id": "external_trigger_mode",
-      "label": "External trigger mode",
-      "description": "External trigger mode, which can be one of edge, pulse. The appropriate triggering mode can be selected according to the type of external switch to achieve a better use experience.",
-      "endpoints": []
-     }
-    ],
-    "removed": []
-   }
+   "changes": [
+    {
+     "from": "1.0.14",
+     "to": "1.1.2",
+     "added": [
+      {
+       "kind": "setting",
+       "id": "external_trigger_mode",
+       "label": "External trigger mode",
+       "description": "External trigger mode, which can be one of edge, pulse. The appropriate triggering mode can be selected according to the type of external switch to achieve a better use experience.",
+       "endpoints": []
+      }
+     ],
+     "removed": []
+    }
+   ],
+   "newer": null
   },
   "sonoff/zbminir2": {
    "z2m_model": "ZBMINIR2",
