@@ -1,0 +1,92 @@
+{
+  "kind": "binding_report",
+  "schema": 1,
+  "installation_id": "07ab7c46f2f57922",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.1",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "Nabu Casa",
+      "model": "Home Assistant Connect ZBT-1",
+      "firmware": "7.5.1.0 build 0 (20260224005823)"
+    },
+    "card_version": "1.17.1",
+    "integration_version": "1.17.1"
+  },
+  "card_version": "1.17.1",
+  "bindings": [
+    {
+      "report_id": "e8eddf5ed9652c8e",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "Jasco Products",
+        "model": "45857",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000006"
+        },
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "Jasco Products",
+        "model": "45857",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000006"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 7,
+        "followed": 7,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "059f0ea12e4bc836",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "Jasco Products",
+        "model": "45857",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000006"
+        },
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "Jasco Products",
+        "model": "45857",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000006"
+        },
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 6,
+        "followed": 6,
+        "missed": 0
+      }
+    }
+  ],
+  "provenance": {
+    "source_issue": 652,
+    "submitted_at": "2026-12-09T08:38:12Z"
+  }
+}
