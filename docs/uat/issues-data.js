@@ -3,7 +3,7 @@
 // device, as opposed to what its signature declares. Both files are built
 // by the index rebuild; this module only fetches and renders them.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat12";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat13";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data`;
 export const BEHAVIOUR_URL = `${RAW}/behaviour.json`;
@@ -79,7 +79,7 @@ const MODE_TEXT = {
 export function layerTexts(l) {
   const acc = [l.accepted ? `accepted ${l.accepted}` : "", l.refused ? `refused ${l.refused}` : ""].filter(Boolean).join(" · ");
   const w = l.works || {};
-  const works = [w.yes ? `works ${w.yes}` : "", w.some ? `some of the time ${w.some}` : "", w.no ? `doesn't ${w.no}` : "", w.not_sure ? `not tried ${w.not_sure}` : ""]
+  const works = [w.yes ? `works ${w.yes}` : "", w.some ? `some of the time ${w.some}` : "", w.no ? `doesn't work ${w.no}` : "", w.not_sure ? `not sure ${w.not_sure}` : ""]
     .filter(Boolean)
     .join(" · ");
   return { acc, works };
@@ -123,7 +123,70 @@ function layeredRow(part, mode, l) {
     <div><strong>Works when tried:</strong> ${escapeHtml(works || "nobody has said yet")}</div>
     <div class="muted small">${plural(l.reports || 0, "report")}${homes}${l.seen && l.seen.presses ? `. Lost-binding watching saw ${l.seen.followed} of ${l.seen.presses} presses followed` : ""}.</div>
     ${partners ? `<div class="small"><strong>${part === "binding" ? "Bound to" : "Bound from"}:</strong><ul class="partners">${partners}</ul></div>` : ""}
+    ${setupHtml(l)}
     ${fws ? `<details class="small"><summary>By firmware</summary>${fws}</details>` : ""}</li>`;
+}
+
+/**
+ * What setup the device had when bindings worked or didn't (schema 2
+ * reports, ZHA Bindings Manager 1.18.0+): each setting's results by value,
+ * and where the setting comes from (the quirk ZHA loads for it). Shown as
+ * working with how many homes, not as percentages; "needed" only once a
+ * value has worked in at least 2 homes and another value hasn't.
+ */
+const valueText = (kind, v) => (kind === "on_off" ? (v === "on" ? "On" : v === "off" ? "Off" : v) : v);
+function strengthText(c) {
+  const k = layerKind(c);
+  const homes = c.homes || 0;
+  const where = homes > 1 ? `${homes} homes` : homes === 1 ? "1 home" : plural(c.reports || 0, "report");
+  if (k === "good") return homes > 1 ? `works (${where})` : "worked once";
+  if (k === "warn") return `mixed results (${where})`;
+  if (k === "bad") return c.accepted ? `didn't work (${where})` : `refused (${where})`;
+  if (k === "part") return `accepted, not tried yet (${where})`;
+  return where;
+}
+function quirkSource(names, byQuirk) {
+  const real = Object.keys(names || {}).filter((n) => n !== "none");
+  if (!real.length || Object.keys(names).length !== real.length || real.length > 1) return "";
+  const q = (byQuirk || {})[real[0]] || {};
+  const kind = q.builtin === true ? "built into ZHA, loaded automatically" : q.builtin === false ? "a custom quirk you need to add" : "ZHA";
+  return `from the ${real[0]} quirk (${kind})`;
+}
+export function setupHtml(l) {
+  const settings = Object.entries(l.by_setting || {});
+  const quirks = Object.entries(l.by_quirk || {});
+  if (!settings.length && !quirks.length) return "";
+  const rows = settings.map(([key, st]) => {
+    const vals = Object.entries(st.values || {}).sort((a, b) => (b[1].homes || 0) - (a[1].homes || 0));
+    const kinds = vals.map(([, c]) => layerKind(c));
+    const good = vals.filter(([, c]) => layerKind(c) === "good" && (c.homes || 0) >= 2);
+    const differs = vals.length > 1 && new Set(kinds).size > 1 && kinds.includes("good");
+    const needed = good.length === 1 && vals.some(([v, c]) => v !== good[0][0] && layerKind(c) === "bad");
+    const src = quirkSource(st.quirks, l.by_quirk);
+    const text = vals.map(([v, c]) => `${escapeHtml(valueText(st.kind, v))}: ${escapeHtml(strengthText(c))}`).join(" · ");
+    return {
+      differs,
+      html: `<li>${needed ? `<span class="test-badge test-ok">Needed: ${escapeHtml(st.label)} ${escapeHtml(valueText(st.kind, good[0][0]).toLowerCase())}</span> ` : ""}<strong>${escapeHtml(
+        st.label || key
+      )}</strong>${src ? ` <span class="muted small">${escapeHtml(src)}</span>` : ""}<div class="small">${text}</div></li>`,
+    };
+  });
+  const key = rows.filter((r) => r.differs);
+  const rest = rows.filter((r) => !r.differs);
+  const quirkLine = quirks.length
+    ? `<div class="small"><strong>Quirk:</strong> ${quirks
+        .map(([n, q]) =>
+          escapeHtml(
+            `${n === "none" ? "none" : n}${q.builtin === true ? " (built into ZHA)" : q.builtin === false ? " (custom)" : ""}: ${strengthText(q)}`
+          )
+        )
+        .join(" · ")}</div>`
+    : "";
+  return `<div class="setup-block">
+    ${key.length ? `<div class="small"><strong>What made the difference:</strong><ul class="partners">${key.map((r) => r.html).join("")}</ul></div>` : ""}
+    ${quirkLine}
+    ${rest.length ? `<details class="small"><summary>Settings these devices had (${rest.length})</summary><ul class="partners">${rest.map((r) => r.html).join("")}</ul></details>` : ""}
+  </div>`;
 }
 
 /** Link to the "Works together" page, filtered to this device, when it has partners. */

@@ -112,6 +112,7 @@ body:
       options:
         - "First time"
         - "Took several tries"
+        - "Pairing it straight to a remote took it off my network"
         - "It needed a trick (tell us)"
         - "Doesn't apply"
     validations:
@@ -123,6 +124,7 @@ body:
       options:
         - "Yes, bound to the lights"
         - "Only through a group"
+        - "Only bound to each light, not to a group"
         - "No"
         - "Didn't try"
         - "Doesn't apply"
@@ -131,10 +133,11 @@ body:
   - type: dropdown
     attributes:
       label: "What does a press send?"
-      description: "With Toggle, two remotes on the same light can get out of step; separate On and Off can't. Only for: Remote, button or battery switch, Wall switch or rocker with a relay, Switch module behind a normal wall switch."
+      description: "With Toggle, two remotes on the same light can get out of step. Separate On and Off buttons can't. A single button that sends On, then Off, keeps its own memory of which comes next. Only for: Remote, button or battery switch, Wall switch or rocker with a relay, Switch module behind a normal wall switch."
       options:
         - "Toggle"
-        - "Separate On and Off"
+        - "Separate On and Off buttons"
+        - "On, then Off, from the same button"
         - "Depends on a mode setting"
         - "Not sure"
         - "Doesn't apply"
@@ -171,6 +174,7 @@ body:
       description: "Only for: Remote, button or battery switch, Wall switch or rocker with a relay."
       options:
         - "Yes"
+        - "Only when the light is already on"
         - "No"
         - "It has no dim buttons"
         - "Not sure"
@@ -197,6 +201,18 @@ body:
         - "Misses some presses"
         - "Stops responding until bound again"
         - "Nothing is bound to it"
+        - "Doesn't apply"
+    validations:
+      required: false
+  - type: dropdown
+    attributes:
+      label: "When a remote switches it directly, does Home Assistant see the change?"
+      description: "Some lights don't report their state, so Home Assistant only finds out when it next checks. Only for: Light, bulb or LED driver, Plug, socket or in-line relay, Switch module behind a normal wall switch, Wall switch or rocker with a relay."
+      options:
+        - "Yes, straight away"
+        - "Only after a while"
+        - "No"
+        - "Nothing controls it directly"
         - "Doesn't apply"
     validations:
       required: false
@@ -246,6 +262,7 @@ body:
         - "Always comes on"
         - "Always stays off"
         - "Ignores its power-on setting"
+        - "Its setting is lost when it's re-paired or updated"
         - "Not sure"
         - "Doesn't apply"
     validations:
@@ -320,6 +337,17 @@ body:
         - "Stuck or never changes"
         - "It doesn't report one"
         - "It isn't battery powered"
+        - "Doesn't apply"
+    validations:
+      required: false
+  - type: dropdown
+    attributes:
+      label: "Does its battery drain faster when a light it's bound to is offline?"
+      description: "For example, when a bulb is switched off at the wall. Only for: Remote, button or battery switch, Wall switch or rocker with a relay."
+      options:
+        - "No"
+        - "Yes"
+        - "Not sure"
         - "Doesn't apply"
     validations:
       required: false

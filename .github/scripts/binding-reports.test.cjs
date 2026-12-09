@@ -118,3 +118,55 @@ test("pairs: a shared-again binding replaces the earlier one", () => {
   assert.strictEqual(pairs.length, 1);
   assert.deepStrictEqual(pairs[0].works, { yes: 1, some: 0, no: 0, not_sure: 0 });
 });
+
+const withSetup = (detach, home) => ({
+  ...report(
+    [
+      binding({
+        report_id: home.slice(0, 16),
+        works: detach === "on" ? "yes" : "no",
+        source: {
+          ...binding().source,
+          quirk: { name: "zbm5", builtin: true },
+          settings: [
+            { key: "detach_relay_1", label: "Detach relay 1", kind: "on_off", value: detach },
+            { key: "bad key!", label: "x", kind: "on_off", value: "on" },
+            { key: "notes", label: "Notes", kind: "text", value: "my kitchen" },
+          ],
+        },
+      }),
+    ],
+    home
+  ),
+  schema: 2,
+});
+
+test("schema 2: each end's setup is kept, cleaned, and counted by setting value and quirk", () => {
+  const { record, errors } = br.validate(withSetup("on", "aaaaaaaaaaaaaaaa"));
+  assert.deepStrictEqual(errors, []);
+  assert.strictEqual(record.schema, 2);
+  assert.deepStrictEqual(record.bindings[0].source.settings, [{ key: "detach_relay_1", label: "Detach relay 1", kind: "on_off", value: "on" }]);
+  assert.deepStrictEqual(record.bindings[0].source.quirk, { name: "zbm5", builtin: true });
+  const events = ["on:aaaaaaaaaaaaaaaa", "on:bbbbbbbbbbbbbbbb", "off:cccccccccccccccc"].flatMap((x) => {
+    const [v, h] = x.split(":");
+    return br.eventsFromReport(br.validate(withSetup(v, h)).record);
+  });
+  const b = br.summarise(events)["sonoff/zbm5-3c-80-86"].binding.direct;
+  assert.strictEqual(b.by_setting.detach_relay_1.label, "Detach relay 1");
+  assert.deepStrictEqual(b.by_setting.detach_relay_1.values.on.works, { yes: 2, some: 0, no: 0, not_sure: 0 });
+  assert.strictEqual(b.by_setting.detach_relay_1.values.on.homes, 2);
+  assert.strictEqual(b.by_setting.detach_relay_1.values.off.works.no, 1);
+  assert.deepStrictEqual(b.by_setting.detach_relay_1.quirks, { zbm5: 3 });
+  assert.strictEqual(b.by_quirk.zbm5.reports, 3);
+  assert.strictEqual(b.by_quirk.zbm5.builtin, true);
+});
+
+test("a binding shared again as withdrawn is removed", () => {
+  const ev = [
+    ...br.eventsFromReport(br.validate(report([binding({ works: "no" })], undefined, "2026-12-01T00:00:00Z")).record),
+    ...br.eventsFromReport(br.validate(report([binding({ withdrawn: true })], undefined, "2026-12-09T00:00:00Z")).record),
+  ];
+  assert.strictEqual(br.validate(report([binding({ withdrawn: true })])).record.bindings[0].works, null);
+  assert.deepStrictEqual(br.summarise(ev), {});
+  assert.deepStrictEqual(br.pairs(ev).pairs, []);
+});

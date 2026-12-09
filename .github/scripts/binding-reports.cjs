@@ -20,7 +20,15 @@
 //
 // Counting: a report id is one binding in one home; sharing it again (an
 // answer added later) replaces the earlier report rather than adding to
-// it. Homes are distinct installation ids.
+// it, and a later one marked withdrawn removes it. Homes are distinct
+// installation ids.
+//
+// Schema 2 (card 1.18.0) adds each end's setup: quirk { name, builtin } and
+// settings [{ key, label, kind: "on_off"|"choice", value }], the settings
+// Home Assistant shows under Configuration, named by the integration's own
+// names. The summary keeps, per device, role and mode, results by setting
+// value (by_setting) and by quirk (by_quirk), with homes, so a page can say
+// "works with Detach relay on: 4 homes".
 "use strict";
 
 const { cleanContext } = require("./context.cjs");
@@ -41,14 +49,30 @@ const slugify = (s) =>
     .replace(/^-+|-+$/g, "") || "unknown";
 
 const cleanFw = (f) => ({ sw_build_id: str((f || {}).sw_build_id, 60) || null, registry_sw_version: str((f || {}).registry_sw_version, 60) || null });
-const cleanEnd = (e) => ({ manufacturer: str((e || {}).manufacturer), model: str((e || {}).model), firmware: cleanFw((e || {}).firmware) });
+const KEY = /^[a-z0-9_]{1,60}$/;
+function cleanSetup(e, out) {
+  if (!e || typeof e !== "object") return out;
+  if (e.quirk && typeof e.quirk === "object") {
+    out.quirk = { name: str(e.quirk.name, 60) || null, builtin: typeof e.quirk.builtin === "boolean" ? e.quirk.builtin : null };
+  } else if ("quirk" in e) out.quirk = null;
+  if (Array.isArray(e.settings)) {
+    const seen = new Set();
+    out.settings = e.settings
+      .filter((x) => x && KEY.test(x.key || "") && ["on_off", "choice"].includes(x.kind) && typeof x.value === "string")
+      .filter((x) => !seen.has(x.key) && seen.add(x.key))
+      .slice(0, 30)
+      .map((x) => ({ key: x.key, label: str(x.label, 60) || x.key.replace(/_/g, " "), kind: x.kind, value: str(x.value, 40) }));
+  }
+  return out;
+}
+const cleanEnd = (e) => cleanSetup(e, { manufacturer: str((e || {}).manufacturer), model: str((e || {}).model), firmware: cleanFw((e || {}).firmware) });
 
 function validate(input) {
   const errors = [];
   if (!input || typeof input !== "object" || input.kind !== "binding_report") return { record: null, errors: ["Not a binding report."] };
   const record = {
     kind: "binding_report",
-    schema: 1,
+    schema: input.schema === 2 ? 2 : 1,
     ...cleanContext(input),
     card_version: str(input.card_version, 30),
     bindings: [],
@@ -81,6 +105,10 @@ function validate(input) {
       };
     }
     const out = { report_id: b.report_id, mode: b.mode, source, target, clusters, accepted: b.accepted, works, how: b.how === "made" ? "made" : "existing" };
+    if (b.withdrawn === true) {
+      out.works = null;
+      out.withdrawn = true;
+    }
     const s = b.seen;
     if (s && int(s.presses) > 0) out.seen = { presses: int(s.presses), followed: int(s.followed) || 0, missed: int(s.missed) || 0 };
     record.bindings.push(out);
@@ -103,6 +131,7 @@ function eventsFromReport(r) {
     accepted: b.accepted,
     works: b.works,
     seen: b.seen || null,
+    withdrawn: b.withdrawn === true,
   }));
 }
 
@@ -135,7 +164,8 @@ function latestPerReport(events) {
     const prev = by.get(e.report_id);
     if (!prev || String(e.at || "") >= String(prev.at || "")) by.set(e.report_id, e);
   }
-  return [...by.values()];
+  // The latest says withdrawn: the owner removed it.
+  return [...by.values()].filter((e) => !e.withdrawn);
 }
 
 // pairsByKey: { "mfr/model": Map<int, name> } from scans (firmware-names.cjs).
@@ -157,9 +187,35 @@ function addLayers(l, e) {
   }
 }
 function layerBlock() {
-  return { ...emptyLayers(), reports: 0, homes: 0, by_firmware: {}, by_clusters: {}, partners: {}, last_reported: null, _homes: new Set() };
+  return { ...emptyLayers(), reports: 0, homes: 0, by_firmware: {}, by_clusters: {}, by_setting: {}, by_quirk: {}, partners: {}, last_reported: null, _homes: new Set() };
 }
-function addTo(block, e, fw, other) {
+function counted() {
+  return { ...emptyLayers(), reports: 0, homes: 0, _homes: new Set() };
+}
+function addCounted(c, e) {
+  addLayers(c, e);
+  c.reports += 1;
+  if (e.home) c._homes.add(e.home);
+}
+/** This end's setup: results by each setting's value, and by quirk. */
+function addSetup(block, e, end) {
+  if (!end) return;
+  if ("quirk" in end) {
+    const q = end.quirk;
+    const qk = q && q.name ? q.name : "none";
+    const qb = (block.by_quirk[qk] = block.by_quirk[qk] || { builtin: q ? q.builtin : null, ...counted() });
+    addCounted(qb, e);
+  }
+  for (const st of end.settings || []) {
+    const sb = (block.by_setting[st.key] = block.by_setting[st.key] || { label: st.label, kind: st.kind, quirks: {}, values: {} });
+    const v = (sb.values[st.value] = sb.values[st.value] || counted());
+    addCounted(v, e);
+    const qn = end.quirk && end.quirk.name ? end.quirk.name : "none";
+    sb.quirks[qn] = (sb.quirks[qn] || 0) + 1;
+  }
+}
+function addTo(block, e, fw, other, end) {
+  addSetup(block, e, end);
   addLayers(block, e);
   block.reports += 1;
   if (e.home) block._homes.add(e.home);
@@ -177,9 +233,15 @@ function addTo(block, e, fw, other) {
   }
   if (e.at && (!block.last_reported || e.at > block.last_reported)) block.last_reported = e.at;
 }
+function finishCounted(c) {
+  c.homes = c._homes.size;
+  delete c._homes;
+  return c;
+}
 function finish(block) {
-  block.homes = block._homes.size;
-  delete block._homes;
+  finishCounted(block);
+  for (const q of Object.values(block.by_quirk || {})) finishCounted(q);
+  for (const st of Object.values(block.by_setting || {})) for (const v of Object.values(st.values)) finishCounted(v);
   return block;
 }
 
@@ -201,7 +263,7 @@ function summarise(events, { pairsByKey = {} } = {}) {
     s.binding = s.binding || {};
     const sb = (s.binding[e.mode] = s.binding[e.mode] || layerBlock());
     const tg = new Map(e.targets.map((t) => [keyOf(t), other(t)]));
-    addTo(sb, e, fwName(e.source.firmware, keyOf(e.source)), [...tg.values()]);
+    addTo(sb, e, fwName(e.source.firmware, keyOf(e.source)), [...tg.values()], e.source);
     const seenTargets = new Set();
     for (const t of e.targets) {
       const k = keyOf(t);
@@ -210,7 +272,7 @@ function summarise(events, { pairsByKey = {} } = {}) {
       const d = dev(t);
       d.controlled_by = d.controlled_by || {};
       const tb = (d.controlled_by[e.mode] = d.controlled_by[e.mode] || layerBlock());
-      addTo(tb, e, fwName(t.firmware, k), other(e.source));
+      addTo(tb, e, fwName(t.firmware, k), other(e.source), t);
     }
   }
   for (const d of Object.values(out)) {

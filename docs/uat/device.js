@@ -1,13 +1,13 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat12";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat12";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat12";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat12";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat12";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat12";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=uat12";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat13";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat13";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat13";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat13";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat13";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat13";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=uat13";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -17,7 +17,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=uat12";
+} from "./evidence.js?v=uat13";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -355,6 +355,7 @@ function render(ctx) {
     <section id="problems">
       <h2>Observed problems</h2>
       ${ctx.issues.length ? `<ul class="issue-list">${ctx.issues.map((i) => issueHtml(i)).join("")}</ul><p class="small"><a href="insights.html#${esc(ctx.key)}">See this device in Real-world insights</a></p>` : `<p class="muted">Nobody has reported a problem. That doesn't mean there are none.</p>`}
+      ${worthKnowingHtml(ctx.answerDoc, ctx.Q)}
     </section>
 
     <section id="links">
@@ -461,3 +462,40 @@ async function init() {
 }
 
 init();
+/**
+ * "Worth knowing": not faults, but behaviour that changes how a device works
+ * in practice, from owners' answers. Any answer option in questions.json can
+ * carry a worth_knowing sentence; this shows each one owners picked, with
+ * how many said so and on which firmware. Nothing here is hand-written per
+ * device.
+ */
+function worthKnowingHtml(doc, Q) {
+  if (!doc || !Q || !Array.isArray(Q.questions)) return "";
+  const notes = new Map();
+  for (const q of Q.questions)
+    for (const a of q.answers || []) if (a.worth_knowing) notes.set(`${q.id}|${a.id}`, { text: a.worth_knowing, count: 0, fws: new Set() });
+  if (!notes.size) return "";
+  for (const [fw, f] of Object.entries(doc.by_firmware || {}))
+    for (const u of Object.values(f.by_use || {}))
+      for (const [qid, counts] of Object.entries(u.answers || {}))
+        for (const [aid, n] of Object.entries(counts || {})) {
+          const note = notes.get(`${qid}|${aid}`);
+          if (note && n > 0) {
+            note.count += n;
+            if (fw && fw !== "unknown") note.fws.add(fw);
+          }
+        }
+  const found = [...notes.values()].filter((n) => n.count > 0).sort((a, b) => b.count - a.count);
+  if (!found.length) return "";
+  return `<div class="worth-knowing"><h3>Worth knowing</h3>
+    <p class="small muted">Not faults: how it behaves in practice, from owners' answers.</p>
+    <ul>${found
+      .map(
+        (n) =>
+          `<li>${esc(n.text)} <span class="muted small">${n.count === 1 ? "1 owner said so" : `${n.count} owners said so`}${
+            n.fws.size ? `, on firmware ${esc([...n.fws].join(", "))}` : ""
+          }.</span></li>`
+      )
+      .join("")}</ul></div>`;
+}
+
