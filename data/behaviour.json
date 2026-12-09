@@ -77,6 +77,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-07T03:25:43.315Z"
       }
@@ -160,6 +162,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-03T15:54:57.648Z"
       }
@@ -290,6 +294,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "ikea-of-sweden/tradfri-bulb-e26-cws-globe-800lm": {
             "manufacturer": "IKEA of Sweden",
@@ -380,6 +386,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-07T20:14:04.288Z"
       }
@@ -487,6 +495,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-01T20:57:23.510Z"
       },
@@ -540,6 +550,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbminir2": {
             "manufacturer": "SONOFF",
@@ -618,6 +630,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "ikea-of-sweden/remote-control-n2": {
             "manufacturer": "IKEA of Sweden",
@@ -696,6 +710,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "ikea-of-sweden/remote-control-n2": {
             "manufacturer": "IKEA of Sweden",
@@ -853,6 +869,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-25T13:03:30.840Z"
       },
@@ -921,6 +939,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-25T13:00:58.508Z"
       }
@@ -1028,6 +1048,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-07T19:54:46.841Z"
       },
@@ -1081,6 +1103,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-07T19:53:00.522Z"
       }
@@ -1164,6 +1188,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-16T17:25:14.962Z"
       }
@@ -1271,6 +1297,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-07T20:07:31.775Z"
       },
@@ -1324,6 +1352,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-07T20:10:41.499Z"
       }
@@ -1407,6 +1437,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-12-06T15:42:00.162Z"
       }
@@ -1490,6 +1522,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-06T22:57:40.306Z"
       }
@@ -1598,6 +1632,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "jasco-products/45857": {
             "manufacturer": "Jasco Products",
@@ -1687,6 +1723,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "jasco-products/45857": {
             "manufacturer": "Jasco Products",
@@ -1838,6 +1876,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-12-07T18:09:57.781Z"
       },
@@ -1891,6 +1931,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-12-01T17:55:17.394Z"
       }
@@ -1974,6 +2016,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-07T23:29:30.053Z"
       }
@@ -2029,6 +2073,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbm5-2c-80-86": {
             "manufacturer": "SONOFF",
@@ -2101,6 +2147,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbm5-2c-80-86": {
             "manufacturer": "SONOFF",
@@ -2227,6 +2275,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-07T19:54:37.566Z"
       },
@@ -2280,6 +2330,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-12-07T18:13:16.079Z"
       }
@@ -2339,6 +2391,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbm5-3c-80-86": {
             "manufacturer": "SONOFF",
@@ -2432,6 +2486,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbm5-2c-80-86": {
             "manufacturer": "SONOFF",
@@ -2528,6 +2584,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbm5-1c-80-86": {
             "manufacturer": "SONOFF",
@@ -2664,6 +2722,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-13T18:21:42.013Z"
       },
@@ -2732,6 +2792,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/mini-zbdim": {
             "manufacturer": "SONOFF",
@@ -2852,6 +2914,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbminil2": {
             "manufacturer": "SONOFF",
@@ -3063,6 +3127,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "repenic-ltd/rs-r03azg": {
             "manufacturer": "Repenic Ltd.",
@@ -3150,6 +3216,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/mini-zbdim": {
             "manufacturer": "SONOFF",
@@ -3275,6 +3343,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbm5-2c-80-86": {
             "manufacturer": "SONOFF",
@@ -3428,6 +3498,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbminir2": {
             "manufacturer": "SONOFF",
@@ -3572,6 +3644,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbminir2": {
             "manufacturer": "SONOFF",
@@ -3646,6 +3720,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbm5-3c-80-86": {
             "manufacturer": "SONOFF",
@@ -3724,6 +3800,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbm5-3c-80-86": {
             "manufacturer": "SONOFF",
@@ -3844,6 +3922,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-11T23:05:06.306Z"
       }
@@ -3914,6 +3994,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbm5-3c-80-86": {
             "manufacturer": "SONOFF",
@@ -4040,6 +4122,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {
           "sonoff/zbm5-3c-80-86": {
             "manufacturer": "SONOFF",
@@ -4142,6 +4226,8 @@
             }
           }
         },
+        "by_setting": {},
+        "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-30T20:00:29.683Z"
       }
