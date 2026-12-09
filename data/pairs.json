@@ -293,6 +293,58 @@
     {
       "mode": "direct",
       "source": {
+        "key": "jasco-products/45857",
+        "manufacturer": "Jasco Products",
+        "model": "45857"
+      },
+      "target": {
+        "key": "jasco-products/45857",
+        "manufacturer": "Jasco Products",
+        "model": "45857"
+      },
+      "reports": 2,
+      "homes": 1,
+      "accepted": 2,
+      "refused": 0,
+      "works": {
+        "yes": 2,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 13,
+        "followed": 13,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x00000006|0x00000006": {
+          "source": "0x00000006",
+          "target": "0x00000006",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 13,
+            "followed": 13,
+            "missed": 0
+          }
+        }
+      },
+      "last_reported": "2026-12-09T08:38:12Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
         "key": "ikea-of-sweden/rodret-wireless-dimmer",
         "manufacturer": "IKEA of Sweden",
         "model": "RODRET wireless dimmer"

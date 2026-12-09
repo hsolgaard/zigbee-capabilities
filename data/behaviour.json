@@ -1495,6 +1495,222 @@
       }
     }
   },
+  "jasco-products/45857": {
+    "manufacturer": "Jasco Products",
+    "model": "45857",
+    "direct_binding": {
+      "counts": {
+        "works": 2
+      },
+      "by_firmware": {
+        "0x00000006": {
+          "works": 2
+        }
+      },
+      "by_clusters": {
+        "0x0006,0x0008": {
+          "counts": {
+            "works": 1
+          },
+          "by_firmware": {
+            "0x00000006": {
+              "works": 1
+            }
+          }
+        },
+        "0x0006": {
+          "counts": {
+            "works": 1
+          },
+          "by_firmware": {
+            "0x00000006": {
+              "works": 1
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-09T08:38:12Z",
+      "homes": 0
+    },
+    "binding": {
+      "direct": {
+        "accepted": 2,
+        "refused": 0,
+        "works": {
+          "yes": 2,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 13,
+          "followed": 13,
+          "missed": 0
+        },
+        "reports": 2,
+        "homes": 1,
+        "by_firmware": {
+          "0x00000006": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 13,
+              "followed": 13,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 7,
+              "followed": 7,
+              "missed": 0
+            }
+          },
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {
+          "jasco-products/45857": {
+            "manufacturer": "Jasco Products",
+            "model": "45857",
+            "reports": 2,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 13,
+              "followed": 13,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-09T08:38:12Z"
+      }
+    },
+    "controlled_by": {
+      "direct": {
+        "accepted": 2,
+        "refused": 0,
+        "works": {
+          "yes": 2,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 13,
+          "followed": 13,
+          "missed": 0
+        },
+        "reports": 2,
+        "homes": 1,
+        "by_firmware": {
+          "0x00000006": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 13,
+              "followed": 13,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 7,
+              "followed": 7,
+              "missed": 0
+            }
+          },
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "partners": {
+          "jasco-products/45857": {
+            "manufacturer": "Jasco Products",
+            "model": "45857",
+            "reports": 2,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 13,
+              "followed": 13,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-09T08:38:12Z"
+      }
+    }
+  },
   "philips/rwl021": {
     "manufacturer": "Philips",
     "model": "RWL021",
