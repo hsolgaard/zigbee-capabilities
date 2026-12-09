@@ -2,12 +2,12 @@
 // have bound and shared, by job (the type grid), by the devices proven with
 // the most partners, or as a filtered list. Data: data/pairs.json, built by
 // the index rebuild from binding reports.
-import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat13";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat13";
-import { escapeHtml as esc, layerTexts } from "./issues-data.js?v=uat13";
-import { deviceUrl } from "./evidence.js?v=uat13";
-import { fetchAnswersDoc } from "./device-answers.js?v=uat13";
-import { deviceType, typeGroup } from "./capabilities.js?v=uat13";
+import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat14";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat14";
+import { escapeHtml as esc, layerTexts } from "./issues-data.js?v=uat14";
+import { deviceUrl } from "./evidence.js?v=uat14";
+import { fetchAnswersDoc } from "./device-answers.js?v=uat14";
+import { deviceType, typeGroup } from "./capabilities.js?v=uat14";
 import {
   FROM_TYPES,
   TO_TYPES,
@@ -21,7 +21,7 @@ import {
   friendliest,
   makerGrid,
   clusterText,
-} from "./works-together-data.js?v=uat13";
+} from "./works-together-data.js?v=uat14";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const PAGE = 30;

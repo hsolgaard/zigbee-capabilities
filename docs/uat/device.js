@@ -1,13 +1,13 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat13";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat13";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat13";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat13";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat13";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat13";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=uat13";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat14";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat14";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat14";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat14";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat14";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat14";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=uat14";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -17,7 +17,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=uat13";
+} from "./evidence.js?v=uat14";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -354,7 +354,7 @@ function render(ctx) {
 
     <section id="problems">
       <h2>Observed problems</h2>
-      ${ctx.issues.length ? `<ul class="issue-list">${ctx.issues.map((i) => issueHtml(i)).join("")}</ul><p class="small"><a href="insights.html#${esc(ctx.key)}">See this device in Real-world insights</a></p>` : `<p class="muted">Nobody has reported a problem. That doesn't mean there are none.</p>`}
+      ${ctx.issues.length ? `<ul class="issue-list">${ctx.issues.map((i) => issueHtml(i, { readFw: ctx.readFw, latestFw: ctx.latestFw })).join("")}</ul><p class="small"><a href="insights.html#${esc(ctx.key)}">See this device in Real-world insights</a></p>` : `<p class="muted">Nobody has reported a problem. That doesn't mean there are none.</p>`}
       ${worthKnowingHtml(ctx.answerDoc, ctx.Q)}
     </section>
 
@@ -457,6 +457,7 @@ async function init() {
   ctx.z2m = z2m;
   ctx.fwReadFrom = [...readFrom];
   ctx.fwRule = formats && formats[slugify(maker)];
+  ctx.readFw = readFw;
   render(ctx);
   fixRelativeLinks(body);
 }

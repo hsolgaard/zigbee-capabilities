@@ -3,7 +3,7 @@
 // device, as opposed to what its signature declares. Both files are built
 // by the index rebuild; this module only fetches and renders them.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat13";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat14";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data`;
 export const BEHAVIOUR_URL = `${RAW}/behaviour.json`;
@@ -283,11 +283,38 @@ export const SOURCE_LABEL = {
 
 const fwList = (list) => list.map((f) => `<code>${escapeHtml(f)}</code>`).join(", ");
 
-/** The firmware story of one issue, in words. */
-export function firmwareStoryHtml(i) {
+const verParts = (v) => {
+  const m = String(v || "").match(/^v?(\d+(?:\.\d+)+)$/);
+  return m ? m[1].split(".").map(Number) : null;
+};
+const olderThan = (a, b) => {
+  const x = verParts(a);
+  const y = verParts(b);
+  if (!x || !y) return false;
+  for (let k = 0; k < Math.max(x.length, y.length); k++) if ((x[k] || 0) !== (y[k] || 0)) return (x[k] || 0) < (y[k] || 0);
+  return false;
+};
+
+/** The firmware story of one issue, in words. On a device page, readFw
+ *  shows a version known only by Home Assistant's number by its name, and
+ *  latestFw (the newest scanned) says when the problem wasn't checked on it. */
+export function firmwareStoryHtml(i, { readFw = null, latestFw = null } = {}) {
+  const fl = readFw
+    ? (list) =>
+        list
+          .map((f) => {
+            const n = readFw(f);
+            return n !== f ? `<code title="${escapeHtml(f)}">${escapeHtml(n)}</code>` : `<code>${escapeHtml(f)}</code>`;
+          })
+          .join(", ")
+    : fwList;
+  return storyParts(i, fl, readFw, latestFw);
+}
+
+function storyParts(i, fl, readFw, latestFw) {
   const parts = [];
   const seen = (i.firmware || []).filter((f) => f.bad > 0).map((f) => f.firmware);
-  if (seen.length) parts.push(`Seen on ${fwList(seen)}.`);
+  if (seen.length) parts.push(`Seen on ${fl(seen)}.`);
   // Results on different firmware usually come from different homes, so a
   // difference is an observation, not proof an update fixed or broke it.
   if (i.fixed_in) {
@@ -305,19 +332,22 @@ export function firmwareStoryHtml(i) {
         "."
     );
   }
-  if (i.mixed && i.mixed.length) parts.push(`Mixed results on ${fwList(i.mixed)}.`);
+  if (i.mixed && i.mixed.length) parts.push(`Mixed results on ${fl(i.mixed)}.`);
   if (i.different_on && i.different_on.length) {
-    parts.push(`A different result on ${fwList(i.different_on)} (these versions can't be put in order, so it isn't clear which is newer).`);
+    parts.push(`A different result on ${fl(i.different_on)} (these versions can't be put in order, so it isn't clear which is newer).`);
   }
   if (!i.fixed_in && i.newer_untested && i.newer_untested.length) {
-    parts.push(`Not checked on newer firmware yet: ${fwList(i.newer_untested)}.`);
+    parts.push(`Not checked on newer firmware yet: ${fl(i.newer_untested)}.`);
+  } else if (!i.fixed_in && latestFw && seen.length) {
+    const named = seen.map((f) => (readFw ? readFw(f) : f));
+    if (named.every((f) => olderThan(f, latestFw))) parts.push(`Not checked on newer firmware yet: <code>${escapeHtml(latestFw)}</code>.`);
   }
   if (i.source === "network") parts.push("Network reports don't record each remote's firmware yet.");
   return parts.join(" ");
 }
 
 /** One issue as a list item; deviceLabel adds the device's name (for the all-issues page). */
-export function issueHtml(i, { deviceLabel = "" } = {}) {
+export function issueHtml(i, { deviceLabel = "", readFw = null, latestFw = null } = {}) {
   const kind = KIND[i.kind] || { label: i.kind, help: "" };
   const strength = i.source === "network" ? "" : i.confirmed ? "seen by 2 or more" : "seen once";
   const evidence = (i.evidence || [])
@@ -333,7 +363,7 @@ export function issueHtml(i, { deviceLabel = "" } = {}) {
     <div class="issue-tags"><span class="issue-kind" title="${escapeHtml(kind.help)}">${escapeHtml(kind.label)}</span>
       <span class="muted">${escapeHtml(SOURCE_LABEL[i.source] || i.source)}${strength ? ` · ${strength}` : ""}</span></div>
     <p>${escapeHtml(i.summary)}</p>
-    <p class="issue-fw">${firmwareStoryHtml(i)}</p>
+    <p class="issue-fw">${firmwareStoryHtml(i, { readFw, latestFw })}</p>
     ${evidence || links ? `<p class="muted small">${evidence ? `Evidence: ${evidence}` : ""}${evidence && links ? " · " : ""}${links ? `More: ${links}` : ""}</p>` : ""}
   </li>`;
 }
