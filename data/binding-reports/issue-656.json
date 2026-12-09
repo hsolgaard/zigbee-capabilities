@@ -1,0 +1,2081 @@
+{
+  "kind": "binding_report",
+  "schema": 2,
+  "installation_id": "699535ec27245636",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.11.2",
+    "zigpy_version": "2.4.1",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "SONOFF",
+      "model": "Dongle-M",
+      "firmware": "7.4.5.0 build 0"
+    },
+    "card_version": "1.18.1",
+    "integration_version": "1.18.1"
+  },
+  "card_version": "1.18.1",
+  "bindings": [
+    {
+      "report_id": "738402b9e39f151d",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "PreviousValue"
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "off"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 3,
+        "followed": 3,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "d6c60e015f8020ed",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "PreviousValue"
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "off"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "PreviousValue"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 2,
+        "followed": 2,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "788e20504818bb12",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "PreviousValue"
+          }
+        ],
+        "endpoint": 3
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "off"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Toggle"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 1,
+        "followed": 1,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "a95a3b0bc9b90d1d",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "PreviousValue"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 298,
+        "followed": 296,
+        "missed": 2
+      }
+    },
+    {
+      "report_id": "4fde5f7c4801fae9",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "PreviousValue"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 176,
+        "followed": 176,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "b1fdd91dc1f6c437",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "7d7bdd9e1b748522",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "e04f5c9268cc4039",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 2
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 94,
+        "followed": 94,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "a1bbb0e576b5937d",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 172,
+        "followed": 172,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "53d65c4a9e16b157",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 24,
+        "followed": 23,
+        "missed": 1
+      }
+    },
+    {
+      "report_id": "4031009a74fbd18d",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 2,
+        "followed": 2,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "d3df7319e366d6e3",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 3
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIL2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001102"
+        },
+        "quirk": {
+          "name": "zbminil2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 225,
+        "followed": 214,
+        "missed": 11
+      }
+    },
+    {
+      "report_id": "cf3fc2dc2c09fb73",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-1C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIL2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001102"
+        },
+        "quirk": {
+          "name": "zbminil2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 33,
+        "followed": 32,
+        "missed": 1
+      }
+    },
+    {
+      "report_id": "dd787d55673ad594",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-1C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 18,
+        "followed": 17,
+        "missed": 1
+      }
+    },
+    {
+      "report_id": "f0924d209635eea3",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-1C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "off"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "S60ZBTPG",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00002103"
+        },
+        "quirk": {
+          "name": "s60zbtpf",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "PreviousValue"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "5dad120ea0360881",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 60,
+        "followed": 0,
+        "missed": 60
+      }
+    },
+    {
+      "report_id": "993acfbe644f6f21",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 2
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 86,
+        "followed": 86,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "66384d3a96a51952",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 3
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 44,
+        "followed": 0,
+        "missed": 44
+      }
+    },
+    {
+      "report_id": "aee7236bf179b9b3",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "PreviousValue"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "6a85b0f3c0b8dc0b",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "PreviousValue"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "2058e1bda2e62310",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 3
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "PreviousValue"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "633ed05bdec25968",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 4
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "PreviousValue"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "fff9b92687298d47",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "off"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "ac49f2aab5610888",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "off"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "PreviousValue"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "5a12d4b023e321b2",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 3
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "off"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Toggle"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "d54f8193aee78c4d",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "RODRET wireless dimmer",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000057"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "7af8f1961b83197f",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "RODRET wireless dimmer",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000057"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger"
+          },
+          {
+            "key": "network_led",
+            "label": "Network led",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 21,
+        "followed": 9,
+        "missed": 1
+      }
+    },
+    {
+      "report_id": "e863406ebc32b8e2",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "Repenic Ltd.",
+        "model": "RS-R03AZG",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000017"
+        },
+        "quirk": {
+          "name": "repenic_rs_r03azg",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "remote_mode",
+            "label": "Remote mode",
+            "kind": "choice",
+            "value": "Load"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 47,
+        "followed": 21,
+        "missed": 26
+      }
+    },
+    {
+      "report_id": "7b7cc57942006fa0",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 4,
+        "followed": 4,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "b2c2eaae88cf076c",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-1C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-2C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay_id",
+            "label": "Detach relay id",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Start up on off",
+            "kind": "choice",
+            "value": "Off"
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 8,
+        "followed": 2,
+        "missed": 6
+      }
+    }
+  ],
+  "provenance": {
+    "source_issue": 656,
+    "submitted_at": "2026-12-09T18:26:04Z"
+  }
+}
