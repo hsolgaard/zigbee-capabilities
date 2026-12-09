@@ -709,7 +709,7 @@ export async function runDiscovery(opts) {
       notes:
         `Zigbee signature from a ZHA scan: manufacturer "${manufacturer}", model "${model}".` +
         (product ? ` Retail identity (${product.brand}${product.model ? " " + product.model : ""}) from ${product.source || "the device's submitter"}.` : "") +
-        ` Capability scan: https://hsolgaard.github.io/zigbee-capabilities/`,
+        ` Capability scan: https://zigbee.solgaard.uk/`,
     };
     const missing = [];
     if (!fields.manufacturer) missing.push("manufacturer / brand");

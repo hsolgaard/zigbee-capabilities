@@ -65,11 +65,35 @@ jobs:
               return;
             }
 
-            const device = (issue.title || "")
-              .replace(/^\[Device Submission\]\s*/i, "")
-              .trim();
-            const what = device ? `your scan of **${device}**` : "your scan";
-            const site = `https://${context.repo.owner}.github.io/${context.repo.repo}/`;
+            // Say what was shared and link straight to where it shows on
+            // the site: the device page for a scan or answers, Works
+            // together for binding results, Real-world insights for a
+            // network report.
+            const SITE = "https://zigbee.solgaard.uk/";
+            const title = (issue.title || "").trim();
+            const kinds = [
+              { prefix: "[Binding Report]", what: (t) => (t ? `your binding results (${t})` : "your binding results"), verb: "are", page: "works-together.html", why: "Every binding result shows others which devices really work together, so it's really appreciated." },
+              { prefix: "[Network Report]", what: (t) => (t ? `your network report (${t})` : "your network report"), verb: "is", page: "insights.html", why: "Every network report helps explain why some remotes stop working, so it's really appreciated." },
+              { prefix: "[Device Answers]", what: (t) => (t ? `your answers about **${t}**` : "your answers"), verb: "are", page: "", why: "Every answer tells the next person what a device is really like, so it's really appreciated." },
+              { prefix: "[Device Submission]", what: (t) => (t ? `your scan of **${t}**` : "your scan"), verb: "is", page: "", why: "Every scan makes the data more useful for everyone using direct binding, so it's really appreciated." },
+            ];
+            const kind = kinds.find((k) => title.startsWith(k.prefix)) || kinds[kinds.length - 1];
+            const rest = title.slice(title.startsWith(kind.prefix) ? kind.prefix.length : 0).trim();
+            const what = kind.what(rest);
+
+            // Device pages for the device files this pull request changed.
+            const files = await github.paginate(github.rest.pulls.listFiles, {
+              ...context.repo,
+              pull_number: pr.number,
+              per_page: 100,
+            });
+            const deviceLinks = files
+              .map((f) => f.filename)
+              .filter((f) => /^data\/[^/]+\/[^/]+\.json$/.test(f) && !/^data\/(binding-reports|network-reports)\//.test(f))
+              .map((f) => `${SITE}d/${f.slice(5, -5)}.html`)
+              .slice(0, 5);
+            const links = kind.page ? [`${SITE}${kind.page}`] : deviceLinks.length ? deviceLinks : [SITE];
+            const where = links.length === 1 ? `You can see it here: ${links[0]}` : `You can see it here:\n${links.map((l) => `- ${l}`).join("\n")}`;
 
             await github.rest.issues.createComment({
               ...context.repo,
@@ -77,9 +101,10 @@ jobs:
               body:
                 `${marker}\n` +
                 `Thank you, @${issue.user.login}! ${what[0].toUpperCase()}${what.slice(1)} ` +
-                `is now in the database (merged in #${pr.number}).\n\n` +
-                `You can browse it here: ${site}\n\n` +
-                `Every scan makes the data more useful for everyone using direct binding, so it's really appreciated.`,
+                `${kind.verb} now in the database (merged in #${pr.number}).\n\n` +
+                `${where}\n\n` +
+                `It may take a few minutes to appear while the site rebuilds.\n\n` +
+                `${kind.why}`,
             });
 
             await closeIssue();
