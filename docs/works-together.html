@@ -6,7 +6,7 @@
 <title>Works together - Zigbee Capabilities</title>
 <meta name="description" content="Zigbee devices owners have bound together, and whether it worked: switches, remotes and sensors controlling lights, relays, plugs and blinds directly, without the hub.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=2026.12.07c">
+<link rel="stylesheet" href="style.css?v=2026.12.09">
 <script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -45,7 +45,7 @@
   <section id="wt-list-section">
     <h2 id="wt-list-heading">Every pair</h2>
     <div class="wt-filters">
-      <input type="search" id="wt-q" class="q-input" placeholder="Includes a device I have, for example ZBMINIR2 or Hue" autocomplete="off" aria-label="Includes a device">
+      <input type="search" id="wt-q" class="q-input" placeholder="A device you have, for example ZBMINIR2 or Hue" autocomplete="off" aria-label="Includes a device">
       <div class="chip-row" role="group" aria-label="Filters">
         <button type="button" class="chip" data-filter="works">Works only</button>
         <button type="button" class="chip" data-filter="direct">Direct</button>
@@ -54,6 +54,7 @@
         <button type="button" class="btn-link" id="wt-clear">Clear all</button>
       </div>
     </div>
+    <div id="wt-suggest" class="chip-row wt-suggest" hidden></div>
     <p class="hint" id="wt-count" aria-live="polite"></p>
     <div id="wt-maker-grid"></div>
     <div id="wt-list" class="wt-list"></div>
@@ -67,7 +68,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="small">Release 2026.12.07c</p>
+    <p class="small">Release 2026.12.09</p>
     <p class="footer-links"><a href="guide.html">Guide</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
     <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
     <p>Built automatically from the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> data every time it changes.</p>
@@ -75,6 +76,6 @@
   </div>
 </footer>
 
-<script type="module" src="works-together.js?v=2026.12.07c"></script>
+<script type="module" src="works-together.js?v=2026.12.09"></script>
 </body>
 </html>

@@ -624,3 +624,18 @@ table.wt-models td { text-align: center; }
 .guide-shot img { display: block; max-width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; box-shadow: 0 1px 4px rgba(0, 0, 0, 0.06); }
 .guide h2 .muted { font-weight: 400; }
 .guide section { scroll-margin-top: 12px; }
+
+/* Worth knowing (device page) and binding setups (1.18.0 reports) */
+.worth-knowing { margin-top: 14px; padding: 10px 14px; border: 1px solid var(--accent-border, var(--border)); border-radius: 10px; background: var(--accent-bg); }
+.worth-knowing h3 { margin: 0 0 4px; font-size: 1em; }
+.worth-knowing ul { margin: 6px 0 0; padding-left: 18px; }
+.setup-block { margin-top: 6px; }
+.setup-block .test-badge { margin-right: 4px; }
+
+/* Works together: one card per pair of models, a line per way they were bound (UAT 14) */
+.wt-mode { border-top: 1px solid var(--border); padding: 8px 0 2px; }
+.wt-mode:first-of-type { border-top: 0; padding-top: 2px; }
+.wt-mode-head { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 2px; }
+.wt-ww { font-weight: 400; }
+.wt-suggest { margin: 6px 0; }
+#wt-list h3 { margin: 18px 0 2px; }

@@ -3,7 +3,7 @@
 // device, as opposed to what its signature declares. Both files are built
 // by the index rebuild; this module only fetches and renders them.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.07c";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.09";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data`;
 export const BEHAVIOUR_URL = `${RAW}/behaviour.json`;
@@ -79,7 +79,7 @@ const MODE_TEXT = {
 export function layerTexts(l) {
   const acc = [l.accepted ? `accepted ${l.accepted}` : "", l.refused ? `refused ${l.refused}` : ""].filter(Boolean).join(" · ");
   const w = l.works || {};
-  const works = [w.yes ? `works ${w.yes}` : "", w.some ? `some of the time ${w.some}` : "", w.no ? `doesn't ${w.no}` : "", w.not_sure ? `not tried ${w.not_sure}` : ""]
+  const works = [w.yes ? `works ${w.yes}` : "", w.some ? `some of the time ${w.some}` : "", w.no ? `doesn't work ${w.no}` : "", w.not_sure ? `not sure ${w.not_sure}` : ""]
     .filter(Boolean)
     .join(" · ");
   return { acc, works };
@@ -123,7 +123,70 @@ function layeredRow(part, mode, l) {
     <div><strong>Works when tried:</strong> ${escapeHtml(works || "nobody has said yet")}</div>
     <div class="muted small">${plural(l.reports || 0, "report")}${homes}${l.seen && l.seen.presses ? `. Lost-binding watching saw ${l.seen.followed} of ${l.seen.presses} presses followed` : ""}.</div>
     ${partners ? `<div class="small"><strong>${part === "binding" ? "Bound to" : "Bound from"}:</strong><ul class="partners">${partners}</ul></div>` : ""}
+    ${setupHtml(l)}
     ${fws ? `<details class="small"><summary>By firmware</summary>${fws}</details>` : ""}</li>`;
+}
+
+/**
+ * What setup the device had when bindings worked or didn't (schema 2
+ * reports, ZHA Bindings Manager 1.18.0+): each setting's results by value,
+ * and where the setting comes from (the quirk ZHA loads for it). Shown as
+ * working with how many homes, not as percentages; "needed" only once a
+ * value has worked in at least 2 homes and another value hasn't.
+ */
+const valueText = (kind, v) => (kind === "on_off" ? (v === "on" ? "On" : v === "off" ? "Off" : v) : v);
+function strengthText(c) {
+  const k = layerKind(c);
+  const homes = c.homes || 0;
+  const where = homes > 1 ? `${homes} homes` : homes === 1 ? "1 home" : plural(c.reports || 0, "report");
+  if (k === "good") return homes > 1 ? `works (${where})` : "worked once";
+  if (k === "warn") return `mixed results (${where})`;
+  if (k === "bad") return c.accepted ? `didn't work (${where})` : `refused (${where})`;
+  if (k === "part") return `accepted, not tried yet (${where})`;
+  return where;
+}
+function quirkSource(names, byQuirk) {
+  const real = Object.keys(names || {}).filter((n) => n !== "none");
+  if (!real.length || Object.keys(names).length !== real.length || real.length > 1) return "";
+  const q = (byQuirk || {})[real[0]] || {};
+  const kind = q.builtin === true ? "built into ZHA, loaded automatically" : q.builtin === false ? "a custom quirk you need to add" : "ZHA";
+  return `from the ${real[0]} quirk (${kind})`;
+}
+export function setupHtml(l) {
+  const settings = Object.entries(l.by_setting || {});
+  const quirks = Object.entries(l.by_quirk || {});
+  if (!settings.length && !quirks.length) return "";
+  const rows = settings.map(([key, st]) => {
+    const vals = Object.entries(st.values || {}).sort((a, b) => (b[1].homes || 0) - (a[1].homes || 0));
+    const kinds = vals.map(([, c]) => layerKind(c));
+    const good = vals.filter(([, c]) => layerKind(c) === "good" && (c.homes || 0) >= 2);
+    const differs = vals.length > 1 && new Set(kinds).size > 1 && kinds.includes("good");
+    const needed = good.length === 1 && vals.some(([v, c]) => v !== good[0][0] && layerKind(c) === "bad");
+    const src = quirkSource(st.quirks, l.by_quirk);
+    const text = vals.map(([v, c]) => `${escapeHtml(valueText(st.kind, v))}: ${escapeHtml(strengthText(c))}`).join(" · ");
+    return {
+      differs,
+      html: `<li>${needed ? `<span class="test-badge test-ok">Needed: ${escapeHtml(st.label)} ${escapeHtml(valueText(st.kind, good[0][0]).toLowerCase())}</span> ` : ""}<strong>${escapeHtml(
+        st.label || key
+      )}</strong>${src ? ` <span class="muted small">${escapeHtml(src)}</span>` : ""}<div class="small">${text}</div></li>`,
+    };
+  });
+  const key = rows.filter((r) => r.differs);
+  const rest = rows.filter((r) => !r.differs);
+  const quirkLine = quirks.length
+    ? `<div class="small"><strong>Quirk:</strong> ${quirks
+        .map(([n, q]) =>
+          escapeHtml(
+            `${n === "none" ? "none" : n}${q.builtin === true ? " (built into ZHA)" : q.builtin === false ? " (custom)" : ""}: ${strengthText(q)}`
+          )
+        )
+        .join(" · ")}</div>`
+    : "";
+  return `<div class="setup-block">
+    ${key.length ? `<div class="small"><strong>What made the difference:</strong><ul class="partners">${key.map((r) => r.html).join("")}</ul></div>` : ""}
+    ${quirkLine}
+    ${rest.length ? `<details class="small"><summary>Settings these devices had (${rest.length})</summary><ul class="partners">${rest.map((r) => r.html).join("")}</ul></details>` : ""}
+  </div>`;
 }
 
 /** Link to the "Works together" page, filtered to this device, when it has partners. */
@@ -131,7 +194,7 @@ function worksWithLink(dev) {
   const any = ["binding", "controlled_by"].some((part) => Object.values(dev[part] || {}).some((b) => Object.keys(b.partners || {}).length));
   if (!any || !dev.model) return "";
   const q = new URLSearchParams({ manufacturer: dev.manufacturer || "", model: dev.model });
-  return `<p class="small"><a href="works-together.html?${escapeHtml(q.toString())}">See every device it's been bound with, side by side</a></p>`;
+  return `<p class="small"><a href="works-together.html?${escapeHtml(q.toString())}">See everything it works with &rarr;</a></p>`;
 }
 
 /** "Tested by users" panel for a device card; empty string when nobody has tested it. */
@@ -220,11 +283,38 @@ export const SOURCE_LABEL = {
 
 const fwList = (list) => list.map((f) => `<code>${escapeHtml(f)}</code>`).join(", ");
 
-/** The firmware story of one issue, in words. */
-export function firmwareStoryHtml(i) {
+const verParts = (v) => {
+  const m = String(v || "").match(/^v?(\d+(?:\.\d+)+)$/);
+  return m ? m[1].split(".").map(Number) : null;
+};
+const olderThan = (a, b) => {
+  const x = verParts(a);
+  const y = verParts(b);
+  if (!x || !y) return false;
+  for (let k = 0; k < Math.max(x.length, y.length); k++) if ((x[k] || 0) !== (y[k] || 0)) return (x[k] || 0) < (y[k] || 0);
+  return false;
+};
+
+/** The firmware story of one issue, in words. On a device page, readFw
+ *  shows a version known only by Home Assistant's number by its name, and
+ *  latestFw (the newest scanned) says when the problem wasn't checked on it. */
+export function firmwareStoryHtml(i, { readFw = null, latestFw = null } = {}) {
+  const fl = readFw
+    ? (list) =>
+        list
+          .map((f) => {
+            const n = readFw(f);
+            return n !== f ? `<code title="${escapeHtml(f)}">${escapeHtml(n)}</code>` : `<code>${escapeHtml(f)}</code>`;
+          })
+          .join(", ")
+    : fwList;
+  return storyParts(i, fl, readFw, latestFw);
+}
+
+function storyParts(i, fl, readFw, latestFw) {
   const parts = [];
   const seen = (i.firmware || []).filter((f) => f.bad > 0).map((f) => f.firmware);
-  if (seen.length) parts.push(`Seen on ${fwList(seen)}.`);
+  if (seen.length) parts.push(`Seen on ${fl(seen)}.`);
   // Results on different firmware usually come from different homes, so a
   // difference is an observation, not proof an update fixed or broke it.
   if (i.fixed_in) {
@@ -242,19 +332,22 @@ export function firmwareStoryHtml(i) {
         "."
     );
   }
-  if (i.mixed && i.mixed.length) parts.push(`Mixed results on ${fwList(i.mixed)}.`);
+  if (i.mixed && i.mixed.length) parts.push(`Mixed results on ${fl(i.mixed)}.`);
   if (i.different_on && i.different_on.length) {
-    parts.push(`A different result on ${fwList(i.different_on)} (these versions can't be put in order, so it isn't clear which is newer).`);
+    parts.push(`A different result on ${fl(i.different_on)} (these versions can't be put in order, so it isn't clear which is newer).`);
   }
   if (!i.fixed_in && i.newer_untested && i.newer_untested.length) {
-    parts.push(`Not checked on newer firmware yet: ${fwList(i.newer_untested)}.`);
+    parts.push(`Not checked on newer firmware yet: ${fl(i.newer_untested)}.`);
+  } else if (!i.fixed_in && latestFw && seen.length) {
+    const named = seen.map((f) => (readFw ? readFw(f) : f));
+    if (named.every((f) => olderThan(f, latestFw))) parts.push(`Not checked on newer firmware yet: <code>${escapeHtml(latestFw)}</code>.`);
   }
   if (i.source === "network") parts.push("Network reports don't record each remote's firmware yet.");
   return parts.join(" ");
 }
 
 /** One issue as a list item; deviceLabel adds the device's name (for the all-issues page). */
-export function issueHtml(i, { deviceLabel = "" } = {}) {
+export function issueHtml(i, { deviceLabel = "", readFw = null, latestFw = null } = {}) {
   const kind = KIND[i.kind] || { label: i.kind, help: "" };
   const strength = i.source === "network" ? "" : i.confirmed ? "seen by 2 or more" : "seen once";
   const evidence = (i.evidence || [])
@@ -270,7 +363,7 @@ export function issueHtml(i, { deviceLabel = "" } = {}) {
     <div class="issue-tags"><span class="issue-kind" title="${escapeHtml(kind.help)}">${escapeHtml(kind.label)}</span>
       <span class="muted">${escapeHtml(SOURCE_LABEL[i.source] || i.source)}${strength ? ` · ${strength}` : ""}</span></div>
     <p>${escapeHtml(i.summary)}</p>
-    <p class="issue-fw">${firmwareStoryHtml(i)}</p>
+    <p class="issue-fw">${firmwareStoryHtml(i, { readFw, latestFw })}</p>
     ${evidence || links ? `<p class="muted small">${evidence ? `Evidence: ${evidence}` : ""}${evidence && links ? " · " : ""}${links ? `More: ${links}` : ""}</p>` : ""}
   </li>`;
 }

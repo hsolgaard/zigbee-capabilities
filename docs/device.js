@@ -1,13 +1,13 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.07c";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.07c";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.07c";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.07c";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=2026.12.07c";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.07c";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml } from "./firmware-updates.js?v=2026.12.07c";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.09";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.09";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.09";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.09";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=2026.12.09";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.09";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=2026.12.09";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -17,7 +17,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=2026.12.07c";
+} from "./evidence.js?v=2026.12.09";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -287,7 +287,7 @@ function render(ctx) {
         <h1>${esc(ctx.manufacturer)} ${esc(ctx.model)}</h1>
         ${typeWords ? `<p class="muted">${esc(typeWords)}</p>` : ""}
         <p class="dev-meta">${ownerRatingHtml(rating) || `<span class="muted">No owner ratings yet</span>`}
-          <span class="muted">${fw.size ? `Firmware seen: ${esc([...fw].join(", "))}` : "Firmware not recorded"}</span></p>
+          <span class="muted"${ctx.fwReadFrom && ctx.fwReadFrom.length && ctx.fwRule ? ` title="${esc(`Read from the number (${ctx.fwReadFrom.join(", ")}): ${ctx.fwRule.pairs} scans of this maker's devices that recorded both show its versions are numbered this way.`)}"` : ""}>${fw.size ? `Firmware seen: ${esc([...fw].join(", "))}` : "Firmware not recorded"}</span></p>
       </div>
     </header>
 
@@ -354,7 +354,8 @@ function render(ctx) {
 
     <section id="problems">
       <h2>Observed problems</h2>
-      ${ctx.issues.length ? `<ul class="issue-list">${ctx.issues.map((i) => issueHtml(i)).join("")}</ul><p class="small"><a href="insights.html#${esc(ctx.key)}">See this device in Real-world insights</a></p>` : `<p class="muted">Nobody has reported a problem. That doesn't mean there are none.</p>`}
+      ${ctx.issues.length ? `<ul class="issue-list">${ctx.issues.map((i) => issueHtml(i, { readFw: ctx.readFw, latestFw: ctx.latestFw })).join("")}</ul><p class="small"><a href="insights.html#${esc(ctx.key)}">See this device in Real-world insights</a></p>` : `<p class="muted">Nobody has reported a problem. That doesn't mean there are none.</p>`}
+      ${worthKnowingHtml(ctx.answerDoc, ctx.Q)}
     </section>
 
     <section id="links">
@@ -409,8 +410,8 @@ async function init() {
     $("device-body").innerHTML = `<p class="muted">Couldn't load the database (${esc(e.message || e)}). Try reloading.</p>`;
     return;
   }
-  const entries = index.filter((e) => e.manufacturer_slug === slugify(manufacturer) && e.model_slug === slugify(model));
-  const [Q, answersAll, behaviourAll, known, z2m] = await Promise.all([
+  let entries = index.filter((e) => e.manufacturer_slug === slugify(manufacturer) && e.model_slug === slugify(model));
+  const [Q, answersAll, behaviourAll, known, z2m, formats] = await Promise.all([
     fetchQuestions().catch(() => null),
     fetchAnswersDoc().catch(() => ({})),
     fetchBehaviour().catch(() => ({})),
@@ -418,7 +419,27 @@ async function init() {
     fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/z2m-features.json`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null),
+    fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/firmware-formats.json`, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null),
   ]);
+  // A version still known only by Home Assistant's number (0x00001100) is
+  // shown by name (1.1.0) where every scan of this maker's devices that
+  // recorded both says that's how it numbers them (data/firmware-formats.json).
+  const maker = (entries[0] || {}).manufacturer || manufacturer;
+  const readFw = (f) => {
+    const n = /^0x/i.test(String(f || "")) ? fileVersionInt(f) : null;
+    return (n != null && formatName(formats, maker, n)) || f;
+  };
+  const readKeys = (o) => (o && typeof o === "object" ? Object.fromEntries(Object.entries(o).map(([k, v]) => [readFw(k), v])) : o);
+  const readFrom = new Set();
+  entries = entries.map((e) => {
+    const name = readFw(e.firmware);
+    if (name === e.firmware) return e;
+    readFrom.add(`${name} = ${e.firmware}`);
+    return { ...e, firmware: name, firmware_number: e.firmware };
+  });
+  if (answersAll[key] && answersAll[key].by_firmware) answersAll[key] = { ...answersAll[key], by_firmware: readKeys(answersAll[key].by_firmware) };
   const answerDoc = answersAll[key] || null;
   const behaviour = behaviourAll[key] || null;
   if (!entries.length && !answerDoc && !behaviour) {
@@ -434,8 +455,48 @@ async function init() {
   ctx.issues = ((known.devices || {})[key] || {}).issues || [];
   ctx.references = (entries[0] || {}).references || null;
   ctx.z2m = z2m;
+  ctx.fwReadFrom = [...readFrom];
+  ctx.fwRule = formats && formats[slugify(maker)];
+  ctx.readFw = readFw;
   render(ctx);
   fixRelativeLinks(body);
 }
 
 init();
+/**
+ * "Worth knowing": not faults, but behaviour that changes how a device works
+ * in practice, from owners' answers. Any answer option in questions.json can
+ * carry a worth_knowing sentence; this shows each one owners picked, with
+ * how many said so and on which firmware. Nothing here is hand-written per
+ * device.
+ */
+function worthKnowingHtml(doc, Q) {
+  if (!doc || !Q || !Array.isArray(Q.questions)) return "";
+  const notes = new Map();
+  for (const q of Q.questions)
+    for (const a of q.answers || []) if (a.worth_knowing) notes.set(`${q.id}|${a.id}`, { text: a.worth_knowing, count: 0, fws: new Set() });
+  if (!notes.size) return "";
+  for (const [fw, f] of Object.entries(doc.by_firmware || {}))
+    for (const u of Object.values(f.by_use || {}))
+      for (const [qid, counts] of Object.entries(u.answers || {}))
+        for (const [aid, n] of Object.entries(counts || {})) {
+          const note = notes.get(`${qid}|${aid}`);
+          if (note && n > 0) {
+            note.count += n;
+            if (fw && fw !== "unknown") note.fws.add(fw);
+          }
+        }
+  const found = [...notes.values()].filter((n) => n.count > 0).sort((a, b) => b.count - a.count);
+  if (!found.length) return "";
+  return `<div class="worth-knowing"><h3>Worth knowing</h3>
+    <p class="small muted">Not faults: how it behaves in practice, from owners' answers.</p>
+    <ul>${found
+      .map(
+        (n) =>
+          `<li>${esc(n.text)} <span class="muted small">${n.count === 1 ? "1 owner said so" : `${n.count} owners said so`}${
+            n.fws.size ? `, on firmware ${esc([...n.fws].join(", "))}` : ""
+          }.</span></li>`
+      )
+      .join("")}</ul></div>`;
+}
+

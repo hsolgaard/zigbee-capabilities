@@ -1,10 +1,10 @@
 // What a device can do, as rows of "the device says" next to "tested in
 // homes". Shared by the device page, the explorer and the manufacturer page,
 // so every view says the same thing.
-import { capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.07c";
-import { powerSourceEvidence } from "./capexplorer.js?v=2026.12.07c";
-import { RESULT_LABEL } from "./issues-data.js?v=2026.12.07c";
-import { escapeHtml as esc } from "./evidence.js?v=2026.12.07c";
+import { capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.09";
+import { powerSourceEvidence } from "./capexplorer.js?v=2026.12.09";
+import { RESULT_LABEL } from "./issues-data.js?v=2026.12.09";
+import { escapeHtml as esc } from "./evidence.js?v=2026.12.09";
 
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 const SCAN_HOW = "Recorded in community scans of the device.";
@@ -90,6 +90,48 @@ function fromAnswers(ctx, qid) {
   };
 }
 
+// ---- Firmware a result was found on ----
+// A result found only on firmware older than the newest one scanned says so
+// in its chip ("Didn't work on 1.0.8"), and a bad one isn't shown as red:
+// the current firmware hasn't been tried.
+
+function verParts(v) {
+  const m = String(v || "").match(/^v?(\d+(?:\.\d+)+)$/);
+  return m ? m[1].split(".").map(Number) : null;
+}
+export function cmpVersion(a, b) {
+  const x = verParts(a);
+  const y = verParts(b);
+  if (!x || !y) return null;
+  for (let i = 0; i < Math.max(x.length, y.length); i++) {
+    const d = (x[i] || 0) - (y[i] || 0);
+    if (d) return d < 0 ? -1 : 1;
+  }
+  return 0;
+}
+/** The newest firmware among the scans, when versions can be compared. */
+export function newestFirmware(entries) {
+  const list = [...new Set((entries || []).map((e) => e.firmware).filter((f) => verParts(f)))];
+  return list.sort((a, b) => cmpVersion(b, a))[0] || null;
+}
+/** Firmware names a result was found on, and whether all are older than the newest scanned. */
+function firmwareOf(ctx, byFirmware) {
+  const read = ctx.readFw || ((f) => f);
+  const fws = [...new Set(Object.keys(byFirmware || {}).map(read))];
+  const latest = ctx.latestFw;
+  const olderOnly = !!latest && fws.length > 0 && fws.every((f) => cmpVersion(f, latest) === -1);
+  return { fws, latest, olderOnly };
+}
+function onOlder(r, fw) {
+  if (!fw.olderOnly) return r;
+  return {
+    ...r,
+    kind: r.kind === "bad" || r.kind === "warn" ? "part" : r.kind,
+    chip: `${r.chip} on ${fw.fws.join(", ")}`,
+    text: `${r.text}. Not tried on ${fw.latest} yet`,
+  };
+}
+
 /** Tested-in-homes result from binding tests, or null. */
 function fromTests(ctx, key) {
   const b = ctx.behaviour && ctx.behaviour[key];
@@ -98,13 +140,16 @@ function fromTests(ctx, key) {
   const works = b.counts.works || 0;
   const kind = works === total ? "good" : works ? "warn" : "bad";
   const top = works === total ? "Works" : works ? "Mixed results" : RESULT_LABEL[Object.keys(b.counts)[0]] || "Didn't work";
-  const fws = Object.keys(b.by_firmware || {});
-  return {
-    kind,
-    chip: top.charAt(0).toUpperCase() + top.slice(1),
-    text: `${plural(total, "binding test")}${fws.length ? `, firmware ${fws.join(", ")}` : ""}`,
-    how: `Binding tests: ${Object.entries(b.counts).map(([r, n]) => `${RESULT_LABEL[r] || r} ${n}`).join(", ")}.`,
-  };
+  const fw = firmwareOf(ctx, b.by_firmware);
+  return onOlder(
+    {
+      kind,
+      chip: top.charAt(0).toUpperCase() + top.slice(1),
+      text: `${plural(total, "binding test")}${fw.fws.length ? `, firmware ${fw.fws.join(", ")}` : ""}`,
+      how: `Binding tests: ${Object.entries(b.counts).map(([r, n]) => `${RESULT_LABEL[r] || r} ${n}`).join(", ")}.`,
+    },
+    fw
+  );
 }
 
 /** Tested-in-homes result from binding results in layers (1.17.0), or null.
@@ -117,18 +162,34 @@ function fromLayers(ctx, part, mode) {
   const kind = !l.accepted && l.refused ? "bad" : tried ? (w.yes === tried && !l.refused ? "good" : w.yes || w.some ? "warn" : "bad") : "part";
   const chip = kind === "good" ? "Works" : kind === "warn" ? "Mixed results" : kind === "bad" ? (tried ? "Didn't work" : "Refused") : "Accepted, not tried";
   const homes = l.homes ? `, ${plural(l.homes, "home")}` : "";
-  return {
-    kind,
-    chip,
-    text: `${plural(l.reports || 0, "binding report")}${homes}`,
-    how: `Accepted by the device ${l.accepted || 0}, refused ${l.refused || 0}. When tried: works ${w.yes || 0}, some of the time ${w.some || 0}, doesn't ${w.no || 0}.`,
-  };
+  const fw = firmwareOf(ctx, l.by_firmware);
+  const role = part === "binding" ? "With this device as the switch" : "With this device being switched by another";
+  const perFw =
+    fw.fws.length > 1
+      ? ` By firmware: ${Object.entries(l.by_firmware)
+          .map(([f, x]) => {
+            const xw = x.works || {};
+            return `${(ctx.readFw || ((v) => v))(f)}: works ${xw.yes || 0}, doesn't ${xw.no || 0}`;
+          })
+          .join("; ")}.`
+      : "";
+  return onOlder(
+    {
+      kind,
+      chip,
+      text: `${mode === "group" ? "Through a group: " : ""}${plural(l.reports || 0, "binding report")}${homes}${fw.fws.length ? `, firmware ${fw.fws.join(", ")}` : ""}`,
+      how: `${role}: accepted by the device ${l.accepted || 0}, refused ${l.refused || 0}. When tried: works ${w.yes || 0}, some of the time ${w.some || 0}, doesn't ${w.no || 0}.${perFw}`,
+    },
+    fw
+  );
 }
 
 function combineTested(...results) {
   const got = results.filter(Boolean);
   if (!got.length) return { kind: "none", chip: "Not tested yet", text: "Nobody has tried this yet.", how: "", untested: true };
-  const order = { bad: 0, warn: 1, part: 1.5, good: 2, none: 3 };
+  // A result nobody tried, or one only from older firmware, never outranks
+  // what people found working.
+  const order = { bad: 0, warn: 1, good: 2, part: 2.5, none: 3 };
   const lead = got.slice().sort((a, b) => order[a.kind] - order[b.kind])[0];
   return { kind: lead.kind, chip: lead.chip, text: got.map((g) => g.text).join(" · "), how: got.map((g) => g.how).join(" ") };
 }
@@ -171,7 +232,10 @@ export function buildRows(ctx) {
   const add = (r) => r && rows.push(r);
   const isController = endpointsWith(ctx.entries, "out_clusters", "0x0006").length > 0;
 
-  add(sendsRow(ctx, "0x0006", "Switch other lights directly, even with Home Assistant off", () =>
+  // A device with its own relay that also sends On/Off controls others from
+  // its own switch input, not as a remote does.
+  const ownLoad = endpointsWith(ctx.entries, "in_clusters", "0x0006").length > 0;
+  add(sendsRow(ctx, "0x0006", ownLoad ? "Control other devices from its own switch input, even with Home Assistant off" : "Switch other lights directly, even with Home Assistant off", () =>
     combineTested(fromLayers(ctx, "binding", "direct") || fromTests(ctx, "direct_binding"), fromAnswers(ctx, "direct_control"))));
   add(sendsRow(ctx, "0x0008", "Dim other lights directly", () => combineTested(fromAnswers(ctx, "hold_to_dim"))));
   if (isController) {
@@ -192,7 +256,7 @@ export function buildRows(ctx) {
   add(sendsRow(ctx, "0x0005", "Recall scenes"));
   add(sendsRow(ctx, "0x0102", "Open or close blinds directly"));
 
-  add(receivesRow(ctx, "0x0006", "Can be switched on and off", () =>
+  add(receivesRow(ctx, "0x0006", "Can be switched on and off, by Home Assistant or another device", () =>
     combineTested(fromLayers(ctx, "controlled_by", "direct"), fromLayers(ctx, "controlled_by", "group"), fromAnswers(ctx, "responds_to_bindings"))));
   add(receivesRow(ctx, "0x0008", "Can be dimmed"));
   add(receivesRow(ctx, "0x0300", "Colour or colour temperature can be changed", () => combineTested(fromAnswers(ctx, "remembers_colour"))));
@@ -266,6 +330,8 @@ export function makeCtx({ manufacturer, model, entries, answerDoc, behaviour, Q 
     isRemote,
     buttonCount: outOnOff.length,
     typeLabel: deviceType(entries, power, answerDoc),
+    latestFw: newestFirmware(entries),
+    readFw: (f) => f,
   };
 }
 
