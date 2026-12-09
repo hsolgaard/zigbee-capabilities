@@ -441,7 +441,7 @@
           }
         }
       },
-      "last_reported": "2026-12-09T11:15:56Z",
+      "last_reported": "2026-12-09T20:07:06Z",
       "homes": 0
     },
     "binding": {
@@ -510,9 +510,9 @@
           "not_sure": 0
         },
         "seen": {
-          "presses": 42,
-          "followed": 18,
-          "missed": 2
+          "presses": 21,
+          "followed": 9,
+          "missed": 1
         },
         "reports": 4,
         "homes": 1,
@@ -527,9 +527,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 42,
-              "followed": 18,
-              "missed": 2
+              "presses": 21,
+              "followed": 9,
+              "missed": 1
             }
           }
         },
@@ -544,14 +544,33 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 42,
-              "followed": 18,
-              "missed": 2
+              "presses": 21,
+              "followed": 9,
+              "missed": 1
             }
           }
         },
         "by_setting": {},
-        "by_quirk": {},
+        "by_quirk": {
+          "twobtnremote": {
+            "builtin": true,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 2,
+            "homes": 1
+          }
+        },
         "partners": {
           "sonoff/zbminir2": {
             "manufacturer": "SONOFF",
@@ -566,13 +585,13 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 42,
-              "followed": 18,
-              "missed": 2
+              "presses": 21,
+              "followed": 9,
+              "missed": 1
             }
           }
         },
-        "last_reported": "2026-12-09T11:15:56Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       }
     }
   },
@@ -2027,15 +2046,15 @@
         "accepted": 1,
         "refused": 0,
         "works": {
-          "yes": 0,
+          "yes": 1,
           "some": 0,
-          "no": 1,
+          "no": 0,
           "not_sure": 0
         },
         "seen": {
-          "presses": 26,
+          "presses": 0,
           "followed": 0,
-          "missed": 26
+          "missed": 0
         },
         "reports": 1,
         "homes": 1,
@@ -2044,15 +2063,15 @@
             "accepted": 1,
             "refused": 0,
             "works": {
-              "yes": 0,
+              "yes": 1,
               "some": 0,
-              "no": 1,
+              "no": 0,
               "not_sure": 0
             },
             "seen": {
-              "presses": 26,
+              "presses": 0,
               "followed": 0,
-              "missed": 26
+              "missed": 0
             }
           }
         },
@@ -2061,20 +2080,66 @@
             "accepted": 1,
             "refused": 0,
             "works": {
-              "yes": 0,
+              "yes": 1,
               "some": 0,
-              "no": 1,
+              "no": 0,
               "not_sure": 0
             },
             "seen": {
-              "presses": 26,
+              "presses": 0,
               "followed": 0,
-              "missed": 26
+              "missed": 0
             }
           }
         },
-        "by_setting": {},
-        "by_quirk": {},
+        "by_setting": {
+          "remote_mode": {
+            "label": "Remote mode",
+            "kind": "choice",
+            "quirks": {
+              "repenic_rs_r03azg": 1
+            },
+            "values": {
+              "Load": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            }
+          }
+        },
+        "by_quirk": {
+          "repenic_rs_r03azg": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
         "partners": {
           "sonoff/zbm5-2c-80-86": {
             "manufacturer": "SONOFF",
@@ -2083,19 +2148,19 @@
             "accepted": 1,
             "refused": 0,
             "works": {
-              "yes": 0,
+              "yes": 1,
               "some": 0,
-              "no": 1,
+              "no": 0,
               "not_sure": 0
             },
             "seen": {
-              "presses": 26,
+              "presses": 0,
               "followed": 0,
-              "missed": 26
+              "missed": 0
             }
           }
         },
-        "last_reported": "2026-12-07T22:48:58Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       },
       "group": {
         "accepted": 1,
@@ -2351,9 +2416,9 @@
           "not_sure": 2
         },
         "seen": {
-          "presses": 6,
+          "presses": 0,
           "followed": 0,
-          "missed": 6
+          "missed": 0
         },
         "reports": 2,
         "homes": 1,
@@ -2368,9 +2433,9 @@
               "not_sure": 2
             },
             "seen": {
-              "presses": 6,
+              "presses": 0,
               "followed": 0,
-              "missed": 6
+              "missed": 0
             }
           }
         },
@@ -2385,14 +2450,112 @@
               "not_sure": 2
             },
             "seen": {
-              "presses": 6,
+              "presses": 0,
               "followed": 0,
-              "missed": 6
+              "missed": 0
             }
           }
         },
-        "by_setting": {},
-        "by_quirk": {},
+        "by_setting": {
+          "detach_relay": {
+            "label": "Detach relay",
+            "kind": "choice",
+            "quirks": {
+              "mini_zb2gs": 1
+            },
+            "values": {
+              "All channels disabled": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 0,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 1
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            }
+          },
+          "external_trigger_mode": {
+            "label": "External trigger mode",
+            "kind": "choice",
+            "quirks": {
+              "mini_zb2gs": 2
+            },
+            "values": {
+              "Edge trigger": {
+                "accepted": 2,
+                "refused": 0,
+                "works": {
+                  "yes": 0,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 2
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 2,
+                "homes": 1
+              }
+            }
+          },
+          "start_up_on_off": {
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "quirks": {
+              "mini_zb2gs": 2
+            },
+            "values": {
+              "Off": {
+                "accepted": 2,
+                "refused": 0,
+                "works": {
+                  "yes": 0,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 2
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 2,
+                "homes": 1
+              }
+            }
+          }
+        },
+        "by_quirk": {
+          "mini_zb2gs": {
+            "builtin": null,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 2
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 2,
+            "homes": 1
+          }
+        },
         "partners": {
           "sonoff/zbm5-3c-80-86": {
             "manufacturer": "SONOFF",
@@ -2407,13 +2570,13 @@
               "not_sure": 2
             },
             "seen": {
-              "presses": 6,
+              "presses": 0,
               "followed": 0,
-              "missed": 6
+              "missed": 0
             }
           }
         },
-        "last_reported": "2026-12-07T22:48:58Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       }
     }
   },
@@ -2431,9 +2594,9 @@
           "not_sure": 0
         },
         "seen": {
-          "presses": 909,
-          "followed": 905,
-          "missed": 4
+          "presses": 441,
+          "followed": 439,
+          "missed": 2
         },
         "reports": 8,
         "homes": 1,
@@ -2448,9 +2611,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 909,
-              "followed": 905,
-              "missed": 4
+              "presses": 441,
+              "followed": 439,
+              "missed": 2
             }
           }
         },
@@ -2465,9 +2628,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 909,
-              "followed": 905,
-              "missed": 4
+              "presses": 441,
+              "followed": 439,
+              "missed": 2
             }
           },
           "0x0006,0x0008": {
@@ -2486,8 +2649,54 @@
             }
           }
         },
-        "by_setting": {},
-        "by_quirk": {},
+        "by_setting": {
+          "start_up_on_off": {
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "quirks": {
+              "none": 6
+            },
+            "values": {
+              "PreviousValue": {
+                "accepted": 6,
+                "refused": 0,
+                "works": {
+                  "yes": 6,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 6,
+                "homes": 1
+              }
+            }
+          }
+        },
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 6,
+            "refused": 0,
+            "works": {
+              "yes": 6,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 6,
+            "homes": 1
+          }
+        },
         "partners": {
           "sonoff/zbm5-2c-80-86": {
             "manufacturer": "SONOFF",
@@ -2502,9 +2711,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 909,
-              "followed": 905,
-              "missed": 4
+              "presses": 441,
+              "followed": 439,
+              "missed": 2
             }
           },
           "sonoff/snzb-01m": {
@@ -2526,7 +2735,7 @@
             }
           }
         },
-        "last_reported": "2026-12-09T11:15:56Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       }
     }
   },
@@ -2668,7 +2877,7 @@
           }
         }
       },
-      "last_reported": "2026-12-09T11:15:56Z",
+      "last_reported": "2026-12-09T20:07:06Z",
       "homes": 0
     },
     "binding": {
@@ -2793,7 +3002,26 @@
           }
         },
         "by_setting": {},
-        "by_quirk": {},
+        "by_quirk": {
+          "snzb01m": {
+            "builtin": true,
+            "accepted": 9,
+            "refused": 0,
+            "works": {
+              "yes": 9,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 9,
+            "homes": 1
+          }
+        },
         "partners": {
           "sonoff/mini-zbdim": {
             "manufacturer": "SONOFF",
@@ -2832,7 +3060,7 @@
             }
           }
         },
-        "last_reported": "2026-12-09T11:15:56Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       }
     }
   },
@@ -2860,7 +3088,7 @@
           }
         }
       },
-      "last_reported": "2026-12-09T11:15:56Z",
+      "last_reported": "2026-12-09T20:07:06Z",
       "homes": 0
     },
     "binding": {
@@ -2874,9 +3102,9 @@
           "not_sure": 0
         },
         "seen": {
-          "presses": 71,
-          "followed": 62,
-          "missed": 9
+          "presses": 15,
+          "followed": 14,
+          "missed": 1
         },
         "reports": 5,
         "homes": 1,
@@ -2891,9 +3119,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 71,
-              "followed": 62,
-              "missed": 9
+              "presses": 15,
+              "followed": 14,
+              "missed": 1
             }
           }
         },
@@ -2908,14 +3136,86 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 71,
-              "followed": 62,
-              "missed": 9
+              "presses": 15,
+              "followed": 14,
+              "missed": 1
             }
           }
         },
-        "by_setting": {},
-        "by_quirk": {},
+        "by_setting": {
+          "detach_relay_id": {
+            "label": "Detach relay",
+            "kind": "on_off",
+            "quirks": {
+              "zbm5": 3
+            },
+            "values": {
+              "on": {
+                "accepted": 3,
+                "refused": 0,
+                "works": {
+                  "yes": 3,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 3,
+                "homes": 1
+              }
+            }
+          },
+          "start_up_on_off": {
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "quirks": {
+              "zbm5": 3
+            },
+            "values": {
+              "Off": {
+                "accepted": 3,
+                "refused": 0,
+                "works": {
+                  "yes": 3,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 3,
+                "homes": 1
+              }
+            }
+          }
+        },
+        "by_quirk": {
+          "zbm5": {
+            "builtin": null,
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 3,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 3,
+            "homes": 1
+          }
+        },
         "partners": {
           "sonoff/zbminil2": {
             "manufacturer": "SONOFF",
@@ -2930,9 +3230,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 30,
-              "followed": 29,
-              "missed": 1
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
             }
           },
           "sonoff/zbminir2": {
@@ -2948,9 +3248,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 33,
-              "followed": 31,
-              "missed": 2
+              "presses": 15,
+              "followed": 14,
+              "missed": 1
             }
           },
           "sonoff/s60zbtpg": {
@@ -2984,13 +3284,13 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 8,
-              "followed": 2,
-              "missed": 6
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
             }
           }
         },
-        "last_reported": "2026-12-09T11:15:56Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       }
     }
   },
@@ -3029,36 +3329,32 @@
     },
     "direct_binding": {
       "counts": {
-        "works": 9,
-        "stored_ignored": 1
+        "works": 10
       },
       "by_firmware": {
         "0x00001006": {
           "works": 4
         },
         "0x00001100": {
-          "stored_ignored": 1,
-          "works": 5
+          "works": 6
         }
       },
       "by_clusters": {
         "0x0006": {
           "counts": {
-            "works": 9,
-            "stored_ignored": 1
+            "works": 10
           },
           "by_firmware": {
             "0x00001006": {
               "works": 4
             },
             "0x00001100": {
-              "stored_ignored": 1,
-              "works": 5
+              "works": 6
             }
           }
         }
       },
-      "last_reported": "2026-12-09T11:15:56Z",
+      "last_reported": "2026-12-09T20:07:06Z",
       "homes": 0
     },
     "binding": {
@@ -3155,15 +3451,15 @@
         "accepted": 10,
         "refused": 0,
         "works": {
-          "yes": 9,
+          "yes": 10,
           "some": 0,
-          "no": 1,
+          "no": 0,
           "not_sure": 0
         },
         "seen": {
-          "presses": 1460,
-          "followed": 1430,
-          "missed": 30
+          "presses": 696,
+          "followed": 694,
+          "missed": 2
         },
         "reports": 10,
         "homes": 1,
@@ -3187,15 +3483,15 @@
             "accepted": 6,
             "refused": 0,
             "works": {
-              "yes": 5,
+              "yes": 6,
               "some": 0,
-              "no": 1,
+              "no": 0,
               "not_sure": 0
             },
             "seen": {
-              "presses": 764,
-              "followed": 736,
-              "missed": 28
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
             }
           }
         },
@@ -3204,20 +3500,92 @@
             "accepted": 10,
             "refused": 0,
             "works": {
-              "yes": 9,
+              "yes": 10,
               "some": 0,
-              "no": 1,
+              "no": 0,
               "not_sure": 0
             },
             "seen": {
-              "presses": 1460,
-              "followed": 1430,
-              "missed": 30
+              "presses": 696,
+              "followed": 694,
+              "missed": 2
             }
           }
         },
-        "by_setting": {},
-        "by_quirk": {},
+        "by_setting": {
+          "start_up_on_off": {
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "quirks": {
+              "zbm5": 6
+            },
+            "values": {
+              "Off": {
+                "accepted": 6,
+                "refused": 0,
+                "works": {
+                  "yes": 6,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 6,
+                "homes": 1
+              }
+            }
+          },
+          "detach_relay_id": {
+            "label": "Detach relay",
+            "kind": "on_off",
+            "quirks": {
+              "zbm5": 3
+            },
+            "values": {
+              "on": {
+                "accepted": 3,
+                "refused": 0,
+                "works": {
+                  "yes": 3,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 3,
+                "homes": 1
+              }
+            }
+          }
+        },
+        "by_quirk": {
+          "zbm5": {
+            "builtin": null,
+            "accepted": 6,
+            "refused": 0,
+            "works": {
+              "yes": 6,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 6,
+            "homes": 1
+          }
+        },
         "partners": {
           "sonoff/mini-zbdim": {
             "manufacturer": "SONOFF",
@@ -3232,9 +3600,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 909,
-              "followed": 905,
-              "missed": 4
+              "presses": 441,
+              "followed": 439,
+              "missed": 2
             }
           },
           "sonoff/zbm5-2c-80-86": {
@@ -3250,8 +3618,8 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 525,
-              "followed": 525,
+              "presses": 255,
+              "followed": 255,
               "missed": 0
             }
           },
@@ -3262,19 +3630,19 @@
             "accepted": 1,
             "refused": 0,
             "works": {
-              "yes": 0,
+              "yes": 1,
               "some": 0,
-              "no": 1,
+              "no": 0,
               "not_sure": 0
             },
             "seen": {
-              "presses": 26,
+              "presses": 0,
               "followed": 0,
-              "missed": 26
+              "missed": 0
             }
           }
         },
-        "last_reported": "2026-12-09T11:15:56Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       }
     },
     "controlled_by": {
@@ -3288,9 +3656,9 @@
           "not_sure": 0
         },
         "seen": {
-          "presses": 701,
-          "followed": 695,
-          "missed": 6
+          "presses": 338,
+          "followed": 338,
+          "missed": 0
         },
         "reports": 8,
         "homes": 1,
@@ -3320,9 +3688,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 363,
-              "followed": 357,
-              "missed": 6
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
             }
           }
         },
@@ -3337,14 +3705,86 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 701,
-              "followed": 695,
-              "missed": 6
+              "presses": 338,
+              "followed": 338,
+              "missed": 0
             }
           }
         },
-        "by_setting": {},
-        "by_quirk": {},
+        "by_setting": {
+          "start_up_on_off": {
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "quirks": {
+              "zbm5": 5
+            },
+            "values": {
+              "Off": {
+                "accepted": 5,
+                "refused": 0,
+                "works": {
+                  "yes": 5,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 5,
+                "homes": 1
+              }
+            }
+          },
+          "detach_relay_id": {
+            "label": "Detach relay",
+            "kind": "on_off",
+            "quirks": {
+              "zbm5": 3
+            },
+            "values": {
+              "on": {
+                "accepted": 3,
+                "refused": 0,
+                "works": {
+                  "yes": 3,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 3,
+                "homes": 1
+              }
+            }
+          }
+        },
+        "by_quirk": {
+          "zbm5": {
+            "builtin": null,
+            "accepted": 5,
+            "refused": 0,
+            "works": {
+              "yes": 5,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 5,
+            "homes": 1
+          }
+        },
         "partners": {
           "sonoff/zbm5-2c-80-86": {
             "manufacturer": "SONOFF",
@@ -3359,8 +3799,8 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 525,
-              "followed": 525,
+              "presses": 255,
+              "followed": 255,
               "missed": 0
             }
           },
@@ -3377,8 +3817,8 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 168,
-              "followed": 168,
+              "presses": 83,
+              "followed": 83,
               "missed": 0
             }
           },
@@ -3395,13 +3835,13 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 8,
-              "followed": 2,
-              "missed": 6
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
             }
           }
         },
-        "last_reported": "2026-12-09T11:15:56Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       }
     }
   },
@@ -3429,7 +3869,7 @@
           }
         }
       },
-      "last_reported": "2026-12-09T19:13:02Z",
+      "last_reported": "2026-12-09T20:07:06Z",
       "homes": 0
     },
     "binding": {
@@ -3443,9 +3883,9 @@
           "not_sure": 2
         },
         "seen": {
-          "presses": 532,
-          "followed": 422,
-          "missed": 110
+          "presses": 108,
+          "followed": 107,
+          "missed": 1
         },
         "reports": 14,
         "homes": 1,
@@ -3460,9 +3900,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 526,
-              "followed": 422,
-              "missed": 104
+              "presses": 108,
+              "followed": 107,
+              "missed": 1
             }
           },
           "1.0.6": {
@@ -3475,9 +3915,9 @@
               "not_sure": 2
             },
             "seen": {
-              "presses": 6,
+              "presses": 0,
               "followed": 0,
-              "missed": 6
+              "missed": 0
             }
           }
         },
@@ -3492,9 +3932,9 @@
               "not_sure": 2
             },
             "seen": {
-              "presses": 532,
-              "followed": 422,
-              "missed": 110
+              "presses": 108,
+              "followed": 107,
+              "missed": 1
             }
           }
         },
@@ -3503,14 +3943,31 @@
             "label": "Power-on behaviour",
             "kind": "choice",
             "quirks": {
-              "zbm5": 1
+              "zbm5": 9
             },
             "values": {
-              "PreviousValue": {
-                "accepted": 1,
+              "Off": {
+                "accepted": 7,
                 "refused": 0,
                 "works": {
-                  "yes": 1,
+                  "yes": 7,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 7,
+                "homes": 1
+              },
+              "PreviousValue": {
+                "accepted": 2,
+                "refused": 0,
+                "works": {
+                  "yes": 2,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -3520,7 +3977,33 @@
                   "followed": 3,
                   "missed": 0
                 },
-                "reports": 1,
+                "reports": 2,
+                "homes": 1
+              }
+            }
+          },
+          "detach_relay_id": {
+            "label": "Detach relay",
+            "kind": "on_off",
+            "quirks": {
+              "zbm5": 3
+            },
+            "values": {
+              "on": {
+                "accepted": 3,
+                "refused": 0,
+                "works": {
+                  "yes": 3,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 3,
                 "homes": 1
               }
             }
@@ -3529,20 +4012,20 @@
         "by_quirk": {
           "zbm5": {
             "builtin": null,
-            "accepted": 1,
+            "accepted": 11,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 9,
               "some": 0,
               "no": 0,
-              "not_sure": 0
+              "not_sure": 2
             },
             "seen": {
               "presses": 3,
               "followed": 3,
               "missed": 0
             },
-            "reports": 1,
+            "reports": 11,
             "homes": 1
           }
         },
@@ -3560,9 +4043,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 94,
-              "followed": 52,
-              "missed": 42
+              "presses": 25,
+              "followed": 24,
+              "missed": 1
             }
           },
           "sonoff/zbminil2": {
@@ -3578,9 +4061,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 209,
-              "followed": 202,
-              "missed": 7
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
             }
           },
           "sonoff/zbm5-3c-80-86": {
@@ -3596,9 +4079,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 55,
+              "presses": 0,
               "followed": 0,
-              "missed": 55
+              "missed": 0
             }
           },
           "sonoff/zbm5-2c-80-86": {
@@ -3614,8 +4097,8 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 168,
-              "followed": 168,
+              "presses": 83,
+              "followed": 83,
               "missed": 0
             }
           },
@@ -3632,13 +4115,13 @@
               "not_sure": 2
             },
             "seen": {
-              "presses": 6,
+              "presses": 0,
               "followed": 0,
-              "missed": 6
+              "missed": 0
             }
           }
         },
-        "last_reported": "2026-12-09T19:13:02Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       },
       "group": {
         "accepted": 1,
@@ -3691,7 +4174,26 @@
           }
         },
         "by_setting": {},
-        "by_quirk": {},
+        "by_quirk": {
+          "zbm5": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 1
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
         "partners": {
           "sonoff/zbminir2": {
             "manufacturer": "SONOFF",
@@ -3712,7 +4214,7 @@
             }
           }
         },
-        "last_reported": "2026-12-07T22:48:58Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       }
     },
     "controlled_by": {
@@ -3726,9 +4228,9 @@
           "not_sure": 0
         },
         "seen": {
-          "presses": 55,
+          "presses": 0,
           "followed": 0,
-          "missed": 55
+          "missed": 0
         },
         "reports": 1,
         "homes": 1,
@@ -3743,9 +4245,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 55,
+              "presses": 0,
               "followed": 0,
-              "missed": 55
+              "missed": 0
             }
           }
         },
@@ -3760,14 +4262,86 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 55,
+              "presses": 0,
               "followed": 0,
-              "missed": 55
+              "missed": 0
             }
           }
         },
-        "by_setting": {},
-        "by_quirk": {},
+        "by_setting": {
+          "detach_relay_id": {
+            "label": "Detach relay",
+            "kind": "on_off",
+            "quirks": {
+              "zbm5": 1
+            },
+            "values": {
+              "on": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            }
+          },
+          "start_up_on_off": {
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "quirks": {
+              "zbm5": 1
+            },
+            "values": {
+              "Off": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            }
+          }
+        },
+        "by_quirk": {
+          "zbm5": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
         "partners": {
           "sonoff/zbm5-3c-80-86": {
             "manufacturer": "SONOFF",
@@ -3782,13 +4356,13 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 55,
+              "presses": 0,
               "followed": 0,
-              "missed": 55
+              "missed": 0
             }
           }
         },
-        "last_reported": "2026-12-07T22:48:58Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       }
     }
   },
@@ -3806,9 +4380,9 @@
           "not_sure": 0
         },
         "seen": {
-          "presses": 239,
-          "followed": 231,
-          "missed": 8
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
         },
         "reports": 2,
         "homes": 1,
@@ -3823,9 +4397,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 239,
-              "followed": 231,
-              "missed": 8
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
             }
           }
         },
@@ -3840,14 +4414,60 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 239,
-              "followed": 231,
-              "missed": 8
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
             }
           }
         },
-        "by_setting": {},
-        "by_quirk": {},
+        "by_setting": {
+          "start_up_on_off": {
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "quirks": {
+              "zbminil2": 2
+            },
+            "values": {
+              "Off": {
+                "accepted": 2,
+                "refused": 0,
+                "works": {
+                  "yes": 2,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 2,
+                "homes": 1
+              }
+            }
+          }
+        },
+        "by_quirk": {
+          "zbminil2": {
+            "builtin": true,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 2,
+            "homes": 1
+          }
+        },
         "partners": {
           "sonoff/zbm5-3c-80-86": {
             "manufacturer": "SONOFF",
@@ -3862,9 +4482,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 209,
-              "followed": 202,
-              "missed": 7
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
             }
           },
           "sonoff/zbm5-1c-80-86": {
@@ -3880,13 +4500,13 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 30,
-              "followed": 29,
-              "missed": 1
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
             }
           }
         },
-        "last_reported": "2026-12-07T22:48:58Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       }
     }
   },
@@ -3985,9 +4605,9 @@
           "not_sure": 0
         },
         "seen": {
-          "presses": 169,
-          "followed": 101,
-          "missed": 46
+          "presses": 61,
+          "followed": 47,
+          "missed": 3
         },
         "reports": 21,
         "homes": 1,
@@ -4002,9 +4622,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 111,
-              "followed": 57,
-              "missed": 43
+              "presses": 3,
+              "followed": 3,
+              "missed": 0
             }
           },
           "0x00001008": {
@@ -4034,9 +4654,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 169,
-              "followed": 101,
-              "missed": 46
+              "presses": 61,
+              "followed": 47,
+              "missed": 3
             }
           }
         },
@@ -4045,14 +4665,14 @@
             "label": "Detach relay",
             "kind": "on_off",
             "quirks": {
-              "zbminir2": 1
+              "zbminir2": 14
             },
             "values": {
               "off": {
-                "accepted": 1,
+                "accepted": 6,
                 "refused": 0,
                 "works": {
-                  "yes": 1,
+                  "yes": 6,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4062,7 +4682,24 @@
                   "followed": 3,
                   "missed": 0
                 },
-                "reports": 1,
+                "reports": 6,
+                "homes": 1
+              },
+              "on": {
+                "accepted": 8,
+                "refused": 0,
+                "works": {
+                  "yes": 8,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 8,
                 "homes": 1
               }
             }
@@ -4071,14 +4708,14 @@
             "label": "External trigger mode",
             "kind": "choice",
             "quirks": {
-              "zbminir2": 1
+              "zbminir2": 14
             },
             "values": {
               "Edge trigger": {
-                "accepted": 1,
+                "accepted": 14,
                 "refused": 0,
                 "works": {
-                  "yes": 1,
+                  "yes": 14,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4088,7 +4725,7 @@
                   "followed": 3,
                   "missed": 0
                 },
-                "reports": 1,
+                "reports": 14,
                 "homes": 1
               }
             }
@@ -4097,14 +4734,14 @@
             "label": "Network LED",
             "kind": "on_off",
             "quirks": {
-              "zbminir2": 1
+              "zbminir2": 14
             },
             "values": {
               "on": {
-                "accepted": 1,
+                "accepted": 14,
                 "refused": 0,
                 "works": {
-                  "yes": 1,
+                  "yes": 14,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4114,7 +4751,7 @@
                   "followed": 3,
                   "missed": 0
                 },
-                "reports": 1,
+                "reports": 14,
                 "homes": 1
               }
             }
@@ -4123,14 +4760,48 @@
             "label": "Power-on behaviour",
             "kind": "choice",
             "quirks": {
-              "zbminir2": 1
+              "zbminir2": 14
             },
             "values": {
-              "Off": {
-                "accepted": 1,
+              "Toggle": {
+                "accepted": 2,
                 "refused": 0,
                 "works": {
-                  "yes": 1,
+                  "yes": 2,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 2,
+                "homes": 1
+              },
+              "PreviousValue": {
+                "accepted": 2,
+                "refused": 0,
+                "works": {
+                  "yes": 2,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 2,
+                "homes": 1
+              },
+              "Off": {
+                "accepted": 10,
+                "refused": 0,
+                "works": {
+                  "yes": 10,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4140,7 +4811,7 @@
                   "followed": 3,
                   "missed": 0
                 },
-                "reports": 1,
+                "reports": 10,
                 "homes": 1
               }
             }
@@ -4149,14 +4820,14 @@
             "label": "Turbo mode",
             "kind": "on_off",
             "quirks": {
-              "zbminir2": 1
+              "zbminir2": 14
             },
             "values": {
               "off": {
-                "accepted": 1,
+                "accepted": 14,
                 "refused": 0,
                 "works": {
-                  "yes": 1,
+                  "yes": 14,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4166,7 +4837,7 @@
                   "followed": 3,
                   "missed": 0
                 },
-                "reports": 1,
+                "reports": 14,
                 "homes": 1
               }
             }
@@ -4175,10 +4846,10 @@
         "by_quirk": {
           "zbminir2": {
             "builtin": true,
-            "accepted": 1,
+            "accepted": 14,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 14,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -4188,7 +4859,7 @@
               "followed": 3,
               "missed": 0
             },
-            "reports": 1,
+            "reports": 14,
             "homes": 1
           }
         },
@@ -4206,9 +4877,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 94,
-              "followed": 52,
-              "missed": 42
+              "presses": 25,
+              "followed": 24,
+              "missed": 1
             }
           },
           "sonoff/snzb-01m": {
@@ -4242,9 +4913,9 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 33,
-              "followed": 31,
-              "missed": 2
+              "presses": 15,
+              "followed": 14,
+              "missed": 1
             }
           },
           "ikea-of-sweden/rodret-wireless-dimmer": {
@@ -4260,13 +4931,13 @@
               "not_sure": 0
             },
             "seen": {
-              "presses": 42,
-              "followed": 18,
-              "missed": 2
+              "presses": 21,
+              "followed": 9,
+              "missed": 1
             }
           }
         },
-        "last_reported": "2026-12-09T19:13:02Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       },
       "group": {
         "accepted": 1,
@@ -4285,7 +4956,7 @@
         "reports": 1,
         "homes": 1,
         "by_firmware": {
-          "0x00001008": {
+          "1.1.0": {
             "accepted": 1,
             "refused": 0,
             "works": {
@@ -4318,8 +4989,158 @@
             }
           }
         },
-        "by_setting": {},
-        "by_quirk": {},
+        "by_setting": {
+          "detach_relay": {
+            "label": "Detach relay",
+            "kind": "on_off",
+            "quirks": {
+              "zbminir2": 1
+            },
+            "values": {
+              "on": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 0,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 1
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            }
+          },
+          "external_trigger_mode": {
+            "label": "External trigger mode",
+            "kind": "choice",
+            "quirks": {
+              "zbminir2": 1
+            },
+            "values": {
+              "Edge trigger": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 0,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 1
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            }
+          },
+          "network_led": {
+            "label": "Network LED",
+            "kind": "on_off",
+            "quirks": {
+              "zbminir2": 1
+            },
+            "values": {
+              "on": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 0,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 1
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            }
+          },
+          "start_up_on_off": {
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "quirks": {
+              "zbminir2": 1
+            },
+            "values": {
+              "Off": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 0,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 1
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            }
+          },
+          "turbo_mode": {
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "quirks": {
+              "zbminir2": 1
+            },
+            "values": {
+              "off": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 0,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 1
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            }
+          }
+        },
+        "by_quirk": {
+          "zbminir2": {
+            "builtin": true,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 1
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
         "partners": {
           "sonoff/zbm5-3c-80-86": {
             "manufacturer": "SONOFF",
@@ -4340,7 +5161,7 @@
             }
           }
         },
-        "last_reported": "2026-12-07T22:48:58Z"
+        "last_reported": "2026-12-09T20:07:06Z"
       }
     }
   },
