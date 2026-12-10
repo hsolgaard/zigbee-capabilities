@@ -158,6 +158,16 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE204_ogkdpgy2|TS0601": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "_TZE284_aao3yzhs|TS0601": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "18ejxno0|Moes-2-gang": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1292,5 +1302,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-10T22:25:38.621Z"
+  "generated_at": "2026-12-10T22:27:25.645Z"
 }
