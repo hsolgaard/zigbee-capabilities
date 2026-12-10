@@ -109,14 +109,44 @@ for (const f of ["behaviour.json", "answers.json"]) {
   for (const [key, v] of Object.entries(devs)) if (v && typeof v === "object") keep(key, v.manufacturer, v.model);
 }
 const deviceNames = {};
+// One product reported under more than one Zigbee model string (IKEA's
+// RODRET as "RODRET Dimmer" and "RODRET wireless dimmer"): Zigbee2MQTT's
+// definition lists both for the same product, so the database treats them
+// as one device (UAT 18). Tuya-style generic codes (_TZ…/_TY…) are only
+// grouped through their own fingerprints, never by the shared model string.
+// How much each device key has (scans, owner answers, binding results), so
+// the one with the most becomes the device's page.
+const weight = new Map();
+const addWeight = (k, n) => weight.set(k, (weight.get(k) || 0) + n);
+for (const e of readJson("index.json") || []) addWeight(`${e.manufacturer_slug}/${e.model_slug}`, e.scan_count || 1);
+for (const [k, v] of Object.entries(readJson("answers.json") || {})) addWeight(k, (v && v.total) || 1);
+for (const [k, v] of Object.entries(readJson("behaviour.json") || {})) {
+  for (const part of ["binding", "controlled_by"]) for (const l of Object.values((v && v[part]) || {})) addWeight(k, (l && l.reports) || 0);
+}
+const byProduct = new Map();
 for (const [key, { manufacturer, model }] of known) {
-  const code = fingerprints[`${manufacturer}|${model}`] || models[model];
+  const generic = /^_T[ZY]/.test(manufacturer);
+  const code = fingerprints[`${manufacturer}|${model}`] || (generic ? null : models[model]);
   const name = code && names[code];
   if (name) deviceNames[key] = name;
+  if (!code) continue;
+  const list = byProduct.get(code) || [];
+  list.push(key);
+  byProduct.set(code, list);
+}
+const sameAs = {};
+for (const keys of byProduct.values()) {
+  if (keys.length < 2) continue;
+  // The one with the most evidence becomes the device's page.
+  const canon = [...keys].sort((a, b) => (weight.get(b) || 0) - (weight.get(a) || 0) || a.localeCompare(b))[0];
+  for (const k of keys) if (k !== canon) sameAs[k] = canon;
 }
 const namesOut = path.join(dataDir, "device-names.json");
-fs.writeFileSync(namesOut, JSON.stringify({ source: doc.source, source_version: version, names: sortKeys(deviceNames) }, null, 1) + "\n");
-console.log(`${Object.keys(deviceNames).length} of ${known.size} known devices named -> ${namesOut}`);
+fs.writeFileSync(
+  namesOut,
+  JSON.stringify({ source: doc.source, source_version: version, names: sortKeys(deviceNames), same_as: sortKeys(sameAs) }, null, 1) + "\n"
+);
+console.log(`${Object.keys(deviceNames).length} of ${known.size} known devices named, ${Object.keys(sameAs).length} reported under another name -> ${namesOut}`);
 console.log(
   `${definitions} definitions from zigbee-herdsman-converters ${version}: ` +
     `${Object.keys(models).length} models, ${Object.keys(fingerprints).length} fingerprints -> ${out}`

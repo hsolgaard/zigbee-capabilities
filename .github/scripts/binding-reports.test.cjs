@@ -218,3 +218,21 @@ test("pairs: each pair records both ends' quirk and settings, its endpoints and 
   assert.deepStrictEqual(p.endpoints, { "3|1": 2 });
   assert.deepStrictEqual(p.systems, { zha: 2 });
 });
+
+test("pairs and summaries count a model reported under another name as one device", () => {
+  br.setAliases({ "ikea-of-sweden/rodret-wireless-dimmer": "ikea-of-sweden/rodret-dimmer" });
+  try {
+    const mk = (model, id) =>
+      report([binding({ report_id: id, source: { ...binding().source, manufacturer: "IKEA of Sweden", model } })], "00000000000000b1");
+    const ev = [mk("RODRET Dimmer", "bbbbbbbbbbbbbbb1"), mk("RODRET wireless dimmer", "bbbbbbbbbbbbbbb2")].flatMap((r) => br.eventsFromReport(br.validate(r).record));
+    const ps = br.pairs(ev).pairs;
+    assert.strictEqual(ps.length, 1);
+    assert.strictEqual(ps[0].source.key, "ikea-of-sweden/rodret-dimmer");
+    assert.strictEqual(ps[0].reports, 2);
+    const sum = br.summarise(ev);
+    assert.ok(sum["ikea-of-sweden/rodret-dimmer"]);
+    assert.ok(!sum["ikea-of-sweden/rodret-wireless-dimmer"]);
+  } finally {
+    br.setAliases({});
+  }
+});

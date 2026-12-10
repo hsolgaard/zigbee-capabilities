@@ -182,7 +182,14 @@ function latestPerReport(events) {
 // pairsByKey: { "mfr/model": Map<int, name> } from scans (firmware-names.cjs).
 let PAIRS = {};
 const fwName = (f, key) => firmwareName(f, PAIRS[key]);
-const keyOf = (e) => `${slugify(e.manufacturer)}/${slugify(e.model)}`;
+// Model strings that are the same product (data/device-names.json same_as):
+// counted under one device key (UAT 18). Set by setAliases().
+let ALIASES = {};
+function setAliases(sameAs) {
+  ALIASES = sameAs && typeof sameAs === "object" ? sameAs : {};
+}
+const canonicalKey = (k) => ALIASES[k] || k;
+const keyOf = (e) => canonicalKey(`${slugify(e.manufacturer)}/${slugify(e.model)}`);
 const other = (e) => ({ key: keyOf(e), manufacturer: e.manufacturer || null, model: e.model || null });
 
 function emptyLayers() {
@@ -378,4 +385,4 @@ function pairs(events, { pairsByKey = {} } = {}) {
   return { pairs: list };
 }
 
-module.exports = { validate, eventsFromReport, eventFromBehaviourReport, latestPerReport, summarise, pairs, slugify };
+module.exports = { validate, eventsFromReport, eventFromBehaviourReport, latestPerReport, summarise, pairs, slugify, setAliases, canonicalKey };

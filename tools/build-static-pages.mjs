@@ -99,6 +99,19 @@ index.forEach((e) => {
   byDevice.get(k).push(e);
 });
 
+// UAT 18: devices nobody has scanned yet but with binding results or owner
+// answers get a page too, so a search engine can find them (a Hue dimmer
+// someone tested). A model reported under another name (same_as) doesn't:
+// its results are counted on the other page.
+const sameAs = (read("device-names.json", {}) || {}).same_as || {};
+const evidenceOnly = new Map();
+for (const src of [behaviour, answers]) {
+  for (const [key, v] of Object.entries(src || {})) {
+    if (byDevice.has(key) || evidenceOnly.has(key) || sameAs[key] || !v || !v.manufacturer || !v.model) continue;
+    evidenceOnly.set(key, v);
+  }
+}
+
 fs.rmSync(OUT, { recursive: true, force: true });
 const urls = [];
 for (const [key, entries] of byDevice) {
@@ -113,6 +126,24 @@ for (const [key, entries] of byDevice) {
   fs.mkdirSync(path.join(DOCS, path.dirname(rel)), { recursive: true });
   fs.writeFileSync(path.join(DOCS, rel), pageHtml(ctx, c, rows, issues, ownerRating(answerDoc)));
   const last = entries.map((e) => e.last_seen).filter(Boolean).sort().pop();
+  urls.push({ loc: `${SITE}/${rel}`, lastmod: last ? String(last).slice(0, 10) : null });
+}
+
+for (const [key, v] of evidenceOnly) {
+  const answerDoc = answers[key] || null;
+  const ctx = makeCtx({ manufacturer: v.manufacturer, model: v.model, entries: [], answerDoc, behaviour: behaviour[key] || null, Q: questions });
+  const rows = buildRows(ctx);
+  const c = evidenceCounts({ entries: [], behaviour: behaviour[key], answers: answerDoc });
+  const issues = ((known.devices || {})[key] || {}).issues || [];
+  const rel = staticDevicePath(v.manufacturer, v.model);
+  fs.mkdirSync(path.join(DOCS, path.dirname(rel)), { recursive: true });
+  fs.writeFileSync(path.join(DOCS, rel), pageHtml(ctx, c, rows, issues, ownerRating(answerDoc)));
+  const b = behaviour[key] || {};
+  const last = [b.direct_binding, b.group_binding, ...Object.values(b.binding || {}), ...Object.values(b.controlled_by || {})]
+    .map((x) => x && x.last_reported)
+    .filter(Boolean)
+    .sort()
+    .pop();
   urls.push({ loc: `${SITE}/${rel}`, lastmod: last ? String(last).slice(0, 10) : null });
 }
 

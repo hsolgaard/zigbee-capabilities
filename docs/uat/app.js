@@ -22,12 +22,12 @@ import {
   CAPABILITY_ROLE_LABEL,
   CAPABILITY_ROLE_EXPLANATION,
   scansOf,
-} from "./capexplorer.js?v=uat17";
-import { makeCtx, cardRows, cardStatus, buildRows, chip, TYPE_FILTERS, typeGroup } from "./capabilities.js?v=uat17";
-import { deviceImageUrl, CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat17";
-import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js?v=uat17";
-import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js?v=uat17";
-import { evidenceCounts, ownerRating, ownerRatingHtml, deviceUrl, totalScans, countsLinksHtml, problemsHtml } from "./evidence.js?v=uat17";
+} from "./capexplorer.js?v=uat18";
+import { makeCtx, cardRows, cardStatus, buildRows, chip, TYPE_FILTERS, typeGroup } from "./capabilities.js?v=uat18";
+import { deviceImageUrl, CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat18";
+import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js?v=uat18";
+import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js?v=uat18";
+import { evidenceCounts, ownerRating, ownerRatingHtml, deviceUrl, totalScans, countsLinksHtml, problemsHtml } from "./evidence.js?v=uat18";
 
 // Binding tests (data/behaviour.json) and known issues
 // (data/known-issues.json): what people saw when they used the device.
@@ -36,6 +36,9 @@ let BEHAVIOUR = {};
 // Product names from Zigbee2MQTT's definitions ("Hue dimmer switch"), by
 // device key (data/device-names.json), so devices are found by name.
 let NAMES = {};
+// One product reported under two model strings (UAT 18): alias key -> the
+// device key its results are counted under.
+let SAME_AS = {};
 let KNOWN = {};
 
 // Device answers (data/questions.json + data/answers.json): how a device
@@ -173,6 +176,7 @@ async function init() {
     BEHAVIOUR = b || {};
     KNOWN = (k && k.devices) || {};
     NAMES = (n && n.names) || {};
+    SAME_AS = (n && n.same_as) || {};
     makerWords.cache = null;
     INFO = new Map();
     runSearch();
@@ -539,6 +543,7 @@ function deviceInfo(r) {
     haystack: {
       name: String(NAMES[key] || "").toLowerCase(),
       model: String(r.model || "").toLowerCase(),
+      modelCompact: String(r.model || "").toLowerCase().replace(/[^a-z0-9]/g, ""),
       maker: manufacturerDisplayLabel(r.manufacturer).toLowerCase(),
       type: String(ctx.typeLabel || "").toLowerCase(),
       caps: `${rows.map((x) => x.need).join(" ")} ${capText}`.toLowerCase(),
@@ -594,9 +599,12 @@ function relevance(info, terms) {
     let best = 0;
     for (const t of alternatives(term)) {
       let s = 0;
-      if (h.model === t) s = 100;
-      else if (h.model.startsWith(t)) s = 60;
-      else if (h.model.includes(t)) s = 40;
+      // Model codes match whatever the spacing or punctuation (UAT 18):
+      // "zbm53c", "ZBM5 3C" and "zbm5-3c" all find the ZBM5-3C-80/86.
+      const ct = t.replace(/[^a-z0-9]/g, "");
+      if (h.model === t || (ct && h.modelCompact === ct)) s = 100;
+      else if (h.model.startsWith(t) || (ct.length >= 3 && h.modelCompact.startsWith(ct))) s = 60;
+      else if (h.model.includes(t) || (ct.length >= 3 && h.modelCompact.includes(ct))) s = 40;
       else if (h.name.includes(t)) s = 35;
       else if (h.maker.includes(t)) s = 25;
       else if (h.type.includes(t)) s = 15;
@@ -654,6 +662,9 @@ function runSearch() {
   const plain = !need && !SEARCH_FIELDS.some((f) => search[f]);
   const extra = plain ? evidenceOnlyDevices(new Set(groupSearchResultsByDevice(INDEX, INDEX).map((r) => deviceKeyOf(r)))) : [];
   let devices = [...grouped, ...extra].map((r) => ({ r, info: deviceInfo(r) }));
+  // Show a product once: drop the other name when its main one is listed.
+  const listed = new Set(devices.map((d) => d.info.key));
+  devices = devices.filter((d) => !(SAME_AS[d.info.key] && listed.has(SAME_AS[d.info.key])));
   if (explorer.evidence) devices = devices.filter((d) => d.info.evidence === explorer.evidence);
   if (explorer.type) devices = devices.filter((d) => typeGroup(d.info.ctx.typeLabel) === explorer.type);
   // Words people type around what they want ("find an IKEA remote", "I
@@ -663,6 +674,13 @@ function runSearch() {
   const typed = explorer.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
   let terms = typed.filter((t) => !FILLER.has(t));
   const ignored = typed.filter((t) => FILLER.has(t));
+  // Typed with a space inside a model code ("RWL 021", "SNZB 01M"): try the
+  // words joined first.
+  if (terms.length > 1) {
+    const joined = terms.join("");
+    const all0 = [...grouped, ...extra].map((r) => deviceInfo(r));
+    if (all0.some((info) => info.haystack.modelCompact.includes(joined.replace(/[^a-z0-9]/g, "")))) terms = [joined];
+  }
   if (terms.length > 1) {
     const all = [...grouped, ...extra].map((r) => deviceInfo(r));
     const useful = terms.filter((t) => all.some((info) => relevance(info, [t]) > 0));

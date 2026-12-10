@@ -2,9 +2,9 @@
 // every way they were bound, the result, firmware, and how owners had them
 // set up (quirk and settings at both ends), from data/pairs.json.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat17";
-import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat17";
-import { deviceUrl } from "./evidence.js?v=uat17";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat18";
+import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat18";
+import { deviceUrl } from "./evidence.js?v=uat18";
 import {
   pairKind,
   KIND_TEXT,
@@ -16,8 +16,12 @@ import {
   endQuirk,
   quirkSource,
   humanValue,
-} from "./works-together-data.js?v=uat17";
+  firmwareReader,
+  firmwareRows,
+} from "./works-together-data.js?v=uat18";
+import { formatName } from "./firmware-updates.js?v=uat18";
 
+let READ_FW = null;
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
 const SYSTEMS = { zha: "ZHA", zigbee2mqtt: "Zigbee2MQTT", z2m: "Zigbee2MQTT" };
@@ -118,7 +122,7 @@ function modeHtml(m, src, tgt) {
   const systems = Object.entries(m.systems || {})
     .map(([k, n]) => `${SYSTEMS[k] || k} ${n}`)
     .join(", ");
-  const fws = Object.values(m.by_firmware || {})
+  const fws = firmwareRows(m, READ_FW)
     .map((f) => {
       const ft = layerTexts(f);
       return `<tr><td>${esc(f.source)}</td><td>${esc(f.target)}</td><td>${esc([ft.acc, ft.works].filter(Boolean).join("; "))}</td></tr>`;
@@ -153,6 +157,10 @@ async function main() {
     const res = await fetch(PAIRS_URL, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     pairs = (await res.json()).pairs || [];
+    const formats = await fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/firmware-formats.json`, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
+    READ_FW = firmwareReader(formats, formatName);
   } catch (e) {
     body.innerHTML = `<p>Couldn't load the pairs just now. Try again in a minute.</p>`;
     return;

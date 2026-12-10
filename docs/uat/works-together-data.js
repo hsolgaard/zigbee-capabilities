@@ -1,7 +1,7 @@
 // "Works together" (docs/works-together.html): pure helpers over
 // data/pairs.json, kept apart from the page so they can be tested.
 
-import { layerKind, PROVEN_HOMES } from "./issues-data.js?v=uat17";
+import { layerKind, PROVEN_HOMES } from "./issues-data.js?v=uat18";
 
 /** Rows: what does the controlling. Columns: what gets controlled. */
 export const FROM_TYPES = [
@@ -248,8 +248,11 @@ export function olderTests(behaviour) {
       ["direct_binding", "direct"],
       ["group_binding", "group"],
     ]) {
-      const t = d && d[field];
-      if (!t || !t.counts) continue;
+      const full = d && d[field];
+      // "older" (UAT 18) holds the older tests alone; newer binding reports
+      // are also added to "counts" but already appear as pairs.
+      const t = full && full.older ? full.older : full;
+      if (!t || !t.counts || !Object.values(t.counts).some((n) => n)) continue;
       const c = t.counts;
       const good = c.works || 0;
       const bad = (c.stored_ignored || 0) + (c.rejected || 0);
@@ -281,4 +284,40 @@ export function filterOlder(list, f) {
     }
     return true;
   });
+}
+
+// ---- Firmware by name (UAT 18) ----
+// Results record firmware as each report gave it: a name (1.1.0) or Home
+// Assistant's number (0x00001006). Where the maker's numbering is known
+// (data/firmware-formats.json), the number is shown by name, and rows that
+// turn out to be the same version are added together.
+
+const hexInt = (f) => (/^0x[0-9a-f]+$/i.test(String(f || "")) ? parseInt(String(f), 16) : null);
+
+/** (manufacturer, firmware) -> the firmware's name where it can be read, else as given. */
+export function firmwareReader(formats, formatName) {
+  return (manufacturer, f) => {
+    const n = hexInt(f);
+    return (n != null && formats && formatName(formats, manufacturer, n)) || f;
+  };
+}
+
+const addLayers = (a, b) => ({
+  accepted: (a.accepted || 0) + (b.accepted || 0),
+  refused: (a.refused || 0) + (b.refused || 0),
+  works: Object.fromEntries(["yes", "some", "no", "not_sure"].map((k) => [k, ((a.works || {})[k] || 0) + ((b.works || {})[k] || 0)])),
+  seen: Object.fromEntries(["presses", "followed", "missed"].map((k) => [k, ((a.seen || {})[k] || 0) + ((b.seen || {})[k] || 0)])),
+});
+
+/** A pair's by_firmware rows with names read, same versions added together. */
+export function firmwareRows(p, read) {
+  const by = new Map();
+  for (const f of Object.values(p.by_firmware || {})) {
+    const source = read ? read(p.source.manufacturer, f.source) : f.source;
+    const target = read ? read(p.target.manufacturer, f.target) : f.target;
+    const k = `${source}|${target}`;
+    const cur = by.get(k);
+    by.set(k, cur ? { ...addLayers(cur, f), source, target } : { ...f, source, target });
+  }
+  return [...by.values()];
 }

@@ -1,23 +1,24 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat17";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat17";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat17";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat17";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat17";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat17";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=uat17";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat18";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat18";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat18";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat18";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat18";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat18";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=uat18";
 import {
   escapeHtml as esc,
   evidenceCounts,
   countsText,
   ownerRating,
   ownerRatingHtml,
+  deviceUrl,
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=uat17";
+} from "./evidence.js?v=uat18";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -291,6 +292,16 @@ function render(ctx) {
       </div>
     </header>
 
+    ${
+      ctx.sameAs
+        ? `<div class="notice">Zigbee2MQTT's device list treats this as the same product as <a href="${esc(ctx.sameAs.url)}">${esc(ctx.sameAs.label)}</a>: it reports a different model name, for example a regional version or another firmware. Binding results for both are counted on that page.</div>`
+        : ""
+    }
+    ${
+      ctx.aliases && ctx.aliases.length
+        ? `<p class="small muted">Also reported to Zigbee as ${ctx.aliases.map((a) => `<a href="${esc(a.url)}">${esc(a.label)}</a>`).join(", ")}: the same product in Zigbee2MQTT's device list, so their binding results are counted here.</p>`
+        : ""
+    }
     ${onlyOlderData(ctx.entries) ? `<div class="notice">All we have for this device comes from older scans, which don't record firmware for every device, what it runs on, or how many homes they come from. If you have one, please <a href="contribute.html#scan">share a new scan</a> with ZHA Bindings Manager 1.14 or later so we can fill these in.</div>` : ""}
 
     <nav class="sec-nav small"><a href="#summary">Summary</a> ${steps.length || newer ? `<a href="#updates">Updates</a> ` : ""}<a href="#firmware">By firmware</a> <a href="#scans">Scan details</a> <a href="#owners">Owner reports</a> <a href="#tests">Binding results</a> <a href="#problems">Problems</a> <a href="#links">Links</a></nav>
@@ -411,7 +422,7 @@ async function init() {
     return;
   }
   let entries = index.filter((e) => e.manufacturer_slug === slugify(manufacturer) && e.model_slug === slugify(model));
-  const [Q, answersAll, behaviourAll, known, z2m, formats] = await Promise.all([
+  const [Q, answersAll, behaviourAll, known, z2m, formats, names] = await Promise.all([
     fetchQuestions().catch(() => null),
     fetchAnswersDoc().catch(() => ({})),
     fetchBehaviour().catch(() => ({})),
@@ -422,7 +433,27 @@ async function init() {
     fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/firmware-formats.json`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null),
+    fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/device-names.json`, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null),
   ]);
+  // UAT 18: one product reported under two model strings. Its binding
+  // results are counted on one page; the other says so and links to it.
+  const sameAs = (names && names.same_as) || {};
+  const label = (k) => {
+    const e = index.find((x) => `${x.manufacturer_slug}/${x.model_slug}` === k);
+    const d = e || behaviourAll[k] || answersAll[k];
+    return d ? `${d.manufacturer} ${d.model}` : k.split("/")[1];
+  };
+  const linkTo = (k) => {
+    const e = index.find((x) => `${x.manufacturer_slug}/${x.model_slug}` === k);
+    const d = e || behaviourAll[k] || answersAll[k];
+    return d ? deviceUrl(d.manufacturer, d.model) : "devices.html";
+  };
+  const canon = sameAs[key] || null;
+  const aliases = Object.entries(sameAs)
+    .filter(([, c]) => c === key)
+    .map(([a]) => a);
   // A version still known only by Home Assistant's number (0x00001100) is
   // shown by name (1.1.0) where every scan of this maker's devices that
   // recorded both says that's how it numbers them (data/firmware-formats.json).
@@ -458,6 +489,8 @@ async function init() {
   ctx.fwReadFrom = [...readFrom];
   ctx.fwRule = formats && formats[slugify(maker)];
   ctx.readFw = readFw;
+  ctx.sameAs = canon ? { key: canon, label: label(canon), url: linkTo(canon) } : null;
+  ctx.aliases = aliases.map((a) => ({ key: a, label: label(a), url: linkTo(a) }));
   render(ctx);
   fixRelativeLinks(body);
 }

@@ -425,6 +425,13 @@ jobs:
             // 1.17.0: binding evidence in two layers (accepted by the device,
             // works when tested), for both ends: see .github/scripts/binding-reports.cjs.
             const bindingLib = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "binding-reports.cjs"));
+            // UAT 18: one product reported under two model strings counts as
+            // one device (data/device-names.json, from Zigbee2MQTT's definitions).
+            try {
+              bindingLib.setAliases(JSON.parse(fs.readFileSync("data/device-names.json", "utf8")).same_as);
+            } catch (e) {
+              bindingLib.setAliases({});
+            }
             const bindingEvents = [];
             const pairsByKey = {};
             // data/answers.json — device answers (questions.json) per device,
@@ -587,11 +594,19 @@ jobs:
             });
             // Older cards read the one-result counts: new reports count there
             // too, where they map onto them (an answer of "not sure" doesn't).
+            // UAT 18: what the older tests alone said (no partner model
+            // recorded), before newer reports are added to the same counts,
+            // so the site can list just these as "partner not recorded".
+            for (const dev of Object.values(behaviourDoc)) {
+              for (const k of ["direct_binding", "group_binding"]) {
+                if (dev[k]) dev[k].older = { counts: { ...dev[k].counts }, homes: dev[k].homes || 0 };
+              }
+            }
             const OLD_RESULT = (e) => (e.accepted === "refused" ? "rejected" : { yes: "works", some: "partial", no: "stored_ignored" }[e.works] || null);
             bindingLib.latestPerReport(newEvents).forEach((e) => {
               const result = OLD_RESULT(e);
               if (!result) return;
-              const key = `${bindingLib.slugify(e.source.manufacturer)}/${bindingLib.slugify(e.source.model)}`;
+              const key = bindingLib.canonicalKey(`${bindingLib.slugify(e.source.manufacturer)}/${bindingLib.slugify(e.source.model)}`);
               const kind = e.mode === "group" ? "group_binding" : "direct_binding";
               const dev = (behaviourDoc[key] = behaviourDoc[key] || { manufacturer: e.source.manufacturer, model: e.source.model });
               const b = (dev[kind] = dev[kind] || { counts: {}, by_firmware: {}, by_clusters: {}, last_reported: null, homes: 0 });

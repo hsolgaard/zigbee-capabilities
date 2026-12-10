@@ -2,17 +2,20 @@
 // have bound and shared, by job (the type grid), by the devices proven with
 // the most partners, or as a filtered list. Data: data/pairs.json, built by
 // the index rebuild from binding reports.
-import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat17";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat17";
-import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat17";
-import { deviceUrl } from "./evidence.js?v=uat17";
-import { fetchAnswersDoc } from "./device-answers.js?v=uat17";
-import { deviceType, typeGroup } from "./capabilities.js?v=uat17";
+import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat18";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat18";
+import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat18";
+import { deviceUrl } from "./evidence.js?v=uat18";
+import { formatName } from "./firmware-updates.js?v=uat18";
+import { fetchAnswersDoc } from "./device-answers.js?v=uat18";
+import { deviceType, typeGroup } from "./capabilities.js?v=uat18";
 import {
   FROM_TYPES,
   TO_TYPES,
   OTHER,
   pairKind,
+  firmwareReader,
+  firmwareRows,
   olderTests,
   filterOlder,
   isProven,
@@ -29,12 +32,15 @@ import {
   matchingDevices,
   setupSummary,
   pairUrl,
-} from "./works-together-data.js?v=uat17";
+} from "./works-together-data.js?v=uat18";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const PAGE = 30;
 
 let PAIRS = [];
+// Reads Home Assistant's firmware numbers as names where the maker's
+// numbering is known (UAT 18); null until loaded.
+let READ_FW = null;
 // Older binding tests with no partner model recorded (UAT 16).
 let OLDER = [];
 let TYPES = {}; // device key -> type group id
@@ -122,7 +128,7 @@ function renderFriendly() {
 
 // ---- The list ----
 function firmwareText(p) {
-  return Object.values(p.by_firmware || {})
+  return firmwareRows(p, READ_FW)
     .map((f) => {
       const t = layerTexts(f);
       return `<li>${esc(f.source)} &rarr; ${esc(f.target)}: ${esc([t.acc, t.works].filter(Boolean).join("; "))}</li>`;
@@ -369,6 +375,14 @@ async function main() {
     }
   } catch (e) {
     /* grid falls back to "Other devices" */
+  }
+  try {
+    const formats = await fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/firmware-formats.json`, { cache: "no-store" }).then((r) =>
+      r.ok ? r.json() : null
+    );
+    READ_FW = firmwareReader(formats, formatName);
+  } catch (e) {
+    READ_FW = null;
   }
   try {
     OLDER = olderTests(await fetchBehaviour());
