@@ -1,0 +1,887 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "SONOFF",
+      "model": "TRV-ZBT",
+      "identity": {
+        "sw_build_id": "1.1.3",
+        "app_version": 2,
+        "hw_version": 0
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "profile": "0x0104",
+            "device_type": "0x0301",
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0006",
+              "0x0020",
+              "0x0201",
+              "0xFC11",
+              "0xFC57"
+            ],
+            "out_clusters": [
+              "0x000A",
+              "0x0019"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "0x0000",
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                },
+                {
+                  "id": 1,
+                  "name": "0x0001"
+                },
+                {
+                  "id": 2,
+                  "name": "0x0002"
+                },
+                {
+                  "id": 3,
+                  "name": "0x0003"
+                },
+                {
+                  "id": 4,
+                  "name": "0x0004"
+                },
+                {
+                  "id": 5,
+                  "name": "0x0005"
+                },
+                {
+                  "id": 7,
+                  "name": "0x0007"
+                },
+                {
+                  "id": 17,
+                  "name": "0x0011"
+                },
+                {
+                  "id": 16384,
+                  "name": "0x4000"
+                },
+                {
+                  "id": 42423,
+                  "name": "0xA5B7"
+                },
+                {
+                  "id": 65533,
+                  "name": "0xFFFD"
+                }
+              ]
+            },
+            "0x0001": {
+              "name": "0x0001",
+              "attributes_confirmed": [
+                {
+                  "id": 32,
+                  "name": "0x0020"
+                },
+                {
+                  "id": 33,
+                  "name": "0x0021"
+                },
+                {
+                  "id": 65533,
+                  "name": "0xFFFD"
+                }
+              ]
+            },
+            "0x0003": {
+              "name": "0x0003",
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                },
+                {
+                  "id": 65533,
+                  "name": "0xFFFD"
+                }
+              ]
+            },
+            "0x0006": {
+              "name": "0x0006",
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                },
+                {
+                  "id": 65533,
+                  "name": "0xFFFD"
+                }
+              ]
+            },
+            "0x0020": {
+              "name": "0x0020",
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                },
+                {
+                  "id": 1,
+                  "name": "0x0001"
+                },
+                {
+                  "id": 2,
+                  "name": "0x0002"
+                },
+                {
+                  "id": 3,
+                  "name": "0x0003"
+                },
+                {
+                  "id": 4,
+                  "name": "0x0004"
+                },
+                {
+                  "id": 5,
+                  "name": "0x0005"
+                },
+                {
+                  "id": 6,
+                  "name": "0x0006"
+                },
+                {
+                  "id": 65533,
+                  "name": "0xFFFD"
+                }
+              ]
+            },
+            "0x0201": {
+              "name": "0x0201",
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                },
+                {
+                  "id": 2,
+                  "name": "0x0002"
+                },
+                {
+                  "id": 3,
+                  "name": "0x0003"
+                },
+                {
+                  "id": 4,
+                  "name": "0x0004"
+                },
+                {
+                  "id": 16,
+                  "name": "0x0010"
+                },
+                {
+                  "id": 18,
+                  "name": "0x0012"
+                },
+                {
+                  "id": 21,
+                  "name": "0x0015"
+                },
+                {
+                  "id": 22,
+                  "name": "0x0016"
+                },
+                {
+                  "id": 26,
+                  "name": "0x001A"
+                },
+                {
+                  "id": 27,
+                  "name": "0x001B"
+                },
+                {
+                  "id": 28,
+                  "name": "0x001C"
+                },
+                {
+                  "id": 30,
+                  "name": "0x001E"
+                },
+                {
+                  "id": 32,
+                  "name": "0x0020"
+                },
+                {
+                  "id": 33,
+                  "name": "0x0021"
+                },
+                {
+                  "id": 34,
+                  "name": "0x0022"
+                },
+                {
+                  "id": 37,
+                  "name": "0x0025"
+                },
+                {
+                  "id": 41,
+                  "name": "0x0029"
+                },
+                {
+                  "id": 65533,
+                  "name": "0xFFFD"
+                }
+              ]
+            },
+            "0xFC11": {
+              "name": "0xFC11",
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                },
+                {
+                  "id": 16,
+                  "name": "0x0010"
+                },
+                {
+                  "id": 24,
+                  "name": "0x0018"
+                },
+                {
+                  "id": 33,
+                  "name": "0x0021"
+                },
+                {
+                  "id": 24576,
+                  "name": "0x6000"
+                },
+                {
+                  "id": 24577,
+                  "name": "0x6001"
+                },
+                {
+                  "id": 24578,
+                  "name": "0x6002"
+                },
+                {
+                  "id": 24579,
+                  "name": "0x6003"
+                },
+                {
+                  "id": 24580,
+                  "name": "0x6004"
+                },
+                {
+                  "id": 24581,
+                  "name": "0x6005"
+                },
+                {
+                  "id": 24582,
+                  "name": "0x6006"
+                },
+                {
+                  "id": 24583,
+                  "name": "0x6007"
+                },
+                {
+                  "id": 24584,
+                  "name": "0x6008"
+                },
+                {
+                  "id": 24585,
+                  "name": "0x6009"
+                },
+                {
+                  "id": 24586,
+                  "name": "0x600A"
+                },
+                {
+                  "id": 24587,
+                  "name": "0x600B"
+                },
+                {
+                  "id": 24588,
+                  "name": "0x600C"
+                },
+                {
+                  "id": 24589,
+                  "name": "0x600D"
+                },
+                {
+                  "id": 24590,
+                  "name": "0x600E"
+                },
+                {
+                  "id": 24593,
+                  "name": "0x6011"
+                },
+                {
+                  "id": 24594,
+                  "name": "0x6012"
+                },
+                {
+                  "id": 24595,
+                  "name": "0x6013"
+                },
+                {
+                  "id": 24596,
+                  "name": "0x6014"
+                },
+                {
+                  "id": 24597,
+                  "name": "0x6015"
+                },
+                {
+                  "id": 24598,
+                  "name": "0x6016"
+                },
+                {
+                  "id": 24604,
+                  "name": "0x601C"
+                },
+                {
+                  "id": 24605,
+                  "name": "0x601D"
+                },
+                {
+                  "id": 24606,
+                  "name": "0x601E"
+                },
+                {
+                  "id": 24624,
+                  "name": "0x6030"
+                },
+                {
+                  "id": 24627,
+                  "name": "0x6033"
+                },
+                {
+                  "id": 24630,
+                  "name": "0x6036"
+                },
+                {
+                  "id": 24631,
+                  "name": "0x6037"
+                }
+              ]
+            },
+            "0xFC57": {
+              "name": "0xFC57",
+              "attributes_confirmed": [
+                {
+                  "id": 2,
+                  "name": "0x0002"
+                },
+                {
+                  "id": 3,
+                  "name": "0x0003"
+                },
+                {
+                  "id": 4,
+                  "name": "0x0004"
+                },
+                {
+                  "id": 5,
+                  "name": "0x0005"
+                },
+                {
+                  "id": 6,
+                  "name": "0x0006"
+                },
+                {
+                  "id": 7,
+                  "name": "0x0007"
+                },
+                {
+                  "id": 8,
+                  "name": "0x0008"
+                },
+                {
+                  "id": 13,
+                  "name": "0x000D"
+                },
+                {
+                  "id": 14,
+                  "name": "0x000E"
+                },
+                {
+                  "id": 15,
+                  "name": "0x000F"
+                },
+                {
+                  "id": 17,
+                  "name": "0x0011"
+                },
+                {
+                  "id": 18,
+                  "name": "0x0012"
+                },
+                {
+                  "id": 19,
+                  "name": "0x0013"
+                },
+                {
+                  "id": 65533,
+                  "name": "0xFFFD"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "provenance": {
+        "source_issue": 677
+      }
+    }
+  ],
+  "capabilities": {
+    "1|1.1.3": {
+      "endpoint": 1,
+      "firmware": "1.1.3",
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "SONOFF",
+      "model": "TRV-ZBT",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0006",
+        "0x0020",
+        "0x0201",
+        "0xFC11",
+        "0xFC57"
+      ],
+      "out_clusters": [
+        "0x000A",
+        "0x0019"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "0x0000",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0x0000"
+            },
+            {
+              "id": 1,
+              "name": "0x0001"
+            },
+            {
+              "id": 2,
+              "name": "0x0002"
+            },
+            {
+              "id": 3,
+              "name": "0x0003"
+            },
+            {
+              "id": 4,
+              "name": "0x0004"
+            },
+            {
+              "id": 5,
+              "name": "0x0005"
+            },
+            {
+              "id": 7,
+              "name": "0x0007"
+            },
+            {
+              "id": 17,
+              "name": "0x0011"
+            },
+            {
+              "id": 16384,
+              "name": "0x4000"
+            },
+            {
+              "id": 42423,
+              "name": "0xA5B7"
+            },
+            {
+              "id": 65533,
+              "name": "0xFFFD"
+            }
+          ]
+        },
+        "0x0001": {
+          "name": "0x0001",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 32,
+              "name": "0x0020"
+            },
+            {
+              "id": 33,
+              "name": "0x0021"
+            },
+            {
+              "id": 65533,
+              "name": "0xFFFD"
+            }
+          ]
+        },
+        "0x0003": {
+          "name": "0x0003",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0x0000"
+            },
+            {
+              "id": 65533,
+              "name": "0xFFFD"
+            }
+          ]
+        },
+        "0x0006": {
+          "name": "0x0006",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0x0000"
+            },
+            {
+              "id": 65533,
+              "name": "0xFFFD"
+            }
+          ]
+        },
+        "0x0020": {
+          "name": "0x0020",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0x0000"
+            },
+            {
+              "id": 1,
+              "name": "0x0001"
+            },
+            {
+              "id": 2,
+              "name": "0x0002"
+            },
+            {
+              "id": 3,
+              "name": "0x0003"
+            },
+            {
+              "id": 4,
+              "name": "0x0004"
+            },
+            {
+              "id": 5,
+              "name": "0x0005"
+            },
+            {
+              "id": 6,
+              "name": "0x0006"
+            },
+            {
+              "id": 65533,
+              "name": "0xFFFD"
+            }
+          ]
+        },
+        "0x0201": {
+          "name": "0x0201",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0x0000"
+            },
+            {
+              "id": 2,
+              "name": "0x0002"
+            },
+            {
+              "id": 3,
+              "name": "0x0003"
+            },
+            {
+              "id": 4,
+              "name": "0x0004"
+            },
+            {
+              "id": 16,
+              "name": "0x0010"
+            },
+            {
+              "id": 18,
+              "name": "0x0012"
+            },
+            {
+              "id": 21,
+              "name": "0x0015"
+            },
+            {
+              "id": 22,
+              "name": "0x0016"
+            },
+            {
+              "id": 26,
+              "name": "0x001A"
+            },
+            {
+              "id": 27,
+              "name": "0x001B"
+            },
+            {
+              "id": 28,
+              "name": "0x001C"
+            },
+            {
+              "id": 30,
+              "name": "0x001E"
+            },
+            {
+              "id": 32,
+              "name": "0x0020"
+            },
+            {
+              "id": 33,
+              "name": "0x0021"
+            },
+            {
+              "id": 34,
+              "name": "0x0022"
+            },
+            {
+              "id": 37,
+              "name": "0x0025"
+            },
+            {
+              "id": 41,
+              "name": "0x0029"
+            },
+            {
+              "id": 65533,
+              "name": "0xFFFD"
+            }
+          ]
+        },
+        "0xFC11": {
+          "name": "0xFC11",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0x0000"
+            },
+            {
+              "id": 16,
+              "name": "0x0010"
+            },
+            {
+              "id": 24,
+              "name": "0x0018"
+            },
+            {
+              "id": 33,
+              "name": "0x0021"
+            },
+            {
+              "id": 24576,
+              "name": "0x6000"
+            },
+            {
+              "id": 24577,
+              "name": "0x6001"
+            },
+            {
+              "id": 24578,
+              "name": "0x6002"
+            },
+            {
+              "id": 24579,
+              "name": "0x6003"
+            },
+            {
+              "id": 24580,
+              "name": "0x6004"
+            },
+            {
+              "id": 24581,
+              "name": "0x6005"
+            },
+            {
+              "id": 24582,
+              "name": "0x6006"
+            },
+            {
+              "id": 24583,
+              "name": "0x6007"
+            },
+            {
+              "id": 24584,
+              "name": "0x6008"
+            },
+            {
+              "id": 24585,
+              "name": "0x6009"
+            },
+            {
+              "id": 24586,
+              "name": "0x600A"
+            },
+            {
+              "id": 24587,
+              "name": "0x600B"
+            },
+            {
+              "id": 24588,
+              "name": "0x600C"
+            },
+            {
+              "id": 24589,
+              "name": "0x600D"
+            },
+            {
+              "id": 24590,
+              "name": "0x600E"
+            },
+            {
+              "id": 24593,
+              "name": "0x6011"
+            },
+            {
+              "id": 24594,
+              "name": "0x6012"
+            },
+            {
+              "id": 24595,
+              "name": "0x6013"
+            },
+            {
+              "id": 24596,
+              "name": "0x6014"
+            },
+            {
+              "id": 24597,
+              "name": "0x6015"
+            },
+            {
+              "id": 24598,
+              "name": "0x6016"
+            },
+            {
+              "id": 24604,
+              "name": "0x601C"
+            },
+            {
+              "id": 24605,
+              "name": "0x601D"
+            },
+            {
+              "id": 24606,
+              "name": "0x601E"
+            },
+            {
+              "id": 24624,
+              "name": "0x6030"
+            },
+            {
+              "id": 24627,
+              "name": "0x6033"
+            },
+            {
+              "id": 24630,
+              "name": "0x6036"
+            },
+            {
+              "id": 24631,
+              "name": "0x6037"
+            }
+          ]
+        },
+        "0xFC57": {
+          "name": "0xFC57",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 2,
+              "name": "0x0002"
+            },
+            {
+              "id": 3,
+              "name": "0x0003"
+            },
+            {
+              "id": 4,
+              "name": "0x0004"
+            },
+            {
+              "id": 5,
+              "name": "0x0005"
+            },
+            {
+              "id": 6,
+              "name": "0x0006"
+            },
+            {
+              "id": 7,
+              "name": "0x0007"
+            },
+            {
+              "id": 8,
+              "name": "0x0008"
+            },
+            {
+              "id": 13,
+              "name": "0x000D"
+            },
+            {
+              "id": 14,
+              "name": "0x000E"
+            },
+            {
+              "id": 15,
+              "name": "0x000F"
+            },
+            {
+              "id": 17,
+              "name": "0x0011"
+            },
+            {
+              "id": 18,
+              "name": "0x0012"
+            },
+            {
+              "id": 19,
+              "name": "0x0013"
+            },
+            {
+              "id": 65533,
+              "name": "0xFFFD"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
