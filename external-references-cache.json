@@ -162,6 +162,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3210_r5afgmkl|TS0505B": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3210_rcggc0ys|TS0505B": {
       "searched_at": "2026-12-03",
       "manufacturer_candidate": {
@@ -1397,7 +1402,11 @@
     "https://nous.technology/product/a1z-1.html": {
       "title": "Nous A1Z ZigBee Smart WiFi Socket 16A",
       "shop": true
+    },
+    "https://www.ikea.com/pt/en/p/tradfri-remote-control-kit-white-spectrum-20495910/": {
+      "title": "Products - Discover Our Full Range Of Furniture And Homeware",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-10T22:39:28.236Z"
+  "generated_at": "2026-12-10T22:40:40.879Z"
 }
