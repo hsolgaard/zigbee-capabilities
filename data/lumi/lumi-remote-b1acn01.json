@@ -1,0 +1,58 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.b1acn01",
+      "identity": {
+        "sw_build_id": "3000-0001",
+        "app_version": 2,
+        "hw_version": 2,
+        "date_code": "20180525"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "profile": "0x0104",
+            "device_type": "0x0103",
+            "in_clusters": [
+              "0x0000",
+              "0x0012",
+              "0x0003"
+            ],
+            "out_clusters": [
+              "0x0000"
+            ]
+          },
+          "scanned": false,
+          "clusters": {}
+        }
+      ],
+      "provenance": {
+        "source_issue": 682
+      }
+    }
+  ],
+  "capabilities": {
+    "1|3000-0001": {
+      "endpoint": 1,
+      "firmware": "3000-0001",
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.b1acn01",
+      "in_clusters": [
+        "0x0000",
+        "0x0012",
+        "0x0003"
+      ],
+      "out_clusters": [
+        "0x0000"
+      ],
+      "clusters": {}
+    }
+  }
+}
