@@ -486,5 +486,18 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Moes_UFO-R11.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZ3290_ot6ewjvmejq5ekhl",
+    "checked_model": "TS1201",
+    "manufacturer": {
+      "url": "https://www.moeshouse.com/products/tuya-zigbee-smart-ir-remote-control-universal-infrared-remote-controller-for-smart-home-for-ac-tv-dvd",
+      "confidence": "high"
+    }
   }
 }

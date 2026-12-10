@@ -188,6 +188,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3290_ot6ewjvmejq5ekhl|TS1201": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE200_4utwozi2|TS0601": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1478,7 +1483,15 @@
     "https://www.aqara.com/en/smart_wireless_mini_switch.html": {
       "title": "Aqara Wireless Mini Switch",
       "shop": true
+    },
+    "https://itead.cc/product/sonoff-zigbee-motion-sensor-snzb-03p/": {
+      "title": "SONOFF Zigbee Motion Sensor - SNZB-03P",
+      "shop": true
+    },
+    "https://www.aqara.com/eu/door_and_window_sensor.html": {
+      "title": "Aqara Door and Window Sensor",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-10T23:19:15.596Z"
+  "generated_at": "2026-12-10T23:20:01.067Z"
 }
