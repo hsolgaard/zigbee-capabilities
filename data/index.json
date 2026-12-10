@@ -5545,7 +5545,15 @@
   {
     "manufacturer_slug": "tz3000-qja6nq5z",
     "model_slug": "ts004f",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Eardatek_ERS-10TZBVK-AA.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_qja6nq5z",
+      "checked_model": "TS004F"
+    },
     "endpoint": 1,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
