@@ -2848,11 +2848,11 @@
     },
     "direct_binding": {
       "counts": {
-        "works": 11
+        "works": 16
       },
       "by_firmware": {
         "0x00001100": {
-          "works": 11
+          "works": 16
         }
       },
       "by_clusters": {
@@ -2868,16 +2868,16 @@
         },
         "0x0006": {
           "counts": {
-            "works": 7
+            "works": 12
           },
           "by_firmware": {
             "0x00001100": {
-              "works": 7
+              "works": 12
             }
           }
         }
       },
-      "last_reported": "2026-12-09T20:07:06Z",
+      "last_reported": "2026-12-10T09:56:55Z",
       "homes": 0
     },
     "binding": {
@@ -2937,10 +2937,10 @@
         "last_reported": "2026-11-13T18:21:42.013Z"
       },
       "direct": {
-        "accepted": 11,
+        "accepted": 16,
         "refused": 0,
         "works": {
-          "yes": 11,
+          "yes": 16,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -2950,14 +2950,14 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 11,
+        "reports": 16,
         "homes": 1,
         "by_firmware": {
           "0x00001100": {
-            "accepted": 11,
+            "accepted": 16,
             "refused": 0,
             "works": {
-              "yes": 11,
+              "yes": 16,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2986,10 +2986,10 @@
             }
           },
           "0x0006": {
-            "accepted": 7,
+            "accepted": 12,
             "refused": 0,
             "works": {
-              "yes": 7,
+              "yes": 12,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -3005,10 +3005,10 @@
         "by_quirk": {
           "snzb01m": {
             "builtin": true,
-            "accepted": 9,
+            "accepted": 14,
             "refused": 0,
             "works": {
-              "yes": 9,
+              "yes": 14,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -3018,7 +3018,7 @@
               "followed": 0,
               "missed": 0
             },
-            "reports": 9,
+            "reports": 14,
             "homes": 1
           }
         },
@@ -3044,11 +3044,11 @@
           "sonoff/zbminir2": {
             "manufacturer": "SONOFF",
             "model": "ZBMINIR2",
-            "reports": 7,
-            "accepted": 7,
+            "reports": 12,
+            "accepted": 12,
             "refused": 0,
             "works": {
-              "yes": 7,
+              "yes": 12,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -3060,7 +3060,7 @@
             }
           }
         },
-        "last_reported": "2026-12-09T20:07:06Z"
+        "last_reported": "2026-12-10T09:56:55Z"
       }
     }
   },
@@ -4596,10 +4596,10 @@
     },
     "controlled_by": {
       "direct": {
-        "accepted": 27,
+        "accepted": 32,
         "refused": 0,
         "works": {
-          "yes": 27,
+          "yes": 32,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -4609,7 +4609,7 @@
           "followed": 53,
           "missed": 4
         },
-        "reports": 27,
+        "reports": 32,
         "homes": 1,
         "by_firmware": {
           "1.1.0": {
@@ -4643,10 +4643,10 @@
             }
           },
           "1.1.1": {
-            "accepted": 6,
+            "accepted": 11,
             "refused": 0,
             "works": {
-              "yes": 6,
+              "yes": 11,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -4660,10 +4660,10 @@
         },
         "by_clusters": {
           "0x0006": {
-            "accepted": 27,
+            "accepted": 32,
             "refused": 0,
             "works": {
-              "yes": 27,
+              "yes": 32,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -4680,14 +4680,14 @@
             "label": "Detach relay",
             "kind": "on_off",
             "quirks": {
-              "zbminir2": 20
+              "zbminir2": 25
             },
             "values": {
               "off": {
-                "accepted": 9,
+                "accepted": 12,
                 "refused": 0,
                 "works": {
-                  "yes": 9,
+                  "yes": 12,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4697,14 +4697,14 @@
                   "followed": 3,
                   "missed": 0
                 },
-                "reports": 9,
+                "reports": 12,
                 "homes": 1
               },
               "on": {
-                "accepted": 11,
+                "accepted": 13,
                 "refused": 0,
                 "works": {
-                  "yes": 11,
+                  "yes": 13,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4714,7 +4714,7 @@
                   "followed": 6,
                   "missed": 1
                 },
-                "reports": 11,
+                "reports": 13,
                 "homes": 1
               }
             }
@@ -4723,14 +4723,14 @@
             "label": "External trigger mode",
             "kind": "choice",
             "quirks": {
-              "zbminir2": 20
+              "zbminir2": 25
             },
             "values": {
               "Edge trigger": {
-                "accepted": 20,
+                "accepted": 25,
                 "refused": 0,
                 "works": {
-                  "yes": 20,
+                  "yes": 25,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4740,7 +4740,7 @@
                   "followed": 9,
                   "missed": 1
                 },
-                "reports": 20,
+                "reports": 25,
                 "homes": 1
               }
             }
@@ -4749,14 +4749,14 @@
             "label": "Network LED",
             "kind": "on_off",
             "quirks": {
-              "zbminir2": 20
+              "zbminir2": 25
             },
             "values": {
               "on": {
-                "accepted": 20,
+                "accepted": 25,
                 "refused": 0,
                 "works": {
-                  "yes": 20,
+                  "yes": 25,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4766,7 +4766,7 @@
                   "followed": 9,
                   "missed": 1
                 },
-                "reports": 20,
+                "reports": 25,
                 "homes": 1
               }
             }
@@ -4775,14 +4775,14 @@
             "label": "Power-on behaviour",
             "kind": "choice",
             "quirks": {
-              "zbminir2": 20
+              "zbminir2": 25
             },
             "values": {
               "Toggle": {
-                "accepted": 3,
+                "accepted": 4,
                 "refused": 0,
                 "works": {
-                  "yes": 3,
+                  "yes": 4,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4792,14 +4792,14 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 3,
+                "reports": 4,
                 "homes": 1
               },
               "PreviousValue": {
-                "accepted": 3,
+                "accepted": 4,
                 "refused": 0,
                 "works": {
-                  "yes": 3,
+                  "yes": 4,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4809,14 +4809,14 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 3,
+                "reports": 4,
                 "homes": 1
               },
               "Off": {
-                "accepted": 14,
+                "accepted": 17,
                 "refused": 0,
                 "works": {
-                  "yes": 14,
+                  "yes": 17,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4826,7 +4826,7 @@
                   "followed": 9,
                   "missed": 1
                 },
-                "reports": 14,
+                "reports": 17,
                 "homes": 1
               }
             }
@@ -4835,14 +4835,14 @@
             "label": "Turbo mode",
             "kind": "on_off",
             "quirks": {
-              "zbminir2": 20
+              "zbminir2": 25
             },
             "values": {
               "off": {
-                "accepted": 20,
+                "accepted": 25,
                 "refused": 0,
                 "works": {
-                  "yes": 20,
+                  "yes": 25,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -4852,7 +4852,7 @@
                   "followed": 9,
                   "missed": 1
                 },
-                "reports": 20,
+                "reports": 25,
                 "homes": 1
               }
             }
@@ -4861,10 +4861,10 @@
         "by_quirk": {
           "zbminir2": {
             "builtin": true,
-            "accepted": 20,
+            "accepted": 25,
             "refused": 0,
             "works": {
-              "yes": 20,
+              "yes": 25,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -4874,7 +4874,7 @@
               "followed": 9,
               "missed": 1
             },
-            "reports": 20,
+            "reports": 25,
             "homes": 1
           }
         },
@@ -4900,11 +4900,11 @@
           "sonoff/snzb-01m": {
             "manufacturer": "SONOFF",
             "model": "SNZB-01M",
-            "reports": 7,
-            "accepted": 7,
+            "reports": 12,
+            "accepted": 12,
             "refused": 0,
             "works": {
-              "yes": 7,
+              "yes": 12,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -4952,7 +4952,7 @@
             }
           }
         },
-        "last_reported": "2026-12-10T08:47:40Z"
+        "last_reported": "2026-12-10T09:56:55Z"
       },
       "group": {
         "accepted": 1,

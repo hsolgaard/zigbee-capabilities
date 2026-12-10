@@ -97,12 +97,12 @@
         "manufacturer": "SONOFF",
         "model": "ZBMINIR2"
       },
-      "reports": 7,
+      "reports": 12,
       "homes": 1,
-      "accepted": 7,
+      "accepted": 12,
       "refused": 0,
       "works": {
-        "yes": 7,
+        "yes": 12,
         "some": 0,
         "no": 0,
         "not_sure": 0
@@ -149,9 +149,26 @@
             "followed": 0,
             "missed": 0
           }
+        },
+        "0x00001100|1.1.1": {
+          "source": "0x00001100",
+          "target": "1.1.1",
+          "accepted": 5,
+          "refused": 0,
+          "works": {
+            "yes": 5,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
         }
       },
-      "last_reported": "2026-12-09T20:07:06Z"
+      "last_reported": "2026-12-10T09:56:55Z"
     },
     {
       "mode": "direct",
