@@ -1,0 +1,85 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "eWeLink",
+      "model": "SNZB-03P",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": "0",
+        "date_code": null,
+        "registry_firmware": "2.2.1"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0020",
+              "0x0406",
+              "0x0500",
+              "0xfc57"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0019"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-10T23:17:51.228Z",
+        "card_version": "1.18.6b1",
+        "source_issue": 768
+      },
+      "installation_id": "5a1a83f97ab688fc",
+      "environment": {
+        "system": "zigbee2mqtt",
+        "ha_version": "2026.12.2",
+        "radio_type": "EmberZNet",
+        "coordinator": {
+          "manufacturer": "",
+          "model": "",
+          "firmware": "7.4.3 [GA]"
+        },
+        "card_version": "1.18.6b1"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": null,
+        "quirk": null
+      }
+    }
+  ],
+  "capabilities": {
+    "1|2.2.1": {
+      "endpoint": 1,
+      "firmware": "2.2.1",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T23:17:51.228Z",
+      "manufacturer": "eWeLink",
+      "model": "SNZB-03P",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0020",
+        "0x0406",
+        "0x0500",
+        "0xfc57"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0019"
+      ],
+      "clusters": {}
+    }
+  }
+}
