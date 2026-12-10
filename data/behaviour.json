@@ -2117,7 +2117,8 @@
                 "reports": 1,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           }
         },
         "by_quirk": {
@@ -2481,7 +2482,8 @@
                 "reports": 1,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "external_trigger_mode": {
             "label": "External trigger mode",
@@ -2507,7 +2509,8 @@
                 "reports": 2,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "start_up_on_off": {
             "label": "Power-on behaviour",
@@ -2533,7 +2536,8 @@
                 "reports": 2,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           }
         },
         "by_quirk": {
@@ -2674,7 +2678,8 @@
                 "reports": 6,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           }
         },
         "by_quirk": {
@@ -3167,7 +3172,8 @@
                 "reports": 4,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "start_up_on_off": {
             "label": "Power-on behaviour",
@@ -3193,7 +3199,8 @@
                 "reports": 4,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           }
         },
         "by_quirk": {
@@ -3537,7 +3544,8 @@
                 "reports": 6,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "detach_relay_id": {
             "label": "Detach relay",
@@ -3563,7 +3571,8 @@
                 "reports": 3,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           }
         },
         "by_quirk": {
@@ -3736,7 +3745,8 @@
                 "reports": 5,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "detach_relay_id": {
             "label": "Detach relay",
@@ -3762,7 +3772,8 @@
                 "reports": 3,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           }
         },
         "by_quirk": {
@@ -3980,7 +3991,8 @@
                 "reports": 4,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "detach_relay_id": {
             "label": "Detach relay",
@@ -4006,7 +4018,8 @@
                 "reports": 5,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           }
         },
         "by_quirk": {
@@ -4293,7 +4306,8 @@
                 "reports": 1,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "start_up_on_off": {
             "label": "Power-on behaviour",
@@ -4319,7 +4333,8 @@
                 "reports": 1,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           }
         },
         "by_quirk": {
@@ -4445,7 +4460,8 @@
                 "reports": 4,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           }
         },
         "by_quirk": {
@@ -4717,7 +4733,8 @@
                 "reports": 13,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "external_trigger_mode": {
             "label": "External trigger mode",
@@ -4743,7 +4760,8 @@
                 "reports": 25,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "network_led": {
             "label": "Network LED",
@@ -4769,7 +4787,8 @@
                 "reports": 25,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "start_up_on_off": {
             "label": "Power-on behaviour",
@@ -4829,7 +4848,8 @@
                 "reports": 17,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "turbo_mode": {
             "label": "Turbo mode",
@@ -4855,7 +4875,8 @@
                 "reports": 25,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           }
         },
         "by_quirk": {
@@ -5029,7 +5050,8 @@
                 "reports": 1,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "external_trigger_mode": {
             "label": "External trigger mode",
@@ -5055,7 +5077,8 @@
                 "reports": 1,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "network_led": {
             "label": "Network LED",
@@ -5081,7 +5104,8 @@
                 "reports": 1,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "start_up_on_off": {
             "label": "Power-on behaviour",
@@ -5107,7 +5131,8 @@
                 "reports": 1,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           },
           "turbo_mode": {
             "label": "Turbo mode",
@@ -5133,7 +5158,8 @@
                 "reports": 1,
                 "homes": 1
               }
-            }
+            },
+            "per_endpoint": true
           }
         },
         "by_quirk": {

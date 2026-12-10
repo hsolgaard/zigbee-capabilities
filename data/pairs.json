@@ -83,6 +83,321 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 12,
+              "refused": 0,
+              "works": {
+                "yes": 12,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 10,
+                "followed": 9,
+                "missed": 1
+              },
+              "reports": 12,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 12
+              },
+              "values": {
+                "Off": {
+                  "accepted": 8,
+                  "refused": 0,
+                  "works": {
+                    "yes": 8,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 7,
+                    "followed": 6,
+                    "missed": 1
+                  },
+                  "reports": 8,
+                  "homes": 1
+                },
+                "PreviousValue": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 4,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 3,
+                    "followed": 3,
+                    "missed": 0
+                  },
+                  "reports": 4,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "detach_relay_id": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbm5": 4
+              },
+              "values": {
+                "on": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 4,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 3,
+                    "followed": 3,
+                    "missed": 0
+                  },
+                  "reports": 4,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "zbminir2": {
+              "builtin": true,
+              "accepted": 12,
+              "refused": 0,
+              "works": {
+                "yes": 12,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 10,
+                "followed": 9,
+                "missed": 1
+              },
+              "reports": 12,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 12
+              },
+              "values": {
+                "off": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 3,
+                    "followed": 3,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                },
+                "on": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 7,
+                    "followed": 6,
+                    "missed": 1
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "external_trigger_mode": {
+              "label": "External trigger mode",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 12
+              },
+              "values": {
+                "Edge trigger": {
+                  "accepted": 12,
+                  "refused": 0,
+                  "works": {
+                    "yes": 12,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 10,
+                    "followed": 9,
+                    "missed": 1
+                  },
+                  "reports": 12,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "network_led": {
+              "label": "Network LED",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 12
+              },
+              "values": {
+                "on": {
+                  "accepted": 12,
+                  "refused": 0,
+                  "works": {
+                    "yes": 12,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 10,
+                    "followed": 9,
+                    "missed": 1
+                  },
+                  "reports": 12,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 12
+              },
+              "values": {
+                "Toggle": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                },
+                "PreviousValue": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                },
+                "Off": {
+                  "accepted": 8,
+                  "refused": 0,
+                  "works": {
+                    "yes": 8,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 10,
+                    "followed": 9,
+                    "missed": 1
+                  },
+                  "reports": 8,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "turbo_mode": {
+              "label": "Turbo mode",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 12
+              },
+              "values": {
+                "off": {
+                  "accepted": 12,
+                  "refused": 0,
+                  "works": {
+                    "yes": 12,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 10,
+                    "followed": 9,
+                    "missed": 1
+                  },
+                  "reports": 12,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "3|1": 4,
+        "1|1": 5,
+        "2|1": 5
+      },
+      "systems": {
+        "zha": 14
+      },
       "last_reported": "2026-12-10T08:47:40Z"
     },
     {
@@ -168,6 +483,249 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "snzb01m": {
+              "builtin": true,
+              "accepted": 10,
+              "refused": 0,
+              "works": {
+                "yes": 10,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 10,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "zbminir2": {
+              "builtin": true,
+              "accepted": 10,
+              "refused": 0,
+              "works": {
+                "yes": 10,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 10,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 10
+              },
+              "values": {
+                "off": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                },
+                "on": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 4,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 4,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "external_trigger_mode": {
+              "label": "External trigger mode",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 10
+              },
+              "values": {
+                "Edge trigger": {
+                  "accepted": 10,
+                  "refused": 0,
+                  "works": {
+                    "yes": 10,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 10,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "network_led": {
+              "label": "Network LED",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 10
+              },
+              "values": {
+                "on": {
+                  "accepted": 10,
+                  "refused": 0,
+                  "works": {
+                    "yes": 10,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 10,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 10
+              },
+              "values": {
+                "Off": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                },
+                "PreviousValue": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                },
+                "Toggle": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "turbo_mode": {
+              "label": "Turbo mode",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 10
+              },
+              "values": {
+                "off": {
+                  "accepted": 10,
+                  "refused": 0,
+                  "works": {
+                    "yes": 10,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 10,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "2|1": 5,
+        "1|1": 5,
+        "3|1": 2
+      },
+      "systems": {
+        "zha": 12
+      },
       "last_reported": "2026-12-10T09:56:55Z"
     },
     {
@@ -235,6 +793,171 @@
             "missed": 0
           }
         }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 3,
+              "refused": 0,
+              "works": {
+                "yes": 3,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 3,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 3
+              },
+              "values": {
+                "Off": {
+                  "accepted": 3,
+                  "refused": 0,
+                  "works": {
+                    "yes": 3,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 3,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "detach_relay_id": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbm5": 2
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 3,
+              "refused": 0,
+              "works": {
+                "yes": 3,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 3,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 3
+              },
+              "values": {
+                "Off": {
+                  "accepted": 3,
+                  "refused": 0,
+                  "works": {
+                    "yes": 3,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 3,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "detach_relay_id": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbm5": 2
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "2|2": 2,
+        "1|1": 3
+      },
+      "systems": {
+        "zha": 5
       },
       "last_reported": "2026-12-09T20:07:06Z"
     },
@@ -304,6 +1027,144 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay_id": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 2
+              },
+              "values": {
+                "Off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "none": 2
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 2,
+        "2|1": 2
+      },
+      "systems": {
+        "zha": 4
+      },
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -372,6 +1233,196 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "twobtnremote": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "zbminir2": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 2
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "external_trigger_mode": {
+              "label": "External trigger mode",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 2
+              },
+              "values": {
+                "Edge trigger": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "network_led": {
+              "label": "Network LED",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 2
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 2
+              },
+              "values": {
+                "Off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "turbo_mode": {
+              "label": "Turbo mode",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 4
+      },
+      "systems": {
+        "zha": 4
+      },
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -423,6 +1474,91 @@
             "missed": 0
           }
         }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "snzb01m": {
+              "builtin": true,
+              "accepted": 4,
+              "refused": 0,
+              "works": {
+                "yes": 4,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 4,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 4,
+              "refused": 0,
+              "works": {
+                "yes": 4,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 4,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "none": 4
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 4,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 4,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 1,
+        "2|1": 1,
+        "3|1": 1,
+        "4|1": 1
+      },
+      "systems": {
+        "zha": 4
       },
       "last_reported": "2026-12-09T20:07:06Z"
     },
@@ -492,6 +1628,116 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "2|2": 2
+      },
+      "systems": {
+        "zha": 2
+      },
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -560,6 +1806,251 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay_id": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "zbminir2": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "external_trigger_mode": {
+              "label": "External trigger mode",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "Edge trigger": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "network_led": {
+              "label": "Network LED",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "turbo_mode": {
+              "label": "Turbo mode",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 2
+      },
+      "systems": {
+        "zha": 2
+      },
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -612,6 +2103,22 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {},
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {},
+          "by_setting": {}
+        }
+      },
+      "endpoints": {
+        "2|1": 2
+      },
+      "systems": {
+        "zha": 2
+      },
       "last_reported": "2026-12-09T08:38:12Z"
     },
     {
@@ -663,6 +2170,116 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 1,
+                "followed": 1,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 2
+              },
+              "values": {
+                "Off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 1,
+                    "followed": 1,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "zbminil2": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 1,
+                "followed": 1,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbminil2": 2
+              },
+              "values": {
+                "Off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 1,
+                    "followed": 1,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "3|1": 2
+      },
+      "systems": {
+        "zha": 2
+      },
       "last_reported": "2026-12-09T23:15:38Z"
     },
     {
@@ -713,6 +2330,143 @@
             "missed": 0
           }
         }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay_id": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbm5": 2
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 2
+              },
+              "values": {
+                "Off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "zbminil2": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbminil2": 2
+              },
+              "values": {
+                "Off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 2
+      },
+      "systems": {
+        "zha": 2
       },
       "last_reported": "2026-12-09T23:15:38Z"
     },
@@ -766,6 +2520,20 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {},
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {},
+          "by_setting": {}
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 1
+      },
       "last_reported": "2026-12-08T16:38:24Z"
     },
     {
@@ -818,6 +2586,20 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {},
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {},
+          "by_setting": {}
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 1
+      },
       "last_reported": "2026-12-08T16:38:24Z"
     },
     {
@@ -868,6 +2650,22 @@
             "missed": 0
           }
         }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {},
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {},
+          "by_setting": {}
+        }
+      },
+      "endpoints": {
+        "1|1": 1
+      },
+      "systems": {
+        "zha": 1
       },
       "last_reported": "2026-12-07T22:48:58Z"
     },
@@ -920,6 +2718,170 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay_id": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay_id": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 1
+      },
+      "systems": {
+        "zha": 1
+      },
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -970,6 +2932,116 @@
             "missed": 0
           }
         }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "repenic_rs_r03azg": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "remote_mode": {
+              "label": "Remote mode",
+              "kind": "choice",
+              "quirks": {
+                "repenic_rs_r03azg": 1
+              },
+              "values": {
+                "Load": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "2|1": 1
+      },
+      "systems": {
+        "zha": 1
       },
       "last_reported": "2026-12-09T20:07:06Z"
     },
@@ -1022,6 +3094,170 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay_id": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay_id": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbm5": 1
+              },
+              "values": {
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 1
+      },
+      "systems": {
+        "zha": 1
+      },
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -1072,6 +3308,143 @@
             "missed": 0
           }
         }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 0,
+                "some": 0,
+                "no": 0,
+                "not_sure": 2
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "mini_zb2gs": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 0,
+                "some": 0,
+                "no": 0,
+                "not_sure": 2
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay": {
+              "label": "Detach relay",
+              "kind": "choice",
+              "quirks": {
+                "mini_zb2gs": 1
+              },
+              "values": {
+                "All channels disabled": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 0,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 1
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "external_trigger_mode": {
+              "label": "External trigger mode",
+              "kind": "choice",
+              "quirks": {
+                "mini_zb2gs": 2
+              },
+              "values": {
+                "Edge trigger": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 0,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 2
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "mini_zb2gs": 2
+              },
+              "values": {
+                "Off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 0,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 2
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 1,
+        "1|2": 1
+      },
+      "systems": {
+        "zha": 2
       },
       "last_reported": "2026-12-09T20:07:06Z"
     },
@@ -1124,6 +3497,194 @@
           }
         }
       },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbm5": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 0,
+                "some": 0,
+                "no": 0,
+                "not_sure": 1
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "zbminir2": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 0,
+                "some": 0,
+                "no": 0,
+                "not_sure": 1
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 0,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 1
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "external_trigger_mode": {
+              "label": "External trigger mode",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "Edge trigger": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 0,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 1
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "network_led": {
+              "label": "Network LED",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 0,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 1
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 0,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 1
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "turbo_mode": {
+              "label": "Turbo mode",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 0,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 1
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 1
+      },
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -1174,6 +3735,20 @@
             "missed": 0
           }
         }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {},
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {},
+          "by_setting": {}
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 1
       },
       "last_reported": "2026-12-07T22:48:58Z"
     }
