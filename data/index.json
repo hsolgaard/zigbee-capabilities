@@ -2711,7 +2711,19 @@
   {
     "manufacturer_slug": "tz3000-ee8nrt2l",
     "model_slug": "ts0044",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/LoraTap_SS6400ZB-V2.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_ee8nrt2l",
+      "checked_model": "TS0044",
+      "manufacturer": {
+        "url": "https://www.loratap.com/products/ss6400zb-v2",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -2735,7 +2747,19 @@
   {
     "manufacturer_slug": "tz3000-ee8nrt2l",
     "model_slug": "ts0044",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/LoraTap_SS6400ZB-V2.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_ee8nrt2l",
+      "checked_model": "TS0044",
+      "manufacturer": {
+        "url": "https://www.loratap.com/products/ss6400zb-v2",
+        "confidence": "high"
+      }
+    },
     "endpoint": 2,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -2755,7 +2779,19 @@
   {
     "manufacturer_slug": "tz3000-ee8nrt2l",
     "model_slug": "ts0044",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/LoraTap_SS6400ZB-V2.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_ee8nrt2l",
+      "checked_model": "TS0044",
+      "manufacturer": {
+        "url": "https://www.loratap.com/products/ss6400zb-v2",
+        "confidence": "high"
+      }
+    },
     "endpoint": 3,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -2775,7 +2811,19 @@
   {
     "manufacturer_slug": "tz3000-ee8nrt2l",
     "model_slug": "ts0044",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/LoraTap_SS6400ZB-V2.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_ee8nrt2l",
+      "checked_model": "TS0044",
+      "manufacturer": {
+        "url": "https://www.loratap.com/products/ss6400zb-v2",
+        "confidence": "high"
+      }
+    },
     "endpoint": 4,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -119357,6 +119405,203 @@
         "commands_received": [],
         "commands_received_scan_count": 0,
         "attributes_confirmed": [
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      }
+    },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "third-reality-inc",
+    "model_slug": "3rss009z",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "v1.00.36",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T23:13:59.647Z",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSS009Z",
+    "in_clusters": [
+      "0x0000",
+      "0xff02",
+      "0xff00",
+      "0x0003",
+      "0x0001",
+      "0x0004",
+      "0x0005",
+      "0x0006"
+    ],
+    "out_clusters": [
+      "0x0006",
+      "0x0019"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "zcl_version"
+          },
+          {
+            "id": 1,
+            "name": "app_version"
+          },
+          {
+            "id": 2,
+            "name": "stack_version"
+          },
+          {
+            "id": 3,
+            "name": "hw_version"
+          },
+          {
+            "id": 4,
+            "name": "manufacturer"
+          },
+          {
+            "id": 5,
+            "name": "model"
+          },
+          {
+            "id": 7,
+            "name": "power_source"
+          },
+          {
+            "id": 18,
+            "name": "device_enabled"
+          },
+          {
+            "id": 16384,
+            "name": "sw_build_id"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0xff02": {
+        "name": "3rSwitchGen3SpecialCluster",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 1,
+            "name": "0x0001"
+          },
+          {
+            "id": 2,
+            "name": "0x0002"
+          }
+        ]
+      },
+      "0xff00": {
+        "name": "65280",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0003": {
+        "name": "Identify",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "identify_time"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0001": {
+        "name": "Power Configuration",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 32,
+            "name": "battery_voltage"
+          },
+          {
+            "id": 33,
+            "name": "battery_percentage_remaining"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0004": {
+        "name": "Groups",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0005": {
+        "name": "Scenes",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "count"
+          },
+          {
+            "id": 1,
+            "name": "current_scene"
+          },
+          {
+            "id": 2,
+            "name": "current_group"
+          },
+          {
+            "id": 3,
+            "name": "scene_valid"
+          },
+          {
+            "id": 4,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0006": {
+        "name": "On/Off",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "on_off"
+          },
           {
             "id": 65533,
             "name": "cluster_revision"
