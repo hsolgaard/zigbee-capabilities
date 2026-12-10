@@ -91089,7 +91089,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "blu-wall-switch-4-zb",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "BLU Wall Switch 4 ZB"
+    },
     "endpoint": 1,
     "firmware": "250910/v1.1.4@98",
     "scan_count": 1,
@@ -91209,7 +91213,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "blu-wall-switch-4-zb",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "BLU Wall Switch 4 ZB"
+    },
     "endpoint": 2,
     "firmware": "250910/v1.1.4@98",
     "scan_count": 1,
@@ -91269,7 +91277,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "blu-wall-switch-4-zb",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "BLU Wall Switch 4 ZB"
+    },
     "endpoint": 3,
     "firmware": "250910/v1.1.4@98",
     "scan_count": 1,
@@ -91329,7 +91341,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "blu-wall-switch-4-zb",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "BLU Wall Switch 4 ZB"
+    },
     "endpoint": 4,
     "firmware": "250910/v1.1.4@98",
     "scan_count": 1,
