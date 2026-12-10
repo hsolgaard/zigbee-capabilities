@@ -53252,7 +53252,19 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "tradfri-remote-control",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Ikea_E1810.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "TRADFRI remote control",
+      "manufacturer": {
+        "url": "https://www.ikea.com/nl/en/p/tradfri-remote-control-30443124/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "24.4.5",
     "scan_count": 1,
