@@ -1,0 +1,315 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "_TZE204_ogkdpgy2",
+      "model": "TS0601",
+      "identity": {
+        "app_version": 74,
+        "hw_version": 1,
+        "date_code": ""
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "profile": "0x0104",
+            "device_type": "0x0051",
+            "in_clusters": [
+              "0x0004",
+              "0x0005",
+              "0xEF00",
+              "0x0000"
+            ],
+            "out_clusters": [
+              "0x0019",
+              "0x000A"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0004": {
+              "name": "0x0004",
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                },
+                {
+                  "id": 65533,
+                  "name": "0xFFFD"
+                }
+              ]
+            },
+            "0x0005": {
+              "name": "0x0005",
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                },
+                {
+                  "id": 1,
+                  "name": "0x0001"
+                },
+                {
+                  "id": 2,
+                  "name": "0x0002"
+                },
+                {
+                  "id": 3,
+                  "name": "0x0003"
+                },
+                {
+                  "id": 4,
+                  "name": "0x0004"
+                },
+                {
+                  "id": 65533,
+                  "name": "0xFFFD"
+                }
+              ]
+            },
+            "0xEF00": {
+              "name": "0xEF00",
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                }
+              ]
+            },
+            "0x0000": {
+              "name": "0x0000",
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                },
+                {
+                  "id": 1,
+                  "name": "0x0001"
+                },
+                {
+                  "id": 2,
+                  "name": "0x0002"
+                },
+                {
+                  "id": 3,
+                  "name": "0x0003"
+                },
+                {
+                  "id": 4,
+                  "name": "0x0004"
+                },
+                {
+                  "id": 5,
+                  "name": "0x0005"
+                },
+                {
+                  "id": 6,
+                  "name": "0x0006"
+                },
+                {
+                  "id": 7,
+                  "name": "0x0007"
+                },
+                {
+                  "id": 65502,
+                  "name": "0xFFDE"
+                },
+                {
+                  "id": 65506,
+                  "name": "0xFFE2"
+                },
+                {
+                  "id": 65507,
+                  "name": "0xFFE3"
+                },
+                {
+                  "id": 65533,
+                  "name": "0xFFFD"
+                },
+                {
+                  "id": 65534,
+                  "name": "0xFFFE"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 242,
+            "profile": "0xA1E0",
+            "device_type": "0x0061",
+            "in_clusters": [],
+            "out_clusters": [
+              "0x0021"
+            ]
+          },
+          "scanned": false,
+          "clusters": {}
+        }
+      ],
+      "provenance": {
+        "source_issue": 701
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "_TZE204_ogkdpgy2",
+      "model": "TS0601",
+      "in_clusters": [
+        "0x0004",
+        "0x0005",
+        "0xEF00",
+        "0x0000"
+      ],
+      "out_clusters": [
+        "0x0019",
+        "0x000A"
+      ],
+      "clusters": {
+        "0x0004": {
+          "name": "0x0004",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0x0000"
+            },
+            {
+              "id": 65533,
+              "name": "0xFFFD"
+            }
+          ]
+        },
+        "0x0005": {
+          "name": "0x0005",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0x0000"
+            },
+            {
+              "id": 1,
+              "name": "0x0001"
+            },
+            {
+              "id": 2,
+              "name": "0x0002"
+            },
+            {
+              "id": 3,
+              "name": "0x0003"
+            },
+            {
+              "id": 4,
+              "name": "0x0004"
+            },
+            {
+              "id": 65533,
+              "name": "0xFFFD"
+            }
+          ]
+        },
+        "0xEF00": {
+          "name": "0xEF00",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0x0000"
+            }
+          ]
+        },
+        "0x0000": {
+          "name": "0x0000",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0x0000"
+            },
+            {
+              "id": 1,
+              "name": "0x0001"
+            },
+            {
+              "id": 2,
+              "name": "0x0002"
+            },
+            {
+              "id": 3,
+              "name": "0x0003"
+            },
+            {
+              "id": 4,
+              "name": "0x0004"
+            },
+            {
+              "id": 5,
+              "name": "0x0005"
+            },
+            {
+              "id": 6,
+              "name": "0x0006"
+            },
+            {
+              "id": 7,
+              "name": "0x0007"
+            },
+            {
+              "id": 65502,
+              "name": "0xFFDE"
+            },
+            {
+              "id": 65506,
+              "name": "0xFFE2"
+            },
+            {
+              "id": 65507,
+              "name": "0xFFE3"
+            },
+            {
+              "id": 65533,
+              "name": "0xFFFD"
+            },
+            {
+              "id": 65534,
+              "name": "0xFFFE"
+            }
+          ]
+        }
+      }
+    },
+    "242|unknown": {
+      "endpoint": 242,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "_TZE204_ogkdpgy2",
+      "model": "TS0601",
+      "in_clusters": [],
+      "out_clusters": [
+        "0x0021"
+      ],
+      "clusters": {}
+    }
+  }
+}
