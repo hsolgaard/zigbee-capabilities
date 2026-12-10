@@ -1,0 +1,234 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.b286opcn01",
+      "identity": {
+        "sw_build_id": "2019\u0000www.",
+        "app_version": 17,
+        "hw_version": 1,
+        "date_code": "20190730"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "profile": "0x0104",
+            "device_type": "0x0105",
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0001"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0006",
+              "0x0008",
+              "0x0300"
+            ]
+          },
+          "scanned": false,
+          "clusters": {}
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "profile": "0x0104",
+            "device_type": "0x0103",
+            "in_clusters": [
+              "0x0003"
+            ],
+            "out_clusters": [
+              "0x0006",
+              "0x0003"
+            ]
+          },
+          "scanned": false,
+          "clusters": {}
+        },
+        {
+          "endpoint": {
+            "id": 3,
+            "profile": "0x0104",
+            "device_type": "0x0103",
+            "in_clusters": [
+              "0x0012",
+              "0x0003"
+            ],
+            "out_clusters": [
+              "0x0006"
+            ]
+          },
+          "scanned": false,
+          "clusters": {}
+        },
+        {
+          "endpoint": {
+            "id": 4,
+            "profile": "0x0104",
+            "device_type": "0x0103",
+            "in_clusters": [
+              "0x0012",
+              "0x0003"
+            ],
+            "out_clusters": [
+              "0x0006"
+            ]
+          },
+          "scanned": false,
+          "clusters": {}
+        },
+        {
+          "endpoint": {
+            "id": 5,
+            "profile": "0x0104",
+            "device_type": "0x0103",
+            "in_clusters": [
+              "0x0012",
+              "0x0003"
+            ],
+            "out_clusters": [
+              "0x0006"
+            ]
+          },
+          "scanned": false,
+          "clusters": {}
+        },
+        {
+          "endpoint": {
+            "id": 6,
+            "profile": "0x0104",
+            "device_type": "0x0103",
+            "in_clusters": [
+              "0x0012",
+              "0x0003"
+            ],
+            "out_clusters": [
+              "0x0006"
+            ]
+          },
+          "scanned": false,
+          "clusters": {}
+        }
+      ],
+      "provenance": {
+        "source_issue": 685
+      }
+    }
+  ],
+  "capabilities": {
+    "1|2019\u0000www.": {
+      "endpoint": 1,
+      "firmware": "2019\u0000www.",
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.b286opcn01",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0001"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0006",
+        "0x0008",
+        "0x0300"
+      ],
+      "clusters": {}
+    },
+    "2|2019\u0000www.": {
+      "endpoint": 2,
+      "firmware": "2019\u0000www.",
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.b286opcn01",
+      "in_clusters": [
+        "0x0003"
+      ],
+      "out_clusters": [
+        "0x0006",
+        "0x0003"
+      ],
+      "clusters": {}
+    },
+    "3|2019\u0000www.": {
+      "endpoint": 3,
+      "firmware": "2019\u0000www.",
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.b286opcn01",
+      "in_clusters": [
+        "0x0012",
+        "0x0003"
+      ],
+      "out_clusters": [
+        "0x0006"
+      ],
+      "clusters": {}
+    },
+    "4|2019\u0000www.": {
+      "endpoint": 4,
+      "firmware": "2019\u0000www.",
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.b286opcn01",
+      "in_clusters": [
+        "0x0012",
+        "0x0003"
+      ],
+      "out_clusters": [
+        "0x0006"
+      ],
+      "clusters": {}
+    },
+    "5|2019\u0000www.": {
+      "endpoint": 5,
+      "firmware": "2019\u0000www.",
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.b286opcn01",
+      "in_clusters": [
+        "0x0012",
+        "0x0003"
+      ],
+      "out_clusters": [
+        "0x0006"
+      ],
+      "clusters": {}
+    },
+    "6|2019\u0000www.": {
+      "endpoint": 6,
+      "firmware": "2019\u0000www.",
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.b286opcn01",
+      "in_clusters": [
+        "0x0012",
+        "0x0003"
+      ],
+      "out_clusters": [
+        "0x0006"
+      ],
+      "clusters": {}
+    }
+  }
+}
