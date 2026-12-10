@@ -2,12 +2,12 @@
 // have bound and shared, by job (the type grid), by the devices proven with
 // the most partners, or as a filtered list. Data: data/pairs.json, built by
 // the index rebuild from binding reports.
-import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat14";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat14";
-import { escapeHtml as esc, layerTexts } from "./issues-data.js?v=uat14";
-import { deviceUrl } from "./evidence.js?v=uat14";
-import { fetchAnswersDoc } from "./device-answers.js?v=uat14";
-import { deviceType, typeGroup } from "./capabilities.js?v=uat14";
+import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat15";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat15";
+import { escapeHtml as esc, layerTexts } from "./issues-data.js?v=uat15";
+import { deviceUrl } from "./evidence.js?v=uat15";
+import { fetchAnswersDoc } from "./device-answers.js?v=uat15";
+import { deviceType, typeGroup } from "./capabilities.js?v=uat15";
 import {
   FROM_TYPES,
   TO_TYPES,
@@ -24,7 +24,9 @@ import {
   groupPairs,
   deviceView,
   matchingDevices,
-} from "./works-together-data.js?v=uat14";
+  setupSummary,
+  pairUrl,
+} from "./works-together-data.js?v=uat15";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const PAGE = 30;
@@ -121,6 +123,19 @@ function firmwareText(p) {
 const worksWithBtn = (d) =>
   `<button type="button" class="btn-link small wt-ww" data-device-m="${esc(d.manufacturer)}" data-device-model="${esc(d.model)}" title="Everything ${esc(deviceName(d))} works with">works with&hellip;</button>`;
 
+/** What the working setups had, needed first: the part people ask about. */
+function setupLine(p) {
+  const items = setupSummary(p);
+  if (!items.length) return "";
+  const shown = items.slice(0, 3);
+  const txt = (i) => `${esc(i.who)}: ${esc(i.text)}`;
+  const needed = shown.filter((i) => i.kind === "needed");
+  const had = shown.filter((i) => i.kind !== "needed");
+  return `<div class="wt-setup small">${needed.length ? `<strong>Needed:</strong> ${needed.map(txt).join(" · ")}` : ""}${needed.length && had.length ? "<br>" : ""}${
+    had.length ? `<strong>Working setups had:</strong> ${had.map(txt).join(" · ")}` : ""
+  }${items.length > shown.length ? ` <span class="muted">and ${items.length - shown.length} more</span>` : ""}</div>`;
+}
+
 /** One way two models were bound (direct, or through a group). */
 function modeHtml(p) {
   const kind = pairKind(p);
@@ -133,6 +148,7 @@ function modeHtml(p) {
       <strong>${p.mode === "group" ? "Through a group" : "Direct binding"}</strong>${p.clusters.length ? ` <span class="muted small">${esc(clusterText(p.clusters))}</span>` : ""}</div>
     <div class="small">Accepted by the device: ${esc(acc || "no reports")} · Works when tried: ${esc(works || "nobody has said yet")}${esc(seen)}</div>
     <div class="small muted">${plural(p.reports, "report")}${homes}</div>
+    ${setupLine(p)}
     ${fws ? `<details class="small"><summary>By firmware (controller &rarr; controlled)</summary><ul class="partners">${fws}</ul></details>` : ""}
   </div>`;
 }
@@ -151,6 +167,7 @@ function pairHtml(g, focus = null) {
       ${self ? `<span class="muted">itself (another of its own relays or buttons)</span>` : `<span><a href="${esc(deviceUrl(g.target.manufacturer, g.target.model))}">${esc(deviceName(g.target))}</a> ${ww(g.target)}</span>`}
     </div>
     ${g.modes.map(modeHtml).join("")}
+    <a class="wt-details" href="${esc(pairUrl(g.source, g.target))}">How people set it up &rarr;</a>
   </div>`;
 }
 

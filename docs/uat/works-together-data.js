@@ -1,7 +1,7 @@
 // "Works together" (docs/works-together.html): pure helpers over
 // data/pairs.json, kept apart from the page so they can be tested.
 
-import { layerKind } from "./issues-data.js?v=uat14";
+import { layerKind } from "./issues-data.js?v=uat15";
 
 /** Rows: what does the controlling. Columns: what gets controlled. */
 export const FROM_TYPES = [
@@ -153,3 +153,72 @@ export function matchingDevices(pairs, q, limit = 5) {
     .sort((a, b) => deviceName(a).localeCompare(deviceName(b)))
     .slice(0, limit);
 }
+
+// ---- Setups: what working homes had, and what made the difference ----
+
+const humanValue = (v) => {
+  const s = String(v);
+  if (s === "on") return "on";
+  if (s === "off") return "off";
+  return s.replace(/_/g, " ");
+};
+
+/**
+ * What one end of a pair had, setting by setting: [{ label, value, kind,
+ * homes, reports, either }], kind "needed" (a contrast: it worked with this
+ * value and failed with another, or 2+ homes agree and nothing else worked)
+ * or "had" (every working report had it, but nothing shows it mattered).
+ * either: working reports had different values, so it didn't matter.
+ */
+export function endSetup(end) {
+  const out = [];
+  if (!end || !end.by_setting) return out;
+  for (const [key, st] of Object.entries(end.by_setting)) {
+    const vals = Object.entries(st.values || {});
+    const working = vals.filter(([, c]) => c.works && c.works.yes > 0);
+    const failing = vals.filter(([, c]) => c.works && c.works.no > 0);
+    if (!working.length) continue;
+    const label = st.label || key.replace(/_/g, " ");
+    if (working.length > 1) {
+      out.push({ key, label, value: working.map(([v]) => humanValue(v)).join(" or "), kind: "either", homes: 0, reports: 0, either: true });
+      continue;
+    }
+    const [v, c] = working[0];
+    const contrast = failing.some(([fv]) => fv !== v) && !(c.works.no > 0);
+    const agreed = c.homes >= 2;
+    out.push({ key, label, value: humanValue(v), kind: contrast || agreed ? "needed" : "had", homes: c.homes || 0, reports: c.reports || 0, contrast, perEndpoint: !!st.per_endpoint });
+  }
+  const order = { needed: 0, had: 1, either: 2 };
+  return out.sort((a, b) => order[a.kind] - order[b.kind] || a.label.localeCompare(b.label));
+}
+
+/** The quirk working reports had at this end: { name, builtin, homes } or null (none, or they differ). */
+export function endQuirk(end) {
+  if (!end || !end.by_quirk) return null;
+  const working = Object.entries(end.by_quirk).filter(([, q]) => q.works && q.works.yes > 0);
+  if (working.length !== 1) return null;
+  const [name, q] = working[0];
+  if (name === "none") return null;
+  return { name, builtin: q.builtin, homes: q.homes || 0 };
+}
+
+export const quirkSource = (q) => (q.builtin === true ? "built into ZHA" : q.builtin === false ? "a custom quirk" : "quirk");
+
+/** A short setup line for a card: [{ who, text, kind }] with needed first. */
+export function setupSummary(p) {
+  if (!p.setup) return [];
+  const items = [];
+  for (const [side, dev] of [
+    ["source", p.source],
+    ["target", p.target],
+  ]) {
+    const end = p.setup[side];
+    for (const s of endSetup(end)) if (s.kind !== "either") items.push({ who: dev.model, text: `${s.label} ${s.value}`, kind: s.kind });
+    const q = endQuirk(end);
+    if (q && q.builtin === false) items.push({ who: dev.model, text: `custom quirk ${q.name}`, kind: "had" });
+  }
+  return items.sort((a, b) => (a.kind === "needed" ? 0 : 1) - (b.kind === "needed" ? 0 : 1));
+}
+
+/** Link to a pair's own page. */
+export const pairUrl = (source, target) => `pair.html?source=${encodeURIComponent(source.key)}&target=${encodeURIComponent(target.key)}`;

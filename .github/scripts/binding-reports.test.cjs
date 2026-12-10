@@ -192,3 +192,29 @@ test("schema 3: settings keep their endpoint, and a binding counts its own endpo
   assert.strictEqual(b.by_setting.detach_relay_id.values.on.works.yes, 1);
   assert.strictEqual(b.by_setting.detach_relay_id.values.off.works.no, 1);
 });
+
+test("pairs: each pair records both ends' quirk and settings, its endpoints and systems", () => {
+  const src = (value, ep) => ({
+    ...binding().source,
+    endpoint: ep,
+    quirk: { name: "zbm5", builtin: true },
+    settings: [
+      { key: "detach_relay", label: "Detach relay 3", kind: "on_off", value, endpoint: 3 },
+      { key: "detach_relay", label: "Detach relay 1", kind: "on_off", value: "off", endpoint: 1 },
+    ],
+  });
+  const tgt = { ...binding().target, quirk: { name: "zbminir2", builtin: true }, settings: [{ key: "detach_relay", label: "Detach relay", kind: "on_off", value: "off" }] };
+  const r1 = { ...report([binding({ report_id: "aaaaaaaaaaaaaaa1", source: src("on", 3), target: tgt })], "00000000000000a1"), environment: { system: "zha" } };
+  const r2 = { ...report([binding({ report_id: "aaaaaaaaaaaaaaa2", source: src("off", 3), target: tgt, works: "no" })], "00000000000000a2"), environment: { system: "zha" } };
+  const ev = [r1, r2].flatMap((r) => br.eventsFromReport(br.validate(r).record));
+  const [p] = br.pairs(ev).pairs;
+  const dr = p.setup.source.by_setting.detach_relay;
+  assert.strictEqual(dr.label, "Detach relay");
+  assert.strictEqual(dr.values.on.works.yes, 1);
+  assert.strictEqual(dr.values.off.works.no, 1);
+  assert.strictEqual(dr.values.on.homes, 1);
+  assert.strictEqual(p.setup.source.by_quirk.zbm5.reports, 2);
+  assert.strictEqual(p.setup.target.by_setting.detach_relay.values.off.reports, 2);
+  assert.deepStrictEqual(p.endpoints, { "3|1": 2 });
+  assert.deepStrictEqual(p.systems, { zha: 2 });
+});

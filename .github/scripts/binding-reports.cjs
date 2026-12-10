@@ -133,6 +133,7 @@ function eventsFromReport(r) {
   return (r.bindings || []).map((b) => ({
     report_id: b.report_id,
     home: r.installation_id || null,
+    system: (r.environment && r.environment.system) || null,
     at,
     mode: b.mode,
     source: b.source,
@@ -224,6 +225,8 @@ function addSetup(block, e, end) {
     if (st.endpoint != null && ep != null && st.endpoint !== ep) continue;
     const label = st.endpoint != null ? String(st.label || "").replace(/\s+\d+$/, "") : st.label;
     const sb = (block.by_setting[st.key] = block.by_setting[st.key] || { label, kind: st.kind, quirks: {}, values: {} });
+    // A setting per relay or button: the page can say which one.
+    if (st.endpoint != null) sb.per_endpoint = true;
     const v = (sb.values[st.value] = sb.values[st.value] || counted());
     addCounted(v, e);
     const qn = end.quirk && end.quirk.name ? end.quirk.name : "none";
@@ -301,7 +304,13 @@ function summarise(events, { pairsByKey = {} } = {}) {
  * Every pair of devices bound together, for the "Works together" page:
  * { generated_at, pairs: [{ mode, source, target, reports, homes, accepted,
  * refused, works, seen, clusters, by_firmware: { "srcFw|tgtFw": {source,
- * target, ...layers} }, last_reported }] }, strongest evidence first.
+ * target, ...layers} }, setup: { source, target }, endpoints, systems,
+ * last_reported }] }, strongest evidence first.
+ *
+ * setup is each end's quirk and settings for this pair only (by_quirk,
+ * by_setting, counted by result as on device pages), so the pair's own page
+ * can say what working setups had and what made the difference.
+ * endpoints counts "sourceEp|targetEp", systems counts zha / zigbee2mqtt.
  */
 function pairs(events, { pairsByKey = {} } = {}) {
   PAIRS = pairsByKey;
@@ -317,7 +326,22 @@ function pairs(events, { pairsByKey = {} } = {}) {
       const id = `${e.mode}|${src.key}|${tgt.key}`;
       let p = by.get(id);
       if (!p) {
-        p = { mode: e.mode, source: src, target: tgt, reports: 0, homes: 0, ...emptyLayers(), clusters: [], by_firmware: {}, last_reported: null, _homes: new Set(), _cl: new Set() };
+        p = {
+          mode: e.mode,
+          source: src,
+          target: tgt,
+          reports: 0,
+          homes: 0,
+          ...emptyLayers(),
+          clusters: [],
+          by_firmware: {},
+          setup: { source: { by_quirk: {}, by_setting: {} }, target: { by_quirk: {}, by_setting: {} } },
+          endpoints: {},
+          systems: {},
+          last_reported: null,
+          _homes: new Set(),
+          _cl: new Set(),
+        };
         by.set(id, p);
       }
       p.reports += 1;
@@ -328,10 +352,21 @@ function pairs(events, { pairsByKey = {} } = {}) {
       const tf = fwName(t.firmware, tgt.key);
       const f = (p.by_firmware[`${sf}|${tf}`] = p.by_firmware[`${sf}|${tf}`] || { source: sf, target: tf, ...emptyLayers() });
       addLayers(f, e);
+      addSetup(p.setup.source, e, e.source);
+      addSetup(p.setup.target, e, t);
+      if (e.source.endpoint != null && t.endpoint != null) {
+        const ek = `${e.source.endpoint}|${t.endpoint}`;
+        p.endpoints[ek] = (p.endpoints[ek] || 0) + 1;
+      }
+      if (e.system) p.systems[e.system] = (p.systems[e.system] || 0) + 1;
       if (e.at && (!p.last_reported || e.at > p.last_reported)) p.last_reported = e.at;
     }
   }
   const list = [...by.values()].map((p) => {
+    for (const end of [p.setup.source, p.setup.target]) {
+      for (const q of Object.values(end.by_quirk)) finishCounted(q);
+      for (const st of Object.values(end.by_setting)) for (const v of Object.values(st.values)) finishCounted(v);
+    }
     p.homes = p._homes.size;
     p.clusters = [...p._cl].sort();
     delete p._homes;

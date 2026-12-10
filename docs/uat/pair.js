@@ -1,0 +1,156 @@
+// One pair of models (docs/pair.html?source=mfr/model&target=mfr/model):
+// every way they were bound, the result, firmware, and how owners had them
+// set up (quirk and settings at both ends), from data/pairs.json.
+
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat15";
+import { escapeHtml as esc, layerTexts } from "./issues-data.js?v=uat15";
+import { deviceUrl } from "./evidence.js?v=uat15";
+import {
+  pairKind,
+  KIND_TEXT,
+  KIND_CHIP,
+  KIND_RANK,
+  deviceName,
+  clusterText,
+  endSetup,
+  endQuirk,
+  quirkSource,
+} from "./works-together-data.js?v=uat15";
+
+const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
+const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
+const SYSTEMS = { zha: "ZHA", zigbee2mqtt: "Zigbee2MQTT", z2m: "Zigbee2MQTT" };
+
+const link = (d) => `<a href="${esc(deviceUrl(d.manufacturer, d.model))}">${esc(deviceName(d))}</a>`;
+const modeName = (m) => (m.mode === "group" ? "Through a group" : "Direct binding");
+
+/** The endpoint pair most reports used: { from, to } or null. */
+function topEndpoints(m) {
+  const e = Object.entries(m.endpoints || {}).sort((a, b) => b[1] - a[1])[0];
+  if (!e) return null;
+  const [from, to] = e[0].split("|");
+  return { from, to };
+}
+
+const hasSetup = (m) => m.setup && ["source", "target"].some((s) => Object.keys(m.setup[s].by_setting || {}).length || Object.keys(m.setup[s].by_quirk || {}).length);
+
+/** "How people set it up", as numbered steps, for the best working way. */
+function stepsHtml(m, src, tgt) {
+  const steps = [];
+  for (const [side, dev] of [
+    ["source", src],
+    ["target", tgt],
+  ]) {
+    const q = endQuirk(m.setup && m.setup[side]);
+    if (q) {
+      steps.push(
+        q.builtin === false
+          ? `<strong>Install the custom quirk <code>${esc(q.name)}</code></strong> for the ${esc(dev.model)}: ZHA doesn't include it.`
+          : `The ${esc(dev.model)} used the quirk <code>${esc(q.name)}</code>, ${esc(quirkSource(q))}: nothing to install.`
+      );
+    }
+  }
+  for (const [side, dev, role] of [
+    ["source", src, "the one doing the switching"],
+    ["target", tgt, "the one being switched"],
+  ]) {
+    const list = endSetup(m.setup && m.setup[side]).filter((s) => s.kind !== "either");
+    if (!list.length) continue;
+    const ep = topEndpoints(m);
+    const epNo = ep ? (side === "source" ? ep.from : ep.to) : null;
+    steps.push(
+      `On the ${esc(dev.model)} (${role}): ${list
+        .map((s) => `<span class="${s.kind === "needed" ? "pair-setting-needed" : ""}">${esc(s.label)}${s.perEndpoint && epNo ? ` for endpoint ${esc(epNo)}` : ""} <strong>${esc(s.value)}</strong>${s.kind === "needed" ? " (needed)" : ""}</span>`)
+        .join(", ")}.`
+    );
+  }
+  const ep = topEndpoints(m);
+  const what = m.clusters && m.clusters.length ? `, ${esc(clusterText(m.clusters))}` : "";
+  steps.push(
+    m.mode === "group"
+      ? `Bind ${ep ? `endpoint ${esc(ep.from)} of ` : ""}the ${esc(src.model)} to a group that has the ${esc(tgt.model)} in it${what}.`
+      : `Bind ${ep ? `endpoint ${esc(ep.from)} of ` : ""}the ${esc(src.model)} to ${ep ? `endpoint ${esc(ep.to)} of ` : ""}the ${esc(tgt.model)}${what}.`
+  );
+  return `<ol class="pair-steps">${steps.map((s) => `<li>${s}</li>`).join("")}</ol>`;
+}
+
+/** Every setting recorded at one end, with how it went. */
+function settingsTable(end, dev) {
+  const rows = [];
+  const q = end && end.by_quirk ? Object.entries(end.by_quirk) : [];
+  for (const [name, c] of q) {
+    rows.push(`<tr><td>Quirk</td><td>${name === "none" ? "none" : `<code>${esc(name)}</code> (${esc(quirkSource(c))})`}</td><td>${c.works.yes || 0}</td><td>${c.works.no || 0}</td><td>${c.homes || 0}</td></tr>`);
+  }
+  for (const [key, st] of Object.entries((end && end.by_setting) || {})) {
+    for (const [v, c] of Object.entries(st.values || {})) {
+      rows.push(`<tr><td>${esc(st.label || key)}</td><td>${esc(String(v).replace(/_/g, " "))}</td><td>${c.works.yes || 0}</td><td>${c.works.no || 0}</td><td>${c.homes || 0}</td></tr>`);
+    }
+  }
+  if (!rows.length) return "";
+  return `<h4>${esc(deviceName(dev))}</h4><table class="pair-table"><thead><tr><th>Setting</th><th>Value</th><th>Works</th><th>Doesn't</th><th>Homes</th></tr></thead><tbody>${rows.join("")}</tbody></table>`;
+}
+
+function modeHtml(m, src, tgt) {
+  const kind = pairKind(m);
+  const t = layerTexts(m);
+  const seen = m.seen && m.seen.presses ? `<li>Watched in use: ${m.seen.followed} of ${m.seen.presses} presses followed</li>` : "";
+  const systems = Object.entries(m.systems || {})
+    .map(([k, n]) => `${SYSTEMS[k] || k} ${n}`)
+    .join(", ");
+  const fws = Object.values(m.by_firmware || {})
+    .map((f) => {
+      const ft = layerTexts(f);
+      return `<tr><td>${esc(f.source)}</td><td>${esc(f.target)}</td><td>${esc([ft.acc, ft.works].filter(Boolean).join("; "))}</td></tr>`;
+    })
+    .join("");
+  return `<section class="pair-mode">
+    <h2><span class="chip-ev ${KIND_CHIP[kind]}">${esc(KIND_TEXT[kind])}</span> ${esc(modeName(m))}</h2>
+    <ul>
+      <li>Accepted by the device: ${esc(t.acc || "no reports")}</li>
+      <li>Works when tried: ${esc(t.works || "nobody has said yet")}</li>
+      ${seen}
+      <li>${plural(m.reports, "report")}, from ${plural(m.homes || 0, "home")}${systems ? ` (${esc(systems)})` : ""}</li>
+    </ul>
+    ${
+      hasSetup(m)
+        ? `<h3>How people set it up</h3>${stepsHtml(m, src, tgt)}
+      <p class="hint"><strong>Needed</strong> means it worked with this value and failed with another, or at least 2 homes agree. Otherwise it's what the working setups had, which may or may not matter.</p>`
+        : `<p class="hint">Nobody has shared their setup for this yet. Quirks and settings are included when bindings are shared from ZHA Bindings Manager 1.18.2 or later, or Zigbee Network Manager 1.18.2b1 or later.</p>`
+    }
+    ${fws ? `<h3>By firmware</h3><table class="pair-table"><thead><tr><th>${esc(src.model)}</th><th>${esc(tgt.model)}</th><th>Result</th></tr></thead><tbody>${fws}</tbody></table>` : ""}
+    ${hasSetup(m) ? `<details><summary>Every setting recorded</summary>${settingsTable(m.setup.source, src)}${settingsTable(m.setup.target, tgt)}</details>` : ""}
+  </section>`;
+}
+
+async function main() {
+  const qs = new URLSearchParams(location.search);
+  const sk = qs.get("source");
+  const tk = qs.get("target");
+  const body = document.getElementById("pair-body");
+  let pairs = [];
+  try {
+    const res = await fetch(PAIRS_URL, { cache: "no-store" });
+    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    pairs = (await res.json()).pairs || [];
+  } catch (e) {
+    body.innerHTML = `<p>Couldn't load the pairs just now. Try again in a minute.</p>`;
+    return;
+  }
+  const modes = pairs.filter((p) => p.source.key === sk && p.target.key === tk).sort((a, b) => KIND_RANK[pairKind(a)] - KIND_RANK[pairKind(b)] || (a.mode === "direct" ? -1 : 1));
+  if (!modes.length) {
+    body.innerHTML = `<p>Nobody has shared this pair yet. <a href="works-together.html">See every pair</a>.</p>`;
+    return;
+  }
+  const src = modes[0].source;
+  const tgt = modes[0].target;
+  const self = src.key === tgt.key;
+  const title = self ? `${deviceName(src)}, bound to itself` : `${deviceName(src)} controlling ${deviceName(tgt)}`;
+  document.title = `${title} - Works together - Zigbee Capabilities`;
+  document.getElementById("pair-title").textContent = title;
+  document.getElementById("pair-tagline").innerHTML = self
+    ? `One of ${link(src)}'s own buttons or relays bound to another of its own.`
+    : `${link(src)} doing the switching, ${link(tgt)} being switched. ${modes.length > 1 ? "They were bound in more than one way, and each is shown on its own." : ""}`;
+  body.innerHTML = modes.map((m) => modeHtml(m, src, tgt)).join("");
+}
+
+main();

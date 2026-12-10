@@ -1,10 +1,10 @@
 // Homepage: headline numbers and a few findings, all worked out from the
 // same data files as the rest of the site. Nothing here is picked by hand.
-import { fetchCapabilityIndex, scansOf } from "./capexplorer.js?v=uat14";
-import { fetchAnswersDoc } from "./device-answers.js?v=uat14";
-import { fetchBehaviour, fetchKnownIssues } from "./issues-data.js?v=uat14";
-import { escapeHtml as esc, deviceUrl, totalScans } from "./evidence.js?v=uat14";
-import { buildFindings, isFinding } from "./findings.js?v=uat14";
+import { fetchCapabilityIndex, scansOf } from "./capexplorer.js?v=uat15";
+import { fetchAnswersDoc } from "./device-answers.js?v=uat15";
+import { fetchBehaviour, fetchKnownIssues } from "./issues-data.js?v=uat15";
+import { escapeHtml as esc, deviceUrl, totalScans } from "./evidence.js?v=uat15";
+import { buildFindings, isFinding } from "./findings.js?v=uat15";
 
 const $ = (id) => document.getElementById(id);
 
