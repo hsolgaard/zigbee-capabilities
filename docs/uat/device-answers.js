@@ -4,8 +4,8 @@
 // database, so any tool can ask and show them. Pure logic only; the card
 // shows them in the device side panel.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat18";
-import { slugify } from "./capexplorer.js?v=uat18";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat19";
+import { slugify } from "./capexplorer.js?v=uat19";
 
 export const QUESTIONS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/questions.json`;
 export const ANSWERS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/answers.json`;
@@ -225,7 +225,7 @@ export function answerCountsText(question) {
 
 // --- Fetching (cached for 6 hours, like the capability index) ------------------
 
-const TTL = 6 * 60 * 60 * 1000;
+const TTL = 10 * 60 * 1000; // 10 minutes, like the device list (Dec 2026)
 const _memory = {};
 
 async function fetchCached(url, cacheKey, { force = false, fallback = null } = {}) {

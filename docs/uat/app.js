@@ -11,6 +11,7 @@
 // Interesting Discoveries panel) are the whole product.
 import {
   fetchCapabilityIndex,
+  newestSubmission,
   fetchUnknownCapabilities,
   searchIndex,
   groupSearchResultsByDevice,
@@ -22,12 +23,12 @@ import {
   CAPABILITY_ROLE_LABEL,
   CAPABILITY_ROLE_EXPLANATION,
   scansOf,
-} from "./capexplorer.js?v=uat18";
-import { makeCtx, cardRows, cardStatus, buildRows, chip, TYPE_FILTERS, typeGroup } from "./capabilities.js?v=uat18";
-import { deviceImageUrl, CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat18";
-import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js?v=uat18";
-import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js?v=uat18";
-import { evidenceCounts, ownerRating, ownerRatingHtml, deviceUrl, totalScans, countsLinksHtml, problemsHtml } from "./evidence.js?v=uat18";
+} from "./capexplorer.js?v=uat19";
+import { makeCtx, cardRows, cardStatus, buildRows, chip, TYPE_FILTERS, typeGroup } from "./capabilities.js?v=uat19";
+import { deviceImageUrl, CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat19";
+import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js?v=uat19";
+import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js?v=uat19";
+import { evidenceCounts, ownerRating, ownerRatingHtml, deviceUrl, totalScans, countsLinksHtml, problemsHtml } from "./evidence.js?v=uat19";
 
 // Binding tests (data/behaviour.json) and known issues
 // (data/known-issues.json): what people saw when they used the device.
@@ -136,7 +137,8 @@ async function init() {
   }
 
   const uniqueDevices = new Set(INDEX.map((e) => `${e.manufacturer_slug}|${e.model_slug}`));
-  if (statsEl) statsEl.textContent = `${uniqueDevices.size} devices from ${totalScans(INDEX)} community scans.`;
+  const newest = newestSubmission(INDEX);
+  if (statsEl) statsEl.textContent = `${uniqueDevices.size} devices from ${totalScans(INDEX)} community scans.${newest ? ` Newest scan: ${newest}.` : ""}`;
 
   const photoToggle = document.getElementById("show-photos-toggle");
   if (photoToggle) {
