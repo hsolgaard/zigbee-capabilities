@@ -8551,6 +8551,329 @@
     "homes": 0
   },
   {
+    "manufacturer_slug": "tz3210-r5afgmkl",
+    "model_slug": "ts0505b",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "z.1.0",
+    "scan_count": 1,
+    "installations": 0,
+    "schema": 2,
+    "last_seen": null,
+    "manufacturer": "_TZ3210_r5afgmkl",
+    "model": "TS0505B",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x0300",
+      "0x1000",
+      "0xFC01",
+      "0xFC03"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000A"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "0x0000",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 1,
+            "name": "0x0001"
+          },
+          {
+            "id": 2,
+            "name": "0x0002"
+          },
+          {
+            "id": 3,
+            "name": "0x0003"
+          },
+          {
+            "id": 4,
+            "name": "0x0004"
+          },
+          {
+            "id": 5,
+            "name": "0x0005"
+          },
+          {
+            "id": 7,
+            "name": "0x0007"
+          },
+          {
+            "id": 18,
+            "name": "0x0012"
+          },
+          {
+            "id": 16384,
+            "name": "0x4000"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0003": {
+        "name": "0x0003",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0004": {
+        "name": "0x0004",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0005": {
+        "name": "0x0005",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 1,
+            "name": "0x0001"
+          },
+          {
+            "id": 2,
+            "name": "0x0002"
+          },
+          {
+            "id": 3,
+            "name": "0x0003"
+          },
+          {
+            "id": 4,
+            "name": "0x0004"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0006": {
+        "name": "0x0006",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 16384,
+            "name": "0x4000"
+          },
+          {
+            "id": 16385,
+            "name": "0x4001"
+          },
+          {
+            "id": 16386,
+            "name": "0x4002"
+          },
+          {
+            "id": 16387,
+            "name": "0x4003"
+          },
+          {
+            "id": 61440,
+            "name": "0xF000"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0008": {
+        "name": "0x0008",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 1,
+            "name": "0x0001"
+          },
+          {
+            "id": 17,
+            "name": "0x0011"
+          },
+          {
+            "id": 18,
+            "name": "0x0012"
+          },
+          {
+            "id": 19,
+            "name": "0x0013"
+          },
+          {
+            "id": 16384,
+            "name": "0x4000"
+          },
+          {
+            "id": 61440,
+            "name": "0xF000"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0300": {
+        "name": "0x0300",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 1,
+            "name": "0x0001"
+          },
+          {
+            "id": 3,
+            "name": "0x0003"
+          },
+          {
+            "id": 8,
+            "name": "0x0008"
+          },
+          {
+            "id": 15,
+            "name": "0x000F"
+          },
+          {
+            "id": 16,
+            "name": "0x0010"
+          },
+          {
+            "id": 16385,
+            "name": "0x4001"
+          },
+          {
+            "id": 16394,
+            "name": "0x400A"
+          },
+          {
+            "id": 57344,
+            "name": "0xE000"
+          },
+          {
+            "id": 57345,
+            "name": "0xE001"
+          },
+          {
+            "id": 61440,
+            "name": "0xF000"
+          },
+          {
+            "id": 61443,
+            "name": "0xF003"
+          },
+          {
+            "id": 61447,
+            "name": "0xF007"
+          },
+          {
+            "id": 61448,
+            "name": "0xF008"
+          },
+          {
+            "id": 61449,
+            "name": "0xF009"
+          },
+          {
+            "id": 61450,
+            "name": "0xF00A"
+          },
+          {
+            "id": 61451,
+            "name": "0xF00B"
+          },
+          {
+            "id": 61452,
+            "name": "0xF00C"
+          },
+          {
+            "id": 61453,
+            "name": "0xF00D"
+          },
+          {
+            "id": 61454,
+            "name": "0xF00E"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x1000": {
+        "name": "0x1000",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0xFC01": {
+        "name": "0xFC01",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0xFC03": {
+        "name": "0xFC03",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      }
+    },
+    "homes": 0
+  },
+  {
     "manufacturer_slug": "tz3210-rcggc0ys",
     "model_slug": "ts0505b",
     "references": null,
@@ -51074,6 +51397,294 @@
       }
     },
     "homes": 0
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "tradfri-bulb-gu10-ww-345lm",
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Ikea_LED2005R5.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "TRADFRI bulb GU10 WW 345lm",
+      "manufacturer": {
+        "url": "https://www.ikea.com/pt/en/p/tradfri-remote-control-kit-white-spectrum-20495910/",
+        "confidence": "high"
+      }
+    },
+    "endpoint": 1,
+    "firmware": "1.0.42",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T18:33:44.410Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb GU10 WW 345lm",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x1000",
+      "0xfc7c"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "zcl_version"
+          },
+          {
+            "id": 1,
+            "name": "app_version"
+          },
+          {
+            "id": 2,
+            "name": "stack_version"
+          },
+          {
+            "id": 3,
+            "name": "hw_version"
+          },
+          {
+            "id": 4,
+            "name": "manufacturer"
+          },
+          {
+            "id": 5,
+            "name": "model"
+          },
+          {
+            "id": 6,
+            "name": "date_code"
+          },
+          {
+            "id": 7,
+            "name": "power_source"
+          },
+          {
+            "id": 8,
+            "name": "generic_device_class"
+          },
+          {
+            "id": 9,
+            "name": "generic_device_type"
+          },
+          {
+            "id": 10,
+            "name": "product_code"
+          },
+          {
+            "id": 11,
+            "name": "product_url"
+          },
+          {
+            "id": 16384,
+            "name": "sw_build_id"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0003": {
+        "name": "Identify",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "identify_time"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0004": {
+        "name": "Groups",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0005": {
+        "name": "Scenes",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "count"
+          },
+          {
+            "id": 1,
+            "name": "current_scene"
+          },
+          {
+            "id": 2,
+            "name": "current_group"
+          },
+          {
+            "id": 3,
+            "name": "scene_valid"
+          },
+          {
+            "id": 4,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0006": {
+        "name": "On/Off",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "on_off"
+          },
+          {
+            "id": 16384,
+            "name": "global_scene_control"
+          },
+          {
+            "id": 16385,
+            "name": "on_time"
+          },
+          {
+            "id": 16386,
+            "name": "off_wait_time"
+          },
+          {
+            "id": 16387,
+            "name": "start_up_on_off"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0008": {
+        "name": "Level control",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "current_level"
+          },
+          {
+            "id": 1,
+            "name": "remaining_time"
+          },
+          {
+            "id": 15,
+            "name": "options"
+          },
+          {
+            "id": 16,
+            "name": "on_off_transition_time"
+          },
+          {
+            "id": 17,
+            "name": "on_level"
+          },
+          {
+            "id": 16384,
+            "name": "start_up_current_level"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x1000": {
+        "name": "LightLink",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0xfc7c": {
+        "name": "manuSpecificIkeaUnknown",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      }
+    },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "tradfri-bulb-gu10-ww-345lm",
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Ikea_LED2005R5.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "TRADFRI bulb GU10 WW 345lm",
+      "manufacturer": {
+        "url": "https://www.ikea.com/pt/en/p/tradfri-remote-control-kit-white-spectrum-20495910/",
+        "confidence": "high"
+      }
+    },
+    "endpoint": 242,
+    "firmware": "1.0.42",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T18:33:44.410Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb GU10 WW 345lm",
+    "in_clusters": [
+      "0x0021"
+    ],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {
+      "0x0021": {
+        "name": "Green Power",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      }
+    },
+    "homes": 1
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
