@@ -260,16 +260,268 @@
           "target_models": []
         }
       }
+    },
+    {
+      "schema": 2,
+      "manufacturer": "Third Reality, Inc",
+      "model": "3RSP019BZ",
+      "identity": {
+        "sw_build_id": "1.01.01",
+        "hw_version": 1,
+        "date_code": "20251126 1702-3R",
+        "registry_firmware": "1.01.01"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "profile": "0x0104",
+            "device_type": "0x0051",
+            "in_clusters": [
+              "0x0000",
+              "0xff03",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006"
+            ],
+            "out_clusters": [
+              "0x0019"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "Basic",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "zcl_version"
+                },
+                {
+                  "id": 1,
+                  "name": "app_version"
+                },
+                {
+                  "id": 2,
+                  "name": "stack_version"
+                },
+                {
+                  "id": 3,
+                  "name": "hw_version"
+                },
+                {
+                  "id": 4,
+                  "name": "manufacturer"
+                },
+                {
+                  "id": 5,
+                  "name": "model"
+                },
+                {
+                  "id": 7,
+                  "name": "power_source"
+                },
+                {
+                  "id": 18,
+                  "name": "device_enabled"
+                },
+                {
+                  "id": 16384,
+                  "name": "sw_build_id"
+                },
+                {
+                  "id": 6,
+                  "name": "date_code"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0xff03": {
+              "name": "3rPlugGen1SpecialCluster",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                },
+                {
+                  "id": 1,
+                  "name": "0x0001"
+                },
+                {
+                  "id": 2,
+                  "name": "0x0002"
+                },
+                {
+                  "id": 16,
+                  "name": "0x0010"
+                },
+                {
+                  "id": 18,
+                  "name": "0x0012"
+                },
+                {
+                  "id": 32,
+                  "name": "0x0020"
+                }
+              ]
+            },
+            "0x0003": {
+              "name": "Identify",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x0004": {
+              "name": "Groups",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "name_support"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0x0005": {
+              "name": "Scenes",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "count"
+                },
+                {
+                  "id": 1,
+                  "name": "current_scene"
+                },
+                {
+                  "id": 2,
+                  "name": "current_group"
+                },
+                {
+                  "id": 3,
+                  "name": "scene_valid"
+                },
+                {
+                  "id": 4,
+                  "name": "name_support"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0x0006": {
+              "name": "On/Off",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "on_off"
+                },
+                {
+                  "id": 16384,
+                  "name": "global_scene_control"
+                },
+                {
+                  "id": 16385,
+                  "name": "on_time"
+                },
+                {
+                  "id": 16386,
+                  "name": "off_wait_time"
+                },
+                {
+                  "id": 16387,
+                  "name": "start_up_on_off"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 242,
+            "in_clusters": [],
+            "out_clusters": [
+              "0x0021"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-10T23:26:50.289Z",
+        "card_version": "1.18.6b1",
+        "source_issue": 793
+      },
+      "installation_id": "5a1a83f97ab688fc",
+      "environment": {
+        "system": "zigbee2mqtt",
+        "ha_version": "2026.12.2",
+        "radio_type": "EmberZNet",
+        "coordinator": {
+          "manufacturer": "",
+          "model": "",
+          "firmware": "7.4.3 [GA]"
+        },
+        "card_version": "1.18.6b1"
+      },
+      "device": {
+        "role": "router",
+        "power_source": "mains",
+        "manufacturer_code": 4659,
+        "quirk": null
+      },
+      "observed": {
+        "bindings": {
+          "count": 1,
+          "to": {
+            "device": 0,
+            "group": 0,
+            "coordinator": 1
+          },
+          "clusters": {
+            "0x0006": 1
+          },
+          "target_models": []
+        }
+      }
     }
   ],
   "capabilities": {
     "1|1.01.01": {
       "endpoint": 1,
       "firmware": "1.01.01",
-      "scan_count": 1,
+      "scan_count": 2,
       "installations": 1,
       "schema": 2,
-      "last_seen": "2026-12-10T23:13:50.773Z",
+      "last_seen": "2026-12-10T23:26:50.289Z",
       "manufacturer": "Third Reality, Inc",
       "model": "3RSP019BZ",
       "in_clusters": [
@@ -463,10 +715,10 @@
     "242|1.01.01": {
       "endpoint": 242,
       "firmware": "1.01.01",
-      "scan_count": 1,
+      "scan_count": 2,
       "installations": 1,
       "schema": 2,
-      "last_seen": "2026-12-10T23:13:50.773Z",
+      "last_seen": "2026-12-10T23:26:50.289Z",
       "manufacturer": "Third Reality, Inc",
       "model": "3RSP019BZ",
       "in_clusters": [],
