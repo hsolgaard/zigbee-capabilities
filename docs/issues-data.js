@@ -3,7 +3,7 @@
 // device, as opposed to what its signature declares. Both files are built
 // by the index rebuild; this module only fetches and renders them.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.09";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.10";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data`;
 export const BEHAVIOUR_URL = `${RAW}/behaviour.json`;

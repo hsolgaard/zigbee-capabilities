@@ -639,3 +639,13 @@ table.wt-models td { text-align: center; }
 .wt-ww { font-weight: 400; }
 .wt-suggest { margin: 6px 0; }
 #wt-list h3 { margin: 18px 0 2px; }
+
+/* Works together: setups, and the pair page (UAT 15) */
+.wt-setup { margin: 4px 0 2px; padding: 4px 8px; border-left: 3px solid var(--green); background: rgba(46, 125, 50, 0.06); border-radius: 4px; }
+.wt-details { display: inline-block; margin-top: 8px; font-weight: 600; }
+.pair-steps { padding-left: 1.4em; }
+.pair-steps li { margin: 6px 0; }
+.pair-setting-needed { font-weight: 600; }
+.pair-table { width: 100%; border-collapse: collapse; margin: 6px 0 12px; }
+.pair-table th, .pair-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.pair-table th { font-weight: 500; color: var(--muted); font-size: .9em; }
