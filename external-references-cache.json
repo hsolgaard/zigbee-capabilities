@@ -334,6 +334,17 @@
       },
       "buy_candidate": null
     },
+    "GLEDOPTO|GL-LB-001P": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": {
+        "url": "https://www.gledopto.com/GL-LB-001P.html",
+        "title": "(GL-LB-001P) ZigBee 3.0 Pro Light Bar",
+        "shop": true,
+        "evidence": "page mentions \"gllb001p\"",
+        "method": "sitemap of gledopto.com"
+      },
+      "buy_candidate": null
+    },
     "Heiman|DOOR_TPV13": {
       "searched_at": "2026-11-16",
       "manufacturer_candidate": null,
@@ -729,6 +740,11 @@
     },
     "LUMI|lumi.relay.c2acn01": {
       "searched_at": "2026-11-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "LUMI|lumi.remote.b286opcn01": {
+      "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1413,5 +1429,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-10T22:42:02.762Z"
+  "generated_at": "2026-12-10T22:43:24.979Z"
 }

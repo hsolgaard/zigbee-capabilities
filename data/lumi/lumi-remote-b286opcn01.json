@@ -230,5 +230,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Xiaomi_WXCJKG11LM.html",
+      "match_method": "vendor_alias_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "LUMI",
+    "checked_model": "lumi.remote.b286opcn01",
+    "manufacturer": {
+      "url": "https://www.aqara.com/cn/op_switch.html",
+      "confidence": "high"
+    }
   }
 }

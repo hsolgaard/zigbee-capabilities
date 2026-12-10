@@ -596,5 +596,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Gledopto_GL-LB-001P.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "GLEDOPTO",
+    "checked_model": "GL-LB-001P",
+    "manufacturer": {
+      "url": "https://www.gledopto.com/h-col-421.html",
+      "confidence": "high"
+    }
   }
 }
