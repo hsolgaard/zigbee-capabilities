@@ -84941,7 +84941,19 @@
   {
     "manufacturer_slug": "lumi",
     "model_slug": "lumi-remote-b1acn01",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Aqara_WXKG11LM.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "LUMI",
+      "checked_model": "lumi.remote.b1acn01",
+      "manufacturer": {
+        "url": "https://www.aqara.com/en/smart_wireless_mini_switch.html",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "3000-0001",
     "scan_count": 1,
