@@ -15156,7 +15156,11 @@
   {
     "manufacturer_slug": "aqara",
     "model_slug": "lumi-switch-agl010",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Aqara",
+      "checked_model": "lumi.switch.agl010"
+    },
     "endpoint": 1,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -15417,7 +15421,11 @@
   {
     "manufacturer_slug": "aqara",
     "model_slug": "lumi-switch-agl010",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Aqara",
+      "checked_model": "lumi.switch.agl010"
+    },
     "endpoint": 2,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -15535,7 +15543,11 @@
   {
     "manufacturer_slug": "aqara",
     "model_slug": "lumi-switch-agl010",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Aqara",
+      "checked_model": "lumi.switch.agl010"
+    },
     "endpoint": 3,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -15561,7 +15573,11 @@
   {
     "manufacturer_slug": "aqara",
     "model_slug": "lumi-switch-agl010",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Aqara",
+      "checked_model": "lumi.switch.agl010"
+    },
     "endpoint": 4,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -15611,7 +15627,11 @@
   {
     "manufacturer_slug": "aqara",
     "model_slug": "lumi-switch-agl010",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Aqara",
+      "checked_model": "lumi.switch.agl010"
+    },
     "endpoint": 5,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -15661,7 +15681,11 @@
   {
     "manufacturer_slug": "aqara",
     "model_slug": "lumi-switch-agl010",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Aqara",
+      "checked_model": "lumi.switch.agl010"
+    },
     "endpoint": 21,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -91061,6 +91085,306 @@
     ],
     "clusters": {},
     "homes": 0
+  },
+  {
+    "manufacturer_slug": "shelly",
+    "model_slug": "blu-wall-switch-4-zb",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "250910/v1.1.4@98",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T18:41:50.472Z",
+    "manufacturer": "Shelly",
+    "model": "BLU Wall Switch 4 ZB",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0007"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0005",
+      "0x0006",
+      "0x0008"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "zcl_version"
+          },
+          {
+            "id": 1,
+            "name": "app_version"
+          },
+          {
+            "id": 4,
+            "name": "manufacturer"
+          },
+          {
+            "id": 5,
+            "name": "model"
+          },
+          {
+            "id": 7,
+            "name": "power_source"
+          },
+          {
+            "id": 12,
+            "name": "manufacturer_version_details"
+          },
+          {
+            "id": 16384,
+            "name": "sw_build_id"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0001": {
+        "name": "Power Configuration",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 32,
+            "name": "battery_voltage"
+          },
+          {
+            "id": 33,
+            "name": "battery_percentage_remaining"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0003": {
+        "name": "Identify",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "identify_time"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0007": {
+        "name": "On/Off Switch Configuration",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "switch_type"
+          },
+          {
+            "id": 16,
+            "name": "switch_actions"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      }
+    },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "shelly",
+    "model_slug": "blu-wall-switch-4-zb",
+    "references": null,
+    "endpoint": 2,
+    "firmware": "250910/v1.1.4@98",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T18:41:50.472Z",
+    "manufacturer": "Shelly",
+    "model": "BLU Wall Switch 4 ZB",
+    "in_clusters": [
+      "0x0000",
+      "0x0003"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0005",
+      "0x0006",
+      "0x0008"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "zcl_version"
+          },
+          {
+            "id": 1,
+            "name": "app_version"
+          },
+          {
+            "id": 4,
+            "name": "manufacturer"
+          }
+        ]
+      },
+      "0x0003": {
+        "name": "Identify",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "identify_time"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      }
+    },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "shelly",
+    "model_slug": "blu-wall-switch-4-zb",
+    "references": null,
+    "endpoint": 3,
+    "firmware": "250910/v1.1.4@98",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T18:41:50.472Z",
+    "manufacturer": "Shelly",
+    "model": "BLU Wall Switch 4 ZB",
+    "in_clusters": [
+      "0x0000",
+      "0x0003"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0005",
+      "0x0006",
+      "0x0008"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "zcl_version"
+          },
+          {
+            "id": 1,
+            "name": "app_version"
+          },
+          {
+            "id": 4,
+            "name": "manufacturer"
+          }
+        ]
+      },
+      "0x0003": {
+        "name": "Identify",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "identify_time"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      }
+    },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "shelly",
+    "model_slug": "blu-wall-switch-4-zb",
+    "references": null,
+    "endpoint": 4,
+    "firmware": "250910/v1.1.4@98",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T18:41:50.472Z",
+    "manufacturer": "Shelly",
+    "model": "BLU Wall Switch 4 ZB",
+    "in_clusters": [
+      "0x0000",
+      "0x0003"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0005",
+      "0x0006",
+      "0x0008"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "zcl_version"
+          },
+          {
+            "id": 1,
+            "name": "app_version"
+          },
+          {
+            "id": 4,
+            "name": "manufacturer"
+          }
+        ]
+      },
+      "0x0003": {
+        "name": "Identify",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "identify_time"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      }
+    },
+    "homes": 1
   },
   {
     "manufacturer_slug": "shyugj",
