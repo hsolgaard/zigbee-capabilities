@@ -3390,7 +3390,7 @@
     },
     "endpoint": 1,
     "firmware": "Zigbee2MQTT 2.14.4",
-    "scan_count": 1,
+    "scan_count": 2,
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:31:53.647Z",
@@ -3437,7 +3437,32 @@
         "name": "Scenes",
         "commands_received": [],
         "commands_received_scan_count": 0,
-        "attributes_confirmed": []
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "count"
+          },
+          {
+            "id": 1,
+            "name": "current_scene"
+          },
+          {
+            "id": 2,
+            "name": "current_group"
+          },
+          {
+            "id": 3,
+            "name": "scene_valid"
+          },
+          {
+            "id": 4,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
       },
       "0x0006": {
         "name": "On/Off",
@@ -3678,7 +3703,7 @@
     },
     "endpoint": 242,
     "firmware": "Zigbee2MQTT 2.14.4",
-    "scan_count": 1,
+    "scan_count": 2,
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:31:53.647Z",
@@ -7678,6 +7703,116 @@
             "id": 53296,
             "name": "external_switch_type",
             "access": "READ|WRITE|REPORT"
+          }
+        ]
+      }
+    },
+    "homes": 0
+  },
+  {
+    "manufacturer_slug": "tz3210-j4pdtz9v",
+    "model_slug": "ts0001",
+    "references": null,
+    "endpoint": 1,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 0,
+    "schema": 2,
+    "last_seen": null,
+    "manufacturer": "_TZ3210_j4pdtz9v",
+    "model": "TS0001",
+    "in_clusters": [
+      "0x0006",
+      "0xEF00",
+      "0x0000"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000A"
+    ],
+    "clusters": {
+      "0x0006": {
+        "name": "0x0006",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0xEF00": {
+        "name": "0xEF00",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          }
+        ]
+      },
+      "0x0000": {
+        "name": "0x0000",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 1,
+            "name": "0x0001"
+          },
+          {
+            "id": 2,
+            "name": "0x0002"
+          },
+          {
+            "id": 3,
+            "name": "0x0003"
+          },
+          {
+            "id": 4,
+            "name": "0x0004"
+          },
+          {
+            "id": 5,
+            "name": "0x0005"
+          },
+          {
+            "id": 6,
+            "name": "0x0006"
+          },
+          {
+            "id": 7,
+            "name": "0x0007"
+          },
+          {
+            "id": 65502,
+            "name": "0xFFDE"
+          },
+          {
+            "id": 65506,
+            "name": "0xFFE2"
+          },
+          {
+            "id": 65507,
+            "name": "0xFFE3"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          },
+          {
+            "id": 65534,
+            "name": "0xFFFE"
           }
         ]
       }
