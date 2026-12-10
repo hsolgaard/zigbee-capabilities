@@ -3659,6 +3659,31 @@
     "homes": 1
   },
   {
+    "manufacturer_slug": "tz3000-kyb656no",
+    "model_slug": "ts0207",
+    "references": null,
+    "endpoint": 1,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 0,
+    "schema": 2,
+    "last_seen": null,
+    "manufacturer": "_TZ3000_kyb656no",
+    "model": "TS0207",
+    "in_clusters": [
+      "0x0001",
+      "0x0003",
+      "0x0500",
+      "0x0000"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000A"
+    ],
+    "clusters": {},
+    "homes": 0
+  },
+  {
     "manufacturer_slug": "tz3000-ltt60asa",
     "model_slug": "ts0004",
     "references": {
@@ -5812,6 +5837,35 @@
     ],
     "clusters": {},
     "homes": 0
+  },
+  {
+    "manufacturer_slug": "tz3040-bb6xaihh",
+    "model_slug": "ts0202",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "Zigbee2MQTT 2.14.4",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T18:33:13.288Z",
+    "manufacturer": "_TZ3040_bb6xaihh",
+    "model": "TS0202",
+    "in_clusters": [
+      "0x0001",
+      "0x0003",
+      "0x0004",
+      "0x0500",
+      "0x0000"
+    ],
+    "out_clusters": [
+      "0x0004",
+      "0x0006",
+      "0x1000",
+      "0x0019",
+      "0x000a"
+    ],
+    "clusters": {},
+    "homes": 1
   },
   {
     "manufacturer_slug": "tz3210-2putqrmw",
