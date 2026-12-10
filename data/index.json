@@ -10331,7 +10331,15 @@
   {
     "manufacturer_slug": "tze204-ztc6ggyl",
     "model_slug": "ts0601",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Tuya_ZY-M100-S.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZE204_ztc6ggyl",
+      "checked_model": "TS0601"
+    },
     "endpoint": 1,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -85366,6 +85374,30 @@
     ],
     "clusters": {},
     "homes": 0
+  },
+  {
+    "manufacturer_slug": "lumi",
+    "model_slug": "lumi-sensor-magnet-aq2",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "3000-0001",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T23:15:14.759Z",
+    "manufacturer": "LUMI",
+    "model": "lumi.sensor_magnet.aq2",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0006"
+    ],
+    "out_clusters": [
+      "0x0000",
+      "0x0004"
+    ],
+    "clusters": {},
+    "homes": 1
   },
   {
     "manufacturer_slug": "lumi",
