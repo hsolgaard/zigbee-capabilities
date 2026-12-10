@@ -163,6 +163,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE200_pay2byax|TS0601": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE204_ogkdpgy2|TS0601": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1313,5 +1318,5 @@
     },
     "https://expo.tuya.com/product/842277": null
   },
-  "generated_at": "2026-12-10T22:30:25.896Z"
+  "generated_at": "2026-12-10T22:30:58.399Z"
 }
