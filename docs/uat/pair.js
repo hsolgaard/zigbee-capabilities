@@ -15,6 +15,7 @@ import {
   endSetup,
   endQuirk,
   quirkSource,
+  humanValue,
 } from "./works-together-data.js?v=uat15";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
@@ -24,13 +25,20 @@ const SYSTEMS = { zha: "ZHA", zigbee2mqtt: "Zigbee2MQTT", z2m: "Zigbee2MQTT" };
 const link = (d) => `<a href="${esc(deviceUrl(d.manufacturer, d.model))}">${esc(deviceName(d))}</a>`;
 const modeName = (m) => (m.mode === "group" ? "Through a group" : "Direct binding");
 
-/** The endpoint pair most reports used: { from, to } or null. */
-function topEndpoints(m) {
-  const e = Object.entries(m.endpoints || {}).sort((a, b) => b[1] - a[1])[0];
-  if (!e) return null;
-  const [from, to] = e[0].split("|");
+/** Every endpoint each end was bound on, most used first: { from: [], to: [] } or null. */
+function endpointsUsed(m) {
+  const list = Object.entries(m.endpoints || {}).sort((a, b) => b[1] - a[1]);
+  if (!list.length) return null;
+  const from = [];
+  const to = [];
+  for (const [k] of list) {
+    const [f, t] = k.split("|");
+    if (!from.includes(f)) from.push(f);
+    if (!to.includes(t)) to.push(t);
+  }
   return { from, to };
 }
+const orList = (xs) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} or ${xs[xs.length - 1]}`);
 
 const hasSetup = (m) => m.setup && ["source", "target"].some((s) => Object.keys(m.setup[s].by_setting || {}).length || Object.keys(m.setup[s].by_quirk || {}).length);
 
@@ -46,30 +54,43 @@ function stepsHtml(m, src, tgt) {
       steps.push(
         q.builtin === false
           ? `<strong>Install the custom quirk <code>${esc(q.name)}</code></strong> for the ${esc(dev.model)}: ZHA doesn't include it.`
-          : `The ${esc(dev.model)} used the quirk <code>${esc(q.name)}</code>, ${esc(quirkSource(q))}: nothing to install.`
+          : q.builtin === true
+          ? `The ${esc(dev.model)} used the quirk <code>${esc(q.name)}</code>, built into ZHA: nothing to install.`
+          : `The ${esc(dev.model)} used the quirk <code>${esc(q.name)}</code>.`
       );
     }
   }
-  for (const [side, dev, role] of [
-    ["source", src, "the one doing the switching"],
-    ["target", tgt, "the one being switched"],
+  const eps = endpointsUsed(m);
+  for (const [side, dev, role, which] of [
+    ["source", src, "the one doing the switching", "the endpoint you bind from"],
+    ["target", tgt, "the one being switched", "the endpoint you bind to"],
   ]) {
-    const list = endSetup(m.setup && m.setup[side]).filter((s) => s.kind !== "either");
-    if (!list.length) continue;
-    const ep = topEndpoints(m);
-    const epNo = ep ? (side === "source" ? ep.from : ep.to) : null;
-    steps.push(
-      `On the ${esc(dev.model)} (${role}): ${list
-        .map((s) => `<span class="${s.kind === "needed" ? "pair-setting-needed" : ""}">${esc(s.label)}${s.perEndpoint && epNo ? ` for endpoint ${esc(epNo)}` : ""} <strong>${esc(s.value)}</strong>${s.kind === "needed" ? " (needed)" : ""}</span>`)
-        .join(", ")}.`
-    );
+    const all = endSetup(m.setup && m.setup[side]);
+    const set = all.filter((s) => s.kind !== "either");
+    const either = all.filter((s) => s.kind === "either");
+    if (set.length) {
+      steps.push(
+        `On the ${esc(dev.model)} (${role}): ${set
+          .map(
+            (s) =>
+              `<span class="${s.kind === "needed" ? "pair-setting-needed" : ""}">${esc(s.label)} <strong>${esc(s.value)}</strong>${
+                s.perEndpoint ? `, for ${which}` : ""
+              }${s.kind === "needed" ? " (needed)" : ""}</span>`
+          )
+          .join("; ")}.`
+      );
+    }
+    for (const s of either) {
+      steps.push(`On the ${esc(dev.model)}: ${esc(s.label)}${s.perEndpoint ? ` (for ${which})` : ""} can be <strong>${esc(s.value)}</strong>: both are reported to work.`);
+    }
   }
-  const ep = topEndpoints(m);
   const what = m.clusters && m.clusters.length ? `, ${esc(clusterText(m.clusters))}` : "";
+  const fromTxt = eps ? `endpoint ${esc(orList(eps.from))} of ` : "";
+  const toTxt = eps ? `endpoint ${esc(orList(eps.to))} of ` : "";
   steps.push(
     m.mode === "group"
-      ? `Bind ${ep ? `endpoint ${esc(ep.from)} of ` : ""}the ${esc(src.model)} to a group that has the ${esc(tgt.model)} in it${what}.`
-      : `Bind ${ep ? `endpoint ${esc(ep.from)} of ` : ""}the ${esc(src.model)} to ${ep ? `endpoint ${esc(ep.to)} of ` : ""}the ${esc(tgt.model)}${what}.`
+      ? `Bind ${fromTxt}the ${esc(src.model)} to a group that has the ${esc(tgt.model)} in it${what}.`
+      : `Bind ${fromTxt}the ${esc(src.model)} to ${toTxt}the ${esc(tgt.model)}${what}.`
   );
   return `<ol class="pair-steps">${steps.map((s) => `<li>${s}</li>`).join("")}</ol>`;
 }
@@ -79,11 +100,11 @@ function settingsTable(end, dev) {
   const rows = [];
   const q = end && end.by_quirk ? Object.entries(end.by_quirk) : [];
   for (const [name, c] of q) {
-    rows.push(`<tr><td>Quirk</td><td>${name === "none" ? "none" : `<code>${esc(name)}</code> (${esc(quirkSource(c))})`}</td><td>${c.works.yes || 0}</td><td>${c.works.no || 0}</td><td>${c.homes || 0}</td></tr>`);
+    rows.push(`<tr><td>Quirk</td><td>${name === "none" ? "none" : `<code>${esc(name)}</code>${c.builtin === true || c.builtin === false ? ` (${esc(quirkSource(c))})` : ""}`}</td><td>${c.works.yes || 0}</td><td>${c.works.no || 0}</td><td>${c.homes || 0}</td></tr>`);
   }
   for (const [key, st] of Object.entries((end && end.by_setting) || {})) {
     for (const [v, c] of Object.entries(st.values || {})) {
-      rows.push(`<tr><td>${esc(st.label || key)}</td><td>${esc(String(v).replace(/_/g, " "))}</td><td>${c.works.yes || 0}</td><td>${c.works.no || 0}</td><td>${c.homes || 0}</td></tr>`);
+      rows.push(`<tr><td>${esc(st.label || key)}</td><td>${esc(humanValue(v))}</td><td>${c.works.yes || 0}</td><td>${c.works.no || 0}</td><td>${c.homes || 0}</td></tr>`);
     }
   }
   if (!rows.length) return "";

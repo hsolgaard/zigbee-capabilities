@@ -156,12 +156,17 @@ export function matchingDevices(pairs, q, limit = 5) {
 
 // ---- Setups: what working homes had, and what made the difference ----
 
-const humanValue = (v) => {
-  const s = String(v);
-  if (s === "on") return "on";
-  if (s === "off") return "off";
-  return s.replace(/_/g, " ");
-};
+export const humanValue = (v) =>
+  String(v)
+    .replace(/_/g, " ")
+    .replace(/([a-z])([A-Z])/g, "$1 $2")
+    .toLowerCase();
+
+/** Settings that don't change whether a binding works (what a device does
+ *  after a power cut, its LEDs): kept in the full table, left out of the
+ *  steps and the card, as a rule by kind of setting, not by device. */
+export const BESIDE_THE_POINT = /(start_?up|power_?on|startup|(^|_)led($|_)|indicator|backlight)/i;
+export const aboutBinding = (key, label) => !BESIDE_THE_POINT.test(key) && !BESIDE_THE_POINT.test(String(label || "").replace(/\s+/g, "_"));
 
 /**
  * What one end of a pair had, setting by setting: [{ label, value, kind,
@@ -174,13 +179,14 @@ export function endSetup(end) {
   const out = [];
   if (!end || !end.by_setting) return out;
   for (const [key, st] of Object.entries(end.by_setting)) {
+    if (!aboutBinding(key, st.label)) continue;
     const vals = Object.entries(st.values || {});
     const working = vals.filter(([, c]) => c.works && c.works.yes > 0);
     const failing = vals.filter(([, c]) => c.works && c.works.no > 0);
     if (!working.length) continue;
     const label = st.label || key.replace(/_/g, " ");
     if (working.length > 1) {
-      out.push({ key, label, value: working.map(([v]) => humanValue(v)).join(" or "), kind: "either", homes: 0, reports: 0, either: true });
+      out.push({ key, label, value: working.map(([v]) => humanValue(v)).join(" or "), kind: "either", homes: 0, reports: 0, either: true, perEndpoint: !!st.per_endpoint });
       continue;
     }
     const [v, c] = working[0];
