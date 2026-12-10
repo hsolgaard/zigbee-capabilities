@@ -5037,6 +5037,42 @@
     "homes": 0
   },
   {
+    "manufacturer_slug": "tz3000-xwh1e22x",
+    "model_slug": "ts1002",
+    "references": null,
+    "endpoint": 1,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 0,
+    "schema": 2,
+    "last_seen": null,
+    "manufacturer": "_TZ3000_xwh1e22x",
+    "model": "TS1002",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0004",
+      "0x1000",
+      "0xEF00",
+      "0xE002"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000A",
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x1000",
+      "0xE002"
+    ],
+    "clusters": {},
+    "homes": 0
+  },
+  {
     "manufacturer_slug": "tz3210-2putqrmw",
     "model_slug": "ts011f",
     "references": null,
@@ -8464,7 +8500,15 @@
   {
     "manufacturer_slug": "tze200-hvaxb2tc",
     "model_slug": "ts0601",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Avatto_TRV06.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZE200_hvaxb2tc",
+      "checked_model": "TS0601"
+    },
     "endpoint": 1,
     "firmware": "Zigbee module: 1.0.3, MCU module: 1.0.1",
     "scan_count": 1,
