@@ -10841,10 +10841,10 @@
     },
     "endpoint": 1,
     "firmware": "Zigbee2MQTT 2.14.4",
-    "scan_count": 1,
+    "scan_count": 2,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-10T23:13:52.050Z",
+    "last_seen": "2026-12-10T23:26:25.900Z",
     "manufacturer": "_TZE204_ztc6ggyl",
     "model": "TS0601",
     "in_clusters": [
