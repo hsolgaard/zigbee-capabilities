@@ -268,6 +268,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "AOYAN  |AY-303Z": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Aqara|Ceiling Light T1M": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1513,5 +1518,5 @@
     },
     "https://us.sengled.com/products/sengled-smart-led-with-motion-sensor-par38-bulb": null
   },
-  "generated_at": "2026-12-10T23:26:28.319Z"
+  "generated_at": "2026-12-10T23:27:38.704Z"
 }
