@@ -480,5 +480,18 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Aqara_RTCZCGQ11LM.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "aqara",
+    "checked_model": "lumi.motion.ac01",
+    "manufacturer": {
+      "url": "https://www.aqara.com/cn/productDetail/Aqara-Presence-Detector-FP1",
+      "confidence": "high"
+    }
   }
 }

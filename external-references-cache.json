@@ -163,6 +163,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE200_cwnjrr72|TS0601": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE200_hvaxb2tc|TS0601": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -225,6 +230,11 @@
     },
     "Aqara|lumi.light.agl003": {
       "searched_at": "2026-12-05",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "aqara|lumi.motion.ac01": {
+      "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1335,7 +1345,11 @@
     "https://item.mi.com/product/11387.html?cfrom=search&selected=1194900027&pClass=c": {
       "title": null,
       "shop": false
+    },
+    "https://www.ikea.com/nl/en/p/tradfri-remote-control-30443124/": {
+      "title": "Products",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-10T22:33:15.234Z"
+  "generated_at": "2026-12-10T22:34:39.298Z"
 }
