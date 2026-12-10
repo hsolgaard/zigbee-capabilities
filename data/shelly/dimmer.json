@@ -1,0 +1,240 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "Shelly",
+      "model": "Dimmer",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": "0",
+        "date_code": null,
+        "registry_firmware": "2.2.0"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0008",
+              "0x0006",
+              "0x0b04",
+              "0x0702"
+            ],
+            "out_clusters": [
+              "0x0019"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "in_clusters": [
+              "0x0007"
+            ],
+            "out_clusters": [
+              "0x0004",
+              "0x0006",
+              "0x0003",
+              "0x0005"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 3,
+            "in_clusters": [
+              "0x0007"
+            ],
+            "out_clusters": [
+              "0x0004",
+              "0x0006",
+              "0x0003",
+              "0x0005"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 4,
+            "in_clusters": [],
+            "out_clusters": [
+              "0x0004",
+              "0x0102",
+              "0x0008",
+              "0x0006",
+              "0x0003"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 239,
+            "in_clusters": [
+              "0xfc01",
+              "0xfc02"
+            ],
+            "out_clusters": []
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 242,
+            "in_clusters": [],
+            "out_clusters": [
+              "0x0021"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-10T18:41:23.041Z",
+        "card_version": "1.18.6b1",
+        "source_issue": 740
+      },
+      "installation_id": "f2b5ce3f5df2d511",
+      "environment": {
+        "system": "zigbee2mqtt",
+        "ha_version": "2026.12.1",
+        "radio_type": "EmberZNet",
+        "coordinator": {
+          "manufacturer": "",
+          "model": "",
+          "firmware": "8.0.2 [GA]"
+        },
+        "card_version": "1.18.6b1"
+      },
+      "device": {
+        "role": "router",
+        "power_source": "mains",
+        "manufacturer_code": null,
+        "quirk": null
+      }
+    }
+  ],
+  "capabilities": {
+    "1|2.2.0": {
+      "endpoint": 1,
+      "firmware": "2.2.0",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:23.041Z",
+      "manufacturer": "Shelly",
+      "model": "Dimmer",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0008",
+        "0x0006",
+        "0x0b04",
+        "0x0702"
+      ],
+      "out_clusters": [
+        "0x0019"
+      ],
+      "clusters": {}
+    },
+    "2|2.2.0": {
+      "endpoint": 2,
+      "firmware": "2.2.0",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:23.041Z",
+      "manufacturer": "Shelly",
+      "model": "Dimmer",
+      "in_clusters": [
+        "0x0007"
+      ],
+      "out_clusters": [
+        "0x0004",
+        "0x0006",
+        "0x0003",
+        "0x0005"
+      ],
+      "clusters": {}
+    },
+    "3|2.2.0": {
+      "endpoint": 3,
+      "firmware": "2.2.0",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:23.041Z",
+      "manufacturer": "Shelly",
+      "model": "Dimmer",
+      "in_clusters": [
+        "0x0007"
+      ],
+      "out_clusters": [
+        "0x0004",
+        "0x0006",
+        "0x0003",
+        "0x0005"
+      ],
+      "clusters": {}
+    },
+    "4|2.2.0": {
+      "endpoint": 4,
+      "firmware": "2.2.0",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:23.041Z",
+      "manufacturer": "Shelly",
+      "model": "Dimmer",
+      "in_clusters": [],
+      "out_clusters": [
+        "0x0004",
+        "0x0102",
+        "0x0008",
+        "0x0006",
+        "0x0003"
+      ],
+      "clusters": {}
+    },
+    "239|2.2.0": {
+      "endpoint": 239,
+      "firmware": "2.2.0",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:23.041Z",
+      "manufacturer": "Shelly",
+      "model": "Dimmer",
+      "in_clusters": [
+        "0xfc01",
+        "0xfc02"
+      ],
+      "out_clusters": [],
+      "clusters": {}
+    },
+    "242|2.2.0": {
+      "endpoint": 242,
+      "firmware": "2.2.0",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:23.041Z",
+      "manufacturer": "Shelly",
+      "model": "Dimmer",
+      "in_clusters": [],
+      "out_clusters": [
+        "0x0021"
+      ],
+      "clusters": {}
+    }
+  }
+}
