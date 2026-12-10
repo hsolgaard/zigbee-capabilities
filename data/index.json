@@ -84786,6 +84786,29 @@
   },
   {
     "manufacturer_slug": "lumi",
+    "model_slug": "lumi-remote-b1acn01",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "3000-0001",
+    "scan_count": 1,
+    "installations": 0,
+    "schema": 2,
+    "last_seen": null,
+    "manufacturer": "LUMI",
+    "model": "lumi.remote.b1acn01",
+    "in_clusters": [
+      "0x0000",
+      "0x0012",
+      "0x0003"
+    ],
+    "out_clusters": [
+      "0x0000"
+    ],
+    "clusters": {},
+    "homes": 0
+  },
+  {
+    "manufacturer_slug": "lumi",
     "model_slug": "lumi-remote-b286opcn01",
     "references": {
       "blakadder": {
