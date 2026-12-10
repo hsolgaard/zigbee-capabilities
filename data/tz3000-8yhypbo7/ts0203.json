@@ -69,5 +69,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Moes_ZSS-S01-GWM-C.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZ3000_8yhypbo7",
+    "checked_model": "TS0203",
+    "manufacturer": {
+      "url": "https://moeshouse.com/products/tuya-zigbee-door-window-contact-sensor?variant=47196720136507",
+      "confidence": "high"
+    }
   }
 }

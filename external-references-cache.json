@@ -26,6 +26,17 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_8yhypbo7|TS0203": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": {
+        "url": "https://moeshouse.com/products/tuya-zigbee-door-window-contact-sensor",
+        "title": "Tuya ZigBee Window Door Alarm Sensor, Smart Home Security Contact Dete",
+        "shop": true,
+        "evidence": "page mentions \"zsss01gwmcms\"",
+        "method": "shop search on moeshouse.com"
+      },
+      "buy_candidate": null
+    },
     "_TZ3000_92chsky7|TS110F": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1272,5 +1283,5 @@
     "https://expo.tuya.com/product/897026": null,
     "http://www.gledopto.com/h-col-365.html": null
   },
-  "generated_at": "2026-12-10T22:24:22.432Z"
+  "generated_at": "2026-12-10T22:24:58.247Z"
 }
