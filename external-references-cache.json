@@ -67,6 +67,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_kyb656no|TS0207": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_ltt60asa|TS0004": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -496,6 +501,11 @@
     },
     "IKEA of Sweden|TRADFRI Driver 30W": {
       "searched_at": "2026-11-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "IKEA of Sweden|TRADFRI motion sensor": {
+      "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1379,5 +1389,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-10T22:36:58.899Z"
+  "generated_at": "2026-12-10T22:38:21.536Z"
 }
