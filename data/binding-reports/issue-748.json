@@ -1,0 +1,592 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "eecbf03d7da2ba08",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.1",
+    "coordinator": {
+      "manufacturer": "Nabu Casa",
+      "model": "Home Assistant Connect ZBT-2",
+      "firmware": ""
+    },
+    "card_version": "1.18.6"
+  },
+  "card_version": "1.18.6",
+  "bindings": [
+    {
+      "report_id": "7b6137aed3104780",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040006"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI Driver 10W",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23086631"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "6c89a9441bbf3b59",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "Remote Control N2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02040016"
+        },
+        "quirk": {
+          "name": "fourbtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI Driver 10W",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23086631"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "59c38eb6a5ac28af",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "Remote Control N2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02040016"
+        },
+        "quirk": {
+          "name": "fourbtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI Driver 30W",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23086631"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "1a4d2de4cf94b1eb",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040006"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRETAKT Smart plug",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02040004"
+        },
+        "quirk": {
+          "name": "plug_g2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "child_lock",
+            "label": "Child lock",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_led",
+            "label": "Disable LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "24d7c9af367a25af",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040006"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI control outlet",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23089631"
+        },
+        "quirk": {
+          "name": "plug",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "6022ea144a290dcb",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040006"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E14 WS globe 470lm",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01010020"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "1b6220dad71779e9",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040006"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI control outlet",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23089631"
+        },
+        "quirk": {
+          "name": "plug",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "c66f94b0337b6ed6",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040006"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRETAKT Smart plug",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02040004"
+        },
+        "quirk": {
+          "name": "plug_g2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "child_lock",
+            "label": "Child lock",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_led",
+            "label": "Disable LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "80fdea2c552da319",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040006"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI control outlet",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23089631"
+        },
+        "quirk": {
+          "name": "plug",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "654ddbc355275ba1",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040006"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E14 WS globe 470lm",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01010020"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "b6b3212a14fa81dc",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040006"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI control outlet",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23089631"
+        },
+        "quirk": {
+          "name": "plug",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "1b2f0d55dc2ea9a5",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040006"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI control outlet",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23089631"
+        },
+        "quirk": {
+          "name": "plug",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    }
+  ],
+  "provenance": {
+    "source_issue": 748,
+    "submitted_at": "2026-12-10T19:51:14Z"
+  }
+}
