@@ -1,0 +1,66 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "LUMI",
+      "model": "lumi.sen_ill.mgl01",
+      "identity": {
+        "sw_build_id": "2019\u0000www.",
+        "app_version": 21,
+        "hw_version": 1,
+        "date_code": "20191118"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "profile": "0x0104",
+            "device_type": "0x0106",
+            "in_clusters": [
+              "0x0000",
+              "0x0400",
+              "0x0003",
+              "0x0001"
+            ],
+            "out_clusters": [
+              "0x0003"
+            ]
+          },
+          "scanned": false,
+          "clusters": {}
+        }
+      ],
+      "provenance": {
+        "source_issue": 674
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": null,
+        "quirk": null
+      }
+    }
+  ],
+  "capabilities": {
+    "1|2019\u0000www.": {
+      "endpoint": 1,
+      "firmware": "2019\u0000www.",
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "LUMI",
+      "model": "lumi.sen_ill.mgl01",
+      "in_clusters": [
+        "0x0000",
+        "0x0400",
+        "0x0003",
+        "0x0001"
+      ],
+      "out_clusters": [
+        "0x0003"
+      ],
+      "clusters": {}
+    }
+  }
+}
