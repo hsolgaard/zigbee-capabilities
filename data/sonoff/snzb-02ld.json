@@ -95,5 +95,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Sonoff_SNZB-02LD.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "SONOFF",
+    "checked_model": "SNZB-02LD",
+    "manufacturer": {
+      "url": "https://itead.cc/product/sonoff-snzb-02ld-ip65-zigbee-lcd-smart-thermometer-probe-version/",
+      "confidence": "high"
+    }
   }
 }

@@ -1098,6 +1098,17 @@
       },
       "buy_candidate": null
     },
+    "SONOFF|SNZB-02LD": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-snzb-02ld-ip65-zigbee-lcd-smart-thermometer-probe-version",
+        "title": "SONOFF SNZB-02LD IP65 Zigbee LCD Smart Thermometer (Probe Version)",
+        "shop": true,
+        "evidence": "page mentions \"snzb02ld\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "SONOFF|SNZB-03PR2": {
       "searched_at": "2026-12-04",
       "manufacturer_candidate": {
@@ -1569,5 +1580,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-10T23:35:10.843Z"
+  "generated_at": "2026-12-10T23:36:35.145Z"
 }
