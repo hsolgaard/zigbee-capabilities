@@ -226,5 +226,14 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Avatto_TRV06.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZE200_hvaxb2tc",
+    "checked_model": "TS0601"
   }
 }
