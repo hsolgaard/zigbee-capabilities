@@ -907,6 +907,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "sengled|E21-N1EA": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Shelly|1": {
       "searched_at": "2026-11-16",
       "manufacturer_candidate": null,
@@ -1491,7 +1496,11 @@
     "https://www.aqara.com/eu/door_and_window_sensor.html": {
       "title": "Aqara Door and Window Sensor",
       "shop": true
+    },
+    "https://www.moeshouse.com/products/tuya-zigbee-smart-ir-remote-control-universal-infrared-remote-controller-for-smart-home-for-ac-tv-dvd": {
+      "title": "MOES Zigbee Smart IR Remote - Universal TV & AC Controller",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-10T23:20:01.067Z"
+  "generated_at": "2026-12-10T23:23:48.730Z"
 }
