@@ -153,6 +153,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE200_9xfjixap|TS0601": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE200_hvaxb2tc|TS0601": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -780,6 +785,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Shelly|1PM": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Shelly|BLU Wall Switch 4 ZB": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1300,7 +1310,8 @@
     "https://moeshouse.com/products/tuya-zigbee-door-window-contact-sensor?variant=47196720136507": {
       "title": "Tuya ZigBee Window Door Alarm Sensor, Smart Home Security Contact Dete",
       "shop": true
-    }
+    },
+    "https://expo.tuya.com/product/842277": null
   },
-  "generated_at": "2026-12-10T22:27:25.645Z"
+  "generated_at": "2026-12-10T22:30:25.896Z"
 }
