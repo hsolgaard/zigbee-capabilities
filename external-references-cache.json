@@ -785,6 +785,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Signify Netherlands B.V.|LCG008": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Sinope Technologies|SP2600ZB": {
       "searched_at": "2026-12-05",
       "manufacturer_candidate": null,
@@ -1281,7 +1286,11 @@
       "shop": true
     },
     "https://expo.tuya.com/product/897026": null,
-    "http://www.gledopto.com/h-col-365.html": null
+    "http://www.gledopto.com/h-col-365.html": null,
+    "https://moeshouse.com/products/tuya-zigbee-door-window-contact-sensor?variant=47196720136507": {
+      "title": "Tuya ZigBee Window Door Alarm Sensor, Smart Home Security Contact Dete",
+      "shop": true
+    }
   },
-  "generated_at": "2026-12-10T22:24:58.247Z"
+  "generated_at": "2026-12-10T22:25:38.621Z"
 }
