@@ -1,0 +1,61 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "_TZ3000_kyb656no",
+      "model": "TS0207",
+      "identity": {
+        "app_version": 66,
+        "hw_version": 1,
+        "date_code": ""
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "profile": "0x0104",
+            "device_type": "0x0402",
+            "in_clusters": [
+              "0x0001",
+              "0x0003",
+              "0x0500",
+              "0x0000"
+            ],
+            "out_clusters": [
+              "0x0019",
+              "0x000A"
+            ]
+          },
+          "scanned": false,
+          "clusters": {}
+        }
+      ],
+      "provenance": {
+        "source_issue": 692
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "_TZ3000_kyb656no",
+      "model": "TS0207",
+      "in_clusters": [
+        "0x0001",
+        "0x0003",
+        "0x0500",
+        "0x0000"
+      ],
+      "out_clusters": [
+        "0x0019",
+        "0x000A"
+      ],
+      "clusters": {}
+    }
+  }
+}
