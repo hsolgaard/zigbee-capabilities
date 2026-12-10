@@ -21058,6 +21058,34 @@
   },
   {
     "manufacturer_slug": "ewelink",
+    "model_slug": "snzb-03p",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "2.2.1",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T23:17:51.228Z",
+    "manufacturer": "eWeLink",
+    "model": "SNZB-03P",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0020",
+      "0x0406",
+      "0x0500",
+      "0xfc57"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "ewelink",
     "model_slug": "snzb-04p",
     "references": {
       "blakadder": {
