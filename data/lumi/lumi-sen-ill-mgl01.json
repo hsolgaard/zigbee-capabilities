@@ -62,5 +62,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Xiaomi_GZCGQ01LM.html",
+      "match_method": "vendor_alias_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "LUMI",
+    "checked_model": "lumi.sen_ill.mgl01",
+    "manufacturer": {
+      "url": "https://item.mi.com/product/11387.html?cfrom=search&selected=1194900027&pClass=c",
+      "confidence": "high"
+    }
   }
 }

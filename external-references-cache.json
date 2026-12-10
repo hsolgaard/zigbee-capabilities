@@ -667,6 +667,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "LUMI|lumi.sen_ill.mgl01": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "LUMI|lumi.sensor_magnet": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1323,5 +1328,5 @@
     },
     "https://expo.tuya.com/product/842277": null
   },
-  "generated_at": "2026-12-10T22:31:37.421Z"
+  "generated_at": "2026-12-10T22:32:19.475Z"
 }
