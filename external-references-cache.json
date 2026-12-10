@@ -365,6 +365,17 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "eWeLink|TH01": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-zigbee-temperature-and-humidity-sensor-snzb-02p",
+        "title": "SONOFF Zigbee Temperature and Humidity Sensor - SNZB-02P",
+        "shop": true,
+        "evidence": "page mentions \"snzb02\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "gjrubzje|TS0001-ZTU": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1161,6 +1172,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Third Reality, Inc|3RSS009Z": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Third Reality, Inc|3RWS18BZ": {
       "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
@@ -1537,7 +1553,11 @@
       "title": "MOES Zigbee Smart IR Remote - Universal TV & AC Controller",
       "shop": true
     },
-    "https://us.sengled.com/products/sengled-smart-led-with-motion-sensor-par38-bulb": null
+    "https://us.sengled.com/products/sengled-smart-led-with-motion-sensor-par38-bulb": null,
+    "https://www.loratap.com/products/ss6400zb-v2": {
+      "title": "Tuya ZigBee 3.0 Wireless 4-Button Remote Control Switch Compatible with Smart Life Home Assistant",
+      "shop": true
+    }
   },
-  "generated_at": "2026-12-10T23:30:18.304Z"
+  "generated_at": "2026-12-10T23:31:34.109Z"
 }
