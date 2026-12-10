@@ -479,6 +479,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "IKEA of Sweden|TRADFRI remote control": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "IKEA of Sweden|TRADFRI Signal Repeater": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1326,7 +1331,11 @@
       "title": "Tuya ZigBee Window Door Alarm Sensor, Smart Home Security Contact Dete",
       "shop": true
     },
-    "https://expo.tuya.com/product/842277": null
+    "https://expo.tuya.com/product/842277": null,
+    "https://item.mi.com/product/11387.html?cfrom=search&selected=1194900027&pClass=c": {
+      "title": null,
+      "shop": false
+    }
   },
-  "generated_at": "2026-12-10T22:32:19.475Z"
+  "generated_at": "2026-12-10T22:33:15.234Z"
 }
