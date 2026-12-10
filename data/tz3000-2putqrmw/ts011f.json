@@ -691,5 +691,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Nous_A1Z.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZ3000_2putqrmw",
+    "checked_model": "TS011F",
+    "manufacturer": {
+      "url": "https://nous.technology/product/a1z-1.html",
+      "confidence": "high"
+    }
   }
 }

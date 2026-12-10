@@ -16,6 +16,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_2putqrmw|TS011F": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_3n2minvf|TS0004": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -39,6 +44,11 @@
     },
     "_TZ3000_92chsky7|TS110F": {
       "searched_at": "2026-11-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "_TZ3000_dowj6gyi|TS0201": {
+      "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1349,7 +1359,11 @@
     "https://www.ikea.com/nl/en/p/tradfri-remote-control-30443124/": {
       "title": "Products",
       "shop": true
+    },
+    "https://www.aqara.com/cn/productDetail/Aqara-Presence-Detector-FP1": {
+      "title": "Aqara - Smart Home Automation Devices for Better Living",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-10T22:34:39.298Z"
+  "generated_at": "2026-12-10T22:35:34.412Z"
 }
