@@ -2368,6 +2368,39 @@
     "homes": 0
   },
   {
+    "manufacturer_slug": "tz3000-abrsvsou",
+    "model_slug": "ts004f",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0122052017",
+    "scan_count": 1,
+    "installations": 0,
+    "schema": 2,
+    "last_seen": null,
+    "manufacturer": "_TZ3000_abrsvsou",
+    "model": "TS004F",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0004",
+      "0x0006",
+      "0x1000"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000A",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x1000"
+    ],
+    "clusters": {},
+    "homes": 0
+  },
+  {
     "manufacturer_slug": "tz3000-dowj6gyi",
     "model_slug": "ts0201",
     "references": {
@@ -3661,7 +3694,15 @@
   {
     "manufacturer_slug": "tz3000-kyb656no",
     "model_slug": "ts0207",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Meian_SW02-ZB.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_kyb656no",
+      "checked_model": "TS0207"
+    },
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
@@ -53904,6 +53945,38 @@
       }
     },
     "homes": 0
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "tradfri-motion-sensor",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "24.4.5",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T18:32:53.897Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI motion sensor",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0020",
+      "0x1000",
+      "0xfc57",
+      "0xfc7c"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0004",
+      "0x0006",
+      "0x0008",
+      "0x0019",
+      "0x1000"
+    ],
+    "clusters": {},
+    "homes": 1
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
