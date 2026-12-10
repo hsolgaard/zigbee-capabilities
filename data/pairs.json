@@ -1170,6 +1170,156 @@
     {
       "mode": "direct",
       "source": {
+        "key": "ikea-of-sweden/tradfri-on-off-switch",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tradfri-control-outlet",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI control outlet"
+      },
+      "reports": 5,
+      "homes": 1,
+      "accepted": 5,
+      "refused": 0,
+      "works": {
+        "yes": 5,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "0x24040006|0x23089631": {
+          "source": "0x24040006",
+          "target": "0x23089631",
+          "accepted": 5,
+          "refused": 0,
+          "works": {
+            "yes": 5,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "twobtnremote": {
+              "builtin": true,
+              "accepted": 5,
+              "refused": 0,
+              "works": {
+                "yes": 5,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 5,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "plug": {
+              "builtin": true,
+              "accepted": 5,
+              "refused": 0,
+              "works": {
+                "yes": 5,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 5,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "plug": 5
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 4,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 4,
+                  "homes": 1
+                },
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 5
+      },
+      "systems": {
+        "zha": 5
+      },
+      "last_reported": "2026-12-10T19:51:14Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
         "key": "ikea-of-sweden/rodret-wireless-dimmer",
         "manufacturer": "IKEA of Sweden",
         "model": "RODRET wireless dimmer"
@@ -2285,6 +2435,327 @@
     {
       "mode": "direct",
       "source": {
+        "key": "ikea-of-sweden/tradfri-on-off-switch",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tradfri-bulb-e14-ws-globe-470lm",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E14 WS globe 470lm"
+      },
+      "reports": 2,
+      "homes": 1,
+      "accepted": 2,
+      "refused": 0,
+      "works": {
+        "yes": 2,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x24040006|0x01010020": {
+          "source": "0x24040006",
+          "target": "0x01010020",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "twobtnremote": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 2
+              },
+              "values": {
+                "On": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 2
+      },
+      "systems": {
+        "zha": 2
+      },
+      "last_reported": "2026-12-10T19:51:14Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "ikea-of-sweden/tradfri-on-off-switch",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tretakt-smart-plug",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRETAKT Smart plug"
+      },
+      "reports": 2,
+      "homes": 1,
+      "accepted": 2,
+      "refused": 0,
+      "works": {
+        "yes": 2,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "0x24040006|0x02040004": {
+          "source": "0x24040006",
+          "target": "0x02040004",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "twobtnremote": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "plug_g2": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "child_lock": {
+              "label": "Child lock",
+              "kind": "on_off",
+              "quirks": {
+                "plug_g2": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "disable_led": {
+              "label": "Disable LED",
+              "kind": "on_off",
+              "quirks": {
+                "plug_g2": 2
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "plug_g2": 2
+              },
+              "values": {
+                "Off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 2
+      },
+      "systems": {
+        "zha": 2
+      },
+      "last_reported": "2026-12-10T19:51:14Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
         "key": "sonoff/zbm5-1c-80-86",
         "manufacturer": "SONOFF",
         "model": "ZBM5-1C-80/86"
@@ -2601,6 +3072,408 @@
         "zha": 1
       },
       "last_reported": "2026-12-08T16:38:24Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "ikea-of-sweden/remote-control-n2",
+        "manufacturer": "IKEA of Sweden",
+        "model": "Remote Control N2"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tradfri-driver-10w",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI Driver 10W"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x02040016|0x23086631": {
+          "source": "0x02040016",
+          "target": "0x23086631",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "fourbtnremote": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "On": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 1
+      },
+      "systems": {
+        "zha": 1
+      },
+      "last_reported": "2026-12-10T19:51:14Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "ikea-of-sweden/remote-control-n2",
+        "manufacturer": "IKEA of Sweden",
+        "model": "Remote Control N2"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tradfri-driver-30w",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI Driver 30W"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x02040016|0x23086631": {
+          "source": "0x02040016",
+          "target": "0x23086631",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "fourbtnremote": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "On": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 1
+      },
+      "systems": {
+        "zha": 1
+      },
+      "last_reported": "2026-12-10T19:51:14Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "ikea-of-sweden/tradfri-on-off-switch",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI on/off switch"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tradfri-driver-10w",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI Driver 10W"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x24040006|0x23086631": {
+          "source": "0x24040006",
+          "target": "0x23086631",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "twobtnremote": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "On": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 1
+      },
+      "systems": {
+        "zha": 1
+      },
+      "last_reported": "2026-12-10T19:51:14Z"
     },
     {
       "mode": "direct",
