@@ -1101,5 +1101,10 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "Aqara",
+    "checked_model": "lumi.switch.agl010"
   }
 }

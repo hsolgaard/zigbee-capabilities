@@ -182,6 +182,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Aqara|lumi.switch.agl010": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Aurora|TWMPROZXBulb50AU": {
       "searched_at": "2026-11-16",
       "manufacturer_candidate": null,
@@ -1242,5 +1247,5 @@
     "https://expo.tuya.com/product/897026": null,
     "http://www.gledopto.com/h-col-365.html": null
   },
-  "generated_at": "2026-12-10T22:16:11.946Z"
+  "generated_at": "2026-12-10T22:21:08.182Z"
 }
