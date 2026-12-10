@@ -81,6 +81,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_xwh1e22x|TS1002": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3210_2putqrmw|TS011F": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1267,5 +1272,5 @@
     "https://expo.tuya.com/product/897026": null,
     "http://www.gledopto.com/h-col-365.html": null
   },
-  "generated_at": "2026-12-10T22:23:50.433Z"
+  "generated_at": "2026-12-10T22:24:22.432Z"
 }
