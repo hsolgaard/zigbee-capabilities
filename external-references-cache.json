@@ -1114,6 +1114,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Third Reality, Inc|3RDP01072Z": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Third Reality, Inc|3RDTS01056Z": {
       "searched_at": "2026-10-25",
       "manufacturer_candidate": {
@@ -1137,6 +1142,11 @@
     },
     "Third Reality, Inc|3RSP02028BZ": {
       "searched_at": "2026-11-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Third Reality, Inc|3RSP02064Z": {
+      "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1518,5 +1528,5 @@
     },
     "https://us.sengled.com/products/sengled-smart-led-with-motion-sensor-par38-bulb": null
   },
-  "generated_at": "2026-12-10T23:27:38.704Z"
+  "generated_at": "2026-12-10T23:29:00.931Z"
 }
