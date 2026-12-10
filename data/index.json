@@ -82976,7 +82976,15 @@
   {
     "manufacturer_slug": "lumi",
     "model_slug": "lumi-plug-mmeu01",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Xiaomi_ZNCZ04LM.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "LUMI",
+      "checked_model": "lumi.plug.mmeu01"
+    },
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
@@ -83425,7 +83433,15 @@
   {
     "manufacturer_slug": "lumi",
     "model_slug": "lumi-plug-mmeu01",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Xiaomi_ZNCZ04LM.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "LUMI",
+      "checked_model": "lumi.plug.mmeu01"
+    },
     "endpoint": 242,
     "firmware": null,
     "scan_count": 1,
