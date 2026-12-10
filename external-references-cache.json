@@ -52,6 +52,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_j1v25l17|TS011F": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_ltt60asa|TS0004": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1318,5 +1323,5 @@
     },
     "https://expo.tuya.com/product/842277": null
   },
-  "generated_at": "2026-12-10T22:30:58.399Z"
+  "generated_at": "2026-12-10T22:31:37.421Z"
 }
