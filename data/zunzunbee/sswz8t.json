@@ -431,5 +431,10 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "zunzunbee",
+    "checked_model": "SSWZ8T"
   }
 }

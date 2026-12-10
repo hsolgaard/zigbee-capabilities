@@ -1186,6 +1186,11 @@
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
       "buy_candidate": null
+    },
+    "zunzunbee|SSWZ8T": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
     }
   },
   "pages": {
@@ -1559,5 +1564,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-10T23:31:34.109Z"
+  "generated_at": "2026-12-10T23:33:18.779Z"
 }
