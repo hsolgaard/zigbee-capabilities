@@ -22,12 +22,12 @@ import {
   CAPABILITY_ROLE_LABEL,
   CAPABILITY_ROLE_EXPLANATION,
   scansOf,
-} from "./capexplorer.js?v=uat16";
-import { makeCtx, cardRows, cardStatus, buildRows, chip, TYPE_FILTERS, typeGroup } from "./capabilities.js?v=uat16";
-import { deviceImageUrl, CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat16";
-import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js?v=uat16";
-import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js?v=uat16";
-import { evidenceCounts, ownerRating, ownerRatingHtml, deviceUrl, totalScans, countsLinksHtml, problemsHtml } from "./evidence.js?v=uat16";
+} from "./capexplorer.js?v=uat17";
+import { makeCtx, cardRows, cardStatus, buildRows, chip, TYPE_FILTERS, typeGroup } from "./capabilities.js?v=uat17";
+import { deviceImageUrl, CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat17";
+import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js?v=uat17";
+import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js?v=uat17";
+import { evidenceCounts, ownerRating, ownerRatingHtml, deviceUrl, totalScans, countsLinksHtml, problemsHtml } from "./evidence.js?v=uat17";
 
 // Binding tests (data/behaviour.json) and known issues
 // (data/known-issues.json): what people saw when they used the device.
@@ -573,6 +573,13 @@ function makerWords() {
   return (makerWords.cache = words);
 }
 
+// Everyday words around a search, never part of a device's name or kind.
+const FILLER = new Set(
+  "a an the find me show i im i'm want need looking look for search searching get buy which what that can could would should is are to of in on at with my some any good best cheap please device devices one something thing works work".split(
+    " "
+  )
+);
+
 // How well a device matches the words typed. 0 means not every word matched.
 function relevance(info, terms) {
   const h = info.haystack;
@@ -649,7 +656,21 @@ function runSearch() {
   let devices = [...grouped, ...extra].map((r) => ({ r, info: deviceInfo(r) }));
   if (explorer.evidence) devices = devices.filter((d) => d.info.evidence === explorer.evidence);
   if (explorer.type) devices = devices.filter((d) => typeGroup(d.info.ctx.typeLabel) === explorer.type);
-  const terms = explorer.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  // Words people type around what they want ("find an IKEA remote", "I
+  // need a dimmer for my hallway") aren't part of any device: they're left
+  // out, and so is any other word no device matches at all, as long as one
+  // word still does (UAT 17). Otherwise one extra word gave no results.
+  const typed = explorer.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  let terms = typed.filter((t) => !FILLER.has(t));
+  const ignored = typed.filter((t) => FILLER.has(t));
+  if (terms.length > 1) {
+    const all = [...grouped, ...extra].map((r) => deviceInfo(r));
+    const useful = terms.filter((t) => all.some((info) => relevance(info, [t]) > 0));
+    if (useful.length) {
+      ignored.push(...terms.filter((t) => !useful.includes(t)));
+      terms = useful;
+    }
+  }
   if (terms.length) {
     devices = devices
       .map((d) => ({ ...d, score: relevance(d.info, terms) }))
@@ -683,6 +704,8 @@ function runSearch() {
   const typeName = explorer.type ? TYPE_FILTERS.find(([id]) => id === explorer.type)[1].toLowerCase() : "";
   const what = [typeName ? `(${typeName})` : "", terms.length ? `matching "${explorer.query.trim()}"` : "", need ? `with ${need.label.toLowerCase()}` : "", explorer.evidence ? `(${EVIDENCE_FILTERS.find(([v]) => v === explorer.evidence)[1].toLowerCase()})` : ""].filter(Boolean).join(" ");
   countEl.textContent = `${devices.length} device${devices.length === 1 ? "" : "s"}${what ? ` ${what}` : ""}. ${terms.length ? "Best match first." : "Most evidence first."}${shown.length < devices.length ? ` Showing ${shown.length}.` : ""}`;
+  const notUsed = ignored.filter((t) => !FILLER.has(t));
+  if (notUsed.length) countEl.textContent += ` No device matched "${notUsed.join('", "')}", so ${notUsed.length === 1 ? "that word was" : "those words were"} left out.`;
   // Sent here by Find the right device when it recognised no capability.
   if (terms.length && new URLSearchParams(location.search).get("from") === "find") {
     countEl.textContent = `Nothing in your description matched something a device does, so these match its words: name, brand or kind. ${countEl.textContent}`;

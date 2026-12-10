@@ -2,9 +2,9 @@
 // every way they were bound, the result, firmware, and how owners had them
 // set up (quirk and settings at both ends), from data/pairs.json.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat16";
-import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat16";
-import { deviceUrl } from "./evidence.js?v=uat16";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat17";
+import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat17";
+import { deviceUrl } from "./evidence.js?v=uat17";
 import {
   pairKind,
   KIND_TEXT,
@@ -16,7 +16,7 @@ import {
   endQuirk,
   quirkSource,
   humanValue,
-} from "./works-together-data.js?v=uat16";
+} from "./works-together-data.js?v=uat17";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
