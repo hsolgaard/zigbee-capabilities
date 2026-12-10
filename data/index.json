@@ -22526,7 +22526,19 @@
   {
     "manufacturer_slug": "gledopto",
     "model_slug": "gl-lb-001p",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Gledopto_GL-LB-001P.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "GLEDOPTO",
+      "checked_model": "GL-LB-001P",
+      "manufacturer": {
+        "url": "https://www.gledopto.com/h-col-421.html",
+        "confidence": "high"
+      }
+    },
     "endpoint": 11,
     "firmware": "20551203",
     "scan_count": 1,
@@ -22814,7 +22826,19 @@
   {
     "manufacturer_slug": "gledopto",
     "model_slug": "gl-lb-001p",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Gledopto_GL-LB-001P.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "GLEDOPTO",
+      "checked_model": "GL-LB-001P",
+      "manufacturer": {
+        "url": "https://www.gledopto.com/h-col-421.html",
+        "confidence": "high"
+      }
+    },
     "endpoint": 242,
     "firmware": "20551203",
     "scan_count": 1,
@@ -84763,7 +84787,19 @@
   {
     "manufacturer_slug": "lumi",
     "model_slug": "lumi-remote-b286opcn01",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Xiaomi_WXCJKG11LM.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "LUMI",
+      "checked_model": "lumi.remote.b286opcn01",
+      "manufacturer": {
+        "url": "https://www.aqara.com/cn/op_switch.html",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "2019\u0000www.",
     "scan_count": 1,
@@ -84789,7 +84825,19 @@
   {
     "manufacturer_slug": "lumi",
     "model_slug": "lumi-remote-b286opcn01",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Xiaomi_WXCJKG11LM.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "LUMI",
+      "checked_model": "lumi.remote.b286opcn01",
+      "manufacturer": {
+        "url": "https://www.aqara.com/cn/op_switch.html",
+        "confidence": "high"
+      }
+    },
     "endpoint": 2,
     "firmware": "2019\u0000www.",
     "scan_count": 1,
@@ -84811,7 +84859,19 @@
   {
     "manufacturer_slug": "lumi",
     "model_slug": "lumi-remote-b286opcn01",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Xiaomi_WXCJKG11LM.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "LUMI",
+      "checked_model": "lumi.remote.b286opcn01",
+      "manufacturer": {
+        "url": "https://www.aqara.com/cn/op_switch.html",
+        "confidence": "high"
+      }
+    },
     "endpoint": 3,
     "firmware": "2019\u0000www.",
     "scan_count": 1,
@@ -84833,7 +84893,19 @@
   {
     "manufacturer_slug": "lumi",
     "model_slug": "lumi-remote-b286opcn01",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Xiaomi_WXCJKG11LM.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "LUMI",
+      "checked_model": "lumi.remote.b286opcn01",
+      "manufacturer": {
+        "url": "https://www.aqara.com/cn/op_switch.html",
+        "confidence": "high"
+      }
+    },
     "endpoint": 4,
     "firmware": "2019\u0000www.",
     "scan_count": 1,
@@ -84855,7 +84927,19 @@
   {
     "manufacturer_slug": "lumi",
     "model_slug": "lumi-remote-b286opcn01",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Xiaomi_WXCJKG11LM.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "LUMI",
+      "checked_model": "lumi.remote.b286opcn01",
+      "manufacturer": {
+        "url": "https://www.aqara.com/cn/op_switch.html",
+        "confidence": "high"
+      }
+    },
     "endpoint": 5,
     "firmware": "2019\u0000www.",
     "scan_count": 1,
@@ -84877,7 +84961,19 @@
   {
     "manufacturer_slug": "lumi",
     "model_slug": "lumi-remote-b286opcn01",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Xiaomi_WXCJKG11LM.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "LUMI",
+      "checked_model": "lumi.remote.b286opcn01",
+      "manufacturer": {
+        "url": "https://www.aqara.com/cn/op_switch.html",
+        "confidence": "high"
+      }
+    },
     "endpoint": 6,
     "firmware": "2019\u0000www.",
     "scan_count": 1,
