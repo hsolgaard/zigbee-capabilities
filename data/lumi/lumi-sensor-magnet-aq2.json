@@ -73,5 +73,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Aqara_MCCGQ11LM.html",
+      "match_method": "vendor_alias_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "LUMI",
+    "checked_model": "lumi.sensor_magnet.aq2",
+    "manufacturer": {
+      "url": "https://www.aqara.com/eu/door_and_window_sensor.html",
+      "confidence": "high"
+    }
   }
 }

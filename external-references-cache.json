@@ -318,6 +318,17 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "eWeLink|SNZB-03P": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-zigbee-motion-sensor-snzb-03p",
+        "title": "SONOFF Zigbee Motion Sensor - SNZB-03P",
+        "shop": true,
+        "evidence": "page mentions \"snzb03p\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "eWeLink|SWITCH-ZR03-1": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -768,6 +779,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "LUMI|lumi.sensor_magnet.aq2": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "LUMI|lumi.sensor_motion": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1086,6 +1102,11 @@
     },
     "Third Reality, Inc|3RSB22BZ": {
       "searched_at": "2026-12-01",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Third Reality, Inc|3RSP019BZ": {
+      "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1459,5 +1480,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-10T23:16:03.949Z"
+  "generated_at": "2026-12-10T23:19:15.596Z"
 }
