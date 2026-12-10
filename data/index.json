@@ -8968,6 +8968,99 @@
     "homes": 1
   },
   {
+    "manufacturer_slug": "tze200-cwnjrr72",
+    "model_slug": "ts0601",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "Zigbee module: 1.1.11, MCU module: 1.0.3",
+    "scan_count": 1,
+    "installations": 0,
+    "schema": 2,
+    "last_seen": null,
+    "manufacturer": "_TZE200_cwnjrr72",
+    "model": "TS0601",
+    "in_clusters": [
+      "0x0000",
+      "0x0004",
+      "0x0005",
+      "0xEF00"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000A"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "0x0000",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 1,
+            "name": "0x0001"
+          },
+          {
+            "id": 2,
+            "name": "0x0002"
+          },
+          {
+            "id": 3,
+            "name": "0x0003"
+          },
+          {
+            "id": 4,
+            "name": "0x0004"
+          },
+          {
+            "id": 5,
+            "name": "0x0005"
+          },
+          {
+            "id": 6,
+            "name": "0x0006"
+          },
+          {
+            "id": 7,
+            "name": "0x0007"
+          },
+          {
+            "id": 65502,
+            "name": "0xFFDE"
+          },
+          {
+            "id": 65504,
+            "name": "0xFFE0"
+          },
+          {
+            "id": 65505,
+            "name": "0xFFE1"
+          },
+          {
+            "id": 65506,
+            "name": "0xFFE2"
+          },
+          {
+            "id": 65507,
+            "name": "0xFFE3"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          },
+          {
+            "id": 65534,
+            "name": "0xFFFE"
+          }
+        ]
+      }
+    },
+    "homes": 0
+  },
+  {
     "manufacturer_slug": "tze200-hvaxb2tc",
     "model_slug": "ts0601",
     "references": {
