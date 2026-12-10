@@ -47,6 +47,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_abrsvsou|TS004F": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_dowj6gyi|TS0201": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -486,6 +491,11 @@
     },
     "IKEA of Sweden|TRADFRI bulb GU10 WS 400lm": {
       "searched_at": "2026-11-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "IKEA of Sweden|TRADFRI bulb GU10 WW 345lm": {
+      "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1389,5 +1399,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-10T22:38:21.536Z"
+  "generated_at": "2026-12-10T22:39:28.236Z"
 }
