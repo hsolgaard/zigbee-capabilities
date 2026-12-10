@@ -1047,6 +1047,17 @@
       },
       "buy_candidate": null
     },
+    "SONOFF|TRV-ZBT": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-trv-gen2-zigbee-thermostatic-radiator-valve-trv-zbt",
+        "title": "SONOFF TRV Gen2 Zigbee Thermostatic Radiator Valve - TRV-ZBT",
+        "shop": true,
+        "evidence": "page mentions \"trvzbt\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "Texas Instruments|CC2652": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1437,7 +1448,11 @@
     "https://www.aqara.com/cn/op_switch.html": {
       "title": "Aqara - Smart Home Automation Devices for Better Living",
       "shop": true
+    },
+    "https://www.aqara.com/en/smart_wireless_mini_switch.html": {
+      "title": "Aqara Wireless Mini Switch",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-10T22:47:31.184Z"
+  "generated_at": "2026-12-10T22:48:42.269Z"
 }
