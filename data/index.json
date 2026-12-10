@@ -1633,6 +1633,37 @@
     "homes": 0
   },
   {
+    "manufacturer_slug": "tz3000-8yhypbo7",
+    "model_slug": "ts0203",
+    "references": null,
+    "endpoint": 1,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 0,
+    "schema": 2,
+    "last_seen": null,
+    "manufacturer": "_TZ3000_8yhypbo7",
+    "model": "TS0203",
+    "in_clusters": [
+      "0x0001",
+      "0x0003",
+      "0x0500",
+      "0x0000"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x1000",
+      "0x0019",
+      "0x000A"
+    ],
+    "clusters": {},
+    "homes": 0
+  },
+  {
     "manufacturer_slug": "tz3000-92chsky7",
     "model_slug": "ts110f",
     "references": {
