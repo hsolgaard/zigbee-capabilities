@@ -57,6 +57,17 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_ee8nrt2l|TS0044": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": {
+        "url": "https://loratap.com/products/ss6400zb-v2",
+        "title": "Tuya ZigBee 3.0 Wireless 4-Button Remote Control Switch Compatible with Smart Life Home Assistant",
+        "shop": true,
+        "evidence": "page mentions \"ss6400zb\"",
+        "method": "sitemap of loratap.com"
+      },
+      "buy_candidate": null
+    },
     "_TZ3000_famkxci2|TS0043": {
       "searched_at": "2026-11-30",
       "manufacturer_candidate": null,
@@ -1528,5 +1539,5 @@
     },
     "https://us.sengled.com/products/sengled-smart-led-with-motion-sensor-par38-bulb": null
   },
-  "generated_at": "2026-12-10T23:29:00.931Z"
+  "generated_at": "2026-12-10T23:30:18.304Z"
 }

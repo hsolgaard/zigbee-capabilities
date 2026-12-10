@@ -157,5 +157,18 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/LoraTap_SS6400ZB-V2.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZ3000_ee8nrt2l",
+    "checked_model": "TS0044",
+    "manufacturer": {
+      "url": "https://www.loratap.com/products/ss6400zb-v2",
+      "confidence": "high"
+    }
   }
 }
