@@ -1,0 +1,17 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "LUMI",
+      "model": "lumi.sensor_switch.aq3",
+      "identity": {
+        "app_version": 5
+      },
+      "endpoints": [],
+      "provenance": {
+        "source_issue": 684
+      }
+    }
+  ],
+  "capabilities": {}
+}
