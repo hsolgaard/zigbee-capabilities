@@ -29,18 +29,18 @@ jobs:
           npm init -y > /dev/null
           npm install --no-audit --no-fund zigbee-herdsman-converters@latest
 
-      - name: Build data/z2m-models.json
+      - name: Build data/z2m-models.json and data/device-names.json
         run: NODE_PATH=/tmp/zhc/node_modules node .github/scripts/build-z2m-models.cjs data/z2m-models.json
 
       - name: Commit if it changed
         run: |
-          if git diff --quiet -- data/z2m-models.json && git ls-files --error-unmatch data/z2m-models.json > /dev/null 2>&1; then
+          if git diff --quiet -- data/z2m-models.json data/device-names.json && git ls-files --error-unmatch data/z2m-models.json data/device-names.json > /dev/null 2>&1; then
             echo "No change."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/z2m-models.json
+          git add data/z2m-models.json data/device-names.json
           version=$(node -e 'console.log(require("./data/z2m-models.json").source_version)')
           git commit -m "Update Zigbee2MQTT model map (zigbee-herdsman-converters ${version})"
           git push origin HEAD:main

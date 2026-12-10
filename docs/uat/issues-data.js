@@ -3,7 +3,7 @@
 // device, as opposed to what its signature declares. Both files are built
 // by the index rebuild; this module only fetches and renders them.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat15";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat16";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data`;
 export const BEHAVIOUR_URL = `${RAW}/behaviour.json`;
@@ -85,6 +85,28 @@ export function layerTexts(l) {
   return { acc, works };
 }
 
+/** Watched presses in words (UAT 16): only presses that could be judged
+ *  count. A press that asked for the state the light was already in (an
+ *  On when it was on) can't show whether the binding worked, so it's left
+ *  out: "followed 9 of 10 presses (11 couldn't be judged)". "" when none. */
+export function pressesText(seen) {
+  if (!seen || !seen.presses) return "";
+  const followed = seen.followed || 0;
+  const judged = followed + (seen.missed || 0);
+  const unjudged = seen.presses - judged;
+  if (!judged) return `${plural(seen.presses, "press", "presses")} watched, none could be judged`;
+  return `followed ${followed} of ${plural(judged, "press", "presses")}${unjudged > 0 ? ` (${unjudged} couldn't be judged)` : ""}`;
+}
+
+/** Homes needed before a result that works is "Proven" (UAT 16): one home
+ *  could have answered wrongly. */
+export const PROVEN_HOMES = 2;
+/** The verdict's words: "Works in 1 home" until a second home agrees. */
+export function kindText(kind, homes, texts) {
+  if (kind === "good") return (homes || 0) >= PROVEN_HOMES ? "Proven" : (homes || 1) === 1 ? "Works in 1 home" : "Works";
+  return texts[kind];
+}
+
 /** A verdict for a set of layers: good, warn, bad or part (accepted, not tried). */
 export function layerKind(l) {
   const w = l.works || {};
@@ -121,7 +143,7 @@ function layeredRow(part, mode, l) {
   return `<li><span class="test-badge ${cls}">${escapeHtml(MODE_TEXT[part][mode])}</span>
     <div><strong>${part === "binding" ? "Accepted by the device" : "Accepted by the device controlling it"}:</strong> ${escapeHtml(acc || "no reports")}</div>
     <div><strong>Works when tried:</strong> ${escapeHtml(works || "nobody has said yet")}</div>
-    <div class="muted small">${plural(l.reports || 0, "report")}${homes}${l.seen && l.seen.presses ? `. Lost-binding watching saw ${l.seen.followed} of ${l.seen.presses} presses followed` : ""}.</div>
+    <div class="muted small">${plural(l.reports || 0, "report")}${homes}${pressesText(l.seen) ? `. Lost-binding watching: ${pressesText(l.seen)}` : ""}.</div>
     ${partners ? `<div class="small"><strong>${part === "binding" ? "Bound to" : "Bound from"}:</strong><ul class="partners">${partners}</ul></div>` : ""}
     ${setupHtml(l)}
     ${fws ? `<details class="small"><summary>By firmware</summary>${fws}</details>` : ""}</li>`;

@@ -2,17 +2,20 @@
 // have bound and shared, by job (the type grid), by the devices proven with
 // the most partners, or as a filtered list. Data: data/pairs.json, built by
 // the index rebuild from binding reports.
-import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat15";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat15";
-import { escapeHtml as esc, layerTexts } from "./issues-data.js?v=uat15";
-import { deviceUrl } from "./evidence.js?v=uat15";
-import { fetchAnswersDoc } from "./device-answers.js?v=uat15";
-import { deviceType, typeGroup } from "./capabilities.js?v=uat15";
+import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat16";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat16";
+import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat16";
+import { deviceUrl } from "./evidence.js?v=uat16";
+import { fetchAnswersDoc } from "./device-answers.js?v=uat16";
+import { deviceType, typeGroup } from "./capabilities.js?v=uat16";
 import {
   FROM_TYPES,
   TO_TYPES,
   OTHER,
   pairKind,
+  olderTests,
+  filterOlder,
+  isProven,
   KIND_TEXT,
   KIND_CHIP,
   deviceName,
@@ -26,12 +29,14 @@ import {
   matchingDevices,
   setupSummary,
   pairUrl,
-} from "./works-together-data.js?v=uat15";
+} from "./works-together-data.js?v=uat16";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const PAGE = 30;
 
 let PAIRS = [];
+// Older binding tests with no partner model recorded (UAT 16).
+let OLDER = [];
 let TYPES = {}; // device key -> type group id
 const state = { works: false, direct: false, group: false, maker: "", q: "", from: "", to: "", device: null, shown: PAGE };
 
@@ -85,7 +90,11 @@ function renderGrid() {
     const sel = state.from === f && state.to === t ? " selected" : "";
     const title = `${label(rows, f)} controlling ${label(cols, t).toLowerCase()}`;
     if (!c) return `<td><button type="button" class="wt-cell wt-empty${sel}" data-from="${f}" data-to="${t}" title="${esc(title)}">&ndash;</button></td>`;
-    const proven = c.proven ? `<span class="wt-proven">${c.proven} proven</span>` : `<span class="wt-proven muted">${esc(KIND_TEXT[c.kind].toLowerCase())}</span>`;
+    const proven = c.proven
+      ? `<span class="wt-proven">${c.proven} proven</span>`
+      : c.works
+      ? `<span class="wt-proven">${c.works} work${c.works === 1 ? "s" : ""} in 1 home</span>`
+      : `<span class="wt-proven muted">${esc(KIND_TEXT[c.kind].toLowerCase())}</span>`;
     return `<td><button type="button" class="wt-cell wt-${c.kind}${sel}" data-from="${f}" data-to="${t}" title="${esc(title)}"><strong>${plural(c.pairs, "pair")}</strong>${proven}</button></td>`;
   };
   document.getElementById("wt-grid").innerHTML = `
@@ -93,7 +102,7 @@ function renderGrid() {
       <thead><tr><th scope="col"><span class="muted small">controls &rarr;</span></th>${cols.map(([, l]) => `<th scope="col">${esc(l)}</th>`).join("")}</tr></thead>
       <tbody>${rows.map(([f, l]) => `<tr><th scope="row">${esc(l)}</th>${cols.map(([t]) => cellHtml(f, t)).join("")}</tr>`).join("")}</tbody>
     </table>
-    <p class="small muted wt-legend"><span class="chip-ev chip-good">Works</span> every owner who tried it says it works · <span class="chip-ev chip-warn">Mixed</span> · <span class="chip-ev chip-part">Accepted, not tried yet</span> · <span class="chip-ev chip-bad">Doesn't work</span></p>`;
+    <p class="small muted wt-legend"><span class="chip-ev chip-good">Proven</span> works, in ${PROVEN_HOMES} or more homes · <span class="chip-ev chip-good">Works in 1 home</span> waiting for a second home to confirm it · <span class="chip-ev chip-warn">Mixed</span> · <span class="chip-ev chip-part">Accepted, not tried yet</span> · <span class="chip-ev chip-bad">Doesn't work</span></p>`;
 }
 
 // ---- Plays well with others ----
@@ -140,11 +149,11 @@ function setupLine(p) {
 function modeHtml(p) {
   const kind = pairKind(p);
   const { acc, works } = layerTexts(p);
-  const seen = p.seen && p.seen.presses ? ` · watched in use: ${p.seen.followed} of ${p.seen.presses} presses followed` : "";
+  const seen = pressesText(p.seen) ? ` · watched in use: ${pressesText(p.seen)}` : "";
   const homes = p.homes ? `, from ${plural(p.homes, "home")}` : "";
   const fws = firmwareText(p);
   return `<div class="wt-mode">
-    <div class="wt-mode-head"><span class="chip-ev ${KIND_CHIP[kind]}">${esc(KIND_TEXT[kind])}</span>
+    <div class="wt-mode-head"><span class="chip-ev ${KIND_CHIP[kind]}">${esc(kindText(kind, p.homes, KIND_TEXT))}</span>
       <strong>${p.mode === "group" ? "Through a group" : "Direct binding"}</strong>${p.clusters.length ? ` <span class="muted small">${esc(clusterText(p.clusters))}</span>` : ""}</div>
     <div class="small">Accepted by the device: ${esc(acc || "no reports")} · Works when tried: ${esc(works || "nobody has said yet")}${esc(seen)}</div>
     <div class="small muted">${plural(p.reports, "report")}${homes}</div>
@@ -160,7 +169,7 @@ function pairHtml(g, focus = null) {
   const depends = g.modes.length > 1 && kinds.size > 1 ? `<span class="muted small">depends on how they're bound</span>` : "";
   const self = g.source.key === g.target.key;
   return `<div class="device-card wt-pair">
-    <div class="wt-pair-head"><span class="chip-ev ${KIND_CHIP[g.kind]}">${esc(g.kind === "good" ? "Proven" : KIND_TEXT[g.kind])}</span> ${depends}</div>
+    <div class="wt-pair-head"><span class="chip-ev ${KIND_CHIP[g.kind]}">${esc(kindText(g.kind, Math.max(...g.modes.filter((m) => pairKind(m) === "good").map((m) => m.homes || 1), 0), KIND_TEXT))}</span> ${depends}</div>
     <div class="wt-pair-devices">
       <span><a href="${esc(deviceUrl(g.source.manufacturer, g.source.model))}">${esc(deviceName(g.source))}</a> ${ww(g.source)}</span>
       <span class="wt-arrow" aria-label="controls">&rarr;</span>
@@ -209,7 +218,7 @@ function renderDevice(list, body) {
   const view = deviceView(list, d);
   const any = [...view.controls, ...view.controlledBy][0];
   const focusKey = any ? (deviceName(any.source) === deviceName(d) ? any.source.key : any.target.key) : null;
-  const proven = [...view.controls, ...view.controlledBy].filter((g) => g.kind === "good").length;
+  const proven = [...view.controls, ...view.controlledBy].filter((g) => g.modes.some((m) => isProven(m))).length;
   document.getElementById("wt-count").innerHTML = `Controls ${plural(view.controls.length, "model")}, controlled by ${plural(view.controlledBy.length, "model")}${
     proven ? `, ${proven} proven` : ""
   }. <a href="${esc(deviceUrl(d.manufacturer, d.model))}">Device page</a> · <button type="button" class="btn-link" id="wt-all">Show every pair</button>`;
@@ -238,7 +247,10 @@ function renderList() {
     if (!groups.length) {
       const single = (FROM_TYPES.find(([k]) => k === state.from) || OTHER)[2];
       const what = state.from || state.to ? `a ${single} controlling ${label([...TO_TYPES, OTHER], state.to).toLowerCase()}` : "a pair like that";
-      body.innerHTML = `<p class="muted">Nobody has shared ${esc(what)} yet. If you have one working, <a href="contribute.html#test">share it</a> and it shows here.</p>`;
+      const older = !state.from && !state.to && filterOlder(OLDER, state).length;
+      body.innerHTML = older
+        ? `<p class="muted">Nobody has shared ${esc(what)} with the other device recorded yet, but there are older tests below.</p>`
+        : `<p class="muted">Nobody has shared ${esc(what)} yet. If you have one working, <a href="contribute.html#test">share it</a> and it shows here.</p>`;
     } else {
       body.innerHTML = groups.slice(0, state.shown).map((g) => pairHtml(g)).join("") + (groups.length > state.shown ? `<button type="button" class="btn load-more" id="wt-more">Show more</button>` : "");
     }
@@ -250,11 +262,27 @@ function renderList() {
   if (document.activeElement !== q) q.value = state.q || (state.device ? deviceName(state.device) : "");
 }
 
+function renderOlder() {
+  const box = document.getElementById("wt-older");
+  // Picking a square in the grid is about pairs of kinds: these have no partner.
+  const list = state.from || state.to ? [] : filterOlder(OLDER, state);
+  box.hidden = !list.length;
+  if (!list.length) return;
+  document.getElementById("wt-older-list").innerHTML = list
+    .map(
+      (t) => `<li><span class="chip-ev ${KIND_CHIP[t.kind]}">${esc(KIND_TEXT[t.kind])}</span>
+        <a href="${esc(deviceUrl(t.manufacturer, t.model))}">${esc(deviceName(t))}</a>
+        <span class="muted">${t.mode === "group" ? "through a group" : "direct binding"}: ${esc(t.text)}${t.homes ? `, from ${plural(t.homes, "home")}` : ""}</span></li>`
+    )
+    .join("");
+}
+
 function render() {
   writeUrl();
   renderGrid();
   renderMakerGrid();
   renderList();
+  renderOlder();
 }
 
 // ---- Events ----
@@ -342,11 +370,21 @@ async function main() {
   } catch (e) {
     /* grid falls back to "Other devices" */
   }
-  const makers = [...new Set(PAIRS.flatMap((p) => [p.source.manufacturer, p.target.manufacturer]).filter(Boolean))].sort((a, b) => a.localeCompare(b));
+  try {
+    OLDER = olderTests(await fetchBehaviour());
+  } catch (e) {
+    OLDER = [];
+  }
+  const makers = [...new Set([...PAIRS.flatMap((p) => [p.source.manufacturer, p.target.manufacturer]), ...OLDER.map((t) => t.manufacturer)].filter(Boolean))].sort((a, b) =>
+    a.localeCompare(b)
+  );
   document.getElementById("wt-maker").insertAdjacentHTML("beforeend", makers.map((m) => `<option>${esc(m)}</option>`).join(""));
   const models = new Set(PAIRS.flatMap((p) => [p.source.key, p.target.key]));
-  const proven = PAIRS.filter((p) => pairKind(p) === "good").length;
-  document.getElementById("stats").textContent = `${plural(PAIRS.length, "pair")} of devices bound together, ${proven} proven to work, across ${plural(models.size, "model")}.`;
+  const works = PAIRS.filter((p) => pairKind(p) === "good").length;
+  const proven = PAIRS.filter(isProven).length;
+  document.getElementById("stats").textContent = `${plural(PAIRS.length, "pair")} of devices bound together, across ${plural(models.size, "model")}: ${works} work${
+    works === 1 ? "s" : ""
+  }, ${proven} of them proven in ${PROVEN_HOMES} or more homes.`;
   renderFriendly();
   render();
 }

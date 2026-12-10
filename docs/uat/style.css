@@ -649,3 +649,5 @@ table.wt-models td { text-align: center; }
 .pair-table { width: 100%; border-collapse: collapse; margin: 6px 0 12px; }
 .pair-table th, .pair-table td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--border); vertical-align: top; }
 .pair-table th { font-weight: 500; color: var(--muted); font-size: .9em; }
+.wt-older-list { list-style: none; padding: 0; }
+.wt-older-list li { margin: 6px 0; }

@@ -2,9 +2,9 @@
 // every way they were bound, the result, firmware, and how owners had them
 // set up (quirk and settings at both ends), from data/pairs.json.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat15";
-import { escapeHtml as esc, layerTexts } from "./issues-data.js?v=uat15";
-import { deviceUrl } from "./evidence.js?v=uat15";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat16";
+import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat16";
+import { deviceUrl } from "./evidence.js?v=uat16";
 import {
   pairKind,
   KIND_TEXT,
@@ -16,7 +16,7 @@ import {
   endQuirk,
   quirkSource,
   humanValue,
-} from "./works-together-data.js?v=uat15";
+} from "./works-together-data.js?v=uat16";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
@@ -114,7 +114,7 @@ function settingsTable(end, dev) {
 function modeHtml(m, src, tgt) {
   const kind = pairKind(m);
   const t = layerTexts(m);
-  const seen = m.seen && m.seen.presses ? `<li>Watched in use: ${m.seen.followed} of ${m.seen.presses} presses followed</li>` : "";
+  const seen = pressesText(m.seen) ? `<li>Watched in use: ${pressesText(m.seen)}</li>` : "";
   const systems = Object.entries(m.systems || {})
     .map(([k, n]) => `${SYSTEMS[k] || k} ${n}`)
     .join(", ");
@@ -125,7 +125,7 @@ function modeHtml(m, src, tgt) {
     })
     .join("");
   return `<section class="pair-mode">
-    <h2><span class="chip-ev ${KIND_CHIP[kind]}">${esc(KIND_TEXT[kind])}</span> ${esc(modeName(m))}</h2>
+    <h2><span class="chip-ev ${KIND_CHIP[kind]}">${esc(kindText(kind, m.homes, KIND_TEXT))}</span> ${esc(modeName(m))}</h2>
     <ul>
       <li>Accepted by the device: ${esc(t.acc || "no reports")}</li>
       <li>Works when tried: ${esc(t.works || "nobody has said yet")}</li>
