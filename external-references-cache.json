@@ -744,6 +744,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Shelly|BLU Wall Switch 4 ZB": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Shyugj|Dimmer-Switch-ZB3.0": {
       "searched_at": "2026-12-04",
       "manufacturer_candidate": null,
@@ -1247,5 +1252,5 @@
     "https://expo.tuya.com/product/897026": null,
     "http://www.gledopto.com/h-col-365.html": null
   },
-  "generated_at": "2026-12-10T22:21:08.182Z"
+  "generated_at": "2026-12-10T22:21:51.238Z"
 }

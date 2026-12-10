@@ -608,5 +608,10 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "Shelly",
+    "checked_model": "BLU Wall Switch 4 ZB"
   }
 }
