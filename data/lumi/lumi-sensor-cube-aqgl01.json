@@ -1,0 +1,17 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "LUMI",
+      "model": "lumi.sensor_cube.aqgl01",
+      "identity": {
+        "app_version": 5
+      },
+      "endpoints": [],
+      "provenance": {
+        "source_issue": 686
+      }
+    }
+  ],
+  "capabilities": {}
+}
