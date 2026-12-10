@@ -91,5 +91,14 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Eardatek_ERS-10TZBVK-AA.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZ3000_qja6nq5z",
+    "checked_model": "TS004F"
   }
 }

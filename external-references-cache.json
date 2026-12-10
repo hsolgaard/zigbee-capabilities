@@ -118,6 +118,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_qja6nq5z|TS004F": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_w0qqde0g|TS011F": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1564,5 +1569,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-10T23:33:18.779Z"
+  "generated_at": "2026-12-10T23:35:10.843Z"
 }
