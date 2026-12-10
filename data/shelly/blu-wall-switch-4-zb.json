@@ -1,0 +1,612 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "Shelly",
+      "model": "BLU Wall Switch 4 ZB",
+      "identity": {
+        "sw_build_id": "250910/v1.1.4@98",
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "250910/v1.1.4@98"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "profile": "0x0104",
+            "device_type": "0x0001",
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0007"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0005",
+              "0x0006",
+              "0x0008"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "Basic",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "zcl_version"
+                },
+                {
+                  "id": 1,
+                  "name": "app_version"
+                },
+                {
+                  "id": 4,
+                  "name": "manufacturer"
+                },
+                {
+                  "id": 5,
+                  "name": "model"
+                },
+                {
+                  "id": 7,
+                  "name": "power_source"
+                },
+                {
+                  "id": 12,
+                  "name": "manufacturer_version_details"
+                },
+                {
+                  "id": 16384,
+                  "name": "sw_build_id"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0x0001": {
+              "name": "Power Configuration",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 32,
+                  "name": "battery_voltage"
+                },
+                {
+                  "id": 33,
+                  "name": "battery_percentage_remaining"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0x0003": {
+              "name": "Identify",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "identify_time"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0x0007": {
+              "name": "On/Off Switch Configuration",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "switch_type"
+                },
+                {
+                  "id": 16,
+                  "name": "switch_actions"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "profile": "0x0104",
+            "device_type": "0x0001",
+            "in_clusters": [
+              "0x0000",
+              "0x0003"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0005",
+              "0x0006",
+              "0x0008"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "Basic",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "zcl_version"
+                },
+                {
+                  "id": 1,
+                  "name": "app_version"
+                },
+                {
+                  "id": 4,
+                  "name": "manufacturer"
+                }
+              ]
+            },
+            "0x0003": {
+              "name": "Identify",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "identify_time"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 3,
+            "profile": "0x0104",
+            "device_type": "0x0001",
+            "in_clusters": [
+              "0x0000",
+              "0x0003"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0005",
+              "0x0006",
+              "0x0008"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "Basic",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "zcl_version"
+                },
+                {
+                  "id": 1,
+                  "name": "app_version"
+                },
+                {
+                  "id": 4,
+                  "name": "manufacturer"
+                }
+              ]
+            },
+            "0x0003": {
+              "name": "Identify",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "identify_time"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 4,
+            "profile": "0x0104",
+            "device_type": "0x0001",
+            "in_clusters": [
+              "0x0000",
+              "0x0003"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0005",
+              "0x0006",
+              "0x0008"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "Basic",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "zcl_version"
+                },
+                {
+                  "id": 1,
+                  "name": "app_version"
+                },
+                {
+                  "id": 4,
+                  "name": "manufacturer"
+                }
+              ]
+            },
+            "0x0003": {
+              "name": "Identify",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "identify_time"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-10T18:41:50.472Z",
+        "card_version": "1.18.6b1",
+        "source_issue": 742
+      },
+      "installation_id": "f2b5ce3f5df2d511",
+      "environment": {
+        "system": "zigbee2mqtt",
+        "ha_version": "2026.12.1",
+        "radio_type": "EmberZNet",
+        "coordinator": {
+          "manufacturer": "",
+          "model": "",
+          "firmware": "8.0.2 [GA]"
+        },
+        "card_version": "1.18.6b1"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 5264,
+        "quirk": null
+      }
+    }
+  ],
+  "capabilities": {
+    "1|250910/v1.1.4@98": {
+      "endpoint": 1,
+      "firmware": "250910/v1.1.4@98",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:50.472Z",
+      "manufacturer": "Shelly",
+      "model": "BLU Wall Switch 4 ZB",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0007"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0005",
+        "0x0006",
+        "0x0008"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "Basic",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "zcl_version"
+            },
+            {
+              "id": 1,
+              "name": "app_version"
+            },
+            {
+              "id": 4,
+              "name": "manufacturer"
+            },
+            {
+              "id": 5,
+              "name": "model"
+            },
+            {
+              "id": 7,
+              "name": "power_source"
+            },
+            {
+              "id": 12,
+              "name": "manufacturer_version_details"
+            },
+            {
+              "id": 16384,
+              "name": "sw_build_id"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        },
+        "0x0001": {
+          "name": "Power Configuration",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 32,
+              "name": "battery_voltage"
+            },
+            {
+              "id": 33,
+              "name": "battery_percentage_remaining"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        },
+        "0x0003": {
+          "name": "Identify",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "identify_time"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        },
+        "0x0007": {
+          "name": "On/Off Switch Configuration",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "switch_type"
+            },
+            {
+              "id": 16,
+              "name": "switch_actions"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        }
+      }
+    },
+    "2|250910/v1.1.4@98": {
+      "endpoint": 2,
+      "firmware": "250910/v1.1.4@98",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:50.472Z",
+      "manufacturer": "Shelly",
+      "model": "BLU Wall Switch 4 ZB",
+      "in_clusters": [
+        "0x0000",
+        "0x0003"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0005",
+        "0x0006",
+        "0x0008"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "Basic",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "zcl_version"
+            },
+            {
+              "id": 1,
+              "name": "app_version"
+            },
+            {
+              "id": 4,
+              "name": "manufacturer"
+            }
+          ]
+        },
+        "0x0003": {
+          "name": "Identify",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "identify_time"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        }
+      }
+    },
+    "3|250910/v1.1.4@98": {
+      "endpoint": 3,
+      "firmware": "250910/v1.1.4@98",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:50.472Z",
+      "manufacturer": "Shelly",
+      "model": "BLU Wall Switch 4 ZB",
+      "in_clusters": [
+        "0x0000",
+        "0x0003"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0005",
+        "0x0006",
+        "0x0008"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "Basic",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "zcl_version"
+            },
+            {
+              "id": 1,
+              "name": "app_version"
+            },
+            {
+              "id": 4,
+              "name": "manufacturer"
+            }
+          ]
+        },
+        "0x0003": {
+          "name": "Identify",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "identify_time"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        }
+      }
+    },
+    "4|250910/v1.1.4@98": {
+      "endpoint": 4,
+      "firmware": "250910/v1.1.4@98",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:50.472Z",
+      "manufacturer": "Shelly",
+      "model": "BLU Wall Switch 4 ZB",
+      "in_clusters": [
+        "0x0000",
+        "0x0003"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0005",
+        "0x0006",
+        "0x0008"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "Basic",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "zcl_version"
+            },
+            {
+              "id": 1,
+              "name": "app_version"
+            },
+            {
+              "id": 4,
+              "name": "manufacturer"
+            }
+          ]
+        },
+        "0x0003": {
+          "name": "Identify",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "identify_time"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
