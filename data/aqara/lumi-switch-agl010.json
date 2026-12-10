@@ -1,0 +1,1105 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "Aqara",
+      "model": "lumi.switch.agl010",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": "1",
+        "date_code": null,
+        "registry_firmware": "Zigbee2MQTT 2.14.4"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "profile": "0x0104",
+            "device_type": "0x0000",
+            "in_clusters": [
+              "0x0b04",
+              "0x0702",
+              "0x0012",
+              "0x0005",
+              "0x0004",
+              "0x0006",
+              "0x0003",
+              "0x0000",
+              "0xfcc0"
+            ],
+            "out_clusters": [
+              "0x000a",
+              "0x0019"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0b04": {
+              "name": "Electrical Measurement",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "measurement_type"
+                },
+                {
+                  "id": 1291,
+                  "name": "active_power"
+                },
+                {
+                  "id": 1540,
+                  "name": "ac_power_multiplier"
+                },
+                {
+                  "id": 1541,
+                  "name": "ac_power_divisor"
+                },
+                {
+                  "id": 2048,
+                  "name": "ac_alarms_mask"
+                }
+              ]
+            },
+            "0x0702": {
+              "name": "Metering",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "current_summ_delivered"
+                },
+                {
+                  "id": 768,
+                  "name": "unit_of_measure"
+                },
+                {
+                  "id": 769,
+                  "name": "multiplier"
+                },
+                {
+                  "id": 770,
+                  "name": "divisor"
+                },
+                {
+                  "id": 771,
+                  "name": "summation_formatting"
+                },
+                {
+                  "id": 774,
+                  "name": "metering_device_type"
+                }
+              ]
+            },
+            "0x0012": {
+              "name": "MultistateInput",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 74,
+                  "name": "number_of_states"
+                },
+                {
+                  "id": 81,
+                  "name": "out_of_service"
+                },
+                {
+                  "id": 85,
+                  "name": "present_value"
+                },
+                {
+                  "id": 111,
+                  "name": "status_flags"
+                }
+              ]
+            },
+            "0x0005": {
+              "name": "Scenes",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "count"
+                },
+                {
+                  "id": 1,
+                  "name": "current_scene"
+                },
+                {
+                  "id": 2,
+                  "name": "current_group"
+                },
+                {
+                  "id": 3,
+                  "name": "scene_valid"
+                },
+                {
+                  "id": 4,
+                  "name": "name_support"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0x0004": {
+              "name": "Groups",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "name_support"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0x0006": {
+              "name": "On/Off",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "on_off"
+                },
+                {
+                  "id": 245,
+                  "name": "0x00f5"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0x0003": {
+              "name": "Identify",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "identify_time"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0x0000": {
+              "name": "Basic",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "zcl_version"
+                },
+                {
+                  "id": 1,
+                  "name": "app_version"
+                },
+                {
+                  "id": 2,
+                  "name": "stack_version"
+                },
+                {
+                  "id": 3,
+                  "name": "hw_version"
+                },
+                {
+                  "id": 4,
+                  "name": "manufacturer"
+                },
+                {
+                  "id": 5,
+                  "name": "model"
+                },
+                {
+                  "id": 6,
+                  "name": "date_code"
+                },
+                {
+                  "id": 7,
+                  "name": "power_source"
+                },
+                {
+                  "id": 10,
+                  "name": "product_code"
+                },
+                {
+                  "id": 13,
+                  "name": "serial_number"
+                },
+                {
+                  "id": 16,
+                  "name": "location_desc"
+                },
+                {
+                  "id": 61440,
+                  "name": "0xf000"
+                },
+                {
+                  "id": 61441,
+                  "name": "0xf001"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0xfcc0": {
+              "name": "manuSpecificLumi",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "profile": "0x0104",
+            "device_type": "0x0000",
+            "in_clusters": [
+              "0x0012",
+              "0x0005",
+              "0x0004",
+              "0x0006",
+              "0xfcc0"
+            ],
+            "out_clusters": []
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0012": {
+              "name": "MultistateInput",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 74,
+                  "name": "number_of_states"
+                },
+                {
+                  "id": 81,
+                  "name": "out_of_service"
+                },
+                {
+                  "id": 85,
+                  "name": "present_value"
+                },
+                {
+                  "id": 111,
+                  "name": "status_flags"
+                }
+              ]
+            },
+            "0x0005": {
+              "name": "Scenes",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "count"
+                },
+                {
+                  "id": 1,
+                  "name": "current_scene"
+                },
+                {
+                  "id": 2,
+                  "name": "current_group"
+                },
+                {
+                  "id": 3,
+                  "name": "scene_valid"
+                },
+                {
+                  "id": 4,
+                  "name": "name_support"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0x0004": {
+              "name": "Groups",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "name_support"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0x0006": {
+              "name": "On/Off",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "on_off"
+                },
+                {
+                  "id": 245,
+                  "name": "0x00f5"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
+            },
+            "0xfcc0": {
+              "name": "manuSpecificLumi",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 3,
+            "profile": "0x0104",
+            "device_type": "0x0000",
+            "in_clusters": [
+              "0xfcc0"
+            ],
+            "out_clusters": []
+          },
+          "scanned": true,
+          "clusters": {
+            "0xfcc0": {
+              "name": "manuSpecificLumi",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 4,
+            "profile": "0x0104",
+            "device_type": "0x0000",
+            "in_clusters": [
+              "0x0012",
+              "0xfcc0"
+            ],
+            "out_clusters": []
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0012": {
+              "name": "MultistateInput",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 74,
+                  "name": "number_of_states"
+                },
+                {
+                  "id": 81,
+                  "name": "out_of_service"
+                },
+                {
+                  "id": 85,
+                  "name": "present_value"
+                },
+                {
+                  "id": 111,
+                  "name": "status_flags"
+                }
+              ]
+            },
+            "0xfcc0": {
+              "name": "manuSpecificLumi",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 5,
+            "profile": "0x0104",
+            "device_type": "0x0000",
+            "in_clusters": [
+              "0x0012",
+              "0xfcc0"
+            ],
+            "out_clusters": []
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0012": {
+              "name": "MultistateInput",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 74,
+                  "name": "number_of_states"
+                },
+                {
+                  "id": 81,
+                  "name": "out_of_service"
+                },
+                {
+                  "id": 85,
+                  "name": "present_value"
+                },
+                {
+                  "id": 111,
+                  "name": "status_flags"
+                }
+              ]
+            },
+            "0xfcc0": {
+              "name": "manuSpecificLumi",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 21,
+            "profile": "0x0104",
+            "device_type": "0x0000",
+            "in_clusters": [
+              "0x000c"
+            ],
+            "out_clusters": []
+          },
+          "scanned": true,
+          "clusters": {
+            "0x000c": {
+              "name": "AnalogInput",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 81,
+                  "name": "out_of_service"
+                },
+                {
+                  "id": 85,
+                  "name": "present_value"
+                },
+                {
+                  "id": 111,
+                  "name": "status_flags"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-10T18:41:53.642Z",
+        "card_version": "1.18.6b1",
+        "source_issue": 744
+      },
+      "installation_id": "f2b5ce3f5df2d511",
+      "environment": {
+        "system": "zigbee2mqtt",
+        "ha_version": "2026.12.1",
+        "radio_type": "EmberZNet",
+        "coordinator": {
+          "manufacturer": "",
+          "model": "",
+          "firmware": "8.0.2 [GA]"
+        },
+        "card_version": "1.18.6b1"
+      },
+      "device": {
+        "role": "router",
+        "power_source": "other",
+        "manufacturer_code": 4447,
+        "quirk": null
+      },
+      "observed": {
+        "bindings": {
+          "count": 7,
+          "to": {
+            "device": 0,
+            "group": 1,
+            "coordinator": 6
+          },
+          "clusters": {
+            "0x0006": 3,
+            "0xfcc0": 4
+          },
+          "target_models": []
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "1|Zigbee2MQTT 2.14.4": {
+      "endpoint": 1,
+      "firmware": "Zigbee2MQTT 2.14.4",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:53.642Z",
+      "manufacturer": "Aqara",
+      "model": "lumi.switch.agl010",
+      "in_clusters": [
+        "0x0b04",
+        "0x0702",
+        "0x0012",
+        "0x0005",
+        "0x0004",
+        "0x0006",
+        "0x0003",
+        "0x0000",
+        "0xfcc0"
+      ],
+      "out_clusters": [
+        "0x000a",
+        "0x0019"
+      ],
+      "clusters": {
+        "0x0b04": {
+          "name": "Electrical Measurement",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "measurement_type"
+            },
+            {
+              "id": 1291,
+              "name": "active_power"
+            },
+            {
+              "id": 1540,
+              "name": "ac_power_multiplier"
+            },
+            {
+              "id": 1541,
+              "name": "ac_power_divisor"
+            },
+            {
+              "id": 2048,
+              "name": "ac_alarms_mask"
+            }
+          ]
+        },
+        "0x0702": {
+          "name": "Metering",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "current_summ_delivered"
+            },
+            {
+              "id": 768,
+              "name": "unit_of_measure"
+            },
+            {
+              "id": 769,
+              "name": "multiplier"
+            },
+            {
+              "id": 770,
+              "name": "divisor"
+            },
+            {
+              "id": 771,
+              "name": "summation_formatting"
+            },
+            {
+              "id": 774,
+              "name": "metering_device_type"
+            }
+          ]
+        },
+        "0x0012": {
+          "name": "MultistateInput",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 74,
+              "name": "number_of_states"
+            },
+            {
+              "id": 81,
+              "name": "out_of_service"
+            },
+            {
+              "id": 85,
+              "name": "present_value"
+            },
+            {
+              "id": 111,
+              "name": "status_flags"
+            }
+          ]
+        },
+        "0x0005": {
+          "name": "Scenes",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "count"
+            },
+            {
+              "id": 1,
+              "name": "current_scene"
+            },
+            {
+              "id": 2,
+              "name": "current_group"
+            },
+            {
+              "id": 3,
+              "name": "scene_valid"
+            },
+            {
+              "id": 4,
+              "name": "name_support"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        },
+        "0x0004": {
+          "name": "Groups",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "name_support"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        },
+        "0x0006": {
+          "name": "On/Off",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "on_off"
+            },
+            {
+              "id": 245,
+              "name": "0x00f5"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        },
+        "0x0003": {
+          "name": "Identify",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "identify_time"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        },
+        "0x0000": {
+          "name": "Basic",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "zcl_version"
+            },
+            {
+              "id": 1,
+              "name": "app_version"
+            },
+            {
+              "id": 2,
+              "name": "stack_version"
+            },
+            {
+              "id": 3,
+              "name": "hw_version"
+            },
+            {
+              "id": 4,
+              "name": "manufacturer"
+            },
+            {
+              "id": 5,
+              "name": "model"
+            },
+            {
+              "id": 6,
+              "name": "date_code"
+            },
+            {
+              "id": 7,
+              "name": "power_source"
+            },
+            {
+              "id": 10,
+              "name": "product_code"
+            },
+            {
+              "id": 13,
+              "name": "serial_number"
+            },
+            {
+              "id": 16,
+              "name": "location_desc"
+            },
+            {
+              "id": 61440,
+              "name": "0xf000"
+            },
+            {
+              "id": 61441,
+              "name": "0xf001"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        },
+        "0xfcc0": {
+          "name": "manuSpecificLumi",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        }
+      }
+    },
+    "2|Zigbee2MQTT 2.14.4": {
+      "endpoint": 2,
+      "firmware": "Zigbee2MQTT 2.14.4",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:53.642Z",
+      "manufacturer": "Aqara",
+      "model": "lumi.switch.agl010",
+      "in_clusters": [
+        "0x0012",
+        "0x0005",
+        "0x0004",
+        "0x0006",
+        "0xfcc0"
+      ],
+      "out_clusters": [],
+      "clusters": {
+        "0x0012": {
+          "name": "MultistateInput",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 74,
+              "name": "number_of_states"
+            },
+            {
+              "id": 81,
+              "name": "out_of_service"
+            },
+            {
+              "id": 85,
+              "name": "present_value"
+            },
+            {
+              "id": 111,
+              "name": "status_flags"
+            }
+          ]
+        },
+        "0x0005": {
+          "name": "Scenes",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "count"
+            },
+            {
+              "id": 1,
+              "name": "current_scene"
+            },
+            {
+              "id": 2,
+              "name": "current_group"
+            },
+            {
+              "id": 3,
+              "name": "scene_valid"
+            },
+            {
+              "id": 4,
+              "name": "name_support"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        },
+        "0x0004": {
+          "name": "Groups",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "name_support"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        },
+        "0x0006": {
+          "name": "On/Off",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "on_off"
+            },
+            {
+              "id": 245,
+              "name": "0x00f5"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
+        },
+        "0xfcc0": {
+          "name": "manuSpecificLumi",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        }
+      }
+    },
+    "3|Zigbee2MQTT 2.14.4": {
+      "endpoint": 3,
+      "firmware": "Zigbee2MQTT 2.14.4",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:53.642Z",
+      "manufacturer": "Aqara",
+      "model": "lumi.switch.agl010",
+      "in_clusters": [
+        "0xfcc0"
+      ],
+      "out_clusters": [],
+      "clusters": {
+        "0xfcc0": {
+          "name": "manuSpecificLumi",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        }
+      }
+    },
+    "4|Zigbee2MQTT 2.14.4": {
+      "endpoint": 4,
+      "firmware": "Zigbee2MQTT 2.14.4",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:53.642Z",
+      "manufacturer": "Aqara",
+      "model": "lumi.switch.agl010",
+      "in_clusters": [
+        "0x0012",
+        "0xfcc0"
+      ],
+      "out_clusters": [],
+      "clusters": {
+        "0x0012": {
+          "name": "MultistateInput",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 74,
+              "name": "number_of_states"
+            },
+            {
+              "id": 81,
+              "name": "out_of_service"
+            },
+            {
+              "id": 85,
+              "name": "present_value"
+            },
+            {
+              "id": 111,
+              "name": "status_flags"
+            }
+          ]
+        },
+        "0xfcc0": {
+          "name": "manuSpecificLumi",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        }
+      }
+    },
+    "5|Zigbee2MQTT 2.14.4": {
+      "endpoint": 5,
+      "firmware": "Zigbee2MQTT 2.14.4",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:53.642Z",
+      "manufacturer": "Aqara",
+      "model": "lumi.switch.agl010",
+      "in_clusters": [
+        "0x0012",
+        "0xfcc0"
+      ],
+      "out_clusters": [],
+      "clusters": {
+        "0x0012": {
+          "name": "MultistateInput",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 74,
+              "name": "number_of_states"
+            },
+            {
+              "id": 81,
+              "name": "out_of_service"
+            },
+            {
+              "id": 85,
+              "name": "present_value"
+            },
+            {
+              "id": 111,
+              "name": "status_flags"
+            }
+          ]
+        },
+        "0xfcc0": {
+          "name": "manuSpecificLumi",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        }
+      }
+    },
+    "21|Zigbee2MQTT 2.14.4": {
+      "endpoint": 21,
+      "firmware": "Zigbee2MQTT 2.14.4",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-10T18:41:53.642Z",
+      "manufacturer": "Aqara",
+      "model": "lumi.switch.agl010",
+      "in_clusters": [
+        "0x000c"
+      ],
+      "out_clusters": [],
+      "clusters": {
+        "0x000c": {
+          "name": "AnalogInput",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 81,
+              "name": "out_of_service"
+            },
+            {
+              "id": 85,
+              "name": "present_value"
+            },
+            {
+              "id": 111,
+              "name": "status_flags"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
