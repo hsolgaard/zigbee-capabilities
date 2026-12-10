@@ -1,7 +1,7 @@
 // "Works together" (docs/works-together.html): pure helpers over
 // data/pairs.json, kept apart from the page so they can be tested.
 
-import { layerKind } from "./issues-data.js?v=2026.12.10";
+import { layerKind, PROVEN_HOMES } from "./issues-data.js?v=2026.12.10b";
 
 /** Rows: what does the controlling. Columns: what gets controlled. */
 export const FROM_TYPES = [
@@ -18,6 +18,8 @@ export const OTHER = ["other", "Other devices", "other device"];
 
 /** good: works every time tried; warn: mixed; bad: doesn't or refused; part: accepted, not tried. */
 export const pairKind = (p) => layerKind(p);
+/** Works, and at least PROVEN_HOMES homes say so. */
+export const isProven = (p) => layerKind(p) === "good" && (p.homes || 0) >= PROVEN_HOMES;
 export const KIND_RANK = { good: 0, warn: 1, part: 2, bad: 3, none: 4 };
 export const KIND_TEXT = { good: "Works", warn: "Mixed results", part: "Accepted, not tried yet", bad: "Doesn't work", none: "No result" };
 export const KIND_CHIP = { good: "chip-good", warn: "chip-warn", part: "chip-part", bad: "chip-bad", none: "chip-none" };
@@ -55,10 +57,11 @@ export function gridCounts(pairs, typeOf) {
   const out = {};
   for (const p of pairs) {
     const k = `${typeOf(p.source.key, "from")}|${typeOf(p.target.key, "to")}`;
-    const c = (out[k] = out[k] || { pairs: 0, proven: 0, kind: "none" });
+    const c = (out[k] = out[k] || { pairs: 0, proven: 0, works: 0, kind: "none" });
     c.pairs += 1;
     const kind = pairKind(p);
-    if (kind === "good") c.proven += 1;
+    if (kind === "good") c.works += 1;
+    if (isProven(p)) c.proven += 1;
     if (KIND_RANK[kind] < KIND_RANK[c.kind]) c.kind = kind;
   }
   return out;
@@ -228,3 +231,93 @@ export function setupSummary(p) {
 
 /** Link to a pair's own page. */
 export const pairUrl = (source, target) => `pair.html?source=${encodeURIComponent(source.key)}&target=${encodeURIComponent(target.key)}`;
+
+// ---- Older binding tests, where the other device wasn't recorded ----
+// Before binding reports (ZHA Bindings Manager 1.17), a binding test only
+// recorded how it went (data/behaviour.json direct_binding/group_binding),
+// not which model was on the other end. They still warn buyers, so the
+// page lists them by device (UAT 16).
+
+const OLD_RESULT = { works: "worked", stored_ignored: "accepted, then ignored", rejected: "refused", partial: "partly worked" };
+
+/** [{ key, manufacturer, model, mode, counts, homes, kind, text }], failures first. */
+export function olderTests(behaviour) {
+  const out = [];
+  for (const [key, d] of Object.entries(behaviour || {})) {
+    for (const [field, mode] of [
+      ["direct_binding", "direct"],
+      ["group_binding", "group"],
+    ]) {
+      const full = d && d[field];
+      // "older" (UAT 18) holds the older tests alone; newer binding reports
+      // are also added to "counts" but already appear as pairs.
+      const t = full && full.older ? full.older : full;
+      if (!t || !t.counts || !Object.values(t.counts).some((n) => n)) continue;
+      const c = t.counts;
+      const good = c.works || 0;
+      const bad = (c.stored_ignored || 0) + (c.rejected || 0);
+      const part = c.partial || 0;
+      const kind = good && !bad && !part ? "good" : good || part ? "warn" : bad ? "bad" : "none";
+      const text = Object.entries(c)
+        .filter(([, n]) => n)
+        .map(([r, n]) => `${OLD_RESULT[r] || r.replace(/_/g, " ")} ${n}`)
+        .join(" · ");
+      out.push({ key, manufacturer: d.manufacturer, model: d.model, mode, counts: c, homes: t.homes || 0, kind, text });
+    }
+  }
+  const rank = { bad: 0, warn: 1, good: 2, none: 3 };
+  return out.sort((a, b) => rank[a.kind] - rank[b.kind] || deviceName(a).localeCompare(deviceName(b)));
+}
+
+/** The same filters as the pairs, for one device's older tests. */
+export function filterOlder(list, f) {
+  const words = norm(f.q).trim().split(/\s+/).filter(Boolean);
+  return list.filter((t) => {
+    if (f.works && t.kind !== "good" && t.kind !== "warn") return false;
+    if (f.direct && !f.group && t.mode !== "direct") return false;
+    if (f.group && !f.direct && t.mode !== "group") return false;
+    if (f.maker && norm(t.manufacturer) !== norm(f.maker)) return false;
+    if (f.device && !(norm(t.manufacturer) === norm(f.device.manufacturer) && norm(t.model) === norm(f.device.model))) return false;
+    if (words.length) {
+      const hay = norm(`${deviceName(t)} ${t.key}`);
+      if (!words.every((w) => hay.includes(w))) return false;
+    }
+    return true;
+  });
+}
+
+// ---- Firmware by name (UAT 18) ----
+// Results record firmware as each report gave it: a name (1.1.0) or Home
+// Assistant's number (0x00001006). Where the maker's numbering is known
+// (data/firmware-formats.json), the number is shown by name, and rows that
+// turn out to be the same version are added together.
+
+const hexInt = (f) => (/^0x[0-9a-f]+$/i.test(String(f || "")) ? parseInt(String(f), 16) : null);
+
+/** (manufacturer, firmware) -> the firmware's name where it can be read, else as given. */
+export function firmwareReader(formats, formatName) {
+  return (manufacturer, f) => {
+    const n = hexInt(f);
+    return (n != null && formats && formatName(formats, manufacturer, n)) || f;
+  };
+}
+
+const addLayers = (a, b) => ({
+  accepted: (a.accepted || 0) + (b.accepted || 0),
+  refused: (a.refused || 0) + (b.refused || 0),
+  works: Object.fromEntries(["yes", "some", "no", "not_sure"].map((k) => [k, ((a.works || {})[k] || 0) + ((b.works || {})[k] || 0)])),
+  seen: Object.fromEntries(["presses", "followed", "missed"].map((k) => [k, ((a.seen || {})[k] || 0) + ((b.seen || {})[k] || 0)])),
+});
+
+/** A pair's by_firmware rows with names read, same versions added together. */
+export function firmwareRows(p, read) {
+  const by = new Map();
+  for (const f of Object.values(p.by_firmware || {})) {
+    const source = read ? read(p.source.manufacturer, f.source) : f.source;
+    const target = read ? read(p.target.manufacturer, f.target) : f.target;
+    const k = `${source}|${target}`;
+    const cur = by.get(k);
+    by.set(k, cur ? { ...addLayers(cur, f), source, target } : { ...f, source, target });
+  }
+  return [...by.values()];
+}

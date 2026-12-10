@@ -2,9 +2,9 @@
 // every way they were bound, the result, firmware, and how owners had them
 // set up (quirk and settings at both ends), from data/pairs.json.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.10";
-import { escapeHtml as esc, layerTexts } from "./issues-data.js?v=2026.12.10";
-import { deviceUrl } from "./evidence.js?v=2026.12.10";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.10b";
+import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=2026.12.10b";
+import { deviceUrl } from "./evidence.js?v=2026.12.10b";
 import {
   pairKind,
   KIND_TEXT,
@@ -16,8 +16,12 @@ import {
   endQuirk,
   quirkSource,
   humanValue,
-} from "./works-together-data.js?v=2026.12.10";
+  firmwareReader,
+  firmwareRows,
+} from "./works-together-data.js?v=2026.12.10b";
+import { formatName } from "./firmware-updates.js?v=2026.12.10b";
 
+let READ_FW = null;
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const plural = (n, w) => `${n} ${w}${n === 1 ? "" : "s"}`;
 const SYSTEMS = { zha: "ZHA", zigbee2mqtt: "Zigbee2MQTT", z2m: "Zigbee2MQTT" };
@@ -114,18 +118,18 @@ function settingsTable(end, dev) {
 function modeHtml(m, src, tgt) {
   const kind = pairKind(m);
   const t = layerTexts(m);
-  const seen = m.seen && m.seen.presses ? `<li>Watched in use: ${m.seen.followed} of ${m.seen.presses} presses followed</li>` : "";
+  const seen = pressesText(m.seen) ? `<li>Watched in use: ${pressesText(m.seen)}</li>` : "";
   const systems = Object.entries(m.systems || {})
     .map(([k, n]) => `${SYSTEMS[k] || k} ${n}`)
     .join(", ");
-  const fws = Object.values(m.by_firmware || {})
+  const fws = firmwareRows(m, READ_FW)
     .map((f) => {
       const ft = layerTexts(f);
       return `<tr><td>${esc(f.source)}</td><td>${esc(f.target)}</td><td>${esc([ft.acc, ft.works].filter(Boolean).join("; "))}</td></tr>`;
     })
     .join("");
   return `<section class="pair-mode">
-    <h2><span class="chip-ev ${KIND_CHIP[kind]}">${esc(KIND_TEXT[kind])}</span> ${esc(modeName(m))}</h2>
+    <h2><span class="chip-ev ${KIND_CHIP[kind]}">${esc(kindText(kind, m.homes, KIND_TEXT))}</span> ${esc(modeName(m))}</h2>
     <ul>
       <li>Accepted by the device: ${esc(t.acc || "no reports")}</li>
       <li>Works when tried: ${esc(t.works || "nobody has said yet")}</li>
@@ -153,6 +157,10 @@ async function main() {
     const res = await fetch(PAIRS_URL, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     pairs = (await res.json()).pairs || [];
+    const formats = await fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/firmware-formats.json`, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null);
+    READ_FW = firmwareReader(formats, formatName);
   } catch (e) {
     body.innerHTML = `<p>Couldn't load the pairs just now. Try again in a minute.</p>`;
     return;

@@ -18,11 +18,11 @@ import {
   FIND_GOAL_OPTIONS,
   FIND_GOAL_REDIRECTS,
   powerSourceEvidence,
-} from "./capexplorer.js?v=2026.12.10";
-import { fetchBehaviour, fetchKnownIssues, bindingBadgesHtml, deviceKeyOf, escapeHtml as esc } from "./issues-data.js?v=2026.12.10";
-import { evidenceCounts, deviceUrl, countsLinksHtml, problemsHtml, ownerRating, ownerRatingHtml } from "./evidence.js?v=2026.12.10";
-import { fetchAnswersDoc } from "./device-answers.js?v=2026.12.10";
-import { deviceType, typeGroup, TYPE_FILTERS } from "./capabilities.js?v=2026.12.10";
+} from "./capexplorer.js?v=2026.12.10b";
+import { fetchBehaviour, fetchKnownIssues, bindingBadgesHtml, deviceKeyOf, escapeHtml as esc } from "./issues-data.js?v=2026.12.10b";
+import { evidenceCounts, deviceUrl, countsLinksHtml, problemsHtml, ownerRating, ownerRatingHtml } from "./evidence.js?v=2026.12.10b";
+import { fetchAnswersDoc } from "./device-answers.js?v=2026.12.10b";
+import { deviceType, typeGroup, TYPE_FILTERS } from "./capabilities.js?v=2026.12.10b";
 let ANSWERS = {};
 
 // Binding tests and known issues, shown on each match (loaded after the
@@ -229,10 +229,39 @@ function renderRequirementsAndMaybeRematch() {
   if (resultsCurrentlyShown) runMatch(req);
 }
 
+// Binding reports (since 1.17) for one cluster, as the switch ("binding")
+// or the one switched ("controlled_by"), direct or through a group:
+// { yes, no, tried } or null.
+function reportedFor(b, part, clusterId) {
+  const modes = (b && b[part]) || {};
+  let yes = 0;
+  let no = 0;
+  for (const l of Object.values(modes)) {
+    const bc = l && l.by_clusters && l.by_clusters[clusterId];
+    if (!bc || !bc.works) continue;
+    yes += bc.works.yes || 0;
+    no += bc.works.no || 0;
+  }
+  return yes || no ? { yes, no, tried: yes + no } : null;
+}
+
 // Per requirement: tested and worked, tested and failed, declared only, or not seen.
 function requirementStatus(c, m) {
   if (!c.met) return { mark: "✗", text: "not seen in any scan", cls: "req-none" };
-  let t = (BEHAVIOUR[deviceKeyOf(m)] || {}).direct_binding;
+  const b = BEHAVIOUR[deviceKeyOf(m)] || {};
+  // Binding reports count as tested too (UAT 16): a device whose On/Off
+  // worked in 19 bindings isn't "declared, not tested".
+  // "either": it counts whichever side the device was on.
+  const parts = c.req.direction === "output" ? ["binding"] : c.req.direction === "either" ? ["binding", "controlled_by"] : ["controlled_by"];
+  const rep = parts
+    .map((part) => reportedFor(b, part, c.req.id))
+    .filter(Boolean)
+    .reduce((acc, r) => (acc ? { yes: acc.yes + r.yes, no: acc.no + r.no, tried: acc.tried + r.tried } : r), null);
+  if (rep) {
+    if (rep.yes) return { mark: "✓", text: `tested: worked in ${rep.yes} of ${rep.tried} binding${rep.tried === 1 ? "" : "s"}`, cls: "req-ok" };
+    return { mark: "!", text: `tested: didn't work (${rep.tried} binding${rep.tried === 1 ? "" : "s"})`, cls: "req-bad" };
+  }
+  let t = b.direct_binding;
   const tc = t && Object.entries(t.by_clusters || {}).filter(([k]) => k.split(",").includes(c.req.id));
   if (c.req.direction === "output" && tc && tc.length) {
     const counts = {};
@@ -449,15 +478,14 @@ function handleNlSubmit() {
     return;
   }
   const parsed = parseNaturalLanguageQuery(text);
+  // A brand typed in the description filters (UAT 16): "SONOFF 3-gang
+  // switch" shouldn't fill the list with other makers' switches.
+  const brand = brandIn(text);
+  if (brand) parsed.requirements.manufacturer = brand;
   if (!hasAnyHardFilter(parsed.requirements)) {
-    feedbackEl.innerHTML = `<p class="hint">We couldn't confidently match anything specific in that description. Try
-      rephrasing with a capability like "dim", "switch on/off", "colour", or "measure power" - or use
-      <button type="button" class="find-linklike" id="find-switch-to-guided">Build your search</button> instead.</p>`;
-    document.getElementById("find-switch-to-guided").addEventListener("click", () => setMode("guided"));
-    nlRequirements = null;
-    document.getElementById("find-requirements-section").hidden = true;
-    document.getElementById("find-results-section").hidden = true;
-    resultsCurrentlyShown = false;
+    // No capability recognised: search by name, brand and kind instead of
+    // stopping here ("IKEA remote", "Hue dimmer").
+    location.href = `devices.html?q=${encodeURIComponent(text.trim())}&from=find`;
     return;
   }
   feedbackEl.innerHTML = "";
@@ -472,6 +500,26 @@ function handleNlSubmit() {
   resultsCurrentlyShown = false;
   renderRequirementsAndMaybeRematch();
   runMatch(nlRequirements);
+}
+
+// The maker a description names, as the database spells it, or "".
+// Matches a whole word of a manufacturer's name ("ikea" in "IKEA of
+// Sweden"), ignoring short words and Tuya's generic codes.
+function brandIn(text) {
+  const words = new Set(
+    String(text || "")
+      .toLowerCase()
+      .split(/[^a-z0-9]+/)
+      .filter((w) => w.length >= 3)
+  );
+  if (!words.size) return "";
+  const makers = [...new Set(INDEX.map((e) => e.manufacturer).filter(Boolean))].filter((mf) => !/^_T[ZY]/.test(mf));
+  for (const mf of makers) {
+    const mw = mf.toLowerCase().split(/[^a-z0-9]+/).filter((w) => w.length >= 3 && !["the", "and", "ltd", "inc", "co", "gmbh", "products"].includes(w));
+    const hit = mw.find((w) => words.has(w));
+    if (hit) return mf;
+  }
+  return "";
 }
 
 async function init() {

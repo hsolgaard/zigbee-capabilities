@@ -941,19 +941,33 @@ jobs:
                 // non-fast-forward and failed the whole run (runs #92/#93,
                 // 2026-10-25). Rebase onto the new tip and retry; the two
                 // workflows touch different files, so this doesn't conflict.
+                //
+                // Dec 2026: when many submissions are merged in a row, main
+                // moves every few seconds and the rebase can meet a commit
+                // touching the same device file. That isn't worth a failed
+                // run: every device this run would have enriched is picked
+                // up again by the next one. So it waits longer between tries
+                // and, if it still can't land, gives up with a warning.
                 let pushed = false;
-                for (let attempt = 1; attempt <= 4 && !pushed; attempt++) {
+                for (let attempt = 1; attempt <= 6 && !pushed; attempt++) {
                   const code = await exec.exec("git", ["push", "origin", "HEAD:main"], { ignoreReturnCode: true });
                   if (code === 0) {
                     pushed = true;
                     break;
                   }
-                  console.log(`Push to main rejected (attempt ${attempt}) — rebasing onto the latest main and retrying.`);
-                  await exec.exec("git", ["fetch", "origin", "main"]);
-                  await exec.exec("git", ["rebase", "origin/main"]);
-                  await new Promise((r) => setTimeout(r, attempt * 3000));
+                  console.log(`Push to main rejected (attempt ${attempt}): waiting, then rebasing onto the latest main.`);
+                  await new Promise((r) => setTimeout(r, Math.min(attempt * 10000, 60000)));
+                  await exec.exec("git", ["fetch", "origin", "main"], { ignoreReturnCode: true });
+                  const rebase = await exec.exec("git", ["rebase", "origin/main"], { ignoreReturnCode: true });
+                  if (rebase !== 0) {
+                    await exec.exec("git", ["rebase", "--abort"], { ignoreReturnCode: true });
+                    break;
+                  }
                 }
-                if (!pushed) throw new Error("Couldn't push to main after 4 attempts.");
+                if (!pushed) {
+                  core.warning("Main kept moving (many merges at once), so these references weren't pushed. The next run adds them.");
+                  return;
+                }
                 console.log(`Committed references for ${changedFiles} device file(s) directly to main.`);
               }
             }

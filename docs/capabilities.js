@@ -1,10 +1,10 @@
 // What a device can do, as rows of "the device says" next to "tested in
 // homes". Shared by the device page, the explorer and the manufacturer page,
 // so every view says the same thing.
-import { capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.10";
-import { powerSourceEvidence } from "./capexplorer.js?v=2026.12.10";
-import { RESULT_LABEL } from "./issues-data.js?v=2026.12.10";
-import { escapeHtml as esc } from "./evidence.js?v=2026.12.10";
+import { capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.10b";
+import { powerSourceEvidence } from "./capexplorer.js?v=2026.12.10b";
+import { RESULT_LABEL } from "./issues-data.js?v=2026.12.10b";
+import { escapeHtml as esc } from "./evidence.js?v=2026.12.10b";
 
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
 const SCAN_HOW = "Recorded in community scans of the device.";
@@ -134,12 +134,17 @@ function onOlder(r, fw) {
 
 /** Tested-in-homes result from binding tests, or null. */
 function fromTests(ctx, key) {
-  const b = ctx.behaviour && ctx.behaviour[key];
+  const full = ctx.behaviour && ctx.behaviour[key];
+  // "older" (UAT 18): the older tests alone. Newer binding reports are added
+  // to "counts" too, but they're shown from their own layers (fromLayers).
+  const b = full && full.older ? { ...full, counts: full.older.counts, homes: full.older.homes } : full;
   if (!b || !b.counts) return null;
   const total = Object.values(b.counts).reduce((s, n) => s + n, 0);
+  if (!total) return null;
   const works = b.counts.works || 0;
   const kind = works === total ? "good" : works ? "warn" : "bad";
-  const top = works === total ? "Works" : works ? "Mixed results" : RESULT_LABEL[Object.keys(b.counts)[0]] || "Didn't work";
+  const top =
+    works === total ? (b.homes >= 2 ? "Proven" : b.homes === 1 ? "Works in 1 home" : "Works") : works ? "Mixed results" : RESULT_LABEL[Object.keys(b.counts)[0]] || "Didn't work";
   const fw = firmwareOf(ctx, b.by_firmware);
   return onOlder(
     {
@@ -160,8 +165,22 @@ function fromLayers(ctx, part, mode) {
   const w = l.works || {};
   const tried = (w.yes || 0) + (w.some || 0) + (w.no || 0);
   const kind = !l.accepted && l.refused ? "bad" : tried ? (w.yes === tried && !l.refused ? "good" : w.yes || w.some ? "warn" : "bad") : "part";
-  const chip = kind === "good" ? "Works" : kind === "warn" ? "Mixed results" : kind === "bad" ? (tried ? "Didn't work" : "Refused") : "Accepted, not tried";
-  const homes = l.homes ? `, ${plural(l.homes, "home")}` : "";
+  // UAT 18: one home could have answered wrongly, so a result from one home
+  // says so, as on Works together; homes come first in the text, because
+  // "21 binding reports" from one home is still one home.
+  const nHomes = l.homes || 1;
+  const chip =
+    kind === "good"
+      ? nHomes >= 2
+        ? "Proven"
+        : "Works in 1 home"
+      : kind === "warn"
+      ? "Mixed results"
+      : kind === "bad"
+      ? tried
+        ? "Didn't work"
+        : "Refused"
+      : "Accepted, not tried";
   const fw = firmwareOf(ctx, l.by_firmware);
   const role = part === "binding" ? "With this device as the switch" : "With this device being switched by another";
   const perFw =
@@ -177,7 +196,7 @@ function fromLayers(ctx, part, mode) {
     {
       kind,
       chip,
-      text: `${mode === "group" ? "Through a group: " : ""}${plural(l.reports || 0, "binding report")}${homes}${fw.fws.length ? `, firmware ${fw.fws.join(", ")}` : ""}`,
+      text: `${mode === "group" ? "Through a group: " : ""}${plural(nHomes, "home")} (${plural(l.reports || 0, "binding report")})${fw.fws.length ? `, firmware ${fw.fws.join(", ")}` : ""}`,
       how: `${role}: accepted by the device ${l.accepted || 0}, refused ${l.refused || 0}. When tried: works ${w.yes || 0}, some of the time ${w.some || 0}, doesn't ${w.no || 0}.${perFw}`,
     },
     fw

@@ -6,7 +6,7 @@
 <title>Works together - Zigbee Capabilities</title>
 <meta name="description" content="Zigbee devices owners have bound together, and whether it worked: switches, remotes and sensors controlling lights, relays, plugs and blinds directly, without the hub.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=2026.12.10">
+<link rel="stylesheet" href="style.css?v=2026.12.10b">
 <script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -60,6 +60,12 @@
     <div id="wt-list" class="wt-list"></div>
   </section>
 
+  <section id="wt-older" hidden>
+    <h2>Tested, but the other device wasn't recorded</h2>
+    <p class="hint">Older binding tests, from before ZHA Bindings Manager recorded which model was on the other end. They still show whether the device's own bindings worked, so failures here are worth knowing before you buy.</p>
+    <ul id="wt-older-list" class="wt-older-list"></ul>
+  </section>
+
   <section class="wt-share">
     <h2>Got a binding that works?</h2>
     <p>Every pair here comes from an owner who shared it from ZHA Bindings Manager or Zigbee Network Manager. One report is a start; several homes saying the same thing is what makes a pair worth trusting. <a href="contribute.html#test">How to share your bindings</a>.</p>
@@ -68,7 +74,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="small">Release 2026.12.10</p>
+    <p class="small">Release 2026.12.10b</p>
     <p class="footer-links"><a href="guide.html">Guide</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
     <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
     <p>Built automatically from the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> data every time it changes.</p>
@@ -76,6 +82,6 @@
   </div>
 </footer>
 
-<script type="module" src="works-together.js?v=2026.12.10"></script>
+<script type="module" src="works-together.js?v=2026.12.10b"></script>
 </body>
 </html>

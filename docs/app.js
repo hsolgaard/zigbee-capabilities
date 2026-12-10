@@ -22,17 +22,23 @@ import {
   CAPABILITY_ROLE_LABEL,
   CAPABILITY_ROLE_EXPLANATION,
   scansOf,
-} from "./capexplorer.js?v=2026.12.10";
-import { makeCtx, cardRows, cardStatus, buildRows, chip, TYPE_FILTERS, typeGroup } from "./capabilities.js?v=2026.12.10";
-import { deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.10";
-import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.10";
-import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js?v=2026.12.10";
-import { evidenceCounts, ownerRating, ownerRatingHtml, deviceUrl, totalScans, countsLinksHtml, problemsHtml } from "./evidence.js?v=2026.12.10";
+} from "./capexplorer.js?v=2026.12.10b";
+import { makeCtx, cardRows, cardStatus, buildRows, chip, TYPE_FILTERS, typeGroup } from "./capabilities.js?v=2026.12.10b";
+import { deviceImageUrl, CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.10b";
+import { fetchQuestions, fetchAnswersDoc, summaryLines, answerCountsText, deviceKey, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.10b";
+import { fetchBehaviour, fetchKnownIssues, bindingTestsHtml, knownIssuesPanelHtml, deviceKeyOf } from "./issues-data.js?v=2026.12.10b";
+import { evidenceCounts, ownerRating, ownerRatingHtml, deviceUrl, totalScans, countsLinksHtml, problemsHtml } from "./evidence.js?v=2026.12.10b";
 
 // Binding tests (data/behaviour.json) and known issues
 // (data/known-issues.json): what people saw when they used the device.
 // Loaded after the index, like the answers; the page works without them.
 let BEHAVIOUR = {};
+// Product names from Zigbee2MQTT's definitions ("Hue dimmer switch"), by
+// device key (data/device-names.json), so devices are found by name.
+let NAMES = {};
+// One product reported under two model strings (UAT 18): alias key -> the
+// device key its results are counted under.
+let SAME_AS = {};
 let KNOWN = {};
 
 // Device answers (data/questions.json + data/answers.json): how a device
@@ -160,9 +166,18 @@ async function init() {
       runSearch();
     })
     .catch(() => {}); // answers are extra: the page works without them
-  Promise.all([fetchBehaviour().catch(() => ({})), fetchKnownIssues().catch(() => ({ devices: {} }))]).then(([b, k]) => {
+  Promise.all([
+    fetchBehaviour().catch(() => ({})),
+    fetchKnownIssues().catch(() => ({ devices: {} })),
+    fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/device-names.json`, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : {}))
+      .catch(() => ({})),
+  ]).then(([b, k, n]) => {
     BEHAVIOUR = b || {};
     KNOWN = (k && k.devices) || {};
+    NAMES = (n && n.names) || {};
+    SAME_AS = (n && n.same_as) || {};
+    makerWords.cache = null;
     INFO = new Map();
     runSearch();
   });
@@ -526,7 +541,9 @@ function deviceInfo(r) {
     top: cardRows(ctx, 3),
     rating: ownerRating(answerDoc),
     haystack: {
+      name: String(NAMES[key] || "").toLowerCase(),
       model: String(r.model || "").toLowerCase(),
+      modelCompact: String(r.model || "").toLowerCase().replace(/[^a-z0-9]/g, ""),
       maker: manufacturerDisplayLabel(r.manufacturer).toLowerCase(),
       type: String(ctx.typeLabel || "").toLowerCase(),
       caps: `${rows.map((x) => x.need).join(" ")} ${capText}`.toLowerCase(),
@@ -536,22 +553,84 @@ function deviceInfo(r) {
   return info;
 }
 
+// Ways people write the same thing: "3-gang", "3 gang" and "three-channel".
+const NUMBER_WORDS = ["", "one", "two", "three", "four", "five", "six"];
+function alternatives(t) {
+  const m = t.match(/^(\d)[- ]?(gang|channel|button|way)s?$/);
+  if (m) return [t, `${m[1]}-${m[2]}`, `${NUMBER_WORDS[+m[1]]}-${m[2]}`, `${NUMBER_WORDS[+m[1]]} ${m[2]}`, `${NUMBER_WORDS[+m[1]]}-channel`, `${m[1]}c`, `${m[1]} channel`];
+  return [t];
+}
+
+// A word of a manufacturer's name ("sonoff", "ikea", "philips") filters:
+// typing a brand means that brand only (UAT 16).
+function makerWords() {
+  if (makerWords.cache) return makerWords.cache;
+  const words = new Set();
+  for (const e of INDEX) {
+    if (/^_T[ZY]/.test(e.manufacturer || "")) continue;
+    for (const w of manufacturerDisplayLabel(e.manufacturer).toLowerCase().split(/[^a-z0-9]+/)) {
+      if (w.length >= 3 && !["the", "and", "ltd", "inc", "gmbh", "products", "generic"].includes(w)) words.add(w);
+    }
+  }
+  for (const b of Object.values(BEHAVIOUR)) {
+    for (const w of manufacturerDisplayLabel(b.manufacturer || "").toLowerCase().split(/[^a-z0-9]+/)) if (w.length >= 3) words.add(w);
+  }
+  return (makerWords.cache = words);
+}
+
+// Everyday words around a search, never part of a device's name or kind.
+const FILLER = new Set(
+  "a an the find me show i im i'm want need looking look for search searching get buy which what that can could would should is are to of in on at with my some any good best cheap please device devices one something thing works work".split(
+    " "
+  )
+);
+
 // How well a device matches the words typed. 0 means not every word matched.
 function relevance(info, terms) {
   const h = info.haystack;
+  const brands = makerWords();
   let score = 0;
-  for (const t of terms) {
-    let s = 0;
-    if (h.model === t) s = 100;
-    else if (h.model.startsWith(t)) s = 60;
-    else if (h.model.includes(t)) s = 40;
-    else if (h.maker.includes(t)) s = 25;
-    else if (h.type.includes(t)) s = 15;
-    else if (h.caps.includes(t)) s = 10;
-    if (!s) return 0;
-    score += s;
+  for (const term of terms) {
+    if (brands.has(term)) {
+      if (!h.maker.includes(term)) return 0;
+      score += 25;
+      continue;
+    }
+    let best = 0;
+    for (const t of alternatives(term)) {
+      let s = 0;
+      // Model codes match whatever the spacing or punctuation (UAT 18):
+      // "zbm53c", "ZBM5 3C" and "zbm5-3c" all find the ZBM5-3C-80/86.
+      const ct = t.replace(/[^a-z0-9]/g, "");
+      if (h.model === t || (ct && h.modelCompact === ct)) s = 100;
+      else if (h.model.startsWith(t) || (ct.length >= 3 && h.modelCompact.startsWith(ct))) s = 60;
+      else if (h.model.includes(t) || (ct.length >= 3 && h.modelCompact.includes(ct))) s = 40;
+      else if (h.name.includes(t)) s = 35;
+      else if (h.maker.includes(t)) s = 25;
+      else if (h.type.includes(t)) s = 15;
+      else if (h.caps.includes(t)) s = 10;
+      best = Math.max(best, s);
+    }
+    if (!best) return 0;
+    score += best;
   }
   return score;
+}
+
+/** Devices with binding results or owner answers but no scan yet, so the
+ *  search finds them too (UAT 16): { manufacturer, model, ..., entries: [] }. */
+function evidenceOnlyDevices(scanned) {
+  const out = [];
+  const seen = new Set(scanned);
+  for (const src of [BEHAVIOUR, ANSWERS]) {
+    for (const [key, v] of Object.entries(src || {})) {
+      if (seen.has(key) || !v || !v.manufacturer || !v.model) continue;
+      seen.add(key);
+      const [manufacturerSlug, modelSlug] = key.split("/");
+      out.push({ manufacturerSlug, modelSlug, manufacturer: v.manufacturer, model: v.model, entries: [], evidenceOnly: true });
+    }
+  }
+  return out;
 }
 
 const evidenceVolume = (c) => c.scans + 2 * c.tests + 2 * c.reports;
@@ -577,10 +656,39 @@ function runSearch() {
   const matched = searchIndex(INDEX, isGenericTuyaFilter ? { ...search, manufacturer: "" } : search)
     .filter((e) => !isGenericTuyaFilter || isGenericTuyaManufacturer(e.manufacturer))
     .filter((e) => !need || entryHasNeed(e, need));
-  let devices = groupSearchResultsByDevice(matched, INDEX).map((r) => ({ r, info: deviceInfo(r) }));
+  const grouped = groupSearchResultsByDevice(matched, INDEX);
+  // Devices without a scan can only match a plain search: the advanced
+  // filters and "what it needs to do" are about what scans show.
+  const plain = !need && !SEARCH_FIELDS.some((f) => search[f]);
+  const extra = plain ? evidenceOnlyDevices(new Set(groupSearchResultsByDevice(INDEX, INDEX).map((r) => deviceKeyOf(r)))) : [];
+  let devices = [...grouped, ...extra].map((r) => ({ r, info: deviceInfo(r) }));
+  // Show a product once: drop the other name when its main one is listed.
+  const listed = new Set(devices.map((d) => d.info.key));
+  devices = devices.filter((d) => !(SAME_AS[d.info.key] && listed.has(SAME_AS[d.info.key])));
   if (explorer.evidence) devices = devices.filter((d) => d.info.evidence === explorer.evidence);
   if (explorer.type) devices = devices.filter((d) => typeGroup(d.info.ctx.typeLabel) === explorer.type);
-  const terms = explorer.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  // Words people type around what they want ("find an IKEA remote", "I
+  // need a dimmer for my hallway") aren't part of any device: they're left
+  // out, and so is any other word no device matches at all, as long as one
+  // word still does (UAT 17). Otherwise one extra word gave no results.
+  const typed = explorer.query.trim().toLowerCase().split(/\s+/).filter(Boolean);
+  let terms = typed.filter((t) => !FILLER.has(t));
+  const ignored = typed.filter((t) => FILLER.has(t));
+  // Typed with a space inside a model code ("RWL 021", "SNZB 01M"): try the
+  // words joined first.
+  if (terms.length > 1) {
+    const joined = terms.join("");
+    const all0 = [...grouped, ...extra].map((r) => deviceInfo(r));
+    if (all0.some((info) => info.haystack.modelCompact.includes(joined.replace(/[^a-z0-9]/g, "")))) terms = [joined];
+  }
+  if (terms.length > 1) {
+    const all = [...grouped, ...extra].map((r) => deviceInfo(r));
+    const useful = terms.filter((t) => all.some((info) => relevance(info, [t]) > 0));
+    if (useful.length) {
+      ignored.push(...terms.filter((t) => !useful.includes(t)));
+      terms = useful;
+    }
+  }
   if (terms.length) {
     devices = devices
       .map((d) => ({ ...d, score: relevance(d.info, terms) }))
@@ -614,6 +722,12 @@ function runSearch() {
   const typeName = explorer.type ? TYPE_FILTERS.find(([id]) => id === explorer.type)[1].toLowerCase() : "";
   const what = [typeName ? `(${typeName})` : "", terms.length ? `matching "${explorer.query.trim()}"` : "", need ? `with ${need.label.toLowerCase()}` : "", explorer.evidence ? `(${EVIDENCE_FILTERS.find(([v]) => v === explorer.evidence)[1].toLowerCase()})` : ""].filter(Boolean).join(" ");
   countEl.textContent = `${devices.length} device${devices.length === 1 ? "" : "s"}${what ? ` ${what}` : ""}. ${terms.length ? "Best match first." : "Most evidence first."}${shown.length < devices.length ? ` Showing ${shown.length}.` : ""}`;
+  const notUsed = ignored.filter((t) => !FILLER.has(t));
+  if (notUsed.length) countEl.textContent += ` No device matched "${notUsed.join('", "')}", so ${notUsed.length === 1 ? "that word was" : "those words were"} left out.`;
+  // Sent here by Find the right device when it recognised no capability.
+  if (terms.length && new URLSearchParams(location.search).get("from") === "find") {
+    countEl.textContent = `Nothing in your description matched something a device does, so these match its words: name, brand or kind. ${countEl.textContent}`;
+  }
   if (moreEl) {
     moreEl.hidden = shown.length >= devices.length;
     moreEl.textContent = `Show ${Math.min(PAGE, devices.length - shown.length)} more (${devices.length - shown.length} not shown yet)`;
@@ -630,11 +744,12 @@ function deviceRowHtml(r, info) {
           return `<li><span class="xr-cap">${escapeHtml(row.need)}</span> ${chip(st.kind, st.text)}</li>`;
         })
         .join("")}</ul>`
-    : `<p class="muted small">Its scans don't show any of the everyday capabilities yet.</p>`;
+    : `<p class="muted small">${r.evidenceOnly ? "Nobody has scanned it yet: see its page for binding results and owner answers." : "Its scans don't show any of the everyday capabilities yet."}</p>`;
   return `<article class="xr-row">
       ${devicePhotoHtml(r.model)}
       <div class="xr-main">
         <div class="xr-title"><a href="${escapeHtml(url)}">${escapeHtml(manufacturerDisplayLabel(r.manufacturer))} ${escapeHtml(r.model || "-")}</a>${info.ctx.typeLabel ? ` <span class="xr-type">${escapeHtml(info.ctx.typeLabel)}</span>` : ""}</div>
+        ${NAMES[info.key] ? `<div class="muted small">${escapeHtml(NAMES[info.key])}</div>` : ""}
         ${caps}
       </div>
       <div class="xr-meta">
