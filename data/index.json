@@ -22016,6 +22016,31 @@
     "homes": 0
   },
   {
+    "manufacturer_slug": "ewelink",
+    "model_slug": "th01",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "Zigbee2MQTT 2.14.4",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T23:22:34.145Z",
+    "manufacturer": "eWeLink",
+    "model": "TH01",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0402",
+      "0x0405",
+      "0x0001"
+    ],
+    "out_clusters": [
+      "0x0003"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "frient-a-s",
     "model_slug": "smszb-120",
     "references": {
