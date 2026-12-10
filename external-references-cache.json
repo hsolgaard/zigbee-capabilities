@@ -87,6 +87,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_oxslv1c9|TS0203": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_pf7swkqp|TS0003": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -118,6 +123,11 @@
       "buy_candidate": null
     },
     "_TZ3000_xwh1e22x|TS1002": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "_TZ3000_yupc0pb7|TS0201": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
       "buy_candidate": null
@@ -1500,7 +1510,8 @@
     "https://www.moeshouse.com/products/tuya-zigbee-smart-ir-remote-control-universal-infrared-remote-controller-for-smart-home-for-ac-tv-dvd": {
       "title": "MOES Zigbee Smart IR Remote - Universal TV & AC Controller",
       "shop": true
-    }
+    },
+    "https://us.sengled.com/products/sengled-smart-led-with-motion-sensor-par38-bulb": null
   },
-  "generated_at": "2026-12-10T23:23:48.730Z"
+  "generated_at": "2026-12-10T23:26:28.319Z"
 }
