@@ -1,0 +1,395 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "699535ec27245636",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.11.2",
+    "zigpy_version": "2.4.1",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "SONOFF",
+      "model": "Dongle-M",
+      "firmware": "7.4.5.0 build 0"
+    },
+    "card_version": "1.18.6",
+    "integration_version": "1.18.6"
+  },
+  "card_version": "1.18.6",
+  "bindings": [
+    {
+      "report_id": "34e72f870c48d831",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger",
+            "endpoint": 1
+          },
+          {
+            "key": "network_led",
+            "label": "Network LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 1
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "e6d5adaf55b4c31c",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger",
+            "endpoint": 1
+          },
+          {
+            "key": "network_led",
+            "label": "Network LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 1
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "0615de5cc0902876",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger",
+            "endpoint": 1
+          },
+          {
+            "key": "network_led",
+            "label": "Network LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 1
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "efa8b6e7e44bf716",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger",
+            "endpoint": 1
+          },
+          {
+            "key": "network_led",
+            "label": "Network LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "0c00dc1478f3c670",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 3
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger",
+            "endpoint": 1
+          },
+          {
+            "key": "network_led",
+            "label": "Network LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "Toggle",
+            "endpoint": 1
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    }
+  ],
+  "provenance": {
+    "source_issue": 672,
+    "submitted_at": "2026-12-10T09:56:55Z"
+  }
+}
