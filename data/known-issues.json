@@ -275,9 +275,9 @@
         {
           "id": "binding:group_binding",
           "source": "binding",
-          "kind": "not_scanned",
+          "kind": "contradicts_declaration",
           "title": "Group binding refused",
-          "summary": "1 binding test (On/Off + Level Control): refused. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
+          "summary": "1 binding test (On/Off + Level Control): refused. The device declares it can send these commands, so this contradicts its own signature.",
           "reports": 1,
           "evidence": [
             484
