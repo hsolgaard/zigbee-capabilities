@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IKEA of Sweden TRADFRI remote control - Zigbee Capabilities</title>
-<meta name="description" content="IKEA of Sweden TRADFRI remote control: what it supports and how it behaves in real Zigbee homes. 0 scans, 1 binding test, 0 owner reports. 1 problem reported.">
+<meta name="description" content="IKEA of Sweden TRADFRI remote control (remote or button): what it supports and how it behaves in real Zigbee homes. 1 scan, 1 binding test, 0 owner reports. Declares: switch other lights directly, even with Home Assistant off; dim other lights directly; control a group of lights from one button. 1 p">
 <link rel="canonical" href="https://zigbee.solgaard.uk/d/ikea-of-sweden/tradfri-remote-control.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Zigbee Capabilities">
 <meta property="og:title" content="IKEA of Sweden TRADFRI remote control">
-<meta property="og:description" content="IKEA of Sweden TRADFRI remote control: what it supports and how it behaves in real Zigbee homes. 0 scans, 1 binding test, 0 owner reports. 1 problem reported.">
+<meta property="og:description" content="IKEA of Sweden TRADFRI remote control (remote or button): what it supports and how it behaves in real Zigbee homes. 1 scan, 1 binding test, 0 owner reports. Declares: switch other lights directly, even with Home Assistant off; dim other lights directly; control a group of lights from one button. 1 p">
 <meta property="og:url" content="https://zigbee.solgaard.uk/d/ikea-of-sweden/tradfri-remote-control.html">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="../../logo.svg" type="image/svg+xml">
@@ -35,10 +35,10 @@
 
 <main class="wrap device-page" id="device-body" data-manufacturer="IKEA of Sweden" data-model="TRADFRI remote control">
   <h1>IKEA of Sweden TRADFRI remote control</h1>
-  
-  <p>0 scans · 1 binding test · 0 owner reports</p>
-  <h2>What this device can do</h2><ul><li><strong>Extends your Zigbee network</strong>: the device says can&#39;t tell from a scan; tested in homes: not tested yet.</li></ul>
-  <h2>Problems people found</h2><ul><li><strong>Group binding refused</strong>: 1 binding test (On/Off + Level Control): refused. Nobody has shared a scan of this device yet, so it isn&#39;t known whether it declares it can send these commands.</li></ul>
+  <p class="muted">Remote or button</p>
+  <p>1 scan · 1 binding test · 0 owner reports · firmware seen: 24.4.5</p>
+  <h2>What this device can do</h2><ul><li><strong>Switch other lights directly, even with Home Assistant off</strong>: the device says yes, button 1; tested in homes: not tested yet.</li><li><strong>Dim other lights directly</strong>: the device says yes, button 1; tested in homes: not tested yet.</li><li><strong>Control a group of lights from one button</strong>: the device says lists group commands on button 1; tested in homes: refused (Through a group: 1 binding report, firmware 0x24040005).</li><li><strong>A single press toggles the light</strong>: the device says can&#39;t tell from a scan; tested in homes: not tested yet.</li><li><strong>Recall scenes</strong>: the device says yes, button 1; tested in homes: not tested yet.</li><li><strong>Firmware updates over Zigbee</strong>: the device says yes; tested in homes: not tested yet.</li><li><strong>Extends your Zigbee network</strong>: the device says can&#39;t tell from a scan; tested in homes: not tested yet.</li></ul>
+  <h2>Problems people found</h2><ul><li><strong>Group binding refused</strong>: 1 binding test (On/Off + Level Control): refused. The device declares it can send these commands, so this contradicts its own signature.</li></ul>
 </main>
 
 <footer class="site-footer">
