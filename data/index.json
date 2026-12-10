@@ -2963,7 +2963,15 @@
   {
     "manufacturer_slug": "tz3000-j1v25l17",
     "model_slug": "ts011f",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Lidl_HG08673-EU.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_j1v25l17",
+      "checked_model": "TS011F"
+    },
     "endpoint": 1,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -3243,7 +3251,15 @@
   {
     "manufacturer_slug": "tz3000-j1v25l17",
     "model_slug": "ts011f",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Lidl_HG08673-EU.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_j1v25l17",
+      "checked_model": "TS011F"
+    },
     "endpoint": 242,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -82289,6 +82305,30 @@
         "attributes_confirmed": []
       }
     },
+    "homes": 0
+  },
+  {
+    "manufacturer_slug": "lumi",
+    "model_slug": "lumi-sen-ill-mgl01",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "2019\u0000www.",
+    "scan_count": 1,
+    "installations": 0,
+    "schema": 2,
+    "last_seen": null,
+    "manufacturer": "LUMI",
+    "model": "lumi.sen_ill.mgl01",
+    "in_clusters": [
+      "0x0000",
+      "0x0400",
+      "0x0003",
+      "0x0001"
+    ],
+    "out_clusters": [
+      "0x0003"
+    ],
+    "clusters": {},
     "homes": 0
   },
   {
