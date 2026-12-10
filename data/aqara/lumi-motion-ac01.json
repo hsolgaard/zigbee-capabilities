@@ -1,0 +1,484 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "aqara",
+      "model": "lumi.motion.ac01",
+      "identity": {
+        "sw_build_id": "",
+        "app_version": 58,
+        "hw_version": 1,
+        "date_code": "20210121"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "profile": "0x0104",
+            "device_type": "0xFFF0",
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0xFCC0"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0019"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "0x0000",
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                },
+                {
+                  "id": 1,
+                  "name": "0x0001"
+                },
+                {
+                  "id": 2,
+                  "name": "0x0002"
+                },
+                {
+                  "id": 3,
+                  "name": "0x0003"
+                },
+                {
+                  "id": 4,
+                  "name": "0x0004"
+                },
+                {
+                  "id": 5,
+                  "name": "0x0005"
+                },
+                {
+                  "id": 6,
+                  "name": "0x0006"
+                },
+                {
+                  "id": 7,
+                  "name": "0x0007"
+                },
+                {
+                  "id": 13,
+                  "name": "0x000D"
+                },
+                {
+                  "id": 16,
+                  "name": "0x0010"
+                },
+                {
+                  "id": 17,
+                  "name": "0x0011"
+                },
+                {
+                  "id": 18,
+                  "name": "0x0012"
+                },
+                {
+                  "id": 16384,
+                  "name": "0x4000"
+                }
+              ],
+              "commands_received_confirmed": true,
+              "commands_received": [
+                {
+                  "id": 0,
+                  "name": "0x0000",
+                  "present": true
+                }
+              ]
+            },
+            "0x0003": {
+              "name": "0x0003",
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "0x0000"
+                }
+              ],
+              "commands_received_confirmed": true,
+              "commands_received": [
+                {
+                  "id": 0,
+                  "name": "0x0000",
+                  "present": true
+                },
+                {
+                  "id": 1,
+                  "name": "0x0001",
+                  "present": true
+                },
+                {
+                  "id": 64,
+                  "name": "0x0040",
+                  "present": true
+                }
+              ]
+            },
+            "0xFCC0": {
+              "name": "0xFCC0",
+              "attributes_confirmed": [
+                {
+                  "id": 6,
+                  "name": "0x0006"
+                },
+                {
+                  "id": 7,
+                  "name": "0x0007"
+                },
+                {
+                  "id": 228,
+                  "name": "0x00E4"
+                },
+                {
+                  "id": 247,
+                  "name": "0x00F7"
+                },
+                {
+                  "id": 250,
+                  "name": "0x00FA"
+                },
+                {
+                  "id": 252,
+                  "name": "0x00FC"
+                },
+                {
+                  "id": 254,
+                  "name": "0x00FE"
+                },
+                {
+                  "id": 255,
+                  "name": "0x00FF"
+                },
+                {
+                  "id": 268,
+                  "name": "0x010C"
+                },
+                {
+                  "id": 307,
+                  "name": "0x0133"
+                },
+                {
+                  "id": 308,
+                  "name": "0x0134"
+                },
+                {
+                  "id": 322,
+                  "name": "0x0142"
+                },
+                {
+                  "id": 323,
+                  "name": "0x0143"
+                },
+                {
+                  "id": 324,
+                  "name": "0x0144"
+                },
+                {
+                  "id": 325,
+                  "name": "0x0145"
+                },
+                {
+                  "id": 326,
+                  "name": "0x0146"
+                },
+                {
+                  "id": 327,
+                  "name": "0x0147"
+                },
+                {
+                  "id": 328,
+                  "name": "0x0148"
+                },
+                {
+                  "id": 329,
+                  "name": "0x0149"
+                },
+                {
+                  "id": 336,
+                  "name": "0x0150"
+                },
+                {
+                  "id": 337,
+                  "name": "0x0151"
+                },
+                {
+                  "id": 339,
+                  "name": "0x0153"
+                },
+                {
+                  "id": 340,
+                  "name": "0x0154"
+                },
+                {
+                  "id": 341,
+                  "name": "0x0155"
+                },
+                {
+                  "id": 342,
+                  "name": "0x0156"
+                },
+                {
+                  "id": 343,
+                  "name": "0x0157"
+                },
+                {
+                  "id": 345,
+                  "name": "0x0159"
+                }
+              ],
+              "commands_received_confirmed": true,
+              "commands_received": []
+            }
+          }
+        }
+      ],
+      "provenance": {
+        "source_issue": 676
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 0,
+      "schema": 2,
+      "last_seen": null,
+      "manufacturer": "aqara",
+      "model": "lumi.motion.ac01",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0xFCC0"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0019"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "0x0000",
+          "commands_received": [
+            {
+              "id": 0,
+              "name": "0x0000",
+              "present": true,
+              "conflicting": false,
+              "scan_count": 1
+            }
+          ],
+          "commands_received_scan_count": 1,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0x0000"
+            },
+            {
+              "id": 1,
+              "name": "0x0001"
+            },
+            {
+              "id": 2,
+              "name": "0x0002"
+            },
+            {
+              "id": 3,
+              "name": "0x0003"
+            },
+            {
+              "id": 4,
+              "name": "0x0004"
+            },
+            {
+              "id": 5,
+              "name": "0x0005"
+            },
+            {
+              "id": 6,
+              "name": "0x0006"
+            },
+            {
+              "id": 7,
+              "name": "0x0007"
+            },
+            {
+              "id": 13,
+              "name": "0x000D"
+            },
+            {
+              "id": 16,
+              "name": "0x0010"
+            },
+            {
+              "id": 17,
+              "name": "0x0011"
+            },
+            {
+              "id": 18,
+              "name": "0x0012"
+            },
+            {
+              "id": 16384,
+              "name": "0x4000"
+            }
+          ]
+        },
+        "0x0003": {
+          "name": "0x0003",
+          "commands_received": [
+            {
+              "id": 0,
+              "name": "0x0000",
+              "present": true,
+              "conflicting": false,
+              "scan_count": 1
+            },
+            {
+              "id": 1,
+              "name": "0x0001",
+              "present": true,
+              "conflicting": false,
+              "scan_count": 1
+            },
+            {
+              "id": 64,
+              "name": "0x0040",
+              "present": true,
+              "conflicting": false,
+              "scan_count": 1
+            }
+          ],
+          "commands_received_scan_count": 1,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "0x0000"
+            }
+          ]
+        },
+        "0xFCC0": {
+          "name": "0xFCC0",
+          "commands_received": [],
+          "commands_received_scan_count": 1,
+          "attributes_confirmed": [
+            {
+              "id": 6,
+              "name": "0x0006"
+            },
+            {
+              "id": 7,
+              "name": "0x0007"
+            },
+            {
+              "id": 228,
+              "name": "0x00E4"
+            },
+            {
+              "id": 247,
+              "name": "0x00F7"
+            },
+            {
+              "id": 250,
+              "name": "0x00FA"
+            },
+            {
+              "id": 252,
+              "name": "0x00FC"
+            },
+            {
+              "id": 254,
+              "name": "0x00FE"
+            },
+            {
+              "id": 255,
+              "name": "0x00FF"
+            },
+            {
+              "id": 268,
+              "name": "0x010C"
+            },
+            {
+              "id": 307,
+              "name": "0x0133"
+            },
+            {
+              "id": 308,
+              "name": "0x0134"
+            },
+            {
+              "id": 322,
+              "name": "0x0142"
+            },
+            {
+              "id": 323,
+              "name": "0x0143"
+            },
+            {
+              "id": 324,
+              "name": "0x0144"
+            },
+            {
+              "id": 325,
+              "name": "0x0145"
+            },
+            {
+              "id": 326,
+              "name": "0x0146"
+            },
+            {
+              "id": 327,
+              "name": "0x0147"
+            },
+            {
+              "id": 328,
+              "name": "0x0148"
+            },
+            {
+              "id": 329,
+              "name": "0x0149"
+            },
+            {
+              "id": 336,
+              "name": "0x0150"
+            },
+            {
+              "id": 337,
+              "name": "0x0151"
+            },
+            {
+              "id": 339,
+              "name": "0x0153"
+            },
+            {
+              "id": 340,
+              "name": "0x0154"
+            },
+            {
+              "id": 341,
+              "name": "0x0155"
+            },
+            {
+              "id": 342,
+              "name": "0x0156"
+            },
+            {
+              "id": 343,
+              "name": "0x0157"
+            },
+            {
+              "id": 345,
+              "name": "0x0159"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
