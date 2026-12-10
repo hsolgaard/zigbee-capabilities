@@ -2020,6 +2020,33 @@
     "homes": 0
   },
   {
+    "manufacturer_slug": "tz3000-dowj6gyi",
+    "model_slug": "ts0201",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "Zigbee2MQTT 2.14.4",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-10T18:33:32.699Z",
+    "manufacturer": "_TZ3000_dowj6gyi",
+    "model": "TS0201",
+    "in_clusters": [
+      "0x0001",
+      "0x0003",
+      "0x0402",
+      "0x0405",
+      "0x0000"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0019",
+      "0x000a"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "tz3000-e3vhyirx",
     "model_slug": "ts130f",
     "references": {
