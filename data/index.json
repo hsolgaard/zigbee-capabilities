@@ -119420,10 +119420,10 @@
     "references": null,
     "endpoint": 1,
     "firmware": "v1.00.36",
-    "scan_count": 1,
+    "scan_count": 2,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-10T23:13:59.647Z",
+    "last_seen": "2026-12-10T23:30:50.055Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSS009Z",
     "in_clusters": [
