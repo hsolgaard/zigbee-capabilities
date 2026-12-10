@@ -635,7 +635,19 @@
   {
     "manufacturer_slug": "tz3000-2putqrmw",
     "model_slug": "ts011f",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Nous_A1Z.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_2putqrmw",
+      "checked_model": "TS011F",
+      "manufacturer": {
+        "url": "https://nous.technology/product/a1z-1.html",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -940,7 +952,19 @@
   {
     "manufacturer_slug": "tz3000-2putqrmw",
     "model_slug": "ts011f",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Nous_A1Z.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_2putqrmw",
+      "checked_model": "TS011F",
+      "manufacturer": {
+        "url": "https://nous.technology/product/a1z-1.html",
+        "confidence": "high"
+      }
+    },
     "endpoint": 242,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -2346,7 +2370,15 @@
   {
     "manufacturer_slug": "tz3000-dowj6gyi",
     "model_slug": "ts0201",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Tuya_IH-K009.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_dowj6gyi",
+      "checked_model": "TS0201"
+    },
     "endpoint": 1,
     "firmware": "Zigbee2MQTT 2.14.4",
     "scan_count": 1,
@@ -82880,6 +82912,474 @@
     "last_seen": "2026-08-25T01:48:37.745Z",
     "manufacturer": "LUMI",
     "model": "lumi.plug.maeu01",
+    "in_clusters": [],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 0
+  },
+  {
+    "manufacturer_slug": "lumi",
+    "model_slug": "lumi-plug-mmeu01",
+    "references": null,
+    "endpoint": 1,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 0,
+    "schema": 2,
+    "last_seen": null,
+    "manufacturer": "LUMI",
+    "model": "lumi.plug.mmeu01",
+    "in_clusters": [
+      "0x0000",
+      "0x0002",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0xFCC0"
+    ],
+    "out_clusters": [
+      "0x000A",
+      "0x0019"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "0x0000",
+        "commands_received": [
+          {
+            "id": 0,
+            "name": "0x0000",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          }
+        ],
+        "commands_received_scan_count": 1,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 1,
+            "name": "0x0001"
+          },
+          {
+            "id": 2,
+            "name": "0x0002"
+          },
+          {
+            "id": 3,
+            "name": "0x0003"
+          },
+          {
+            "id": 4,
+            "name": "0x0004"
+          },
+          {
+            "id": 5,
+            "name": "0x0005"
+          },
+          {
+            "id": 6,
+            "name": "0x0006"
+          },
+          {
+            "id": 7,
+            "name": "0x0007"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0002": {
+        "name": "0x0002",
+        "commands_received": [],
+        "commands_received_scan_count": 1,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 16,
+            "name": "0x0010"
+          },
+          {
+            "id": 18,
+            "name": "0x0012"
+          },
+          {
+            "id": 20,
+            "name": "0x0014"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0003": {
+        "name": "0x0003",
+        "commands_received": [
+          {
+            "id": 0,
+            "name": "0x0000",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 1,
+            "name": "0x0001",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          }
+        ],
+        "commands_received_scan_count": 1,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0004": {
+        "name": "0x0004",
+        "commands_received": [
+          {
+            "id": 0,
+            "name": "0x0000",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 1,
+            "name": "0x0001",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 2,
+            "name": "0x0002",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 3,
+            "name": "0x0003",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 4,
+            "name": "0x0004",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 5,
+            "name": "0x0005",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          }
+        ],
+        "commands_received_scan_count": 1,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0005": {
+        "name": "0x0005",
+        "commands_received": [
+          {
+            "id": 0,
+            "name": "0x0000",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 1,
+            "name": "0x0001",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 2,
+            "name": "0x0002",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 3,
+            "name": "0x0003",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 4,
+            "name": "0x0004",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 5,
+            "name": "0x0005",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 6,
+            "name": "0x0006",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 64,
+            "name": "0x0040",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 65,
+            "name": "0x0041",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 66,
+            "name": "0x0042",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          }
+        ],
+        "commands_received_scan_count": 1,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 1,
+            "name": "0x0001"
+          },
+          {
+            "id": 2,
+            "name": "0x0002"
+          },
+          {
+            "id": 3,
+            "name": "0x0003"
+          },
+          {
+            "id": 4,
+            "name": "0x0004"
+          },
+          {
+            "id": 5,
+            "name": "0x0005"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0006": {
+        "name": "0x0006",
+        "commands_received": [
+          {
+            "id": 0,
+            "name": "0x0000",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 1,
+            "name": "0x0001",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 2,
+            "name": "0x0002",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          }
+        ],
+        "commands_received_scan_count": 1,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 16384,
+            "name": "0x4000"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0xFCC0": {
+        "name": "0xFCC0",
+        "commands_received": [],
+        "commands_received_scan_count": 1,
+        "attributes_confirmed": [
+          {
+            "id": 2,
+            "name": "0x0002"
+          },
+          {
+            "id": 3,
+            "name": "0x0003"
+          },
+          {
+            "id": 6,
+            "name": "0x0006"
+          },
+          {
+            "id": 7,
+            "name": "0x0007"
+          },
+          {
+            "id": 8,
+            "name": "0x0008"
+          },
+          {
+            "id": 9,
+            "name": "0x0009"
+          },
+          {
+            "id": 243,
+            "name": "0x00F3"
+          },
+          {
+            "id": 245,
+            "name": "0x00F5"
+          },
+          {
+            "id": 246,
+            "name": "0x00F6"
+          },
+          {
+            "id": 250,
+            "name": "0x00FA"
+          },
+          {
+            "id": 252,
+            "name": "0x00FC"
+          },
+          {
+            "id": 254,
+            "name": "0x00FE"
+          },
+          {
+            "id": 255,
+            "name": "0x00FF"
+          },
+          {
+            "id": 256,
+            "name": "0x0100"
+          },
+          {
+            "id": 512,
+            "name": "0x0200"
+          },
+          {
+            "id": 513,
+            "name": "0x0201"
+          },
+          {
+            "id": 514,
+            "name": "0x0202"
+          },
+          {
+            "id": 515,
+            "name": "0x0203"
+          },
+          {
+            "id": 516,
+            "name": "0x0204"
+          },
+          {
+            "id": 517,
+            "name": "0x0205"
+          },
+          {
+            "id": 518,
+            "name": "0x0206"
+          },
+          {
+            "id": 519,
+            "name": "0x0207"
+          },
+          {
+            "id": 523,
+            "name": "0x020B"
+          },
+          {
+            "id": 61440,
+            "name": "0xF000"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      }
+    },
+    "homes": 0
+  },
+  {
+    "manufacturer_slug": "lumi",
+    "model_slug": "lumi-plug-mmeu01",
+    "references": null,
+    "endpoint": 242,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 0,
+    "schema": 2,
+    "last_seen": null,
+    "manufacturer": "LUMI",
+    "model": "lumi.plug.mmeu01",
     "in_clusters": [],
     "out_clusters": [
       "0x0021"
