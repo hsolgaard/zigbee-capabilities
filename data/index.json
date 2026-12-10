@@ -95603,10 +95603,10 @@
     },
     "endpoint": 1,
     "firmware": "Zigbee2MQTT 2.14.4",
-    "scan_count": 1,
+    "scan_count": 2,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-10T23:17:31.548Z",
+    "last_seen": "2026-12-10T23:28:15.620Z",
     "manufacturer": "sengled",
     "model": "E21-N1EA",
     "in_clusters": [
@@ -117606,7 +117606,11 @@
   {
     "manufacturer_slug": "third-reality-inc",
     "model_slug": "3rdp01072z",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Third Reality, Inc",
+      "checked_model": "3RDP01072Z"
+    },
     "endpoint": 1,
     "firmware": "1.00.52",
     "scan_count": 1,
@@ -117911,7 +117915,11 @@
   {
     "manufacturer_slug": "third-reality-inc",
     "model_slug": "3rdp01072z",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Third Reality, Inc",
+      "checked_model": "3RDP01072Z"
+    },
     "endpoint": 2,
     "firmware": "1.00.52",
     "scan_count": 1,
@@ -119035,7 +119043,11 @@
   {
     "manufacturer_slug": "third-reality-inc",
     "model_slug": "3rsp02064z",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Third Reality, Inc",
+      "checked_model": "3RSP02064Z"
+    },
     "endpoint": 1,
     "firmware": "1.00.63",
     "scan_count": 1,
