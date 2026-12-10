@@ -112,6 +112,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3040_bb6xaihh|TS0202": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3210_2putqrmw|TS011F": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -684,6 +689,11 @@
     },
     "LUMI|lumi.magnet.agl02": {
       "searched_at": "2026-11-27",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "LUMI|lumi.plug.mmeu01": {
+      "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1363,7 +1373,11 @@
     "https://www.aqara.com/cn/productDetail/Aqara-Presence-Detector-FP1": {
       "title": "Aqara - Smart Home Automation Devices for Better Living",
       "shop": true
+    },
+    "https://nous.technology/product/a1z-1.html": {
+      "title": "Nous A1Z ZigBee Smart WiFi Socket 16A",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-10T22:35:34.412Z"
+  "generated_at": "2026-12-10T22:36:58.899Z"
 }
