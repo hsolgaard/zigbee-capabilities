@@ -84145,7 +84145,7 @@
     },
     "endpoint": 1,
     "firmware": null,
-    "scan_count": 1,
+    "scan_count": 2,
     "installations": 0,
     "schema": 2,
     "last_seen": null,
@@ -84158,7 +84158,10 @@
       "0x0004",
       "0x0005",
       "0x0006",
-      "0xFCC0"
+      "0xFCC0",
+      "0x0009",
+      "0x0702",
+      "0x0B04"
     ],
     "out_clusters": [
       "0x000A",
@@ -84173,10 +84176,10 @@
             "name": "0x0000",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -84219,7 +84222,7 @@
       "0x0002": {
         "name": "0x0002",
         "commands_received": [],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -84251,17 +84254,17 @@
             "name": "0x0000",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "0x0001",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -84281,45 +84284,45 @@
             "name": "0x0000",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "0x0001",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 2,
             "name": "0x0002",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 3,
             "name": "0x0003",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 4,
             "name": "0x0004",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 5,
             "name": "0x0005",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -84339,73 +84342,73 @@
             "name": "0x0000",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "0x0001",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 2,
             "name": "0x0002",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 3,
             "name": "0x0003",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 4,
             "name": "0x0004",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 5,
             "name": "0x0005",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 6,
             "name": "0x0006",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 64,
             "name": "0x0040",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 65,
             "name": "0x0041",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 66,
             "name": "0x0042",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -84445,24 +84448,24 @@
             "name": "0x0000",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "0x0001",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 2,
             "name": "0x0002",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -84584,6 +84587,157 @@
             "name": "0xFFFD"
           }
         ]
+      },
+      "0x0009": {
+        "name": "0x0009",
+        "commands_received": [
+          {
+            "id": 0,
+            "name": "0x0000",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 1,
+            "name": "0x0001",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 2,
+            "name": "0x0002",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 3,
+            "name": "0x0003",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          }
+        ],
+        "commands_received_scan_count": 1,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0702": {
+        "name": "0x0702",
+        "commands_received": [
+          {
+            "id": 0,
+            "name": "0x0000",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 1,
+            "name": "0x0001",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 2,
+            "name": "0x0002",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          },
+          {
+            "id": 3,
+            "name": "0x0003",
+            "present": true,
+            "conflicting": false,
+            "scan_count": 1
+          }
+        ],
+        "commands_received_scan_count": 1,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 512,
+            "name": "0x0200"
+          },
+          {
+            "id": 768,
+            "name": "0x0300"
+          },
+          {
+            "id": 769,
+            "name": "0x0301"
+          },
+          {
+            "id": 770,
+            "name": "0x0302"
+          },
+          {
+            "id": 771,
+            "name": "0x0303"
+          },
+          {
+            "id": 772,
+            "name": "0x0304"
+          },
+          {
+            "id": 774,
+            "name": "0x0306"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
+      },
+      "0x0B04": {
+        "name": "0x0B04",
+        "commands_received": [],
+        "commands_received_scan_count": 1,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          },
+          {
+            "id": 1291,
+            "name": "0x050B"
+          },
+          {
+            "id": 1540,
+            "name": "0x0604"
+          },
+          {
+            "id": 1541,
+            "name": "0x0605"
+          },
+          {
+            "id": 2048,
+            "name": "0x0800"
+          },
+          {
+            "id": 2051,
+            "name": "0x0803"
+          },
+          {
+            "id": 65533,
+            "name": "0xFFFD"
+          }
+        ]
       }
     },
     "homes": 0
@@ -84602,7 +84756,7 @@
     },
     "endpoint": 242,
     "firmware": null,
-    "scan_count": 1,
+    "scan_count": 2,
     "installations": 0,
     "schema": 2,
     "last_seen": null,
