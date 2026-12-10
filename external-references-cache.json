@@ -743,6 +743,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "LUMI|lumi.remote.b1acn01": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "LUMI|lumi.remote.b286opcn01": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1434,5 +1439,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-10T22:45:51.012Z"
+  "generated_at": "2026-12-10T22:47:31.184Z"
 }
