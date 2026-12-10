@@ -119420,7 +119420,7 @@
     "references": null,
     "endpoint": 1,
     "firmware": "v1.00.36",
-    "scan_count": 2,
+    "scan_count": 3,
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:30:50.055Z",
@@ -120079,7 +120079,11 @@
   {
     "manufacturer_slug": "zunzunbee",
     "model_slug": "sswz8t",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "zunzunbee",
+      "checked_model": "SSWZ8T"
+    },
     "endpoint": 1,
     "firmware": "3",
     "scan_count": 1,
