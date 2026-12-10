@@ -1157,6 +1157,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Third Reality, Inc|3RDS17BZ": {
+      "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Third Reality, Inc|3RDTS01056Z": {
       "searched_at": "2026-10-25",
       "manufacturer_candidate": {
@@ -1578,7 +1583,11 @@
     "https://www.loratap.com/products/ss6400zb-v2": {
       "title": "Tuya ZigBee 3.0 Wireless 4-Button Remote Control Switch Compatible with Smart Life Home Assistant",
       "shop": true
+    },
+    "https://itead.cc/product/sonoff-snzb-02ld-ip65-zigbee-lcd-smart-thermometer-probe-version/": {
+      "title": "SONOFF SNZB-02LD IP65 Zigbee LCD Smart Thermometer (Probe Version)",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-10T23:36:35.145Z"
+  "generated_at": "2026-12-10T23:37:12.858Z"
 }
