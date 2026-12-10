@@ -9,7 +9,7 @@
 // Its only import is capexplorer-constants.js, which is equally standalone
 // - the two files together are the complete data layer the docs/ site
 // (see build.js) copies verbatim and imports directly.
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.10b";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase } from "./capexplorer-constants.js?v=2026.12.10c";
 
 // Client-side mirror of the ingest workflow's slugify (zigbee-capabilities
 // repo, .github/workflows/ingest-submission.yml) - must stay behaviorally
@@ -49,7 +49,9 @@ const UNKNOWN_CAPABILITIES_URL = `https://raw.githubusercontent.com/${CAPABILITY
 const CACHE_KEY = "zha-capability-explorer:index-cache";
 // A community dataset like this changes by the hour at busiest, not by the
 // minute - no reason to refetch a few-hundred-KB file on every card reload.
-const CACHE_TTL_MS = 6 * 60 * 60 * 1000;
+// 10 minutes (Dec 2026, was 6 hours): new submissions show up the same
+// evening, not tomorrow, while a visitor clicking around still loads it once.
+const CACHE_TTL_MS = 10 * 60 * 1000;
 
 let _memoryCache = null;
 
@@ -1472,4 +1474,13 @@ export function diffFirmware(entryA, entryB) {
     }
   });
   return result;
+}
+
+/** The newest submission in the index, as "10 Dec, 22:33" (local time), or "". */
+export function newestSubmission(index) {
+  const last = (index || []).map((e) => e.last_seen).filter(Boolean).sort().pop();
+  if (!last) return "";
+  const d = new Date(last);
+  if (isNaN(d)) return "";
+  return `${d.toLocaleDateString("en-GB", { day: "numeric", month: "short" })}, ${d.toLocaleTimeString("en-GB", { hour: "2-digit", minute: "2-digit" })}`;
 }

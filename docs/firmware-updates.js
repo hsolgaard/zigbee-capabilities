@@ -10,7 +10,7 @@
 // Pure functions; the card does the fetching and drawing.
 // -----------------------------------------------------------------------
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.10b";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.10c";
 
 /** A 32-bit firmware file version as an integer: from a number, a decimal
  *  string ("4102") or a 0x hex string ("0x00001006"). Anything else (dotted

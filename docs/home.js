@@ -1,10 +1,10 @@
 // Homepage: headline numbers and a few findings, all worked out from the
 // same data files as the rest of the site. Nothing here is picked by hand.
-import { fetchCapabilityIndex, scansOf } from "./capexplorer.js?v=2026.12.10b";
-import { fetchAnswersDoc } from "./device-answers.js?v=2026.12.10b";
-import { fetchBehaviour, fetchKnownIssues } from "./issues-data.js?v=2026.12.10b";
-import { escapeHtml as esc, deviceUrl, totalScans } from "./evidence.js?v=2026.12.10b";
-import { buildFindings, isFinding } from "./findings.js?v=2026.12.10b";
+import { fetchCapabilityIndex, scansOf, newestSubmission } from "./capexplorer.js?v=2026.12.10c";
+import { fetchAnswersDoc } from "./device-answers.js?v=2026.12.10c";
+import { fetchBehaviour, fetchKnownIssues } from "./issues-data.js?v=2026.12.10c";
+import { escapeHtml as esc, deviceUrl, totalScans } from "./evidence.js?v=2026.12.10c";
+import { buildFindings, isFinding } from "./findings.js?v=2026.12.10c";
 
 const $ = (id) => document.getElementById(id);
 
@@ -46,7 +46,8 @@ function numbers({ index, behaviour, answers }) {
   $("numbers").innerHTML = tiles
     .map(([n, label, href]) => `<a class="number" href="${href}"><strong>${n.toLocaleString()}</strong><span>${label}</span></a>`)
     .join("");
-  $("numbers-note").textContent = `From ${totalScans(index).toLocaleString()} device scans shared by the community.`;
+  const newest = newestSubmission(index);
+  $("numbers-note").textContent = `From ${totalScans(index).toLocaleString()} device scans shared by the community.${newest ? ` Newest scan: ${newest}.` : ""}`;
 }
 
 // Only findings with 2 or more observations behind them, one per device,
