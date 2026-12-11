@@ -8,7 +8,7 @@
         "sw_build_id": "2.2.2-beta1",
         "hw_version": 0,
         "date_code": "20261130",
-        "registry_firmware": "Zigbee2MQTT 2.14.4"
+        "registry_firmware": null
       },
       "endpoints": [
         {

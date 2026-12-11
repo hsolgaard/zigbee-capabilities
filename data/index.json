@@ -649,7 +649,7 @@
       }
     },
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -966,7 +966,7 @@
       }
     },
     "endpoint": 242,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -2413,7 +2413,7 @@
       "checked_model": "TS0201"
     },
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -2725,7 +2725,7 @@
       }
     },
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -2761,7 +2761,7 @@
       }
     },
     "endpoint": 2,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -2793,7 +2793,7 @@
       }
     },
     "endpoint": 3,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -2825,7 +2825,7 @@
       }
     },
     "endpoint": 4,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -3521,11 +3521,11 @@
       "checked_model": "TS011F"
     },
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
-    "scan_count": 2,
+    "firmware": null,
+    "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-10T18:31:53.647Z",
+    "last_seen": "2026-12-10T18:20:45.607Z",
     "manufacturer": "_TZ3000_j1v25l17",
     "model": "TS011F",
     "in_clusters": [
@@ -3606,16 +3606,20 @@
             "name": "on_off"
           },
           {
-            "id": 65533,
-            "name": "cluster_revision"
-          },
-          {
             "id": 16385,
             "name": "on_time"
           },
           {
             "id": 16386,
             "name": "off_wait_time"
+          },
+          {
+            "id": 20480,
+            "name": "0x5000"
+          },
+          {
+            "id": 32768,
+            "name": "0x8000"
           },
           {
             "id": 32769,
@@ -3626,12 +3630,8 @@
             "name": "0x8002"
           },
           {
-            "id": 20480,
-            "name": "0x5000"
-          },
-          {
-            "id": 32768,
-            "name": "0x8000"
+            "id": 65533,
+            "name": "cluster_revision"
           }
         ]
       },
@@ -3722,18 +3722,6 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": [
           {
-            "id": 53264,
-            "name": "0xd010"
-          },
-          {
-            "id": 53280,
-            "name": "0xd020"
-          },
-          {
-            "id": 53296,
-            "name": "0xd030"
-          },
-          {
             "id": 53248,
             "name": "0xd000"
           },
@@ -3756,6 +3744,18 @@
           {
             "id": 53253,
             "name": "0xd005"
+          },
+          {
+            "id": 53264,
+            "name": "0xd010"
+          },
+          {
+            "id": 53280,
+            "name": "0xd020"
+          },
+          {
+            "id": 53296,
+            "name": "0xd030"
           }
         ]
       },
@@ -3801,20 +3801,20 @@
             "name": "0xffde"
           },
           {
-            "id": 65533,
-            "name": "cluster_revision"
-          },
-          {
-            "id": 65534,
-            "name": "reporting_status"
-          },
-          {
             "id": 65506,
             "name": "0xffe2"
           },
           {
             "id": 65507,
             "name": "0xffe3"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          },
+          {
+            "id": 65534,
+            "name": "reporting_status"
           }
         ]
       }
@@ -3834,11 +3834,11 @@
       "checked_model": "TS011F"
     },
     "endpoint": 242,
-    "firmware": "Zigbee2MQTT 2.14.4",
-    "scan_count": 2,
+    "firmware": null,
+    "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-10T18:31:53.647Z",
+    "last_seen": "2026-12-10T18:20:45.607Z",
     "manufacturer": "_TZ3000_j1v25l17",
     "model": "TS011F",
     "in_clusters": [],
@@ -4606,7 +4606,7 @@
     "model_slug": "ts0203",
     "references": null,
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -5555,7 +5555,7 @@
       "checked_model": "TS004F"
     },
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -6113,7 +6113,7 @@
     "model_slug": "ts0201",
     "references": null,
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -6219,7 +6219,7 @@
     "model_slug": "ts0202",
     "references": null,
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -9950,7 +9950,7 @@
       }
     },
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -10664,7 +10664,7 @@
       "checked_model": "TS0601"
     },
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -10881,11 +10881,11 @@
       "checked_model": "TS0601"
     },
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
-    "scan_count": 2,
+    "firmware": null,
+    "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-10T23:26:25.900Z",
+    "last_seen": "2026-12-10T23:13:52.050Z",
     "manufacturer": "_TZE204_ztc6ggyl",
     "model": "TS0601",
     "in_clusters": [
@@ -10941,14 +10941,6 @@
             "name": "0xffde"
           },
           {
-            "id": 65533,
-            "name": "cluster_revision"
-          },
-          {
-            "id": 65534,
-            "name": "reporting_status"
-          },
-          {
             "id": 65504,
             "name": "0xffe0"
           },
@@ -10963,6 +10955,14 @@
           {
             "id": 65507,
             "name": "0xffe3"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          },
+          {
+            "id": 65534,
+            "name": "reporting_status"
           }
         ]
       },
@@ -18128,7 +18128,7 @@
       "checked_model": "lumi.switch.agl010"
     },
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -18393,7 +18393,7 @@
       "checked_model": "lumi.switch.agl010"
     },
     "endpoint": 2,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -18515,7 +18515,7 @@
       "checked_model": "lumi.switch.agl010"
     },
     "endpoint": 3,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -18545,7 +18545,7 @@
       "checked_model": "lumi.switch.agl010"
     },
     "endpoint": 4,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -18599,7 +18599,7 @@
       "checked_model": "lumi.switch.agl010"
     },
     "endpoint": 5,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -18653,7 +18653,7 @@
       "checked_model": "lumi.switch.agl010"
     },
     "endpoint": 21,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -22109,7 +22109,7 @@
     "model_slug": "th01",
     "references": null,
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
+    "firmware": null,
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
@@ -95716,11 +95716,11 @@
       }
     },
     "endpoint": 1,
-    "firmware": "Zigbee2MQTT 2.14.4",
-    "scan_count": 2,
+    "firmware": null,
+    "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-10T23:28:15.620Z",
+    "last_seen": "2026-12-10T23:17:31.548Z",
     "manufacturer": "sengled",
     "model": "E21-N1EA",
     "in_clusters": [
@@ -118824,10 +118824,10 @@
     "references": null,
     "endpoint": 1,
     "firmware": "1.01.01",
-    "scan_count": 3,
+    "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-10T23:28:09.610Z",
+    "last_seen": "2026-12-10T23:13:50.773Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSP019BZ",
     "in_clusters": [
@@ -118872,6 +118872,10 @@
             "name": "model"
           },
           {
+            "id": 6,
+            "name": "date_code"
+          },
+          {
             "id": 7,
             "name": "power_source"
           },
@@ -118882,10 +118886,6 @@
           {
             "id": 16384,
             "name": "sw_build_id"
-          },
-          {
-            "id": 6,
-            "name": "date_code"
           },
           {
             "id": 65533,
@@ -119025,10 +119025,10 @@
     "references": null,
     "endpoint": 242,
     "firmware": "1.01.01",
-    "scan_count": 3,
+    "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-10T23:28:09.610Z",
+    "last_seen": "2026-12-10T23:13:50.773Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSP019BZ",
     "in_clusters": [],
@@ -119705,10 +119705,10 @@
     "references": null,
     "endpoint": 1,
     "firmware": "v1.00.36",
-    "scan_count": 3,
+    "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-10T23:30:50.055Z",
+    "last_seen": "2026-12-10T23:13:59.647Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSS009Z",
     "in_clusters": [

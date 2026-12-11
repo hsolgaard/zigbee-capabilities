@@ -8,7 +8,7 @@
         "sw_build_id": null,
         "hw_version": "1",
         "date_code": null,
-        "registry_firmware": "Zigbee2MQTT 2.14.4"
+        "registry_firmware": null
       },
       "endpoints": [
         {
@@ -89,9 +89,9 @@
     }
   ],
   "capabilities": {
-    "1|Zigbee2MQTT 2.14.4": {
+    "1|unknown": {
       "endpoint": 1,
-      "firmware": "Zigbee2MQTT 2.14.4",
+      "firmware": null,
       "scan_count": 1,
       "installations": 1,
       "schema": 2,
@@ -109,9 +109,9 @@
       ],
       "clusters": {}
     },
-    "2|Zigbee2MQTT 2.14.4": {
+    "2|unknown": {
       "endpoint": 2,
-      "firmware": "Zigbee2MQTT 2.14.4",
+      "firmware": null,
       "scan_count": 1,
       "installations": 1,
       "schema": 2,
@@ -125,9 +125,9 @@
       "out_clusters": [],
       "clusters": {}
     },
-    "3|Zigbee2MQTT 2.14.4": {
+    "3|unknown": {
       "endpoint": 3,
-      "firmware": "Zigbee2MQTT 2.14.4",
+      "firmware": null,
       "scan_count": 1,
       "installations": 1,
       "schema": 2,
@@ -141,9 +141,9 @@
       "out_clusters": [],
       "clusters": {}
     },
-    "4|Zigbee2MQTT 2.14.4": {
+    "4|unknown": {
       "endpoint": 4,
-      "firmware": "Zigbee2MQTT 2.14.4",
+      "firmware": null,
       "scan_count": 1,
       "installations": 1,
       "schema": 2,
