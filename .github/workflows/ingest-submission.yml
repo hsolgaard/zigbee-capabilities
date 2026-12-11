@@ -391,6 +391,8 @@ jobs:
             // confirmed. One that confirms nothing new gets a thank-you and
             // is closed, with no pull request (repeat-scans.cjs).
             const repeatScans = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "repeat-scans.cjs"));
+            const { cleanScanFirmware } = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "context.cjs"));
+            existing.observations.forEach((o) => cleanScanFirmware(o));
             existing.observations = repeatScans.foldRepeats(existing.observations);
             const repeat = repeatScans.addScan(existing.observations, record);
             let repeatNote = "";
