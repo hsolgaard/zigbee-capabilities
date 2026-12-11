@@ -677,8 +677,9 @@ jobs:
               await github.rest.issues.createComment({
                 ...context.repo,
                 issue_number: issue.number,
-                body: `No changes — \`${filePath}\` already reflects this submission.`,
+                body: "Thanks! This is already in the database exactly as submitted, so there's nothing new to merge.",
               });
+              await github.rest.issues.update({ ...context.repo, issue_number: issue.number, state: "closed", state_reason: "completed" });
               return;
             }
 
