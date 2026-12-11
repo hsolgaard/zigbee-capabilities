@@ -98710,7 +98710,11 @@
   {
     "manufacturer_slug": "signify-netherlands-b-v",
     "model_slug": "lcd006",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Signify Netherlands B.V.",
+      "checked_model": "LCD006"
+    },
     "endpoint": 11,
     "firmware": "0x01002800",
     "scan_count": 1,
@@ -98808,7 +98812,11 @@
   {
     "manufacturer_slug": "signify-netherlands-b-v",
     "model_slug": "lcd006",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Signify Netherlands B.V.",
+      "checked_model": "LCD006"
+    },
     "endpoint": 242,
     "firmware": "0x01002800",
     "scan_count": 1,
