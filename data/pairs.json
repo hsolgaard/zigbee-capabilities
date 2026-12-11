@@ -4170,6 +4170,111 @@
     {
       "mode": "direct",
       "source": {
+        "key": "third-reality-inc/3rsb22bz",
+        "manufacturer": "Third Reality, Inc",
+        "model": "3RSB22BZ"
+      },
+      "target": {
+        "key": "third-reality-inc/3rss009z",
+        "manufacturer": "Third Reality, Inc",
+        "model": "3RSS009Z"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "v1.00.47|v1.00.36": {
+          "source": "v1.00.47",
+          "target": "v1.00.36",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        }
+      },
+      "endpoints": {
+        "1|1": 1
+      },
+      "systems": {
+        "zigbee2mqtt": 1
+      },
+      "last_reported": "2026-12-11T21:37:16Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
         "key": "sonoff/zbm5-3c-80-86",
         "manufacturer": "SONOFF",
         "model": "ZBM5-3C-80/86"
