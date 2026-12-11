@@ -1141,6 +1141,17 @@
       },
       "buy_candidate": null
     },
+    "SONOFF|SNZB-04PR2": {
+      "searched_at": "2026-12-11",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-senseguard-dw-gen2-zigbee-door-window-sensor-snzb-04pr2",
+        "title": "SONOFF SenseGuard DW Gen2 Zigbee Smart Door/Window Sensor - SNZB-04PR2",
+        "shop": true,
+        "evidence": "page mentions \"snzb04pr2\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "SONOFF|SNZB-06P24": {
       "searched_at": "2026-10-25",
       "manufacturer_candidate": {
@@ -1613,7 +1624,11 @@
     "https://itead.cc/product/sonoff-snzb-02ld-ip65-zigbee-lcd-smart-thermometer-probe-version/": {
       "title": "SONOFF SNZB-02LD IP65 Zigbee LCD Smart Thermometer (Probe Version)",
       "shop": true
+    },
+    "https://itead.cc/product/sonoff-zigbee-wireless-switch-snzb-01p": {
+      "title": "SONOFF Zigbee Wireless Switch - SNZB-01P",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-11T14:35:18.341Z"
+  "generated_at": "2026-12-11T14:35:56.490Z"
 }
