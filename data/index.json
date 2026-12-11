@@ -24524,6 +24524,39 @@
   },
   {
     "manufacturer_slug": "hobeian",
+    "model_slug": "zg-101zl",
+    "references": null,
+    "endpoint": 1,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-11T21:50:46.086Z",
+    "manufacturer": "HOBEIAN",
+    "model": "ZG-101ZL",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0004",
+      "0x0006",
+      "0x1000",
+      "0xe001"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000a",
+      "0x0003",
+      "0x0004",
+      "0x0006",
+      "0x0008",
+      "0x1000"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "hobeian",
     "model_slug": "zg-106z",
     "references": {
       "blakadder": null,
