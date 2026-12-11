@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:33:45.360Z",
+  "generated_at": "2026-12-11T16:40:15.194Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -211,7 +211,82 @@
         },
         {
           "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA005",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
           "model": "LCD006",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xfc03",
+      "seen_on": [
+        {
+          "manufacturer": "sengled",
+          "model": "E1F-N5E",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA005",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCD006",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LTA002",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LWV006",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xfc04",
+      "seen_on": [
+        {
+          "manufacturer": "sengled",
+          "model": "E1F-N5E",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA005",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCD006",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LTA002",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LWV006",
           "count": 1
         }
       ]
@@ -272,66 +347,6 @@
         {
           "manufacturer": "Philips",
           "model": "LWV001",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id_hex": "0xfc03",
-      "seen_on": [
-        {
-          "manufacturer": "sengled",
-          "model": "E1F-N5E",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LCA003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LCD006",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LTA002",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LWV006",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id_hex": "0xfc04",
-      "seen_on": [
-        {
-          "manufacturer": "sengled",
-          "model": "E1F-N5E",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LCA003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LCD006",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LTA002",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LWV006",
           "count": 1
         }
       ]
