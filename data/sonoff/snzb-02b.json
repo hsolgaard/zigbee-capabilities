@@ -1,0 +1,107 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "SONOFF",
+      "model": "SNZB-02B",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "0x00001007"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0402",
+              "0x0405",
+              "0x0020",
+              "0xfc57",
+              "0xfc11"
+            ],
+            "out_clusters": [
+              "0x000a",
+              "0x0019"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-11T14:38:55.852Z",
+        "card_version": "1.18.6",
+        "source_issue": 835
+      },
+      "installation_id": "7788123357d0e27a",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.1",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "Nabu Casa",
+          "model": "Home Assistant Connect ZBT-1",
+          "firmware": "7.5.1.0 build 0 (20260224005823)"
+        },
+        "card_version": "1.18.6",
+        "integration_version": "1.18.6"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 4742,
+        "quirk": "snzb02b:(SONOFF / SNZB-02B)"
+      },
+      "observed": {
+        "bindings": {
+          "count": 5,
+          "to": {
+            "device": 0,
+            "group": 0,
+            "coordinator": 5
+          },
+          "clusters": {
+            "0x0020": 1,
+            "0x0001": 1,
+            "0x0402": 1,
+            "0x0405": 1,
+            "0xfc11": 1
+          },
+          "target_models": []
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "1|0x00001007": {
+      "endpoint": 1,
+      "firmware": "0x00001007",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-11T14:38:55.852Z",
+      "manufacturer": "SONOFF",
+      "model": "SNZB-02B",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0402",
+        "0x0405",
+        "0x0020",
+        "0xfc57",
+        "0xfc11"
+      ],
+      "out_clusters": [
+        "0x000a",
+        "0x0019"
+      ],
+      "clusters": {}
+    }
+  }
+}
