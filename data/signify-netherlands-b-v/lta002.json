@@ -1,0 +1,266 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "LTA002",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "0x01002c00"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 11,
+            "profile": "0x0104",
+            "device_type": "0x010c",
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0x0008",
+              "0x0300",
+              "0x1000",
+              "0xfc03",
+              "0xfc04"
+            ],
+            "out_clusters": [
+              "0x0019"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "Basic",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x0003": {
+              "name": "Identify",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x0004": {
+              "name": "Groups",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x0005": {
+              "name": "Scenes",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x0006": {
+              "name": "On/Off",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x0008": {
+              "name": "Level control",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x0300": {
+              "name": "Color Control",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x1000": {
+              "name": "LightLink",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0xfc03": {
+              "name": "Manufacturer Specific",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0xfc04": {
+              "name": "Manufacturer Specific",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 242,
+            "profile": "0xa1e0",
+            "device_type": "0x0061",
+            "in_clusters": [],
+            "out_clusters": []
+          },
+          "scanned": true,
+          "clusters": {}
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-11T15:53:21.088Z",
+        "card_version": "1.18.6",
+        "source_issue": 846
+      },
+      "installation_id": "badd54dfa5c3118b",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.2",
+        "zigpy_version": "2.5.2",
+        "radio_type": "znp",
+        "coordinator": {
+          "manufacturer": "Texas Instruments",
+          "model": "CC2652",
+          "firmware": "Z-Stack 20240705"
+        },
+        "card_version": "1.18.6",
+        "integration_version": "1.18.6"
+      },
+      "device": {
+        "role": "router",
+        "power_source": "mains",
+        "manufacturer_code": 4107,
+        "quirk": null
+      },
+      "observed": {
+        "bindings": {
+          "count": 3,
+          "to": {
+            "device": 0,
+            "group": 0,
+            "coordinator": 3
+          },
+          "clusters": {
+            "0x0006": 1,
+            "0x0008": 1,
+            "0x0300": 1
+          },
+          "target_models": []
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "11|0x01002c00": {
+      "endpoint": 11,
+      "firmware": "0x01002c00",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-11T15:53:21.088Z",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "LTA002",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0x0008",
+        "0x0300",
+        "0x1000",
+        "0xfc03",
+        "0xfc04"
+      ],
+      "out_clusters": [
+        "0x0019"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "Basic",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0x0003": {
+          "name": "Identify",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0x0004": {
+          "name": "Groups",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0x0005": {
+          "name": "Scenes",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0x0006": {
+          "name": "On/Off",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0x0008": {
+          "name": "Level control",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0x0300": {
+          "name": "Color Control",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0x1000": {
+          "name": "LightLink",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0xfc03": {
+          "name": "Manufacturer Specific",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0xfc04": {
+          "name": "Manufacturer Specific",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        }
+      }
+    },
+    "242|0x01002c00": {
+      "endpoint": 242,
+      "firmware": "0x01002c00",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-11T15:53:21.088Z",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "LTA002",
+      "in_clusters": [],
+      "out_clusters": [],
+      "clusters": {}
+    }
+  }
+}
