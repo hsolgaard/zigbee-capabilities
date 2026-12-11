@@ -1152,6 +1152,17 @@
       },
       "buy_candidate": null
     },
+    "SONOFF|SNZB-05P": {
+      "searched_at": "2026-12-11",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-zigbee-water-leak-sensor-snzb-05p",
+        "title": "SONOFF Zigbee Water Leak Sensor - SNZB-05P",
+        "shop": true,
+        "evidence": "page mentions \"snzb05p\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "SONOFF|SNZB-06P24": {
       "searched_at": "2026-10-25",
       "manufacturer_candidate": {
@@ -1630,5 +1641,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-11T14:35:56.490Z"
+  "generated_at": "2026-12-11T14:47:44.777Z"
 }

@@ -649,5 +649,18 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Sonoff_SNZB-05P.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "SONOFF",
+    "checked_model": "SNZB-05P",
+    "manufacturer": {
+      "url": "https://itead.cc/product/sonoff-zigbee-water-leak-sensor-snzb-05p/",
+      "confidence": "high"
+    }
   }
 }
