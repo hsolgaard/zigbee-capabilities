@@ -871,6 +871,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Paulmann Licht|371232040": {
+      "searched_at": "2026-12-11",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "pf7swkqp|TS0003-SB": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1594,5 +1599,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-10T23:38:03.117Z"
+  "generated_at": "2026-12-11T14:13:17.343Z"
 }
