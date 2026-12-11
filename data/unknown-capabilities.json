@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:31:56.814Z",
+  "generated_at": "2026-12-11T16:32:36.538Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -272,26 +272,6 @@
       ]
     },
     {
-      "id_hex": "0xfc82",
-      "seen_on": [
-        {
-          "manufacturer": "Adeo",
-          "model": "ZBEK-5",
-          "count": 1
-        },
-        {
-          "manufacturer": "innr",
-          "model": "RS 232 C",
-          "count": 1
-        },
-        {
-          "manufacturer": "innr",
-          "model": "SP 224",
-          "count": 1
-        }
-      ]
-    },
-    {
       "id_hex": "0xfc03",
       "seen_on": [
         {
@@ -302,6 +282,11 @@
         {
           "manufacturer": "Signify Netherlands B.V.",
           "model": "LCA003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LTA002",
           "count": 1
         },
         {
@@ -326,7 +311,32 @@
         },
         {
           "manufacturer": "Signify Netherlands B.V.",
+          "model": "LTA002",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
           "model": "LWV006",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xfc82",
+      "seen_on": [
+        {
+          "manufacturer": "Adeo",
+          "model": "ZBEK-5",
+          "count": 1
+        },
+        {
+          "manufacturer": "innr",
+          "model": "RS 232 C",
+          "count": 1
+        },
+        {
+          "manufacturer": "innr",
+          "model": "SP 224",
           "count": 1
         }
       ]
