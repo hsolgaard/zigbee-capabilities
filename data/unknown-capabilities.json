@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:30:51.976Z",
+  "generated_at": "2026-12-11T16:31:56.814Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -203,6 +203,11 @@
           "manufacturer": "LEDVANCE",
           "model": "PLUG",
           "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA003",
+          "count": 1
         }
       ]
     },
@@ -287,26 +292,16 @@
       ]
     },
     {
-      "id_hex": "0xffff",
-      "seen_on": [
-        {
-          "manufacturer": "Paulmann lamp",
-          "model": "CCT Light",
-          "count": 1
-        },
-        {
-          "manufacturer": "Paulmann lamp",
-          "model": "Dimmable Light",
-          "count": 1
-        }
-      ]
-    },
-    {
       "id_hex": "0xfc03",
       "seen_on": [
         {
           "manufacturer": "sengled",
           "model": "E1F-N5E",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA003",
           "count": 1
         },
         {
@@ -326,7 +321,27 @@
         },
         {
           "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
           "model": "LWV006",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xffff",
+      "seen_on": [
+        {
+          "manufacturer": "Paulmann lamp",
+          "model": "CCT Light",
+          "count": 1
+        },
+        {
+          "manufacturer": "Paulmann lamp",
+          "model": "Dimmable Light",
           "count": 1
         }
       ]
