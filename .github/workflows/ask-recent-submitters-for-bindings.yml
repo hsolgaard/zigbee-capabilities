@@ -1,0 +1,72 @@
+name: Ask recent scan submitters to share bindings
+
+# Run by hand (Actions > this workflow > Run workflow). Finds everyone whose
+# device scan was merged in the last N days and who hasn't shared a binding
+# report, and posts one comment per person on their most recent scan issue
+# asking them to share their bindings. The comment @mentions them, so GitHub
+# emails them. Each person is asked at most once, ever, however often this
+# runs (.github/scripts/binding-ask.cjs): never anyone who has shared
+# bindings, anyone already asked (by a follow-up or in a thank-you), the
+# repo owner or bots.
+#
+# Dry run is on by default: it only lists who would be asked, in the run's
+# summary. Run again with dry run off to post.
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Scans merged in the last N days"
+        default: "7"
+        required: true
+      dry_run:
+        description: "Only list who would be asked"
+        type: boolean
+        default: true
+
+permissions:
+  issues: write
+
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: .github/scripts
+
+      - name: Ask for bindings
+        uses: actions/github-script@v7
+        env:
+          DAYS: ${{ inputs.days }}
+          DRY_RUN: ${{ inputs.dry_run }}
+        with:
+          script: |
+            const path = require("path");
+            const ba = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "binding-ask.cjs"));
+            const days = Math.max(1, Math.min(60, parseInt(process.env.DAYS, 10) || 7));
+            const dryRun = process.env.DRY_RUN !== "false";
+            // The search API allows 30 requests a minute; each person costs
+            // two or more, so pace them.
+            const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+            const people = await ba.recentSubmitters(github, context.repo, days);
+            const rows = [];
+            for (const p of people) {
+              await sleep(6000);
+              const ask = await ba.shouldFollowUp(github, context.repo, p.login);
+              rows.push([`@${p.login}`, `#${p.issue}`, p.device, ask ? (dryRun ? "would ask" : "asked") : "skipped"]);
+              if (ask && !dryRun) {
+                await github.rest.issues.createComment({
+                  ...context.repo,
+                  issue_number: p.issue,
+                  body: ba.askText({ login: p.login, device: p.device, followUp: true }),
+                });
+              }
+            }
+
+            const asked = rows.filter((r) => r[3] !== "skipped").length;
+            await core.summary
+              .addHeading(`${dryRun ? "Dry run: " : ""}${asked} of ${people.length} scan submitters ${dryRun ? "would be" : "were"} asked (last ${days} days)`)
+              .addRaw("Skipped: already shared bindings, or already asked (each person is only ever asked once).")
+              .addTable([[{ data: "Who", header: true }, { data: "Issue", header: true }, { data: "Device", header: true }, { data: "Result", header: true }], ...rows])
+              .write();
