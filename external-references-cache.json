@@ -1005,6 +1005,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Signify Netherlands B.V.|LWV006": {
+      "searched_at": "2026-12-11",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Sinope Technologies|SP2600ZB": {
       "searched_at": "2026-12-05",
       "manufacturer_candidate": null,
@@ -1116,6 +1121,17 @@
         "shop": true,
         "evidence": "page lists models \"S60ZBTPF/S60ZBTPG\"",
         "method": "manual research 2026-10-25 (page fetched and checked by hand)"
+      },
+      "buy_candidate": null
+    },
+    "SONOFF|SNZB-02B": {
+      "searched_at": "2026-12-11",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-airguard-th-lite-zigbee-temperature-humidity-sensor-snzb-02b",
+        "title": "SONOFF AirGuard TH Lite Zigbee Temperature Humidity Sensor - SNZB-02B",
+        "shop": true,
+        "evidence": "page mentions \"snzb02b\"",
+        "method": "shop search on sonoff.tech"
       },
       "buy_candidate": null
     },
@@ -1654,7 +1670,11 @@
     "https://itead.cc/product/sonoff-zigbee-water-leak-sensor-snzb-05p/": {
       "title": "SONOFF Zigbee Water Leak Sensor - SNZB-05P",
       "shop": true
+    },
+    "https://itead.cc/product/sonoff-ip65-zigbee-lcd-smart-temperature-humidity-sensor-snzb-02wd/": {
+      "title": "SONOFF IP65 Zigbee LCD Smart Temperature Humidity Sensor - SNZB-02WD",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-11T14:48:35.263Z"
+  "generated_at": "2026-12-11T16:31:05.288Z"
 }
