@@ -434,6 +434,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "HOBEIAN|ZG-101ZL": {
+      "searched_at": "2026-12-11",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "HOBEIAN|ZG-106Z": {
       "searched_at": "2026-12-11",
       "manufacturer_candidate": null,
@@ -1701,5 +1706,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-11T16:45:49.291Z"
+  "generated_at": "2026-12-11T22:58:00.320Z"
 }
