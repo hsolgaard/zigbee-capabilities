@@ -1130,6 +1130,17 @@
       },
       "buy_candidate": null
     },
+    "SONOFF|SNZB-02WD": {
+      "searched_at": "2026-12-11",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/snzb-02wd-ip65-zigbee-lcd-smart-temperature-humidity-sensor",
+        "title": "SONOFF SNZB-02WD IP65 Zigbee LCD Smart Temperature Humidity Sensor",
+        "shop": true,
+        "evidence": "page mentions \"snzb02wd\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "SONOFF|SNZB-03PR2": {
       "searched_at": "2026-12-04",
       "manufacturer_candidate": {
@@ -1639,7 +1650,11 @@
     "https://itead.cc/product/sonoff-zigbee-wireless-switch-snzb-01p": {
       "title": "SONOFF Zigbee Wireless Switch - SNZB-01P",
       "shop": true
+    },
+    "https://itead.cc/product/sonoff-zigbee-water-leak-sensor-snzb-05p/": {
+      "title": "SONOFF Zigbee Water Leak Sensor - SNZB-05P",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-11T14:47:44.777Z"
+  "generated_at": "2026-12-11T14:48:35.263Z"
 }
