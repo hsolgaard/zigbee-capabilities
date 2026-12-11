@@ -87,4 +87,19 @@ function homes(list) {
   return ids.size;
 }
 
-module.exports = { cleanContext, cleanDeviceFacts, cleanObserved, homes };
+// Zigbee2MQTT tells Home Assistant every device's version is
+// "Zigbee2MQTT 2.14.4" (its own version) when the device doesn't report a
+// build of its own. That isn't the device's firmware, so it's dropped.
+const PLACEHOLDER_FW = /^\s*zigbee2mqtt\b/i;
+const isPlaceholderFirmware = (v) => typeof v === "string" && PLACEHOLDER_FW.test(v);
+const realFirmware = (v) => (isPlaceholderFirmware(v) ? null : v);
+
+/** Drop a placeholder version from a scan's identity. True if it changed. */
+function cleanScanFirmware(o) {
+  const id = o && o.identity;
+  if (!id || !isPlaceholderFirmware(id.registry_firmware)) return false;
+  id.registry_firmware = null;
+  return true;
+}
+
+module.exports = { cleanContext, cleanDeviceFacts, cleanObserved, homes, isPlaceholderFirmware, realFirmware, cleanScanFirmware };

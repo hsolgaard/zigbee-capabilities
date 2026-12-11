@@ -17,6 +17,7 @@
 // which is the review.
 
 "use strict";
+const { isPlaceholderFirmware } = require("./context.cjs");
 
 const fs = require("fs");
 const path = require("path");
@@ -97,9 +98,12 @@ function validate(input, q) {
   const fw = input.firmware && typeof input.firmware === "object" ? input.firmware : {};
   for (const k of ["sw_build_id", "registry_sw_version", "date_code"]) {
     const v = str(fw[k], 60);
-    if (v) record.firmware[k] = v;
+    if (v && !isPlaceholderFirmware(v)) record.firmware[k] = v;
   }
-  if (!record.firmware.sw_build_id && !record.firmware.registry_sw_version) {
+  // Zigbee2MQTT's own version in place of the device's (context.cjs) means
+  // the device doesn't report one: answers are kept under "unknown".
+  const placeholderOnly = Object.values(fw).some(isPlaceholderFirmware);
+  if (!record.firmware.sw_build_id && !record.firmware.registry_sw_version && !placeholderOnly) {
     errors.push("The firmware version is needed: answers are kept per firmware.");
   }
 

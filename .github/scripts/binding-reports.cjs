@@ -31,7 +31,7 @@
 // "works with Detach relay on: 4 homes".
 "use strict";
 
-const { cleanContext } = require("./context.cjs");
+const { cleanContext, realFirmware } = require("./context.cjs");
 const { firmwareName } = require("./firmware-names.cjs");
 
 const str = (v, n = 80) => (typeof v === "string" ? v.trim().slice(0, n) : "");
@@ -48,7 +48,7 @@ const slugify = (s) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-+|-+$/g, "") || "unknown";
 
-const cleanFw = (f) => ({ sw_build_id: str((f || {}).sw_build_id, 60) || null, registry_sw_version: str((f || {}).registry_sw_version, 60) || null });
+const cleanFw = (f) => ({ sw_build_id: str((f || {}).sw_build_id, 60) || null, registry_sw_version: realFirmware(str((f || {}).registry_sw_version, 60)) || null });
 const KEY = /^[a-z0-9_]{1,60}$/;
 function cleanSetup(e, out) {
   if (!e || typeof e !== "object") return out;

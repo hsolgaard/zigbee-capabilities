@@ -314,6 +314,7 @@ jobs:
                 if (record.identity && typeof record.identity.registry_firmware === "string") {
                   record.identity.registry_firmware = record.identity.registry_firmware.trim().slice(0, 60);
                 }
+                ctxLib.cleanScanFirmware(record);
               }
             }
 
@@ -385,11 +386,42 @@ jobs:
                 `${record.behaviour === "group_binding" ? "Group" : "Direct"} binding report: ${record.result.replace("_", " ")} (firmware ${fw}, ${(record.clusters || []).join(", ") || "no clusters listed"})`,
               ];
             } else {
-            const incomingCanonical = canonical(record);
-            const isDuplicate = existing.observations.some(
-              (o) => canonical(o) === incomingCanonical
-            );
-            if (!isDuplicate) existing.observations.push(record);
+            // A repeat scan (same home, same device, same firmware) is folded
+            // into that home's earlier scan, keeping anything new it
+            // confirmed. One that confirms nothing new gets a thank-you and
+            // is closed, with no pull request (repeat-scans.cjs).
+            const repeatScans = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "repeat-scans.cjs"));
+            existing.observations = repeatScans.foldRepeats(existing.observations);
+            const repeat = repeatScans.addScan(existing.observations, record);
+            let repeatNote = "";
+            if (repeat.added && repeat.addsNothing) {
+              const fwLabel = (record.identity && (record.identity.sw_build_id || record.identity.registry_firmware)) || "unknown";
+              await github.rest.issues.createComment({
+                ...context.repo,
+                issue_number: issue.number,
+                body:
+                  `Thanks! This ${record.manufacturer || manufacturer} ${record.model || model} on firmware ${fwLabel} is already in the database from your earlier scan` +
+                  `${repeat.repeatOf ? ` (#${repeat.repeatOf})` : ""}, and this scan doesn't add anything new to it, so there's nothing to merge. ` +
+                  "You don't need to scan a device again unless its firmware changes.",
+              });
+              await github.rest.issues.update({ ...context.repo, issue_number: issue.number, state: "closed", state_reason: "completed" });
+              const stale = await github.rest.pulls.list({ ...context.repo, head: `${context.repo.owner}:submission/issue-${issue.number}`, state: "open" });
+              for (const pr of stale.data) {
+                await github.rest.pulls.update({ ...context.repo, pull_number: pr.number, state: "closed" });
+                await github.rest.git.deleteRef({ ...context.repo, ref: `heads/submission/issue-${issue.number}` }).catch(() => {});
+              }
+              return;
+            }
+            if (repeat.added) {
+              existing.observations = repeat.observations;
+              repeatNote = `Adds to your earlier scan${repeat.repeatOf ? ` (#${repeat.repeatOf})` : ""} of the same firmware, rather than counting as a second home.`;
+            } else {
+              const incomingCanonical = canonical(record);
+              const isDuplicate = existing.observations.some(
+                (o) => canonical(o) === incomingCanonical
+              );
+              if (!isDuplicate) existing.observations.push(record);
+            }
 
             // capabilities is always fully recomputed from observations
             // below (never incrementally patched), so it's a pure derived
@@ -604,6 +636,7 @@ jobs:
               return lines;
             };
             contributionLines = summarizeContribution(oldCapabilities, capabilities);
+            if (repeatNote) contributionLines.unshift(repeatNote);
             }
 
             fs.mkdirSync(path.dirname(filePath), { recursive: true });

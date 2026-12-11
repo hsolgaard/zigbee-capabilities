@@ -67,6 +67,7 @@ jobs:
             const fs = require("fs");
             const path = require("path");
             const ctxLib = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "context.cjs"));
+            const repeatScans = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "repeat-scans.cjs"));
 
             const walkDataFiles = (dir) => {
               let out = [];
@@ -454,6 +455,15 @@ jobs:
                 const wasBareArray = Array.isArray(parsed);
                 const existing = wasBareArray ? { observations: parsed, capabilities: {} } : parsed;
                 if (!Array.isArray(existing.observations)) existing.observations = [];
+                // One home scanning the same device on the same firmware
+                // again is one piece of evidence (repeat-scans.cjs).
+                // Zigbee2MQTT's own version filed as a device's firmware
+                // (context.cjs) is dropped first, so those scans fold and
+                // group under the device's real (unknown) version.
+                const fwCleaned = existing.observations.filter((o) => ctxLib.cleanScanFirmware(o)).length > 0;
+                const foldedObs = repeatScans.foldRepeats(existing.observations);
+                const folded = foldedObs.length !== existing.observations.length;
+                existing.observations = foldedObs;
 
                 const recomputed = recomputeCapabilities(existing.observations);
                 const before = JSON.stringify(existing.capabilities || {});
@@ -470,13 +480,15 @@ jobs:
                 const after = JSON.stringify(recomputed);
                 existing.capabilities = recomputed;
 
-                if (before !== after || wasBareArray) {
+                if (before !== after || wasBareArray || folded || fwCleaned) {
                   fs.writeFileSync(file, JSON.stringify(existing, null, 2) + "\n");
                   changedFiles++;
                   console.log(
                     wasBareArray
                       ? `Migrated ${file} from the old bare-array schema and computed its capabilities cache.`
-                      : `Recomputed ${file} — capabilities cache was out of date.`
+                      : folded || fwCleaned
+                        ? `Cleaned ${file}: ${[folded && "folded repeat scans from the same home", fwCleaned && "dropped Zigbee2MQTT's version filed as the firmware"].filter(Boolean).join(", ")}.`
+                        : `Recomputed ${file} — capabilities cache was out of date.`
                   );
                 }
 
