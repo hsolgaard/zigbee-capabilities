@@ -88,5 +88,10 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "HOBEIAN",
+    "checked_model": "ZG-106Z"
   }
 }

@@ -354,6 +354,17 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "eWeLink|SNZB-01P": {
+      "searched_at": "2026-12-11",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-zigbee-wireless-switch-snzb-01p",
+        "title": "SONOFF Zigbee Wireless Switch - SNZB-01P",
+        "shop": true,
+        "evidence": "page mentions \"snzb01p\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "eWeLink|SNZB-03P": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": {
@@ -420,6 +431,11 @@
     },
     "HOBEIAN|CK-BL702-ROUTER-01(7018)": {
       "searched_at": "2026-11-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "HOBEIAN|ZG-106Z": {
+      "searched_at": "2026-12-11",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1599,5 +1615,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-11T14:13:17.343Z"
+  "generated_at": "2026-12-11T14:35:18.341Z"
 }

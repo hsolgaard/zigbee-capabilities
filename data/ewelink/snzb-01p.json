@@ -121,5 +121,18 @@
         "source_issue": 372
       }
     }
-  ]
+  ],
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Sonoff_SNZB-01P.html",
+      "match_method": "vendor_alias_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "eWeLink",
+    "checked_model": "SNZB-01P",
+    "manufacturer": {
+      "url": "https://itead.cc/product/sonoff-zigbee-wireless-switch-snzb-01p",
+      "confidence": "high"
+    }
+  }
 }
