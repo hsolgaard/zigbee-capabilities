@@ -1,0 +1,55 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "5a1a83f97ab688fc",
+  "environment": {
+    "system": "zigbee2mqtt",
+    "ha_version": "2026.12.2",
+    "radio_type": "EmberZNet",
+    "coordinator": {
+      "manufacturer": "",
+      "model": "",
+      "firmware": "7.4.3 [GA]"
+    },
+    "card_version": "1.18.7b1"
+  },
+  "card_version": "1.18.7b1",
+  "bindings": [
+    {
+      "report_id": "80bafc1419c0a2a6",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "Third Reality, Inc",
+        "model": "3RSB22BZ",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "v1.00.47"
+        },
+        "quirk": null,
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "Third Reality, Inc",
+        "model": "3RSS009Z",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "v1.00.36"
+        },
+        "quirk": null,
+        "settings": [],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    }
+  ],
+  "provenance": {
+    "source_issue": 855,
+    "submitted_at": "2026-12-11T21:37:16Z"
+  }
+}
