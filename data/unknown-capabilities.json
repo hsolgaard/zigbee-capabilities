@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T08:48:12.272Z",
+  "generated_at": "2026-12-11T16:30:51.976Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -302,6 +302,36 @@
       ]
     },
     {
+      "id_hex": "0xfc03",
+      "seen_on": [
+        {
+          "manufacturer": "sengled",
+          "model": "E1F-N5E",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LWV006",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xfc04",
+      "seen_on": [
+        {
+          "manufacturer": "sengled",
+          "model": "E1F-N5E",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LWV006",
+          "count": 1
+        }
+      ]
+    },
+    {
       "id_hex": "0xfcc0",
       "seen_on": [
         {
@@ -347,26 +377,6 @@
         {
           "manufacturer": "LEDVANCE",
           "model": "PLUG",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id_hex": "0xfc03",
-      "seen_on": [
-        {
-          "manufacturer": "sengled",
-          "model": "E1F-N5E",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id_hex": "0xfc04",
-      "seen_on": [
-        {
-          "manufacturer": "sengled",
-          "model": "E1F-N5E",
           "count": 1
         }
       ]
