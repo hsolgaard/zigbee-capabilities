@@ -397,12 +397,13 @@ jobs:
             const repeat = repeatScans.addScan(existing.observations, record);
             let repeatNote = "";
             if (repeat.added && repeat.addsNothing) {
-              const fwLabel = (record.identity && (record.identity.sw_build_id || record.identity.registry_firmware)) || "unknown";
+              const fwRaw = record.identity && (record.identity.sw_build_id || record.identity.registry_firmware);
+              const fwLabel = fwRaw ? `on firmware ${fwRaw}` : "(it doesn't report a firmware version)";
               await github.rest.issues.createComment({
                 ...context.repo,
                 issue_number: issue.number,
                 body:
-                  `Thanks! This ${record.manufacturer || manufacturer} ${record.model || model} on firmware ${fwLabel} is already in the database from your earlier scan` +
+                  `Thanks! This ${record.manufacturer || manufacturer} ${record.model || model} ${fwLabel} is already in the database from your earlier scan` +
                   `${repeat.repeatOf ? ` (#${repeat.repeatOf})` : ""}, and this scan doesn't add anything new to it, so there's nothing to merge. ` +
                   "You don't need to scan a device again unless its firmware changes.",
               });
