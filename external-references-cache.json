@@ -219,6 +219,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE200_2aaelwxk|TS0225": {
+      "searched_at": "2026-12-12",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE200_4utwozi2|TS0601": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1706,5 +1711,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-11T22:58:00.320Z"
+  "generated_at": "2026-12-12T07:44:50.336Z"
 }
