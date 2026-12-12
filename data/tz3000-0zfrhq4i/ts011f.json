@@ -301,5 +301,14 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Tuya_TS011F.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZ3000_0zfrhq4i",
+    "checked_model": "TS011F"
   }
 }

@@ -207,5 +207,18 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Sonoff_SNZB-02D.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "SONOFF",
+    "checked_model": "SNZB-02D",
+    "manufacturer": {
+      "url": "https://itead.cc/product/sonoff-snzb-02d-zigbee-lcd-smart-temperature-humidity-sensor/",
+      "confidence": "high"
+    }
   }
 }

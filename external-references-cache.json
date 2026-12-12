@@ -11,6 +11,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_0zfrhq4i|TS011F": {
+      "searched_at": "2026-12-12",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_1h2x4akh|TS011F": {
       "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
@@ -150,6 +155,11 @@
     },
     "_TZ3040_bb6xaihh|TS0202": {
       "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "_TZ3210_0zabbfax|TS0503B": {
+      "searched_at": "2026-12-12",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1201,6 +1211,17 @@
       },
       "buy_candidate": null
     },
+    "SONOFF|SNZB-02D": {
+      "searched_at": "2026-12-12",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-snzb-02d-zigbee-lcd-smart-temperature-humidity-sensor",
+        "title": "SONOFF SNZB-02D Zigbee LCD Smart Temperature Humidity Sensor",
+        "shop": true,
+        "evidence": "page mentions \"snzb02d\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "SONOFF|SNZB-02LD": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": {
@@ -1751,5 +1772,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-12T13:08:24.285Z"
+  "generated_at": "2026-12-12T13:10:05.530Z"
 }
