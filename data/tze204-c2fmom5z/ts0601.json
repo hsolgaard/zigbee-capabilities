@@ -194,5 +194,14 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Tuya_AirBox.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZE204_c2fmom5z",
+    "checked_model": "TS0601"
   }
 }

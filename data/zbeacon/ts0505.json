@@ -295,5 +295,10 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "zbeacon",
+    "checked_model": "TS0505"
   }
 }

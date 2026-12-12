@@ -254,6 +254,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE204_c2fmom5z|TS0601": {
+      "searched_at": "2026-12-12",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE204_mhxn2jso|TS0601": {
       "searched_at": "2026-12-12",
       "manufacturer_candidate": null,
@@ -1344,6 +1349,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "zbeacon|TS0505": {
+      "searched_at": "2026-12-12",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "zunzunbee|SSWZ8T": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1741,5 +1751,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-12T13:06:37.630Z"
+  "generated_at": "2026-12-12T13:08:24.285Z"
 }
