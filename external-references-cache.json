@@ -234,6 +234,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE200_a8sdabtg|TS0601": {
+      "searched_at": "2026-12-12",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE200_cwnjrr72|TS0601": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1736,5 +1741,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-12T13:05:05.650Z"
+  "generated_at": "2026-12-12T13:06:37.630Z"
 }

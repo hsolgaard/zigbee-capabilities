@@ -145,5 +145,14 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Tuya_ZG-227ZL.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZE200_a8sdabtg",
+    "checked_model": "TS0601"
   }
 }
