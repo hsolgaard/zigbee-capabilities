@@ -40,6 +40,7 @@
   "ikea-of-sweden/badring-water-leakage-sensor": "BADRING water leakage sensor",
   "ikea-of-sweden/inspelning-smart-plug": "INSPELNING smart plug",
   "ikea-of-sweden/jetstrom-3030-wall": "JETSTROM wall light panel, color/white spectrum, 30x30 cm",
+  "ikea-of-sweden/jetstrom-40100": "JETSTROM ceiling light panel, white spectrum, 100x40 cm",
   "ikea-of-sweden/leptiter-recessed-spot-light": "LEPTITER recessed spot light, white spectrum",
   "ikea-of-sweden/ormanas-led-strip": "ORMANAS LED strip",
   "ikea-of-sweden/parasoll-door-window-sensor": "PARASOLL door/window sensor",
@@ -223,6 +224,7 @@
   "tz3000-j1v25l17/ts011f": "Silvercrest smart plug with power monitoring (EU, FR)",
   "tz3000-kyb656no/ts0207": "Meian Tuya Water Leak Sensor",
   "tz3000-ltt60asa/ts0004": "4 gang switch module",
+  "tz3000-mw1pqqqt/ts0003": "3 channel USB switch",
   "tz3000-okaz9tjs/ts011f": "Lonsonho 16A Energy Monitoring Plug",
   "tz3000-oxslv1c9/ts0203": "Contact Sensor / Door/Window Sensor",
   "tz3000-pf7swkqp/ts0003": "3 gang switch module",
@@ -279,6 +281,7 @@
   "ikea-of-sweden/tradfri-bulb-e27-cws-opal-600lm": "ikea-of-sweden/tradfri-bulb-e14-cws-opal-600lm",
   "ikea-of-sweden/tradfri-bulb-gu10-ww-345lm8": "ikea-of-sweden/tradfri-bulb-gu10-ww-345lm",
   "keen-home-inc/sv01-410-mp-1-0": "keen-home-inc/sv01-410-mp-1-1",
+  "tz3210-n0wbkysi/ts0003": "tz3000-mw1pqqqt/ts0003",
   "tze200-9xfjixap/ts0601": "tze200-4utwozi2/ts0601"
  }
 }
