@@ -1,0 +1,101 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "70f3c9317bbdbb70",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "",
+      "model": "Generic Zigbee Coordinator (EZSP)",
+      "firmware": "7.3.1.0 build 176"
+    },
+    "card_version": "1.18.6",
+    "integration_version": "1.18.6"
+  },
+  "card_version": "1.18.6",
+  "bindings": [
+    {
+      "report_id": "ac8452d7a1c35e2f",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001008"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Relais abtrennen",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "Modus für externen Auslöser",
+            "kind": "choice",
+            "value": "Edge trigger",
+            "endpoint": 1
+          },
+          {
+            "key": "network_led",
+            "label": "Netzwerk-LED",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Wiedereinschaltverhalten",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 1
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo-Modus",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "OSRAM",
+        "model": "Surface Light W �C LIGHTIFY",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01020314"
+        },
+        "quirk": null,
+        "settings": [],
+        "endpoint": 3
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 8,
+        "followed": 8,
+        "missed": 0
+      }
+    }
+  ],
+  "provenance": {
+    "source_issue": 866,
+    "submitted_at": "2026-12-12T10:50:47Z"
+  }
+}
