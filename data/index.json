@@ -25900,7 +25900,11 @@
   {
     "manufacturer_slug": "hobeian",
     "model_slug": "zg-102zm",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "HOBEIAN",
+      "checked_model": "ZG-102ZM"
+    },
     "endpoint": 1,
     "firmware": "0127062026",
     "scan_count": 1,
