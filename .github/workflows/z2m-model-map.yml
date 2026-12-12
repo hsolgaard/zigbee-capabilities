@@ -7,7 +7,15 @@ name: Update Zigbee2MQTT model map
 on:
   schedule:
     - cron: "23 4 * * 1"
+  # Names for newly submitted devices straight away, not at the weekly run.
+  workflow_run:
+    workflows: ["Rebuild capability index"]
+    types: [completed]
   workflow_dispatch: {}
+
+concurrency:
+  group: z2m-model-map
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -29,8 +37,11 @@ jobs:
           npm init -y > /dev/null
           npm install --no-audit --no-fund zigbee-herdsman-converters@latest
 
+      - name: Fetch Blakadder's Zigbee device list (names Zigbee2MQTT lacks)
+        run: git clone --depth 1 https://github.com/blakadder/zigbee /tmp/blakadder || echo "Blakadder's list unavailable; Zigbee2MQTT names only."
+
       - name: Build data/z2m-models.json and data/device-names.json
-        run: NODE_PATH=/tmp/zhc/node_modules node .github/scripts/build-z2m-models.cjs data/z2m-models.json
+        run: NODE_PATH=/tmp/zhc/node_modules BLAKADDER_DIR=/tmp/blakadder node .github/scripts/build-z2m-models.cjs data/z2m-models.json
 
       - name: Commit if it changed
         run: |
@@ -43,4 +54,8 @@ jobs:
           git add data/z2m-models.json data/device-names.json
           version=$(node -e 'console.log(require("./data/z2m-models.json").source_version)')
           git commit -m "Update Zigbee2MQTT model map (zigbee-herdsman-converters ${version})"
-          git push origin HEAD:main
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 15))
+          done
+          echo "::warning::Couldn't push the model map after 5 tries; the next run will."

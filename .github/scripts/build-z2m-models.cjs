@@ -109,6 +109,12 @@ for (const f of ["behaviour.json", "answers.json"]) {
   for (const [key, v] of Object.entries(devs)) if (v && typeof v === "object") keep(key, v.manufacturer, v.model);
 }
 const deviceNames = {};
+// Which names came from Blakadder's list rather than Zigbee2MQTT, so pages
+// can credit it. Its repository is cloned to $BLAKADDER_DIR by the workflow.
+const namedBy = {};
+const blakadder = require("./blakadder-names.cjs");
+const blakadderSrc = blakadder.load(process.env.BLAKADDER_DIR || "/tmp/blakadder");
+if (!blakadderSrc.byCode.size) console.warn("Blakadder's list not found; only Zigbee2MQTT names used.");
 // One product reported under more than one Zigbee model string (IKEA's
 // RODRET as "RODRET Dimmer" and "RODRET wireless dimmer"): Zigbee2MQTT's
 // definition lists both for the same product, so the database treats them
@@ -123,12 +129,24 @@ for (const [k, v] of Object.entries(readJson("answers.json") || {})) addWeight(k
 for (const [k, v] of Object.entries(readJson("behaviour.json") || {})) {
   for (const part of ["binding", "controlled_by"]) for (const l of Object.values((v && v[part]) || {})) addWeight(k, (l && l.reports) || 0);
 }
+const modelsLower = new Map();
+for (const [z, code] of Object.entries(models)) if (!modelsLower.has(z.toLowerCase())) modelsLower.set(z.toLowerCase(), code);
 const byProduct = new Map();
 for (const [key, { manufacturer, model }] of known) {
   const generic = /^_T[ZY]/.test(manufacturer);
-  const code = fingerprints[`${manufacturer}|${model}`] || (generic ? null : models[model]);
+  // Zigbee model strings differ only in case now and then ("TRADFRI Signal
+  // Repeater" reported, "TRADFRI signal repeater" in Zigbee2MQTT).
+  const code = fingerprints[`${manufacturer}|${model}`] || (generic ? null : models[model] || modelsLower.get(String(model).toLowerCase()));
   const name = code && names[code];
   if (name) deviceNames[key] = name;
+  else {
+    // Zigbee2MQTT has no name for it: Blakadder's list (blakadder-names.cjs).
+    const other = blakadder.nameFor(blakadderSrc, manufacturer, model);
+    if (other) {
+      deviceNames[key] = other;
+      namedBy[key] = "blakadder";
+    }
+  }
   if (!code) continue;
   const list = byProduct.get(code) || [];
   list.push(key);
@@ -144,9 +162,20 @@ for (const keys of byProduct.values()) {
 const namesOut = path.join(dataDir, "device-names.json");
 fs.writeFileSync(
   namesOut,
-  JSON.stringify({ source: doc.source, source_version: version, names: sortKeys(deviceNames), same_as: sortKeys(sameAs) }, null, 1) + "\n"
+  JSON.stringify(
+    {
+      source: doc.source,
+      source_version: version,
+      also_from: "Blakadder's Zigbee Device Compatibility Repository (github.com/blakadder/zigbee, MIT licence)",
+      names: sortKeys(deviceNames),
+      named_by: sortKeys(namedBy),
+      same_as: sortKeys(sameAs),
+    },
+    null,
+    1
+  ) + "\n"
 );
-console.log(`${Object.keys(deviceNames).length} of ${known.size} known devices named, ${Object.keys(sameAs).length} reported under another name -> ${namesOut}`);
+console.log(`${Object.keys(deviceNames).length} of ${known.size} known devices named (${Object.keys(namedBy).length} by Blakadder's list), ${Object.keys(sameAs).length} reported under another name -> ${namesOut}`);
 console.log(
   `${definitions} definitions from zigbee-herdsman-converters ${version}: ` +
     `${Object.keys(models).length} models, ${Object.keys(fingerprints).length} fingerprints -> ${out}`
