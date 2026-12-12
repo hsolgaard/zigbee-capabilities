@@ -98735,7 +98735,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "mini1pm",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "Mini1PM"
+    },
     "endpoint": 1,
     "firmware": "2.2.2-beta1",
     "scan_count": 1,
@@ -98980,7 +98984,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "mini1pm",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "Mini1PM"
+    },
     "endpoint": 239,
     "firmware": "2.2.2-beta1",
     "scan_count": 1,
@@ -99013,7 +99021,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "mini1pm",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "Mini1PM"
+    },
     "endpoint": 242,
     "firmware": "2.2.2-beta1",
     "scan_count": 1,
