@@ -2752,6 +2752,105 @@
       }
     }
   },
+  "osram/surface-light-w-c-lightify": {
+    "manufacturer": "OSRAM",
+    "model": "Surface Light W �C LIGHTIFY",
+    "controlled_by": {
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 8,
+          "followed": 8,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "0x01020314": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 8,
+              "followed": 8,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 8,
+              "followed": 8,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {},
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 8,
+              "followed": 8,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "sonoff/zbminir2": {
+            "manufacturer": "SONOFF",
+            "model": "ZBMINIR2",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 8,
+              "followed": 8,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-12T10:50:47Z"
+      }
+    }
+  },
   "philips/rwl021": {
     "manufacturer": "Philips",
     "model": "RWL021",
@@ -5558,26 +5657,30 @@
     "model": "ZBMINIR2",
     "direct_binding": {
       "counts": {
-        "stored_ignored": 1
+        "stored_ignored": 1,
+        "works": 1
       },
       "by_firmware": {
         "0x00001008": {
-          "stored_ignored": 1
+          "stored_ignored": 1,
+          "works": 1
         }
       },
       "by_clusters": {
         "0x0006": {
           "counts": {
-            "stored_ignored": 1
+            "stored_ignored": 1,
+            "works": 1
           },
           "by_firmware": {
             "0x00001008": {
-              "stored_ignored": 1
+              "stored_ignored": 1,
+              "works": 1
             }
           }
         }
       },
-      "last_reported": "2026-11-11T23:05:06.306Z",
+      "last_reported": "2026-12-12T10:50:47Z",
       "homes": 0,
       "older": {
         "counts": {
@@ -5588,59 +5691,233 @@
     },
     "binding": {
       "direct": {
-        "accepted": 1,
+        "accepted": 2,
         "refused": 0,
         "works": {
-          "yes": 0,
+          "yes": 1,
           "some": 0,
           "no": 1,
           "not_sure": 0
         },
         "seen": {
-          "presses": 0,
-          "followed": 0,
+          "presses": 8,
+          "followed": 8,
           "missed": 0
         },
-        "reports": 1,
-        "homes": 0,
+        "reports": 2,
+        "homes": 1,
         "by_firmware": {
           "0x00001008": {
-            "accepted": 1,
+            "accepted": 2,
             "refused": 0,
             "works": {
-              "yes": 0,
+              "yes": 1,
               "some": 0,
               "no": 1,
               "not_sure": 0
             },
             "seen": {
-              "presses": 0,
-              "followed": 0,
+              "presses": 8,
+              "followed": 8,
               "missed": 0
             }
           }
         },
         "by_clusters": {
           "0x0006": {
-            "accepted": 1,
+            "accepted": 2,
             "refused": 0,
             "works": {
-              "yes": 0,
+              "yes": 1,
               "some": 0,
               "no": 1,
               "not_sure": 0
             },
             "seen": {
-              "presses": 0,
-              "followed": 0,
+              "presses": 8,
+              "followed": 8,
               "missed": 0
             }
           }
         },
-        "by_setting": {},
-        "by_quirk": {},
-        "partners": {},
-        "last_reported": "2026-11-11T23:05:06.306Z"
+        "by_setting": {
+          "detach_relay": {
+            "label": "Relais abtrennen",
+            "kind": "on_off",
+            "quirks": {
+              "zbminir2": 1
+            },
+            "values": {
+              "on": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 8,
+                  "followed": 8,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          },
+          "external_trigger_mode": {
+            "label": "Modus für externen Auslöser",
+            "kind": "choice",
+            "quirks": {
+              "zbminir2": 1
+            },
+            "values": {
+              "Edge trigger": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 8,
+                  "followed": 8,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          },
+          "network_led": {
+            "label": "Netzwerk-LED",
+            "kind": "on_off",
+            "quirks": {
+              "zbminir2": 1
+            },
+            "values": {
+              "off": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 8,
+                  "followed": 8,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          },
+          "start_up_on_off": {
+            "label": "Wiedereinschaltverhalten",
+            "kind": "choice",
+            "quirks": {
+              "zbminir2": 1
+            },
+            "values": {
+              "Off": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 8,
+                  "followed": 8,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          },
+          "turbo_mode": {
+            "label": "Turbo-Modus",
+            "kind": "on_off",
+            "quirks": {
+              "zbminir2": 1
+            },
+            "values": {
+              "off": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 8,
+                  "followed": 8,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          }
+        },
+        "by_quirk": {
+          "zbminir2": {
+            "builtin": true,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 8,
+              "followed": 8,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "osram/surface-light-w-c-lightify": {
+            "manufacturer": "OSRAM",
+            "model": "Surface Light W �C LIGHTIFY",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 8,
+              "followed": 8,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-12T10:50:47Z"
       }
     },
     "controlled_by": {

@@ -2976,6 +2976,247 @@
       "last_reported": "2026-12-09T23:15:38Z"
     },
     {
+      "mode": "direct",
+      "source": {
+        "key": "sonoff/zbminir2",
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2"
+      },
+      "target": {
+        "key": "osram/surface-light-w-c-lightify",
+        "manufacturer": "OSRAM",
+        "model": "Surface Light W �C LIGHTIFY"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 8,
+        "followed": 8,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "0x00001008|0x01020314": {
+          "source": "0x00001008",
+          "target": "0x01020314",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 8,
+            "followed": 8,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "zbminir2": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 8,
+                "followed": 8,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay": {
+              "label": "Relais abtrennen",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 8,
+                    "followed": 8,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "external_trigger_mode": {
+              "label": "Modus für externen Auslöser",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "Edge trigger": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 8,
+                    "followed": 8,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "network_led": {
+              "label": "Netzwerk-LED",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 8,
+                    "followed": 8,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Wiedereinschaltverhalten",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 8,
+                    "followed": 8,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "turbo_mode": {
+              "label": "Turbo-Modus",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 1
+              },
+              "values": {
+                "off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 8,
+                    "followed": 8,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 8,
+                "followed": 8,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        }
+      },
+      "endpoints": {
+        "1|3": 1
+      },
+      "systems": {
+        "zha": 1
+      },
+      "last_reported": "2026-12-12T10:50:47Z"
+    },
+    {
       "mode": "group",
       "source": {
         "key": "ikea-of-sweden/remote-control-n2",
