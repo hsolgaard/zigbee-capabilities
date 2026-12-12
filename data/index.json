@@ -274,7 +274,15 @@
   {
     "manufacturer_slug": "tz3000-0zfrhq4i",
     "model_slug": "ts011f",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Tuya_TS011F.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_0zfrhq4i",
+      "checked_model": "TS011F"
+    },
     "endpoint": 1,
     "firmware": "1.0.5",
     "scan_count": 1,
@@ -383,7 +391,15 @@
   {
     "manufacturer_slug": "tz3000-0zfrhq4i",
     "model_slug": "ts011f",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Tuya_TS011F.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_0zfrhq4i",
+      "checked_model": "TS011F"
+    },
     "endpoint": 242,
     "firmware": "1.0.5",
     "scan_count": 1,
@@ -109519,7 +109535,19 @@
   {
     "manufacturer_slug": "sonoff",
     "model_slug": "snzb-02d",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Sonoff_SNZB-02D.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "SONOFF",
+      "checked_model": "SNZB-02D",
+      "manufacturer": {
+        "url": "https://itead.cc/product/sonoff-snzb-02d-zigbee-lcd-smart-temperature-humidity-sensor/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "2.3.0",
     "scan_count": 1,
