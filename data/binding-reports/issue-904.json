@@ -1,0 +1,173 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "699535ec27245636",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "SONOFF",
+      "model": "Dongle-M",
+      "firmware": "7.4.5.0 build 0"
+    },
+    "card_version": "1.19.0",
+    "integration_version": "1.19.0"
+  },
+  "card_version": "1.19.0",
+  "bindings": [
+    {
+      "report_id": "d25de617ca854aaa",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001006"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZB2GS-L",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "quirk": {
+          "name": "mini_zb2gs",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "choice",
+            "value": "All channels disabled",
+            "endpoint": 1
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger",
+            "endpoint": 1
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger",
+            "endpoint": 2
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 2
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "3a73a3ac8b250d83",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "ZBM5-3C-80/86",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001006"
+        },
+        "quirk": {
+          "name": "zbm5",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZB2GS-L",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "quirk": {
+          "name": "mini_zb2gs",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "choice",
+            "value": "All channels disabled",
+            "endpoint": 1
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger",
+            "endpoint": 1
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger",
+            "endpoint": 2
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 2
+          }
+        ],
+        "endpoint": 2
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    }
+  ],
+  "provenance": {
+    "source_issue": 904,
+    "submitted_at": "2026-12-12T20:19:19Z"
+  }
+}
