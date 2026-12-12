@@ -75,5 +75,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Sonoff_SNZB-04.html",
+      "match_method": "vendor_alias_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "eWeLink",
+    "checked_model": "SNZB-04",
+    "manufacturer": {
+      "url": "https://itead.cc/product/sonoff-snzb-04-zigbee-wireless-door-window-sensor/",
+      "confidence": "high"
+    }
   }
 }

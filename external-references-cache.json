@@ -381,6 +381,17 @@
       },
       "buy_candidate": null
     },
+    "eWeLink|SNZB-04": {
+      "searched_at": "2026-12-12",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-zigbee-door-window-sensor-snzb-04p",
+        "title": "SONOFF Zigbee Door/Window Sensor - SNZB-04P",
+        "shop": true,
+        "evidence": "page mentions \"snzb04\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "eWeLink|SWITCH-ZR03-1": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1716,5 +1727,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-12T10:45:50.292Z"
+  "generated_at": "2026-12-12T13:04:25.563Z"
 }
