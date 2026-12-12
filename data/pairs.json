@@ -4168,6 +4168,396 @@
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
+      "mode": "group",
+      "source": {
+        "key": "third-reality-inc/3rsb22bz",
+        "manufacturer": "Third Reality, Inc",
+        "model": "3RSB22BZ"
+      },
+      "target": {
+        "key": "third-reality-inc/3rsp019bz",
+        "manufacturer": "Third Reality, Inc",
+        "model": "3RSP019BZ"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "v1.00.47|1.01.01": {
+          "source": "v1.00.47",
+          "target": "1.01.01",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "power_on_behavior": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zigbee2mqtt": 1
+      },
+      "last_reported": "2026-12-11T21:39:52Z"
+    },
+    {
+      "mode": "group",
+      "source": {
+        "key": "third-reality-inc/3rsb22bz",
+        "manufacturer": "Third Reality, Inc",
+        "model": "3RSB22BZ"
+      },
+      "target": {
+        "key": "third-reality-inc/3rsp02028bz",
+        "manufacturer": "Third Reality, Inc",
+        "model": "3RSP02028BZ"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "v1.00.47|1.01.01": {
+          "source": "v1.00.47",
+          "target": "1.01.01",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "power_on_behavior": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "previous": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zigbee2mqtt": 1
+      },
+      "last_reported": "2026-12-11T21:39:52Z"
+    },
+    {
+      "mode": "group",
+      "source": {
+        "key": "third-reality-inc/3rsb22bz",
+        "manufacturer": "Third Reality, Inc",
+        "model": "3RSB22BZ"
+      },
+      "target": {
+        "key": "third-reality-inc/3rsp02064z",
+        "manufacturer": "Third Reality, Inc",
+        "model": "3RSP02064Z"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "v1.00.47|1.00.63": {
+          "source": "v1.00.47",
+          "target": "1.00.63",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "power_on_behavior": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "previous": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zigbee2mqtt": 1
+      },
+      "last_reported": "2026-12-11T21:39:52Z"
+    },
+    {
       "mode": "direct",
       "source": {
         "key": "third-reality-inc/3rsb22bz",

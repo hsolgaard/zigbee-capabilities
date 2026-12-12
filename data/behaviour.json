@@ -6244,26 +6244,32 @@
     "model": "3RSB22BZ",
     "group_binding": {
       "counts": {
-        "works": 1
+        "works": 2
       },
       "by_firmware": {
         "0x0000002f": {
+          "works": 1
+        },
+        "v1.00.47": {
           "works": 1
         }
       },
       "by_clusters": {
         "0x0006": {
           "counts": {
-            "works": 1
+            "works": 2
           },
           "by_firmware": {
             "0x0000002f": {
+              "works": 1
+            },
+            "v1.00.47": {
               "works": 1
             }
           }
         }
       },
-      "last_reported": "2026-11-30T20:00:29.683Z",
+      "last_reported": "2026-12-11T21:39:52Z",
       "homes": 0,
       "older": {
         "counts": {
@@ -6298,10 +6304,10 @@
     },
     "binding": {
       "group": {
-        "accepted": 1,
+        "accepted": 2,
         "refused": 0,
         "works": {
-          "yes": 1,
+          "yes": 2,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -6311,10 +6317,25 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 1,
-        "homes": 0,
+        "reports": 2,
+        "homes": 1,
         "by_firmware": {
           "0x0000002f": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "v1.00.47": {
             "accepted": 1,
             "refused": 0,
             "works": {
@@ -6332,6 +6353,83 @@
         },
         "by_clusters": {
           "0x0006": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {},
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "third-reality-inc/3rsp019bz": {
+            "manufacturer": "Third Reality, Inc",
+            "model": "3RSP019BZ",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "third-reality-inc/3rsp02028bz": {
+            "manufacturer": "Third Reality, Inc",
+            "model": "3RSP02028BZ",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "third-reality-inc/3rsp02064z": {
+            "manufacturer": "Third Reality, Inc",
+            "model": "3RSP02064Z",
+            "reports": 1,
             "accepted": 1,
             "refused": 0,
             "works": {
@@ -6347,10 +6445,7 @@
             }
           }
         },
-        "by_setting": {},
-        "by_quirk": {},
-        "partners": {},
-        "last_reported": "2026-11-30T20:00:29.683Z"
+        "last_reported": "2026-12-11T21:39:52Z"
       },
       "direct": {
         "accepted": 1,
@@ -6444,6 +6539,384 @@
           }
         },
         "last_reported": "2026-12-11T21:37:16Z"
+      }
+    }
+  },
+  "third-reality-inc/3rsp019bz": {
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSP019BZ",
+    "controlled_by": {
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "1.01.01": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {
+          "power_on_behavior": {
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "quirks": {
+              "none": 1
+            },
+            "values": {
+              "off": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            }
+          }
+        },
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "third-reality-inc/3rsb22bz": {
+            "manufacturer": "Third Reality, Inc",
+            "model": "3RSB22BZ",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-11T21:39:52Z"
+      }
+    }
+  },
+  "third-reality-inc/3rsp02028bz": {
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSP02028BZ",
+    "controlled_by": {
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "1.01.01": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {
+          "power_on_behavior": {
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "quirks": {
+              "none": 1
+            },
+            "values": {
+              "previous": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            }
+          }
+        },
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "third-reality-inc/3rsb22bz": {
+            "manufacturer": "Third Reality, Inc",
+            "model": "3RSB22BZ",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-11T21:39:52Z"
+      }
+    }
+  },
+  "third-reality-inc/3rsp02064z": {
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSP02064Z",
+    "controlled_by": {
+      "group": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "1.00.63": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {
+          "power_on_behavior": {
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "quirks": {
+              "none": 1
+            },
+            "values": {
+              "previous": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            }
+          }
+        },
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "third-reality-inc/3rsb22bz": {
+            "manufacturer": "Third Reality, Inc",
+            "model": "3RSB22BZ",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-11T21:39:52Z"
       }
     }
   },
