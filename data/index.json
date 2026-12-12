@@ -98733,6 +98733,303 @@
     "homes": 1
   },
   {
+    "manufacturer_slug": "shelly",
+    "model_slug": "mini1pm",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "2.2.2-beta1",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-12T09:29:12.689Z",
+    "manufacturer": "Shelly",
+    "model": "Mini1PM",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0b04",
+      "0x0702"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "zcl_version"
+          },
+          {
+            "id": 7,
+            "name": "power_source"
+          },
+          {
+            "id": 4,
+            "name": "manufacturer"
+          },
+          {
+            "id": 5,
+            "name": "model"
+          },
+          {
+            "id": 1,
+            "name": "app_version"
+          },
+          {
+            "id": 2,
+            "name": "stack_version"
+          },
+          {
+            "id": 3,
+            "name": "hw_version"
+          },
+          {
+            "id": 6,
+            "name": "date_code"
+          },
+          {
+            "id": 8,
+            "name": "generic_device_class"
+          },
+          {
+            "id": 9,
+            "name": "generic_device_type"
+          },
+          {
+            "id": 10,
+            "name": "product_code"
+          },
+          {
+            "id": 11,
+            "name": "product_url"
+          },
+          {
+            "id": 16384,
+            "name": "sw_build_id"
+          }
+        ]
+      },
+      "0x0003": {
+        "name": "Identify",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "identify_time"
+          }
+        ]
+      },
+      "0x0004": {
+        "name": "Groups",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "name_support"
+          }
+        ]
+      },
+      "0x0005": {
+        "name": "Scenes",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "count"
+          },
+          {
+            "id": 1,
+            "name": "current_scene"
+          },
+          {
+            "id": 2,
+            "name": "current_group"
+          },
+          {
+            "id": 3,
+            "name": "scene_valid"
+          },
+          {
+            "id": 4,
+            "name": "name_support"
+          }
+        ]
+      },
+      "0x0006": {
+        "name": "On/Off",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "on_off"
+          }
+        ]
+      },
+      "0x0b04": {
+        "name": "Electrical Measurement",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "measurement_type"
+          },
+          {
+            "id": 1285,
+            "name": "rms_voltage"
+          },
+          {
+            "id": 1536,
+            "name": "ac_voltage_multiplier"
+          },
+          {
+            "id": 1537,
+            "name": "ac_voltage_divisor"
+          },
+          {
+            "id": 768,
+            "name": "ac_frequency"
+          },
+          {
+            "id": 1024,
+            "name": "ac_frequency_multiplier"
+          },
+          {
+            "id": 1025,
+            "name": "ac_frequency_divisor"
+          },
+          {
+            "id": 1288,
+            "name": "rms_current"
+          },
+          {
+            "id": 1538,
+            "name": "ac_current_multiplier"
+          },
+          {
+            "id": 1539,
+            "name": "ac_current_divisor"
+          },
+          {
+            "id": 1291,
+            "name": "active_power"
+          },
+          {
+            "id": 1540,
+            "name": "ac_power_multiplier"
+          },
+          {
+            "id": 1541,
+            "name": "ac_power_divisor"
+          }
+        ]
+      },
+      "0x0702": {
+        "name": "Metering",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "current_summ_delivered"
+          },
+          {
+            "id": 512,
+            "name": "status"
+          },
+          {
+            "id": 768,
+            "name": "unit_of_measure"
+          },
+          {
+            "id": 771,
+            "name": "summation_formatting"
+          },
+          {
+            "id": 774,
+            "name": "metering_device_type"
+          },
+          {
+            "id": 1,
+            "name": "current_summ_received"
+          },
+          {
+            "id": 770,
+            "name": "divisor"
+          },
+          {
+            "id": 769,
+            "name": "multiplier"
+          }
+        ]
+      }
+    },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "shelly",
+    "model_slug": "mini1pm",
+    "references": null,
+    "endpoint": 239,
+    "firmware": "2.2.2-beta1",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-12T09:29:12.689Z",
+    "manufacturer": "Shelly",
+    "model": "Mini1PM",
+    "in_clusters": [
+      "0xfc01",
+      "0xfc02"
+    ],
+    "out_clusters": [],
+    "clusters": {
+      "0xfc01": {
+        "name": "shellyRPCCluster",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0xfc02": {
+        "name": "shellyWiFiSetupCluster",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      }
+    },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "shelly",
+    "model_slug": "mini1pm",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "2.2.2-beta1",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-12T09:29:12.689Z",
+    "manufacturer": "Shelly",
+    "model": "Mini1PM",
+    "in_clusters": [],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "shyugj",
     "model_slug": "dimmer-switch-zb3-0",
     "references": null,
