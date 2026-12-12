@@ -2,9 +2,9 @@
 // every way they were bound, the result, firmware, and how owners had them
 // set up (quirk and settings at both ends), from data/pairs.json.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat19";
-import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat19";
-import { deviceUrl } from "./evidence.js?v=uat19";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat20";
+import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat20";
+import { deviceUrl } from "./evidence.js?v=uat20";
 import {
   pairKind,
   KIND_TEXT,
@@ -18,8 +18,9 @@ import {
   humanValue,
   firmwareReader,
   firmwareRows,
-} from "./works-together-data.js?v=uat19";
-import { formatName } from "./firmware-updates.js?v=uat19";
+} from "./works-together-data.js?v=uat20";
+import { formatName } from "./firmware-updates.js?v=uat20";
+import { discussionsSectionHtml } from "./discussions-data.js?v=uat20";
 
 let READ_FW = null;
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
@@ -180,6 +181,13 @@ async function main() {
     ? `One of ${link(src)}'s own buttons or relays bound to another of its own.`
     : `${link(src)} doing the switching, ${link(tgt)} being switched. ${modes.length > 1 ? "They were bound in more than one way, and each is shown on its own." : ""}`;
   body.innerHTML = modes.map((m) => modeHtml(m, src, tgt)).join("");
+  // Discussions about these two (UAT 20): from the forums, plus Ask about this.
+  const z2m = modes.reduce((n, m) => n + ((m.systems || {}).zigbee2mqtt || (m.systems || {}).z2m || 0), 0);
+  const zha = modes.reduce((n, m) => n + ((m.systems || {}).zha || 0), 0);
+  body.insertAdjacentHTML(
+    "beforeend",
+    await discussionsSectionHtml({ pair: [src.key, tgt.key], names: [`${src.manufacturer} ${src.model}`, `${tgt.manufacturer} ${tgt.model}`], prefer: z2m > zha ? "z2m" : "zha" })
+  );
 }
 
 main();

@@ -651,3 +651,29 @@ table.wt-models td { text-align: center; }
 .pair-table th { font-weight: 500; color: var(--muted); font-size: .9em; }
 .wt-older-list { list-style: none; padding: 0; }
 .wt-older-list li { margin: 6px 0; }
+
+/* Discussions (UAT 20) */
+.chip.selected { background: var(--accent-bg); border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.disc-section { margin-top: 28px; border-top: 1px solid var(--border); padding-top: 12px; }
+.disc-list { list-style: none; padding: 0; margin: 8px 0 12px; }
+.disc-item { padding: 10px 0; border-bottom: 1px solid var(--border); }
+.disc-item:last-child { border-bottom: 0; }
+.disc-title { font-weight: 600; text-decoration: none; }
+.disc-title:hover { text-decoration: underline; }
+.disc-meta { margin-top: 2px; }
+.disc-cats { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.disc-cat { font-size: 0.75em; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--border); color: var(--muted); }
+.disc-asked { border-color: var(--accent); color: var(--accent); }
+.disc-status { font-size: 0.75em; font-weight: 600; padding: 1px 8px; border-radius: 999px; white-space: nowrap; }
+.disc-answered { background: rgba(46, 160, 67, 0.14); color: #1f7a33; }
+.disc-closed { background: var(--border); color: var(--muted); }
+.disc-devs { margin-top: 4px; }
+.disc-ask { background: var(--card-bg); border: 1px solid var(--border); border-radius: 10px; padding: 10px 14px; margin: 12px 0; }
+.disc-ask h3 { margin: 0 0 4px; font-size: 1em; }
+.disc-ask-links { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0 0; }
+.disc-ask-links .btn { margin-top: 0; }
+.disc-context { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 0 0 12px; }
+.disc-filter-chip { display: inline-flex; align-items: center; gap: 6px; background: var(--accent-bg); color: var(--fg); border: 1px solid var(--accent); border-radius: 999px; padding: 4px 6px 4px 12px; font-size: 0.88em; }
+.disc-x { border: 0; background: transparent; color: var(--accent); cursor: pointer; font-size: 1em; padding: 0 4px; line-height: 1; }
+.disc-filters input[type="search"] { padding: 6px 10px; border-radius: 6px; border: 1px solid var(--border); background: var(--bg); color: var(--fg); font-size: 0.9em; flex: 1 1 200px; }
+@media (prefers-color-scheme: dark) { .disc-answered { color: #6fd08a; } }

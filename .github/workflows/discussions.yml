@@ -1,0 +1,54 @@
+# Gathers discussions about the database's devices from the Home Assistant
+# forum and GitHub into data/discussions.json (.github/scripts/discussions.cjs).
+# Each run searches the devices searched longest ago, so every device is
+# refreshed about weekly; run it by hand with a bigger limit to fill it in.
+name: Gather discussions
+
+on:
+  schedule:
+    - cron: "41 2 * * *"
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "How many devices to search this run"
+        required: false
+        default: "50"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: discussions
+  cancel-in-progress: false
+
+jobs:
+  gather:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Search the forum and GitHub
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node .github/scripts/discussions-run.cjs "${{ github.event.inputs.limit || '50' }}"
+
+      - name: Commit if it changed
+        run: |
+          if git diff --quiet -- data/discussions.json && git ls-files --error-unmatch data/discussions.json > /dev/null 2>&1; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/discussions.json
+          git commit -m "Gather discussions"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 15))
+          done
+          echo "::warning::Couldn't push discussions after 5 tries; the next run will."

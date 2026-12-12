@@ -1,0 +1,83 @@
+"use strict";
+const test = require("node:test");
+const assert = require("node:assert");
+const d = require("./discussions.cjs");
+
+test("categories come from the words used, binding first, at most two", () => {
+  assert.deepStrictEqual(d.categorise("Can't bind TS011F to IKEA bulb"), ["binding"]);
+  assert.deepStrictEqual(d.categorise("Detach relay mode and binding the ZBM5"), ["binding", "settings"]);
+  assert.deepStrictEqual(d.categorise("Smart socket with wrong data: current in A not mA"), ["readings"]);
+  assert.deepStrictEqual(d.categorise("Won't pair after factory reset"), ["pairing"]);
+  assert.deepStrictEqual(d.categorise("Keeps going unavailable"), ["reliability"]);
+  assert.deepStrictEqual(d.categorise("OTA firmware for the RODRET"), ["firmware"]);
+  assert.deepStrictEqual(d.categorise("Quirk needed for new device"), ["support"]);
+  assert.deepStrictEqual(d.categorise("Hello from Norway"), ["other"]);
+});
+
+test("search terms: Tuya by code, distinctive models alone, short ones with the maker, shared codes never", () => {
+  assert.strictEqual(d.searchTerm("_TZ3000_okaz9tjs", "TS011F"), "_TZ3000_okaz9tjs");
+  assert.strictEqual(d.searchTerm("SONOFF", "ZBMINIR2"), "ZBMINIR2");
+  assert.strictEqual(d.searchTerm("IKEA of Sweden", "RODRET Dimmer"), '"RODRET Dimmer"');
+  assert.strictEqual(d.searchTerm("X", "Moes-2-gang"), "\"Moes-2-gang\"");
+  assert.ok(d.mentions("Help with my ZBM5-2C binding", "zbm5 2c"));
+  assert.ok(!d.mentions("ZHA OTA thread", "lumi.motion.ac01"));
+  assert.strictEqual(d.searchTerm("Shelly", "1PM"), "1PM Shelly");
+  assert.strictEqual(d.searchTerm("Somebody", "TS0601"), null);
+  assert.strictEqual(d.searchTerm("Unknown", "abc"), null);
+});
+
+test("a post from the Ask button is tied to the pair and devices it links to; other links don't count", () => {
+  const body = `My question\n\n${d.ASK_MARK}: https://zigbee.solgaard.uk/pair.html?source=sonoff/zbm5-2c&amp;target=repenic/rs-r03azg`;
+  assert.deepStrictEqual(d.linksBack(body), { devices: ["sonoff/zbm5-2c", "repenic/rs-r03azg"], pairs: ["sonoff/zbm5-2c~repenic/rs-r03azg"] });
+  assert.deepStrictEqual(d.linksBack(`${d.ASK_MARK}: https://zigbee.solgaard.uk/d/sonoff/snzb-01m.html`).devices, ["sonoff/snzb-01m"]);
+  assert.deepStrictEqual(d.linksBack(`${d.ASK_MARK}: https://zigbee.solgaard.uk/uat/device.html?manufacturer=IKEA%20of%20Sweden&model=RODRET%20Dimmer`).devices, ["ikea-of-sweden/rodret-dimmer"]);
+  assert.deepStrictEqual(d.linksBack("See https://zigbee.solgaard.uk/d/sonoff/snzb-01m.html").devices, []);
+});
+
+const th = (id, extra = {}) => ({ id, source: "ha_forum", where: "x", url: "u", title: id, created: "2026-01-01", active: "2026-01-01", replies: 0, status: "open", categories: ["other"], ...extra });
+
+test("one device's search replaces its threads; a thread two devices found is about both; orphans go", () => {
+  const doc = d.emptyDoc();
+  d.setDeviceThreads(doc, "a/1", [th("t1"), th("t2")]);
+  d.setDeviceThreads(doc, "b/2", [th("t2"), th("t3")]);
+  assert.deepStrictEqual(doc.threads.find((t) => t.id === "t2").devices.sort(), ["a/1", "b/2"]);
+  d.setDeviceThreads(doc, "a/1", [th("t2")]);
+  assert.ok(!doc.threads.some((t) => t.id === "t1"));
+  assert.deepStrictEqual(doc.threads.find((t) => t.id === "t2").devices.sort(), ["a/1", "b/2"]);
+});
+
+test("a post from the Ask button stays tied to its page when a later search misses it", () => {
+  const doc = d.emptyDoc();
+  d.addLinkBack(doc, th("ask1"), { devices: ["a/1", "b/2"], pairs: ["a/1~b/2"] });
+  d.setDeviceThreads(doc, "a/1", []);
+  const t = doc.threads.find((x) => x.id === "ask1");
+  assert.ok(t && t.asked_here && t.pairs.includes("a/1~b/2") && t.devices.includes("a/1"));
+});
+
+test("devices longest unsearched go first, and ones with no useful search term are skipped", () => {
+  const devs = [{ key: "a", term: "A" }, { key: "b", term: "B" }, { key: "c", term: null }, { key: "d", term: "D" }];
+  assert.deepStrictEqual(d.pickDevices(devs, { a: "2026-12-10", b: "2026-12-01" }, 2).map((x) => x.key), ["d", "b"]);
+});
+
+test("forum results become threads with replies, answered state and a link", () => {
+  const [t] = d.forumThreads({
+    topics: [{ id: 5, slug: "x-y", title: "Binding a remote", posts_count: 4, created_at: "2026-01-01", last_posted_at: "2026-02-01", has_accepted_answer: true }],
+    posts: [{ topic_id: 5, blurb: "how do I bind" }],
+  });
+  assert.strictEqual(t.url, "https://community.home-assistant.io/t/x-y/5");
+  assert.strictEqual(t.replies, 3);
+  assert.strictEqual(t.status, "answered");
+  assert.deepStrictEqual(t.categories, ["binding"]);
+});
+
+test("a GitHub issue closed as done counts as answered", () => {
+  const t = d.githubIssueThread({ repository_url: "https://api.github.com/repos/zigpy/zha-device-handlers", number: 9, html_url: "h", title: "Quirk for X", state: "closed", state_reason: "completed", comments: 2, created_at: "c", updated_at: "u" });
+  assert.strictEqual(t.where, "ZHA quirks");
+  assert.strictEqual(t.status, "answered");
+});
+
+test("buying questions and button automations have their own categories", () => {
+  assert.deepStrictEqual(d.categorise("Advice needed: Zigbee, Wi-Fi, or Matter ceiling lights"), ["choosing"]);
+  assert.deepStrictEqual(d.categorise("Does HOBEIAN ZG-102ZM door sensor work for anyone?"), ["choosing"]);
+  assert.deepStrictEqual(d.categorise("SNZB-01P short_double_long press actions"), ["automations"]);
+});
