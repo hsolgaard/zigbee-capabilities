@@ -1,0 +1,5738 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "0a38a9b3b5d60bc6",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "coordinator": {
+      "manufacturer": "",
+      "model": "Generic Zigbee Coordinator (EZSP)",
+      "firmware": ""
+    },
+    "card_version": "1.19.0"
+  },
+  "card_version": "1.19.0",
+  "bindings": [
+    {
+      "report_id": "16374862f4ae069b",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Inovelli",
+        "model": "VZM31-SN",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01020304"
+        },
+        "quirk": {
+          "name": "VZM31SN",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "aux_switch_scenes",
+            "label": "Aux switch scenes",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "binding_off_to_on_sync_level",
+            "label": "Binding off to on sync level",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_clear_notifications_double_tap",
+            "label": "Disable config 2x tap to clear notifications",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_down_enabled",
+            "label": "Double tap down enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_up_enabled",
+            "label": "Double tap up enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "firmware_progress_led",
+            "label": "Firmware progress LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "increased_non_neutral_output",
+            "label": "Increased non-neutral output",
+            "kind": "choice",
+            "value": "Low",
+            "endpoint": 1
+          },
+          {
+            "key": "invert_switch",
+            "label": "Invert switch",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "leading_or_trailing_edge",
+            "label": "Dimming mode",
+            "kind": "choice",
+            "value": "LeadingEdge",
+            "endpoint": 1
+          },
+          {
+            "key": "led_scaling_mode",
+            "label": "LED scaling mode",
+            "kind": "choice",
+            "value": "VZM31SN",
+            "endpoint": 1
+          },
+          {
+            "key": "local_protection",
+            "label": "Local protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "one_led_mode",
+            "label": "Only 1 LED mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "output_mode",
+            "label": "Output mode",
+            "kind": "choice",
+            "value": "Dimmer",
+            "endpoint": 1
+          },
+          {
+            "key": "relay_click_in_on_off_mode",
+            "label": "Disable relay click in on off mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "smart_bulb_mode",
+            "label": "Smart bulb mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_type",
+            "label": "Switch type",
+            "kind": "choice",
+            "value": "Single Pole",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM32-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01030102"
+            },
+            "quirk": {
+              "name": "VZM32SN",
+              "builtin": null
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "light_on_presence_behavior",
+                "label": "Light on presence behavior",
+                "kind": "choice",
+                "value": "Disabled",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_sensitivity",
+                "label": "mmWave sensitivity",
+                "kind": "choice",
+                "value": "High",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_trigger",
+                "label": "mmWave target speed",
+                "kind": "choice",
+                "value": "Fast",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_room_size_preset",
+                "label": "mmWave room size preset",
+                "kind": "choice",
+                "value": "Custom",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_target_info_report",
+                "label": "mmWave target info report",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "remote_protection",
+                "label": "Remote protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Three Way AUX",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM32-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01030102"
+            },
+            "quirk": {
+              "name": "VZM32SN",
+              "builtin": null
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "light_on_presence_behavior",
+                "label": "Light on presence behavior",
+                "kind": "choice",
+                "value": "Disabled",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_sensitivity",
+                "label": "mmWave sensitivity",
+                "kind": "choice",
+                "value": "Medium",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_trigger",
+                "label": "mmWave target speed",
+                "kind": "choice",
+                "value": "Fast",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_room_size_preset",
+                "label": "mmWave room size preset",
+                "kind": "choice",
+                "value": "Custom",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_target_info_report",
+                "label": "mmWave target info report",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "remote_protection",
+                "label": "Remote protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Three Way AUX",
+                "endpoint": 1
+              }
+            ],
+            "count": 2
+          }
+        ],
+        "member_count": 5
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "a6fe2d78bb75a0d0",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Inovelli",
+        "model": "VZM31-SN",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01020304"
+        },
+        "quirk": {
+          "name": "VZM31SN",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "aux_switch_scenes",
+            "label": "Aux switch scenes",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "binding_off_to_on_sync_level",
+            "label": "Binding off to on sync level",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_clear_notifications_double_tap",
+            "label": "Disable config 2x tap to clear notifications",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_down_enabled",
+            "label": "Double tap down enabled",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_up_enabled",
+            "label": "Double tap up enabled",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "firmware_progress_led",
+            "label": "Firmware progress LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "increased_non_neutral_output",
+            "label": "Increased non-neutral output",
+            "kind": "choice",
+            "value": "Low",
+            "endpoint": 1
+          },
+          {
+            "key": "invert_switch",
+            "label": "Invert switch",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "leading_or_trailing_edge",
+            "label": "Dimming mode",
+            "kind": "choice",
+            "value": "LeadingEdge",
+            "endpoint": 1
+          },
+          {
+            "key": "led_scaling_mode",
+            "label": "LED scaling mode",
+            "kind": "choice",
+            "value": "VZM31SN",
+            "endpoint": 1
+          },
+          {
+            "key": "local_protection",
+            "label": "Local protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "one_led_mode",
+            "label": "Only 1 LED mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "output_mode",
+            "label": "Output mode",
+            "kind": "choice",
+            "value": "Dimmer",
+            "endpoint": 1
+          },
+          {
+            "key": "relay_click_in_on_off_mode",
+            "label": "Disable relay click in on off mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "smart_bulb_mode",
+            "label": "Smart bulb mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_type",
+            "label": "Switch type",
+            "kind": "choice",
+            "value": "Single Pole",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM32-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01030102"
+            },
+            "quirk": {
+              "name": "VZM32SN",
+              "builtin": null
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "light_on_presence_behavior",
+                "label": "Light on presence behavior",
+                "kind": "choice",
+                "value": "Disabled",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_sensitivity",
+                "label": "mmWave sensitivity",
+                "kind": "choice",
+                "value": "High",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_trigger",
+                "label": "mmWave target speed",
+                "kind": "choice",
+                "value": "Fast",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_room_size_preset",
+                "label": "mmWave room size preset",
+                "kind": "choice",
+                "value": "Custom",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_target_info_report",
+                "label": "mmWave target info report",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "remote_protection",
+                "label": "Remote protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Three Way AUX",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM32-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01030102"
+            },
+            "quirk": {
+              "name": "VZM32SN",
+              "builtin": null
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "light_on_presence_behavior",
+                "label": "Light on presence behavior",
+                "kind": "choice",
+                "value": "Disabled",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_sensitivity",
+                "label": "mmWave sensitivity",
+                "kind": "choice",
+                "value": "Medium",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_trigger",
+                "label": "mmWave target speed",
+                "kind": "choice",
+                "value": "Fast",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_room_size_preset",
+                "label": "mmWave room size preset",
+                "kind": "choice",
+                "value": "Custom",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_target_info_report",
+                "label": "mmWave target info report",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "remote_protection",
+                "label": "Remote protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Three Way AUX",
+                "endpoint": 1
+              }
+            ],
+            "count": 2
+          }
+        ],
+        "member_count": 5
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "0e58352ce297be7b",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Inovelli",
+        "model": "VZM31-SN",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01020304"
+        },
+        "quirk": {
+          "name": "VZM31SN",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "aux_switch_scenes",
+            "label": "Aux switch scenes",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "binding_off_to_on_sync_level",
+            "label": "Binding off to on sync level",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_clear_notifications_double_tap",
+            "label": "Disable config 2x tap to clear notifications",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_down_enabled",
+            "label": "Double tap down enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_up_enabled",
+            "label": "Double tap up enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "firmware_progress_led",
+            "label": "Firmware progress LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "increased_non_neutral_output",
+            "label": "Increased non-neutral output",
+            "kind": "choice",
+            "value": "Low",
+            "endpoint": 1
+          },
+          {
+            "key": "invert_switch",
+            "label": "Invert switch",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "leading_or_trailing_edge",
+            "label": "Dimming mode",
+            "kind": "choice",
+            "value": "LeadingEdge",
+            "endpoint": 1
+          },
+          {
+            "key": "led_scaling_mode",
+            "label": "LED scaling mode",
+            "kind": "choice",
+            "value": "VZM31SN",
+            "endpoint": 1
+          },
+          {
+            "key": "local_protection",
+            "label": "Local protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "one_led_mode",
+            "label": "Only 1 LED mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "output_mode",
+            "label": "Output mode",
+            "kind": "choice",
+            "value": "Dimmer",
+            "endpoint": 1
+          },
+          {
+            "key": "relay_click_in_on_off_mode",
+            "label": "Disable relay click in on off mode",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "smart_bulb_mode",
+            "label": "Smart bulb mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_type",
+            "label": "Switch type",
+            "kind": "choice",
+            "value": "Single Pole",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          }
+        ],
+        "member_count": 2
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "e7ab04f35aed9aa1",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Inovelli",
+        "model": "VZM31-SN",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01020304"
+        },
+        "quirk": {
+          "name": "VZM31SN",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "aux_switch_scenes",
+            "label": "Aux switch scenes",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "binding_off_to_on_sync_level",
+            "label": "Binding off to on sync level",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_clear_notifications_double_tap",
+            "label": "Disable config 2x tap to clear notifications",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_down_enabled",
+            "label": "Double tap down enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_up_enabled",
+            "label": "Double tap up enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "firmware_progress_led",
+            "label": "Firmware progress LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "increased_non_neutral_output",
+            "label": "Increased non-neutral output",
+            "kind": "choice",
+            "value": "Low",
+            "endpoint": 1
+          },
+          {
+            "key": "invert_switch",
+            "label": "Invert switch",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "leading_or_trailing_edge",
+            "label": "Dimming mode",
+            "kind": "choice",
+            "value": "LeadingEdge",
+            "endpoint": 1
+          },
+          {
+            "key": "led_scaling_mode",
+            "label": "LED scaling mode",
+            "kind": "choice",
+            "value": "VZM31SN",
+            "endpoint": 1
+          },
+          {
+            "key": "local_protection",
+            "label": "Local protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "one_led_mode",
+            "label": "Only 1 LED mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "output_mode",
+            "label": "Output mode",
+            "kind": "choice",
+            "value": "Dimmer",
+            "endpoint": 1
+          },
+          {
+            "key": "relay_click_in_on_off_mode",
+            "label": "Disable relay click in on off mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "smart_bulb_mode",
+            "label": "Smart bulb mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_type",
+            "label": "Switch type",
+            "kind": "choice",
+            "value": "Single Pole",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          }
+        ],
+        "member_count": 2
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "74288931b00e91ed",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Inovelli",
+        "model": "VZM31-SN",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01020304"
+        },
+        "quirk": {
+          "name": "VZM31SN",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "aux_switch_scenes",
+            "label": "Aux switch scenes",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "binding_off_to_on_sync_level",
+            "label": "Binding off to on sync level",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_clear_notifications_double_tap",
+            "label": "Disable config 2x tap to clear notifications",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_down_enabled",
+            "label": "Double tap down enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_up_enabled",
+            "label": "Double tap up enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "firmware_progress_led",
+            "label": "Firmware progress LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "increased_non_neutral_output",
+            "label": "Increased non-neutral output",
+            "kind": "choice",
+            "value": "Low",
+            "endpoint": 1
+          },
+          {
+            "key": "invert_switch",
+            "label": "Invert switch",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "leading_or_trailing_edge",
+            "label": "Dimming mode",
+            "kind": "choice",
+            "value": "TrailingEdge",
+            "endpoint": 1
+          },
+          {
+            "key": "led_scaling_mode",
+            "label": "LED scaling mode",
+            "kind": "choice",
+            "value": "VZM31SN",
+            "endpoint": 1
+          },
+          {
+            "key": "local_protection",
+            "label": "Local protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "one_led_mode",
+            "label": "Only 1 LED mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "output_mode",
+            "label": "Output mode",
+            "kind": "choice",
+            "value": "Dimmer",
+            "endpoint": 1
+          },
+          {
+            "key": "relay_click_in_on_off_mode",
+            "label": "Disable relay click in on off mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "smart_bulb_mode",
+            "label": "Smart bulb mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_type",
+            "label": "Switch type",
+            "kind": "choice",
+            "value": "Single Pole",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "TrailingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "OnOff",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          }
+        ],
+        "member_count": 2
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "b4786945d6ef81c9",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Inovelli",
+        "model": "VZM31-SN",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01020304"
+        },
+        "quirk": {
+          "name": "VZM31SN",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "aux_switch_scenes",
+            "label": "Aux switch scenes",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "binding_off_to_on_sync_level",
+            "label": "Binding off to on sync level",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_clear_notifications_double_tap",
+            "label": "Disable config 2x tap to clear notifications",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_down_enabled",
+            "label": "Double tap down enabled",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_up_enabled",
+            "label": "Double tap up enabled",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "firmware_progress_led",
+            "label": "Firmware progress LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "increased_non_neutral_output",
+            "label": "Increased non-neutral output",
+            "kind": "choice",
+            "value": "Low",
+            "endpoint": 1
+          },
+          {
+            "key": "invert_switch",
+            "label": "Invert switch",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "leading_or_trailing_edge",
+            "label": "Dimming mode",
+            "kind": "choice",
+            "value": "LeadingEdge",
+            "endpoint": 1
+          },
+          {
+            "key": "led_scaling_mode",
+            "label": "LED scaling mode",
+            "kind": "choice",
+            "value": "VZM31SN",
+            "endpoint": 1
+          },
+          {
+            "key": "local_protection",
+            "label": "Local protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "one_led_mode",
+            "label": "Only 1 LED mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "output_mode",
+            "label": "Output mode",
+            "kind": "choice",
+            "value": "OnOff",
+            "endpoint": 1
+          },
+          {
+            "key": "relay_click_in_on_off_mode",
+            "label": "Disable relay click in on off mode",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "smart_bulb_mode",
+            "label": "Smart bulb mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_type",
+            "label": "Switch type",
+            "kind": "choice",
+            "value": "Single Pole",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "TrailingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "OnOff",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          }
+        ],
+        "member_count": 2
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "49bbc3e302d0fb1a",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Inovelli",
+        "model": "VZM32-SN",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01030102"
+        },
+        "quirk": {
+          "name": "VZM32SN",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "aux_switch_scenes",
+            "label": "Aux switch scenes",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "binding_off_to_on_sync_level",
+            "label": "Binding off to on sync level",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_clear_notifications_double_tap",
+            "label": "Disable config 2x tap to clear notifications",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_down_enabled",
+            "label": "Double tap down enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_up_enabled",
+            "label": "Double tap up enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "firmware_progress_led",
+            "label": "Firmware progress LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "increased_non_neutral_output",
+            "label": "Increased non-neutral output",
+            "kind": "choice",
+            "value": "Low",
+            "endpoint": 1
+          },
+          {
+            "key": "invert_switch",
+            "label": "Invert switch",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "led_scaling_mode",
+            "label": "LED scaling mode",
+            "kind": "choice",
+            "value": "VZM31SN",
+            "endpoint": 1
+          },
+          {
+            "key": "light_on_presence_behavior",
+            "label": "Light on presence behavior",
+            "kind": "choice",
+            "value": "Disabled",
+            "endpoint": 1
+          },
+          {
+            "key": "local_protection",
+            "label": "Local protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_detect_sensitivity",
+            "label": "mmWave sensitivity",
+            "kind": "choice",
+            "value": "High",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_detect_trigger",
+            "label": "mmWave target speed",
+            "kind": "choice",
+            "value": "Fast",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_room_size_preset",
+            "label": "mmWave room size preset",
+            "kind": "choice",
+            "value": "Custom",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_target_info_report",
+            "label": "mmWave target info report",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "one_led_mode",
+            "label": "Only 1 LED mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "output_mode",
+            "label": "Output mode",
+            "kind": "choice",
+            "value": "Dimmer",
+            "endpoint": 1
+          },
+          {
+            "key": "remote_protection",
+            "label": "Remote protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "smart_bulb_mode",
+            "label": "Smart bulb mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_type",
+            "label": "Switch type",
+            "kind": "choice",
+            "value": "Three Way AUX",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM32-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01030102"
+            },
+            "quirk": {
+              "name": "VZM32SN",
+              "builtin": null
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "light_on_presence_behavior",
+                "label": "Light on presence behavior",
+                "kind": "choice",
+                "value": "Disabled",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_sensitivity",
+                "label": "mmWave sensitivity",
+                "kind": "choice",
+                "value": "High",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_trigger",
+                "label": "mmWave target speed",
+                "kind": "choice",
+                "value": "Fast",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_room_size_preset",
+                "label": "mmWave room size preset",
+                "kind": "choice",
+                "value": "Custom",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_target_info_report",
+                "label": "mmWave target info report",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "remote_protection",
+                "label": "Remote protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Three Way AUX",
+                "endpoint": 1
+              }
+            ],
+            "count": 4
+          }
+        ],
+        "member_count": 4
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "230e57e0b146ef1b",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Inovelli",
+        "model": "VZM32-SN",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01030102"
+        },
+        "quirk": {
+          "name": "VZM32SN",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "aux_switch_scenes",
+            "label": "Aux switch scenes",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "binding_off_to_on_sync_level",
+            "label": "Binding off to on sync level",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_clear_notifications_double_tap",
+            "label": "Disable config 2x tap to clear notifications",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_down_enabled",
+            "label": "Double tap down enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_up_enabled",
+            "label": "Double tap up enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "firmware_progress_led",
+            "label": "Firmware progress LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "increased_non_neutral_output",
+            "label": "Increased non-neutral output",
+            "kind": "choice",
+            "value": "Low",
+            "endpoint": 1
+          },
+          {
+            "key": "invert_switch",
+            "label": "Invert switch",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "led_scaling_mode",
+            "label": "LED scaling mode",
+            "kind": "choice",
+            "value": "VZM31SN",
+            "endpoint": 1
+          },
+          {
+            "key": "light_on_presence_behavior",
+            "label": "Light on presence behavior",
+            "kind": "choice",
+            "value": "Disabled",
+            "endpoint": 1
+          },
+          {
+            "key": "local_protection",
+            "label": "Local protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_detect_sensitivity",
+            "label": "mmWave sensitivity",
+            "kind": "choice",
+            "value": "High",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_detect_trigger",
+            "label": "mmWave target speed",
+            "kind": "choice",
+            "value": "Fast",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_room_size_preset",
+            "label": "mmWave room size preset",
+            "kind": "choice",
+            "value": "Custom",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_target_info_report",
+            "label": "mmWave target info report",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "one_led_mode",
+            "label": "Only 1 LED mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "output_mode",
+            "label": "Output mode",
+            "kind": "choice",
+            "value": "Dimmer",
+            "endpoint": 1
+          },
+          {
+            "key": "remote_protection",
+            "label": "Remote protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "smart_bulb_mode",
+            "label": "Smart bulb mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_type",
+            "label": "Switch type",
+            "kind": "choice",
+            "value": "Three Way AUX",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM32-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01030102"
+            },
+            "quirk": {
+              "name": "VZM32SN",
+              "builtin": null
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "light_on_presence_behavior",
+                "label": "Light on presence behavior",
+                "kind": "choice",
+                "value": "Disabled",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_sensitivity",
+                "label": "mmWave sensitivity",
+                "kind": "choice",
+                "value": "High",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_trigger",
+                "label": "mmWave target speed",
+                "kind": "choice",
+                "value": "Fast",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_room_size_preset",
+                "label": "mmWave room size preset",
+                "kind": "choice",
+                "value": "Custom",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_target_info_report",
+                "label": "mmWave target info report",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "remote_protection",
+                "label": "Remote protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Three Way AUX",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM32-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01030102"
+            },
+            "quirk": {
+              "name": "VZM32SN",
+              "builtin": null
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "light_on_presence_behavior",
+                "label": "Light on presence behavior",
+                "kind": "choice",
+                "value": "Disabled",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_sensitivity",
+                "label": "mmWave sensitivity",
+                "kind": "choice",
+                "value": "Medium",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_trigger",
+                "label": "mmWave target speed",
+                "kind": "choice",
+                "value": "Fast",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_room_size_preset",
+                "label": "mmWave room size preset",
+                "kind": "choice",
+                "value": "Custom",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_target_info_report",
+                "label": "mmWave target info report",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "remote_protection",
+                "label": "Remote protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Three Way AUX",
+                "endpoint": 1
+              }
+            ],
+            "count": 2
+          }
+        ],
+        "member_count": 5
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "cb641ba808e1bfec",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Inovelli",
+        "model": "VZM32-SN",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01030102"
+        },
+        "quirk": {
+          "name": "VZM32SN",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "aux_switch_scenes",
+            "label": "Aux switch scenes",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "binding_off_to_on_sync_level",
+            "label": "Binding off to on sync level",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_clear_notifications_double_tap",
+            "label": "Disable config 2x tap to clear notifications",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_down_enabled",
+            "label": "Double tap down enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_up_enabled",
+            "label": "Double tap up enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "firmware_progress_led",
+            "label": "Firmware progress LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "increased_non_neutral_output",
+            "label": "Increased non-neutral output",
+            "kind": "choice",
+            "value": "Low",
+            "endpoint": 1
+          },
+          {
+            "key": "invert_switch",
+            "label": "Invert switch",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "led_scaling_mode",
+            "label": "LED scaling mode",
+            "kind": "choice",
+            "value": "VZM31SN",
+            "endpoint": 1
+          },
+          {
+            "key": "light_on_presence_behavior",
+            "label": "Light on presence behavior",
+            "kind": "choice",
+            "value": "Disabled",
+            "endpoint": 1
+          },
+          {
+            "key": "local_protection",
+            "label": "Local protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_detect_sensitivity",
+            "label": "mmWave sensitivity",
+            "kind": "choice",
+            "value": "High",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_detect_trigger",
+            "label": "mmWave target speed",
+            "kind": "choice",
+            "value": "Fast",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_room_size_preset",
+            "label": "mmWave room size preset",
+            "kind": "choice",
+            "value": "Custom",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_target_info_report",
+            "label": "mmWave target info report",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "one_led_mode",
+            "label": "Only 1 LED mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "output_mode",
+            "label": "Output mode",
+            "kind": "choice",
+            "value": "Dimmer",
+            "endpoint": 1
+          },
+          {
+            "key": "remote_protection",
+            "label": "Remote protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "smart_bulb_mode",
+            "label": "Smart bulb mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_type",
+            "label": "Switch type",
+            "kind": "choice",
+            "value": "Three Way AUX",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM32-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01030102"
+            },
+            "quirk": {
+              "name": "VZM32SN",
+              "builtin": null
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "light_on_presence_behavior",
+                "label": "Light on presence behavior",
+                "kind": "choice",
+                "value": "Disabled",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_sensitivity",
+                "label": "mmWave sensitivity",
+                "kind": "choice",
+                "value": "High",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_trigger",
+                "label": "mmWave target speed",
+                "kind": "choice",
+                "value": "Fast",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_room_size_preset",
+                "label": "mmWave room size preset",
+                "kind": "choice",
+                "value": "Custom",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_target_info_report",
+                "label": "mmWave target info report",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "remote_protection",
+                "label": "Remote protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Three Way AUX",
+                "endpoint": 1
+              }
+            ],
+            "count": 4
+          }
+        ],
+        "member_count": 4
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "93e80e722c9da274",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Inovelli",
+        "model": "VZM32-SN",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01030102"
+        },
+        "quirk": {
+          "name": "VZM32SN",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "aux_switch_scenes",
+            "label": "Aux switch scenes",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "binding_off_to_on_sync_level",
+            "label": "Binding off to on sync level",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_clear_notifications_double_tap",
+            "label": "Disable config 2x tap to clear notifications",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_down_enabled",
+            "label": "Double tap down enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_up_enabled",
+            "label": "Double tap up enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "firmware_progress_led",
+            "label": "Firmware progress LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "increased_non_neutral_output",
+            "label": "Increased non-neutral output",
+            "kind": "choice",
+            "value": "Low",
+            "endpoint": 1
+          },
+          {
+            "key": "invert_switch",
+            "label": "Invert switch",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "led_scaling_mode",
+            "label": "LED scaling mode",
+            "kind": "choice",
+            "value": "VZM31SN",
+            "endpoint": 1
+          },
+          {
+            "key": "light_on_presence_behavior",
+            "label": "Light on presence behavior",
+            "kind": "choice",
+            "value": "Disabled",
+            "endpoint": 1
+          },
+          {
+            "key": "local_protection",
+            "label": "Local protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_detect_sensitivity",
+            "label": "mmWave sensitivity",
+            "kind": "choice",
+            "value": "Medium",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_detect_trigger",
+            "label": "mmWave target speed",
+            "kind": "choice",
+            "value": "Fast",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_room_size_preset",
+            "label": "mmWave room size preset",
+            "kind": "choice",
+            "value": "Custom",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_target_info_report",
+            "label": "mmWave target info report",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "one_led_mode",
+            "label": "Only 1 LED mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "output_mode",
+            "label": "Output mode",
+            "kind": "choice",
+            "value": "Dimmer",
+            "endpoint": 1
+          },
+          {
+            "key": "remote_protection",
+            "label": "Remote protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "smart_bulb_mode",
+            "label": "Smart bulb mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_type",
+            "label": "Switch type",
+            "kind": "choice",
+            "value": "Three Way AUX",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM31-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01020304"
+            },
+            "quirk": {
+              "name": "VZM31SN",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "leading_or_trailing_edge",
+                "label": "Dimming mode",
+                "kind": "choice",
+                "value": "LeadingEdge",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "relay_click_in_on_off_mode",
+                "label": "Disable relay click in on off mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Single Pole",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM32-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01030102"
+            },
+            "quirk": {
+              "name": "VZM32SN",
+              "builtin": null
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "light_on_presence_behavior",
+                "label": "Light on presence behavior",
+                "kind": "choice",
+                "value": "Disabled",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_sensitivity",
+                "label": "mmWave sensitivity",
+                "kind": "choice",
+                "value": "High",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_trigger",
+                "label": "mmWave target speed",
+                "kind": "choice",
+                "value": "Fast",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_room_size_preset",
+                "label": "mmWave room size preset",
+                "kind": "choice",
+                "value": "Custom",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_target_info_report",
+                "label": "mmWave target info report",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "remote_protection",
+                "label": "Remote protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Three Way AUX",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          },
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM32-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01030102"
+            },
+            "quirk": {
+              "name": "VZM32SN",
+              "builtin": null
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "light_on_presence_behavior",
+                "label": "Light on presence behavior",
+                "kind": "choice",
+                "value": "Disabled",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_sensitivity",
+                "label": "mmWave sensitivity",
+                "kind": "choice",
+                "value": "Medium",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_trigger",
+                "label": "mmWave target speed",
+                "kind": "choice",
+                "value": "Fast",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_room_size_preset",
+                "label": "mmWave room size preset",
+                "kind": "choice",
+                "value": "Custom",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_target_info_report",
+                "label": "mmWave target info report",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "remote_protection",
+                "label": "Remote protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Three Way AUX",
+                "endpoint": 1
+              }
+            ],
+            "count": 2
+          }
+        ],
+        "member_count": 5
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "020272aca92db07a",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Inovelli",
+        "model": "VZM32-SN",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01030102"
+        },
+        "quirk": {
+          "name": "VZM32SN",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "aux_switch_scenes",
+            "label": "Aux switch scenes",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "binding_off_to_on_sync_level",
+            "label": "Binding off to on sync level",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "disable_clear_notifications_double_tap",
+            "label": "Disable config 2x tap to clear notifications",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_down_enabled",
+            "label": "Double tap down enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "double_tap_up_enabled",
+            "label": "Double tap up enabled",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "firmware_progress_led",
+            "label": "Firmware progress LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "increased_non_neutral_output",
+            "label": "Increased non-neutral output",
+            "kind": "choice",
+            "value": "Low",
+            "endpoint": 1
+          },
+          {
+            "key": "invert_switch",
+            "label": "Invert switch",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "led_scaling_mode",
+            "label": "LED scaling mode",
+            "kind": "choice",
+            "value": "VZM31SN",
+            "endpoint": 1
+          },
+          {
+            "key": "light_on_presence_behavior",
+            "label": "Light on presence behavior",
+            "kind": "choice",
+            "value": "Disabled",
+            "endpoint": 1
+          },
+          {
+            "key": "local_protection",
+            "label": "Local protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_detect_sensitivity",
+            "label": "mmWave sensitivity",
+            "kind": "choice",
+            "value": "High",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_detect_trigger",
+            "label": "mmWave target speed",
+            "kind": "choice",
+            "value": "Fast",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_room_size_preset",
+            "label": "mmWave room size preset",
+            "kind": "choice",
+            "value": "Custom",
+            "endpoint": 1
+          },
+          {
+            "key": "mmwave_target_info_report",
+            "label": "mmWave target info report",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "one_led_mode",
+            "label": "Only 1 LED mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "output_mode",
+            "label": "Output mode",
+            "kind": "choice",
+            "value": "Dimmer",
+            "endpoint": 1
+          },
+          {
+            "key": "remote_protection",
+            "label": "Remote protection",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "smart_bulb_mode",
+            "label": "Smart bulb mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_type",
+            "label": "Switch type",
+            "kind": "choice",
+            "value": "Three Way AUX",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Inovelli",
+            "model": "VZM32-SN",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01030102"
+            },
+            "quirk": {
+              "name": "VZM32SN",
+              "builtin": null
+            },
+            "settings": [
+              {
+                "key": "aux_switch_scenes",
+                "label": "Aux switch scenes",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "binding_off_to_on_sync_level",
+                "label": "Binding off to on sync level",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "disable_clear_notifications_double_tap",
+                "label": "Disable config 2x tap to clear notifications",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_down_enabled",
+                "label": "Double tap down enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "double_tap_up_enabled",
+                "label": "Double tap up enabled",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "firmware_progress_led",
+                "label": "Firmware progress LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "increased_non_neutral_output",
+                "label": "Increased non-neutral output",
+                "kind": "choice",
+                "value": "Low",
+                "endpoint": 1
+              },
+              {
+                "key": "invert_switch",
+                "label": "Invert switch",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "led_scaling_mode",
+                "label": "LED scaling mode",
+                "kind": "choice",
+                "value": "VZM31SN",
+                "endpoint": 1
+              },
+              {
+                "key": "light_on_presence_behavior",
+                "label": "Light on presence behavior",
+                "kind": "choice",
+                "value": "Disabled",
+                "endpoint": 1
+              },
+              {
+                "key": "local_protection",
+                "label": "Local protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_sensitivity",
+                "label": "mmWave sensitivity",
+                "kind": "choice",
+                "value": "High",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_detect_trigger",
+                "label": "mmWave target speed",
+                "kind": "choice",
+                "value": "Fast",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_room_size_preset",
+                "label": "mmWave room size preset",
+                "kind": "choice",
+                "value": "Custom",
+                "endpoint": 1
+              },
+              {
+                "key": "mmwave_target_info_report",
+                "label": "mmWave target info report",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "one_led_mode",
+                "label": "Only 1 LED mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "output_mode",
+                "label": "Output mode",
+                "kind": "choice",
+                "value": "Dimmer",
+                "endpoint": 1
+              },
+              {
+                "key": "remote_protection",
+                "label": "Remote protection",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "smart_bulb_mode",
+                "label": "Smart bulb mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "switch_type",
+                "label": "Switch type",
+                "kind": "choice",
+                "value": "Three Way AUX",
+                "endpoint": 1
+              }
+            ],
+            "count": 4
+          }
+        ],
+        "member_count": 4
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    }
+  ],
+  "provenance": {
+    "source_issue": 902,
+    "submitted_at": "2026-12-12T17:53:12Z"
+  }
+}
