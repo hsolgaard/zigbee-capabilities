@@ -11087,7 +11087,15 @@
   {
     "manufacturer_slug": "tze200-a8sdabtg",
     "model_slug": "ts0601",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Tuya_ZG-227ZL.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZE200_a8sdabtg",
+      "checked_model": "TS0601"
+    },
     "endpoint": 1,
     "firmware": "0122052017",
     "scan_count": 1,
