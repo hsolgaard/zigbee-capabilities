@@ -106,6 +106,15 @@ this device support."
 zha-bindings-manager's "Share this scan" feature), it will generate a
 pre-filled GitHub issue with your scan data for you to review and submit.
 
+**Compressed submissions.** A link can only pre-fill a few thousand
+characters, so when the plain JSON is too long, the tools (ZHA Bindings
+Manager, Zigbee Network Manager and the Zigbee Capabilities Scanner 1.19.0+)
+send it as a ` ```zcd-deflate ` block instead: the same compact JSON,
+raw-DEFLATE compressed and base64url encoded. The issue also carries a
+plain-text summary above the block, the import workflow posts the unpacked
+JSON on the issue, and [zigbee.solgaard.uk/check.html](https://zigbee.solgaard.uk/check.html)
+unpacks a block in your browser. A plain ` ```json ` block still works.
+
 **Manually:** open a new issue labeled `device-submission` with your
 manufacturer, model, firmware version, and the cluster/command/attribute
 data you've confirmed.

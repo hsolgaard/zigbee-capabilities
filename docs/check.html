@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Check a compressed submission - Zigbee Capabilities</title>
+<meta name="description" content="See exactly what a compressed Zigbee Capabilities submission contains. It's decoded in your browser and sent nowhere.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=2026.12.10c">
+<script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a></p>
+    <h1>Check a compressed submission</h1>
+    <p class="tagline">Big submissions are sent to GitHub compressed, so they fit in a link. Paste one here to see exactly what it contains.</p>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="find.html">Find the right device</a>
+      <a href="devices.html">Explore devices</a>
+      <a href="works-together.html">Works together</a>
+      <a href="insights.html">Real-world insights</a>
+      <a href="manufacturers.html">For manufacturers</a>
+      <a href="contribute.html">Contribute</a>
+      <a href="guide.html">Guide</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap about">
+  <section>
+    <p>Paste the block that starts with <code>```zcd-deflate</code>, or the whole text of the GitHub issue. It's unpacked here, in your browser: <strong>nothing you paste is sent anywhere.</strong></p>
+    <textarea id="check-input" class="check-box" rows="6" spellcheck="false" placeholder="```zcd-deflate&#10;zdpNT9swGAfw7-JzVs…&#10;```"></textarea>
+    <p><button class="btn" id="check-run" type="button">Show what it contains</button></p>
+    <p id="check-error" class="hint check-error" hidden></p>
+  </section>
+  <section id="check-result" hidden>
+    <h2>What it contains</h2>
+    <p class="hint">This is exactly the data in the block, unpacked. It's the same JSON the card showed under <em>Show full data</em> before it was shared, and what the database imports.</p>
+    <pre id="check-output" class="check-box check-output"></pre>
+    <p><button class="btn btn-copy" id="check-copy" type="button">Copy</button></p>
+  </section>
+  <section>
+    <h2>Why compress?</h2>
+    <p>The card opens a GitHub issue with the submission already filled in, so you only have to press <em>Submit new issue</em>. GitHub only accepts a few thousand characters that way, and a scan of a device with many endpoints, or a network report for a big network, is often longer. Compressed, it nearly always fits, so there's nothing to copy and paste. <a href="contribute.html#privacy">What is and isn't shared</a>.</p>
+  </section>
+</main>
+
+<style>
+.check-box { width: 100%; box-sizing: border-box; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.8em;
+  border: 1px solid var(--border, #ccc); border-radius: 6px; padding: 8px; background: var(--card-bg, #fff); color: inherit; }
+.check-output { max-height: 60vh; overflow: auto; white-space: pre-wrap; word-break: break-word; }
+.check-error { color: #a33; }
+</style>
+<script>
+(() => {
+  const $ = (id) => document.getElementById(id);
+  const show = (msg) => { $("check-error").textContent = msg; $("check-error").hidden = !msg; };
+  async function unpack(text) {
+    const block = text.match(/```zcd-deflate\s*([A-Za-z0-9_\-+\/=\s]*?)```/);
+    const raw = (block ? block[1] : text).replace(/\s+/g, "");
+    if (!raw) throw new Error("Paste a compressed block first.");
+    if (!/^[A-Za-z0-9_\-+\/=]+$/.test(raw)) throw new Error("That doesn't look like a compressed block. It should be letters, numbers, - and _ only.");
+    if (typeof DecompressionStream === "undefined") throw new Error("This browser can't unpack it. Try a recent Chrome, Edge, Firefox or Safari.");
+    const bin = atob(raw.replace(/-/g, "+").replace(/_/g, "/"));
+    const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
+    const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+    return await new Response(stream).text();
+  }
+  $("check-run").addEventListener("click", async () => {
+    show("");
+    $("check-result").hidden = true;
+    try {
+      const text = await unpack($("check-input").value);
+      let pretty = text;
+      try { pretty = JSON.stringify(JSON.parse(text), null, 2); } catch (e) { /* show as it is */ }
+      $("check-output").textContent = pretty;
+      $("check-result").hidden = false;
+    } catch (e) {
+      show(e && e.message && !/^(Failed|The )/.test(e.message) ? e.message : "This block couldn't be unpacked. Make sure you copied all of it.");
+    }
+  });
+  $("check-copy").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText($("check-output").textContent); $("check-copy").textContent = "Copied ✓"; }
+    catch (e) { $("check-copy").textContent = "Select the text and copy it"; }
+    setTimeout(() => ($("check-copy").textContent = "Copy"), 2500);
+  });
+})();
+</script>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="small">Release 2026.12.10c</p>
+    <p class="footer-links"><a href="guide.html">Guide</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
+    <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
+    <p>Data is community-submitted and openly licensed - see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository for the full dataset, schema, and license.</p>
+    <p>Coverage is limited to devices someone has scanned and shared. An empty result usually means nobody has shared evidence yet; where a device was tested and something didn't work, the site says so.</p>
+    <p>Not affiliated with the Connectivity Standards Alliance (Zigbee), Home Assistant, or any device manufacturer.</p>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -27,7 +27,9 @@ name: Ingest device submission
 # disagree on whether a command is present, that command is flagged
 # conflicting instead of silently picking one answer.
 #
-# Parses the JSON out of the issue body, merges it into the data file, and
+# Parses the JSON out of the issue body (a plain ```json block, or the
+# compressed ```zcd-deflate block from 1.19.0 cards), merges it into the
+# data file, and
 # opens a PR for review — it never commits straight to main. Submissions
 # come from anyone who can open an issue on a public repo, so a human still
 # has to look at the diff and click merge; this just removes every bit of
@@ -87,9 +89,14 @@ jobs:
             const title = issue.title || "";
             const body = issue.body || "";
 
+            // Plain ```json, or the ```zcd-deflate block the cards send when
+            // the plain JSON is too long for a link (1.19.0+). Both unpack
+            // to the same JSON text; see .github/scripts/encoded-payload.cjs.
+            const payloadLib = require(path.join(process.env.GITHUB_WORKSPACE, ".github", "scripts", "encoded-payload.cjs"));
+
             // An edit only counts when it adds the JSON that was missing.
             if (context.payload.action === "edited") {
-              const hasJson = (t) => /```json\s*[\s\S]*?```/.test(t || "");
+              const hasJson = (t) => payloadLib.hasPayload(t);
               const before = context.payload.changes && context.payload.changes.body ? context.payload.changes.body.from : null;
               if (issue.state !== "open" || before === null || hasJson(before) || !hasJson(body)) {
                 core.info("Edit doesn't add a missing JSON block, so there's nothing to do.");
@@ -109,7 +116,18 @@ jobs:
             // as a genuine attempt regardless of title.
             const looksLikeSubmission =
               title.startsWith("[Device Submission]") || title.startsWith("[Device Answers]") || title.startsWith("[Network Report]") || title.startsWith("[Binding Report]");
-            const match = body.match(/```json\s*([\s\S]*?)```/);
+            let payload = null;
+            try {
+              payload = payloadLib.findPayload(body);
+            } catch (e) {
+              await github.rest.issues.createComment({
+                ...context.repo,
+                issue_number: issue.number,
+                body: `The data in this issue couldn't be read (${e.message}), so nothing was imported. Please share it again from the card.`,
+              });
+              return;
+            }
+            const match = payload ? [null, payload.json] : null;
 
             // Device answers (questions.json): from ZHA Bindings Manager as a
             // json block, or from the issue form as ### sections. Checking
@@ -145,6 +163,15 @@ jobs:
                 body: `The JSON in this issue didn't parse (${e.message}), so nothing was imported.`,
               });
               return;
+            }
+
+            // A compressed submission isn't readable on GitHub, so show what
+            // it contains, unpacked, once per issue.
+            if (payload && payload.encoded) {
+              const existing = await github.paginate(github.rest.issues.listComments, { ...context.repo, issue_number: issue.number, per_page: 100 });
+              if (!existing.some((c) => (c.body || "").includes(payloadLib.DECODED_MARKER))) {
+                await github.rest.issues.createComment({ ...context.repo, issue_number: issue.number, body: payloadLib.decodedComment(match[1]) });
+              }
             }
 
             // Same sanitizing the README's naming convention describes —
