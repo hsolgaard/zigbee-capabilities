@@ -1,0 +1,234 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "_TZ3000_wzmuk9ai",
+      "model": "TS011F",
+      "identity": {
+        "sw_build_id": "500+TZSKT11XH101",
+        "hw_version": 2,
+        "date_code": "20210625",
+        "registry_firmware": "500+TZSKT11XH101"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "profile": "0x0104",
+            "device_type": "0x0051",
+            "in_clusters": [
+              "0x0000",
+              "0x0006",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0xe001",
+              "0x0b04",
+              "0x0702"
+            ],
+            "out_clusters": []
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "Basic",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 3,
+                  "name": "hw_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 6,
+                  "name": "date_code",
+                  "access": "READ"
+                },
+                {
+                  "id": 16384,
+                  "name": "sw_build_id",
+                  "access": "READ"
+                }
+              ]
+            },
+            "0x0006": {
+              "name": "On/Off",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x0003": {
+              "name": "Identify",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x0004": {
+              "name": "Groups",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x0005": {
+              "name": "Scenes",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0xe001": {
+              "name": "manuSpecificTuya3",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x0b04": {
+              "name": "Electrical Measurement",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            },
+            "0x0702": {
+              "name": "Metering",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": []
+            }
+          }
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-12T13:18:12.849Z",
+        "card_version": "1.15.0",
+        "source_issue": 892
+      },
+      "installation_id": "de989a40c6f63576",
+      "environment": {
+        "system": "zigbee2mqtt",
+        "ha_version": "2026.12.2",
+        "radio_type": "ZStack3x0",
+        "coordinator": {
+          "manufacturer": "",
+          "model": "1",
+          "firmware": "20250321"
+        },
+        "card_version": "1.15.0"
+      },
+      "device": {
+        "role": "router",
+        "power_source": "mains",
+        "manufacturer_code": 4660,
+        "quirk": null
+      },
+      "observed": {
+        "bindings": {
+          "count": 0,
+          "to": {
+            "device": 0,
+            "group": 0,
+            "coordinator": 0
+          },
+          "clusters": {},
+          "target_models": []
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "1|500+TZSKT11XH101": {
+      "endpoint": 1,
+      "firmware": "500+TZSKT11XH101",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-12T13:18:12.849Z",
+      "manufacturer": "_TZ3000_wzmuk9ai",
+      "model": "TS011F",
+      "in_clusters": [
+        "0x0000",
+        "0x0006",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0xe001",
+        "0x0b04",
+        "0x0702"
+      ],
+      "out_clusters": [],
+      "clusters": {
+        "0x0000": {
+          "name": "Basic",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 3,
+              "name": "hw_version",
+              "access": "READ"
+            },
+            {
+              "id": 6,
+              "name": "date_code",
+              "access": "READ"
+            },
+            {
+              "id": 16384,
+              "name": "sw_build_id",
+              "access": "READ"
+            }
+          ]
+        },
+        "0x0006": {
+          "name": "On/Off",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0x0003": {
+          "name": "Identify",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0x0004": {
+          "name": "Groups",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0x0005": {
+          "name": "Scenes",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0xe001": {
+          "name": "manuSpecificTuya3",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0x0b04": {
+          "name": "Electrical Measurement",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        },
+        "0x0702": {
+          "name": "Metering",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": []
+        }
+      }
+    }
+  }
+}
