@@ -123344,6 +123344,127 @@
     "homes": 0
   },
   {
+    "manufacturer_slug": "zbeacon",
+    "model_slug": "ts0505",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "z.1.0",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-12T12:58:00.365Z",
+    "manufacturer": "zbeacon",
+    "model": "TS0505",
+    "in_clusters": [
+      "0x0000",
+      "0x0006",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x1000",
+      "0x0008",
+      "0x0300",
+      "0x000a",
+      "0xe001",
+      "0xe000",
+      "0x0702",
+      "0x0b04"
+    ],
+    "out_clusters": [],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 3,
+            "name": "hw_version",
+            "access": "READ"
+          },
+          {
+            "id": 16384,
+            "name": "sw_build_id",
+            "access": "READ"
+          }
+        ]
+      },
+      "0x0006": {
+        "name": "On/Off",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0003": {
+        "name": "Identify",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0004": {
+        "name": "Groups",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0005": {
+        "name": "Scenes",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x1000": {
+        "name": "LightLink",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0008": {
+        "name": "Level control",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0300": {
+        "name": "Color Control",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x000a": {
+        "name": "Time",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0xe001": {
+        "name": "0xe001",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0xe000": {
+        "name": "0xe000",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0702": {
+        "name": "Metering",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0b04": {
+        "name": "Electrical Measurement",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      }
+    },
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "zunzunbee",
     "model_slug": "sswz8t",
     "references": {
