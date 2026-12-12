@@ -249,6 +249,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE204_mhxn2jso|TS0601": {
+      "searched_at": "2026-12-12",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE204_ogkdpgy2|TS0601": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1725,7 +1730,11 @@
     "https://itead.cc/product/sonoff-ip65-zigbee-lcd-smart-temperature-humidity-sensor-snzb-02wd/": {
       "title": "SONOFF IP65 Zigbee LCD Smart Temperature Humidity Sensor - SNZB-02WD",
       "shop": true
+    },
+    "https://itead.cc/product/sonoff-snzb-04-zigbee-wireless-door-window-sensor/": {
+      "title": "SONOFF SNZB-04 &#8211; Zigbee Wireless door/window sensor",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-12T13:04:25.563Z"
+  "generated_at": "2026-12-12T13:05:05.650Z"
 }
