@@ -181,6 +181,133 @@
       }
     }
   },
+  "ikea-of-sweden/jetstrom-40100": {
+    "manufacturer": "IKEA of Sweden",
+    "model": "JETSTROM 40100",
+    "controlled_by": {
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "0x02040008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {
+          "start_up_on_off": {
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "quirks": {
+              "none": 1
+            },
+            "values": {
+              "On": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          }
+        },
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "ikea-of-sweden/vallhorn-wireless-motion-sensor": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "VALLHORN Wireless Motion Sensor",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-12T13:35:52Z"
+      }
+    }
+  },
   "ikea-of-sweden/remote-control-n2": {
     "manufacturer": "IKEA of Sweden",
     "model": "Remote Control N2",
@@ -509,26 +636,26 @@
     },
     "direct_binding": {
       "counts": {
-        "works": 6
+        "works": 7
       },
       "by_firmware": {
         "0x01000057": {
-          "works": 6
+          "works": 7
         }
       },
       "by_clusters": {
         "0x0006": {
           "counts": {
-            "works": 6
+            "works": 7
           },
           "by_firmware": {
             "0x01000057": {
-              "works": 6
+              "works": 7
             }
           }
         }
       },
-      "last_reported": "2026-12-10T23:14:27Z",
+      "last_reported": "2026-12-12T13:35:52Z",
       "homes": 0
     },
     "binding": {
@@ -588,51 +715,51 @@
         "last_reported": "2026-11-01T20:57:23.510Z"
       },
       "direct": {
-        "accepted": 6,
+        "accepted": 7,
         "refused": 0,
         "works": {
-          "yes": 6,
+          "yes": 7,
           "some": 0,
           "no": 0,
           "not_sure": 0
         },
         "seen": {
-          "presses": 21,
-          "followed": 9,
+          "presses": 24,
+          "followed": 12,
           "missed": 1
         },
-        "reports": 6,
-        "homes": 1,
+        "reports": 7,
+        "homes": 2,
         "by_firmware": {
           "0x01000057": {
-            "accepted": 6,
+            "accepted": 7,
             "refused": 0,
             "works": {
-              "yes": 6,
+              "yes": 7,
               "some": 0,
               "no": 0,
               "not_sure": 0
             },
             "seen": {
-              "presses": 21,
-              "followed": 9,
+              "presses": 24,
+              "followed": 12,
               "missed": 1
             }
           }
         },
         "by_clusters": {
           "0x0006": {
-            "accepted": 6,
+            "accepted": 7,
             "refused": 0,
             "works": {
-              "yes": 6,
+              "yes": 7,
               "some": 0,
               "no": 0,
               "not_sure": 0
             },
             "seen": {
-              "presses": 21,
-              "followed": 9,
+              "presses": 24,
+              "followed": 12,
               "missed": 1
             }
           }
@@ -641,21 +768,21 @@
         "by_quirk": {
           "twobtnremote": {
             "builtin": true,
-            "accepted": 4,
+            "accepted": 5,
             "refused": 0,
             "works": {
-              "yes": 4,
+              "yes": 5,
               "some": 0,
               "no": 0,
               "not_sure": 0
             },
             "seen": {
-              "presses": 0,
-              "followed": 0,
+              "presses": 3,
+              "followed": 3,
               "missed": 0
             },
-            "reports": 4,
-            "homes": 1
+            "reports": 5,
+            "homes": 2
           }
         },
         "partners": {
@@ -676,9 +803,27 @@
               "followed": 9,
               "missed": 1
             }
+          },
+          "ikea-of-sweden/tretakt-smart-plug": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRETAKT Smart plug",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 3,
+              "followed": 3,
+              "missed": 0
+            }
           }
         },
-        "last_reported": "2026-12-10T23:14:27Z"
+        "last_reported": "2026-12-12T13:35:52Z"
       }
     }
   },
@@ -2174,6 +2319,269 @@
     "model": "TRETAKT Smart plug",
     "controlled_by": {
       "direct": {
+        "accepted": 3,
+        "refused": 0,
+        "works": {
+          "yes": 3,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 3,
+          "followed": 3,
+          "missed": 0
+        },
+        "reports": 3,
+        "homes": 2,
+        "by_firmware": {
+          "0x02040004": {
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 3,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 3,
+              "followed": 3,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 3,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 3,
+              "followed": 3,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {
+          "child_lock": {
+            "label": "Child lock",
+            "kind": "on_off",
+            "quirks": {
+              "plug_g2": 3
+            },
+            "values": {
+              "off": {
+                "accepted": 3,
+                "refused": 0,
+                "works": {
+                  "yes": 3,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 3,
+                  "followed": 3,
+                  "missed": 0
+                },
+                "reports": 3,
+                "homes": 2
+              }
+            },
+            "per_endpoint": true
+          },
+          "disable_led": {
+            "label": "Disable LED",
+            "kind": "on_off",
+            "quirks": {
+              "plug_g2": 3
+            },
+            "values": {
+              "on": {
+                "accepted": 2,
+                "refused": 0,
+                "works": {
+                  "yes": 2,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 2,
+                "homes": 1
+              },
+              "off": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 3,
+                  "followed": 3,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          },
+          "start_up_on_off": {
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "quirks": {
+              "plug_g2": 3
+            },
+            "values": {
+              "Off": {
+                "accepted": 2,
+                "refused": 0,
+                "works": {
+                  "yes": 2,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 2,
+                "homes": 1
+              },
+              "Toggle": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 3,
+                  "followed": 3,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          }
+        },
+        "by_quirk": {
+          "plug_g2": {
+            "builtin": true,
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 3,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 3,
+              "followed": 3,
+              "missed": 0
+            },
+            "reports": 3,
+            "homes": 2
+          }
+        },
+        "partners": {
+          "ikea-of-sweden/tradfri-on-off-switch": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRADFRI on/off switch",
+            "reports": 2,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "ikea-of-sweden/rodret-wireless-dimmer": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "RODRET wireless dimmer",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 3,
+              "followed": 3,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-12T13:35:52Z"
+      }
+    }
+  },
+  "ikea-of-sweden/vallhorn-wireless-motion-sensor": {
+    "manufacturer": "IKEA of Sweden",
+    "model": "VALLHORN Wireless Motion Sensor",
+    "direct_binding": {
+      "counts": {
+        "works": 2
+      },
+      "by_firmware": {
+        "0x01000064": {
+          "works": 2
+        }
+      },
+      "by_clusters": {
+        "0x0006": {
+          "counts": {
+            "works": 2
+          },
+          "by_firmware": {
+            "0x01000064": {
+              "works": 2
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-12T13:35:52Z",
+      "homes": 1,
+      "older": {
+        "counts": {
+          "works": 1
+        },
+        "homes": 1
+      }
+    },
+    "binding": {
+      "direct": {
         "accepted": 2,
         "refused": 0,
         "works": {
@@ -2190,7 +2598,7 @@
         "reports": 2,
         "homes": 1,
         "by_firmware": {
-          "0x02040004": {
+          "0x01000064": {
             "accepted": 2,
             "refused": 0,
             "works": {
@@ -2224,18 +2632,18 @@
           }
         },
         "by_setting": {
-          "child_lock": {
-            "label": "Child lock",
+          "on_only_when_dark": {
+            "label": "On only when dark",
             "kind": "on_off",
             "quirks": {
-              "plug_g2": 2
+              "vallhorn": 1
             },
             "values": {
               "off": {
-                "accepted": 2,
+                "accepted": 1,
                 "refused": 0,
                 "works": {
-                  "yes": 2,
+                  "yes": 1,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -2245,61 +2653,7 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 2,
-                "homes": 1
-              }
-            },
-            "per_endpoint": true
-          },
-          "disable_led": {
-            "label": "Disable LED",
-            "kind": "on_off",
-            "quirks": {
-              "plug_g2": 2
-            },
-            "values": {
-              "on": {
-                "accepted": 2,
-                "refused": 0,
-                "works": {
-                  "yes": 2,
-                  "some": 0,
-                  "no": 0,
-                  "not_sure": 0
-                },
-                "seen": {
-                  "presses": 0,
-                  "followed": 0,
-                  "missed": 0
-                },
-                "reports": 2,
-                "homes": 1
-              }
-            },
-            "per_endpoint": true
-          },
-          "start_up_on_off": {
-            "label": "Power-on behavior",
-            "kind": "choice",
-            "quirks": {
-              "plug_g2": 2
-            },
-            "values": {
-              "Off": {
-                "accepted": 2,
-                "refused": 0,
-                "works": {
-                  "yes": 2,
-                  "some": 0,
-                  "no": 0,
-                  "not_sure": 0
-                },
-                "seen": {
-                  "presses": 0,
-                  "followed": 0,
-                  "missed": 0
-                },
-                "reports": 2,
+                "reports": 1,
                 "homes": 1
               }
             },
@@ -2307,12 +2661,12 @@
           }
         },
         "by_quirk": {
-          "plug_g2": {
+          "vallhorn": {
             "builtin": true,
-            "accepted": 2,
+            "accepted": 1,
             "refused": 0,
             "works": {
-              "yes": 2,
+              "yes": 1,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2322,86 +2676,15 @@
               "followed": 0,
               "missed": 0
             },
-            "reports": 2,
+            "reports": 1,
             "homes": 1
           }
         },
         "partners": {
-          "ikea-of-sweden/tradfri-on-off-switch": {
+          "ikea-of-sweden/jetstrom-40100": {
             "manufacturer": "IKEA of Sweden",
-            "model": "TRADFRI on/off switch",
-            "reports": 2,
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "last_reported": "2026-12-10T19:51:14Z"
-      }
-    }
-  },
-  "ikea-of-sweden/vallhorn-wireless-motion-sensor": {
-    "manufacturer": "IKEA of Sweden",
-    "model": "VALLHORN Wireless Motion Sensor",
-    "direct_binding": {
-      "counts": {
-        "works": 1
-      },
-      "by_firmware": {
-        "0x01000064": {
-          "works": 1
-        }
-      },
-      "by_clusters": {
-        "0x0006": {
-          "counts": {
-            "works": 1
-          },
-          "by_firmware": {
-            "0x01000064": {
-              "works": 1
-            }
-          }
-        }
-      },
-      "last_reported": "2026-12-06T15:42:00.162Z",
-      "homes": 1,
-      "older": {
-        "counts": {
-          "works": 1
-        },
-        "homes": 1
-      }
-    },
-    "binding": {
-      "direct": {
-        "accepted": 1,
-        "refused": 0,
-        "works": {
-          "yes": 1,
-          "some": 0,
-          "no": 0,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 1,
-        "homes": 1,
-        "by_firmware": {
-          "0x01000064": {
+            "model": "JETSTROM 40100",
+            "reports": 1,
             "accepted": 1,
             "refused": 0,
             "works": {
@@ -2417,27 +2700,7 @@
             }
           }
         },
-        "by_clusters": {
-          "0x0006": {
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {},
-        "by_quirk": {},
-        "partners": {},
-        "last_reported": "2026-12-06T15:42:00.162Z"
+        "last_reported": "2026-12-12T13:35:52Z"
       }
     }
   },
