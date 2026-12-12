@@ -3,7 +3,7 @@
   "about": "Problems people observed, per manufacturer, model and firmware, built from this database's own submissions. No entry means nobody has reported a problem, not that a device has none.",
   "totals": {
     "devices": 14,
-    "issues": 24,
+    "issues": 25,
     "fixed": 2,
     "broke": 3
   },
@@ -713,6 +713,25 @@
       "manufacturer": "SONOFF",
       "model": "ZBM5-3C-80/86",
       "issues": [
+        {
+          "id": "network:missed_presses",
+          "source": "network",
+          "kind": "reported_problem",
+          "title": "Presses missed by directly bound lights",
+          "summary": "4 of 56 presses (7%) weren't followed by the bound light; 0 came after the light's network address had changed.",
+          "reports": 4,
+          "evidence": [],
+          "confirmed": true,
+          "firmware": [],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": false,
+          "links": []
+        },
         {
           "id": "scan:ota_server",
           "source": "scan",

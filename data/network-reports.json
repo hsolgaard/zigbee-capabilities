@@ -1,5 +1,5 @@
 {
-  "reports": 8,
+  "reports": 9,
   "superseded": 0,
   "by_coordinator": {
     "Generic Zigbee Coordinator (EZSP)|unknown": {
@@ -16,6 +16,11 @@
       "reports": 3,
       "devices": 186,
       "address_changes": 45
+    },
+    "SONOFF Dongle-M|7.4.5.0 build 0": {
+      "reports": 1,
+      "devices": 45,
+      "address_changes": 26
     },
     "SONOFF ZBDongle-E|unknown": {
       "reports": 1,
@@ -302,14 +307,14 @@
       }
     },
     "IKEA of Sweden|RODRET wireless dimmer": {
-      "devices": 2,
-      "devices_with_changes": 0,
-      "address_changes": 0,
+      "devices": 4,
+      "devices_with_changes": 1,
+      "address_changes": 2,
       "by_firmware": {
         "0x01000057": {
-          "devices": 2,
-          "devices_with_changes": 0,
-          "address_changes": 0
+          "devices": 4,
+          "devices_with_changes": 1,
+          "address_changes": 2
         }
       }
     },
@@ -811,6 +816,18 @@
         }
       }
     },
+    "Repenic Ltd.|RS-R03AZG": {
+      "devices": 5,
+      "devices_with_changes": 2,
+      "address_changes": 4,
+      "by_firmware": {
+        "0x00000017": {
+          "devices": 5,
+          "devices_with_changes": 2,
+          "address_changes": 4
+        }
+      }
+    },
     "SONOFF|DONGLE-E_R": {
       "devices": 1,
       "devices_with_changes": 0,
@@ -823,6 +840,54 @@
         }
       }
     },
+    "SONOFF|MINI-ZB2GS": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00001007": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "SONOFF|MINI-ZB2GS-L": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00001004": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "SONOFF|MINI-ZBDIM": {
+      "devices": 2,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00001007": {
+          "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "SONOFF|S60ZBTPG": {
+      "devices": 8,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00002103": {
+          "devices": 8,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "SONOFF|S61SZBTPB": {
       "devices": 1,
       "devices_with_changes": 0,
@@ -830,6 +895,18 @@
       "by_firmware": {
         "0x00001003": {
           "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "SONOFF|SNZB-01M": {
+      "devices": 3,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00001100": {
+          "devices": 3,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -859,13 +936,81 @@
         }
       }
     },
+    "SONOFF|ZBM5-1C-80/86": {
+      "devices": 4,
+      "devices_with_changes": 1,
+      "address_changes": 1,
+      "by_firmware": {
+        "0x00001100": {
+          "devices": 4,
+          "devices_with_changes": 1,
+          "address_changes": 1
+        }
+      }
+    },
+    "SONOFF|ZBM5-2C-80/86": {
+      "devices": 4,
+      "devices_with_changes": 1,
+      "address_changes": 17,
+      "by_firmware": {
+        "0x00001006": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        },
+        "0x00001100": {
+          "devices": 3,
+          "devices_with_changes": 1,
+          "address_changes": 17
+        }
+      }
+    },
+    "SONOFF|ZBM5-3C-80/86": {
+      "devices": 4,
+      "devices_with_changes": 1,
+      "address_changes": 2,
+      "by_firmware": {
+        "0x00001006": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        },
+        "0x00001100": {
+          "devices": 3,
+          "devices_with_changes": 1,
+          "address_changes": 2
+        }
+      }
+    },
+    "SONOFF|ZBMINIL2": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00001102": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "SONOFF|ZBMINIR2": {
-      "devices": 3,
+      "devices": 12,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x00001100": {
           "devices": 3,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        },
+        "0x00001008": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        },
+        "0x00001101": {
+          "devices": 8,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1465,6 +1610,18 @@
         }
       }
     },
+    "eWeLink|SNZB-04P": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00002200": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "eWeLink|TH01": {
       "devices": 7,
       "devices_with_changes": 1,
@@ -1568,9 +1725,9 @@
     }
   },
   "misses": {
-    "total": 62,
+    "total": 66,
     "address_changed_before": 6,
-    "binding_in_table": 61
+    "binding_in_table": 65
   },
   "remotes": {
     "IKEA of Sweden|09BA": {
@@ -1582,6 +1739,27 @@
       "presses": 963,
       "missed": 57,
       "missed_after_address_change": 6
+    },
+    "SONOFF|ZBM5-1C-80/86": {
+      "presses": 6,
+      "missed": 0,
+      "missed_after_address_change": 0,
+      "presses_after_address_change": 0,
+      "homes": 1
+    },
+    "SONOFF|ZBM5-2C-80/86": {
+      "presses": 61,
+      "missed": 0,
+      "missed_after_address_change": 0,
+      "presses_after_address_change": 0,
+      "homes": 1
+    },
+    "SONOFF|ZBM5-3C-80/86": {
+      "presses": 56,
+      "missed": 4,
+      "missed_after_address_change": 0,
+      "presses_after_address_change": 0,
+      "homes": 1
     }
   }
 }
