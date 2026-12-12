@@ -1,0 +1,776 @@
+{
+  "kind": "network_report",
+  "schema": 2,
+  "installation_id": "699535ec27245636",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "SONOFF",
+      "model": "Dongle-M",
+      "firmware": "7.4.5.0 build 0"
+    },
+    "card_version": "1.19.0",
+    "integration_version": "1.19.0"
+  },
+  "card_version": "1.19.0",
+  "period": {
+    "days": 33.6
+  },
+  "system": "zha",
+  "coordinator": {
+    "manufacturer": "SONOFF",
+    "model": "Dongle-M",
+    "firmware": "7.4.5.0 build 0"
+  },
+  "network": {
+    "devices": 46,
+    "routers": 37,
+    "end_devices": 8
+  },
+  "devices": [
+    {
+      "id": "d1",
+      "manufacturer": "SONOFF",
+      "model": "Dongle-M",
+      "firmware": "",
+      "power": "mains",
+      "role": "coordinator",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d2",
+      "manufacturer": "SONOFF",
+      "model": "MINI-ZB2GS-L",
+      "firmware": "0x00001004",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d3",
+      "manufacturer": "IKEA of Sweden",
+      "model": "RODRET wireless dimmer",
+      "firmware": "0x01000057",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d4",
+      "manufacturer": "IKEA of Sweden",
+      "model": "RODRET wireless dimmer",
+      "firmware": "0x01000057",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 2,
+      "changes": [
+        {
+          "after_hours": 646.3,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 646.3,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d5",
+      "manufacturer": "SONOFF",
+      "model": "SNZB-01M",
+      "firmware": "0x00001100",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d6",
+      "manufacturer": "SONOFF",
+      "model": "SNZB-01M",
+      "firmware": "0x00001100",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d7",
+      "manufacturer": "SONOFF",
+      "model": "SNZB-01M",
+      "firmware": "0x00001100",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d8",
+      "manufacturer": "eWeLink",
+      "model": "SNZB-04P",
+      "firmware": "0x00002200",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d9",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIL2",
+      "firmware": "0x00001102",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d10",
+      "manufacturer": "SONOFF",
+      "model": "MINI-ZB2GS",
+      "firmware": "0x00001007",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d11",
+      "manufacturer": "SONOFF",
+      "model": "MINI-ZBDIM",
+      "firmware": "0x00001007",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d12",
+      "manufacturer": "SONOFF",
+      "model": "MINI-ZBDIM",
+      "firmware": "0x00001007",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d13",
+      "manufacturer": "Repenic Ltd.",
+      "model": "RS-R03AZG",
+      "firmware": "0x00000017",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d14",
+      "manufacturer": "Repenic Ltd.",
+      "model": "RS-R03AZG",
+      "firmware": "0x00000017",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d15",
+      "manufacturer": "Repenic Ltd.",
+      "model": "RS-R03AZG",
+      "firmware": "0x00000017",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 237,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d16",
+      "manufacturer": "Repenic Ltd.",
+      "model": "RS-R03AZG",
+      "firmware": "0x00000017",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 3,
+      "changes": [
+        {
+          "after_hours": 237.2,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 237.2,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 237.3,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d17",
+      "manufacturer": "Repenic Ltd.",
+      "model": "RS-R03AZG",
+      "firmware": "0x00000017",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d18",
+      "manufacturer": "SONOFF",
+      "model": "S60ZBTPG",
+      "firmware": "0x00002103",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d19",
+      "manufacturer": "SONOFF",
+      "model": "S60ZBTPG",
+      "firmware": "0x00002103",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d20",
+      "manufacturer": "SONOFF",
+      "model": "S60ZBTPG",
+      "firmware": "0x00002103",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d21",
+      "manufacturer": "SONOFF",
+      "model": "S60ZBTPG",
+      "firmware": "0x00002103",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d22",
+      "manufacturer": "SONOFF",
+      "model": "S60ZBTPG",
+      "firmware": "0x00002103",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d23",
+      "manufacturer": "SONOFF",
+      "model": "S60ZBTPG",
+      "firmware": "0x00002103",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d24",
+      "manufacturer": "SONOFF",
+      "model": "S60ZBTPG",
+      "firmware": "0x00002103",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d25",
+      "manufacturer": "SONOFF",
+      "model": "S60ZBTPG",
+      "firmware": "0x00002103",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d26",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-1C-80/86",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d27",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-1C-80/86",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d28",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-1C-80/86",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 666.5,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d29",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-1C-80/86",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d30",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-2C-80/86",
+      "firmware": "0x00001006",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d31",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-2C-80/86",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 17,
+      "changes": [
+        {
+          "after_hours": 213.9,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.3,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.3,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.3,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.3,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 252.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 672.7,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d32",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-2C-80/86",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d33",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-2C-80/86",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d34",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-3C-80/86",
+      "firmware": "0x00001006",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d35",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-3C-80/86",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 2,
+      "changes": [
+        {
+          "after_hours": 427.9,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 429,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d36",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-3C-80/86",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d37",
+      "manufacturer": "SONOFF",
+      "model": "ZBM5-3C-80/86",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d38",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "firmware": "0x00001008",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d39",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "firmware": "0x00001101",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d40",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "firmware": "0x00001101",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d41",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "firmware": "0x00001101",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d42",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "firmware": "0x00001101",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d43",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "firmware": "0x00001101",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d44",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "firmware": "0x00001101",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d45",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "firmware": "0x00001101",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d46",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "firmware": "0x00001101",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    }
+  ],
+  "pairs": [
+    {
+      "remote": "d32",
+      "light": "d11",
+      "presses": 30,
+      "followed": 30,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d32",
+      "light": "d12",
+      "presses": 15,
+      "followed": 15,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d37",
+      "light": "d37",
+      "presses": 3,
+      "followed": 3,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d37",
+      "light": "d40",
+      "presses": 5,
+      "followed": 4,
+      "missed": 1,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d35",
+      "light": "d39",
+      "presses": 15,
+      "followed": 15,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d35",
+      "light": "d9",
+      "presses": 26,
+      "followed": 23,
+      "missed": 3,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d35",
+      "light": "d45",
+      "presses": 2,
+      "followed": 2,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d33",
+      "light": "d33",
+      "presses": 5,
+      "followed": 5,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d31",
+      "light": "d31",
+      "presses": 5,
+      "followed": 5,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d29",
+      "light": "d31",
+      "presses": 3,
+      "followed": 3,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d31",
+      "light": "d15",
+      "presses": 6,
+      "followed": 6,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d28",
+      "light": "d9",
+      "presses": 1,
+      "followed": 1,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d36",
+      "light": "d41",
+      "presses": 3,
+      "followed": 3,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d26",
+      "light": "d46",
+      "presses": 2,
+      "followed": 2,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    },
+    {
+      "remote": "d36",
+      "light": "d44",
+      "presses": 2,
+      "followed": 2,
+      "missed": 0,
+      "presses_after_change": 0,
+      "missed_after_change": 0
+    }
+  ],
+  "misses": [
+    {
+      "remote": "d37",
+      "light": "d40",
+      "hours_since_last_ok": 3.8,
+      "address_changed_since_last_ok": false,
+      "binding_in_last_read": true
+    },
+    {
+      "remote": "d35",
+      "light": "d9",
+      "hours_since_last_ok": 1,
+      "address_changed_since_last_ok": false,
+      "binding_in_last_read": true
+    },
+    {
+      "remote": "d35",
+      "light": "d9",
+      "hours_since_last_ok": 2.2,
+      "address_changed_since_last_ok": false,
+      "binding_in_last_read": true
+    },
+    {
+      "remote": "d35",
+      "light": "d9",
+      "hours_since_last_ok": 0.2,
+      "address_changed_since_last_ok": false,
+      "binding_in_last_read": true
+    }
+  ],
+  "provenance": {
+    "source_issue": 868,
+    "submitted_at": "2026-12-12T12:29:45Z"
+  }
+}
