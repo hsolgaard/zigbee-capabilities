@@ -1005,6 +1005,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Shelly|Mini1PM": {
+      "searched_at": "2026-12-12",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Shyugj|Dimmer-Switch-ZB3.0": {
       "searched_at": "2026-12-04",
       "manufacturer_candidate": null,
@@ -1711,5 +1716,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-12T07:44:50.336Z"
+  "generated_at": "2026-12-12T10:45:50.292Z"
 }
