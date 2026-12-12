@@ -97,55 +97,59 @@
   "sonoff/mini-zb2gs-l": {
    "z2m_model": "MINI-ZB2GS-L",
    "versions": [
-    "1.0.4"
+    "1.0.4",
+    "1.0.7"
    ],
-   "changes": [],
-   "newer": {
-    "from": "1.0.4",
-    "added": [
-     {
-      "kind": "action",
-      "id": "double_click",
-      "label": "double press",
-      "description": "",
-      "endpoints": [
-       "l1",
-       "l2"
-      ]
-     },
-     {
-      "kind": "action",
-      "id": "long_press",
-      "label": "long press",
-      "description": "",
-      "endpoints": [
-       "l1",
-       "l2"
-      ]
-     },
-     {
-      "kind": "action",
-      "id": "switch_off",
-      "label": "switch off",
-      "description": "",
-      "endpoints": [
-       "l1",
-       "l2"
-      ]
-     },
-     {
-      "kind": "action",
-      "id": "switch_on",
-      "label": "switch on",
-      "description": "",
-      "endpoints": [
-       "l1",
-       "l2"
-      ]
-     }
-    ],
-    "removed": []
-   }
+   "changes": [
+    {
+     "from": "1.0.4",
+     "to": "1.0.7",
+     "added": [
+      {
+       "kind": "action",
+       "id": "double_click",
+       "label": "double press",
+       "description": "",
+       "endpoints": [
+        "l1",
+        "l2"
+       ]
+      },
+      {
+       "kind": "action",
+       "id": "long_press",
+       "label": "long press",
+       "description": "",
+       "endpoints": [
+        "l1",
+        "l2"
+       ]
+      },
+      {
+       "kind": "action",
+       "id": "switch_off",
+       "label": "switch off",
+       "description": "",
+       "endpoints": [
+        "l1",
+        "l2"
+       ]
+      },
+      {
+       "kind": "action",
+       "id": "switch_on",
+       "label": "switch on",
+       "description": "",
+       "endpoints": [
+        "l1",
+        "l2"
+       ]
+      }
+     ],
+     "removed": []
+    }
+   ],
+   "newer": null
   },
   "sonoff/mini-zbrbs": {
    "z2m_model": "MINI-ZBRBS",
