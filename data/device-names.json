@@ -1,6 +1,6 @@
 {
  "source": "zigbee-herdsman-converters (Zigbee2MQTT device definitions, MIT licence)",
- "source_version": "26.141.0",
+ "source_version": "26.142.0",
  "also_from": "Blakadder's Zigbee Device Compatibility Repository (github.com/blakadder/zigbee, MIT licence)",
  "names": {
   "adeo/zbek-5": "ENKI LEXMAN E27 LED white",
@@ -137,7 +137,7 @@
   "nordtronic-a-s/boxdimz-98425031": "Box Dimmer 2.0",
   "osram/cla60-rgbw-osram": "LIGHTIFY LED CLA60 E27 RGBW",
   "osram/surface-light-w-c-lightify": "LIGHTIFY Surface Light TW",
-  "paulmann-lamp/cct-light": "Generic Paulmann CCT light, tuneable white 2200-6500K, configurable startup behaviour",
+  "paulmann-lamp/cct-light": "Paulmann tuneable white 2200-6500K",
   "paulmann-lamp/dimmable-light": "White E27 LED bulb, dimmable",
   "paulmann-licht/371232040": "LED panels",
   "philips/lwv001": "Hue white filament Edison E27 LED",
