@@ -32,9 +32,13 @@ name: Ingest device submission
 # come from anyone who can open an issue on a public repo, so a human still
 # has to look at the diff and click merge; this just removes every bit of
 # the copy/paste/create-file/commit busywork before that point.
+#
+# Also on `edited`, for one case only: an issue opened without its JSON
+# (the copy-and-paste path for big reports, where the person pressed Submit
+# before pasting), which is then edited to add it. Any other edit is ignored.
 on:
   issues:
-    types: [opened, labeled]
+    types: [opened, labeled, edited]
   # Run again for one issue: refresh-conflicting-submissions.yml uses this
   # when a submission's PR conflicts with main (typically two submissions
   # for a model that's new to the database, the first merged before the
@@ -83,6 +87,16 @@ jobs:
             const title = issue.title || "";
             const body = issue.body || "";
 
+            // An edit only counts when it adds the JSON that was missing.
+            if (context.payload.action === "edited") {
+              const hasJson = (t) => /```json\s*[\s\S]*?```/.test(t || "");
+              const before = context.payload.changes && context.payload.changes.body ? context.payload.changes.body.from : null;
+              if (issue.state !== "open" || before === null || hasJson(before) || !hasJson(body)) {
+                core.info("Edit doesn't add a missing JSON block, so there's nothing to do.");
+                return;
+              }
+            }
+
             // The card always copies/pre-fills the JSON inside a fenced
             // ```json block (both the direct-link and copy+paste paths use
             // the same body text). looksLikeSubmission is only used to
@@ -110,8 +124,12 @@ jobs:
                   ...context.repo,
                   issue_number: issue.number,
                   body:
-                    "Couldn't find a ```json code block in this issue, so nothing was imported. " +
-                    "If you pasted the copied text, make sure the fenced block came through intact.",
+                    "Couldn't find a ```json code block in this issue, so nothing was imported yet.\n\n" +
+                    "This report was too big to fill in for you, so it was copied instead. To finish: " +
+                    "open the **···** menu on the first post of this issue, choose **Edit**, paste below the line and save. " +
+                    "It's imported automatically as soon as you save.\n\n" +
+                    "If nothing pastes, share it again from the card, which copies it again, then paste it here and close the new tab it opens. " +
+                    "If you did paste, make sure the whole block came through, including the ```json line at the start and ``` at the end.",
                 });
               }
               return;
