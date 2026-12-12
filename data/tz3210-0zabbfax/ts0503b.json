@@ -107,13 +107,17 @@
               "0x0021"
             ]
           },
-          "scanned": false
+          "scanned": true,
+          "clusters": {}
         }
       ],
       "provenance": {
         "submitted_at": "2026-12-12T12:48:01.739Z",
         "card_version": "1.15.0",
-        "source_issue": 874
+        "source_issue": 874,
+        "repeat_issues": [
+          888
+        ]
       },
       "installation_id": "de989a40c6f63576",
       "environment": {
