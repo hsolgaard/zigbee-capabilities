@@ -143,6 +143,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_wzmuk9ai|TS011F": {
+      "searched_at": "2026-12-12",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_xr3htd96|TS0201": {
       "searched_at": "2026-12-02",
       "manufacturer_candidate": null,
@@ -482,6 +487,11 @@
     },
     "HOBEIAN|ZG-101ZL": {
       "searched_at": "2026-12-11",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "HOBEIAN|ZG-102ZM": {
+      "searched_at": "2026-12-12",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1781,5 +1791,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-12T13:20:12.647Z"
+  "generated_at": "2026-12-12T13:21:44.472Z"
 }
