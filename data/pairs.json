@@ -1443,6 +1443,638 @@
       "last_reported": "2026-12-10T23:14:27Z"
     },
     {
+      "mode": "group",
+      "source": {
+        "key": "inovelli/vzm31-sn",
+        "manufacturer": "Inovelli",
+        "model": "VZM31-SN"
+      },
+      "target": {
+        "key": "inovelli/vzm31-sn",
+        "manufacturer": "Inovelli",
+        "model": "VZM31-SN"
+      },
+      "reports": 6,
+      "homes": 1,
+      "accepted": 6,
+      "refused": 0,
+      "works": {
+        "yes": 6,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x01020304|0x01020304": {
+          "source": "0x01020304",
+          "target": "0x01020304",
+          "accepted": 6,
+          "refused": 0,
+          "works": {
+            "yes": 6,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "VZM31SN": {
+              "builtin": true,
+              "accepted": 6,
+              "refused": 0,
+              "works": {
+                "yes": 6,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 6,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "VZM31SN": {
+              "builtin": true,
+              "accepted": 6,
+              "refused": 0,
+              "works": {
+                "yes": 6,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 6,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "aux_switch_scenes": {
+              "label": "Aux switch scenes",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "off": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "binding_off_to_on_sync_level": {
+              "label": "Binding off to on sync level",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "off": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "disable_clear_notifications_double_tap": {
+              "label": "Disable config 2x tap to clear notifications",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "off": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "double_tap_down_enabled": {
+              "label": "Double tap down enabled",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                },
+                "off": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 4,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 4,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "double_tap_up_enabled": {
+              "label": "Double tap up enabled",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                },
+                "off": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 4,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 4,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "firmware_progress_led": {
+              "label": "Firmware progress LED",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "on": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "increased_non_neutral_output": {
+              "label": "Increased non-neutral output",
+              "kind": "choice",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "Low": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "invert_switch": {
+              "label": "Invert switch",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "off": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "leading_or_trailing_edge": {
+              "label": "Dimming mode",
+              "kind": "choice",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "LeadingEdge": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 4,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 4,
+                  "homes": 1
+                },
+                "TrailingEdge": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "led_scaling_mode": {
+              "label": "LED scaling mode",
+              "kind": "choice",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "VZM31SN": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "local_protection": {
+              "label": "Local protection",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "off": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "one_led_mode": {
+              "label": "Only 1 LED mode",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "off": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "output_mode": {
+              "label": "Output mode",
+              "kind": "choice",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "Dimmer": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "relay_click_in_on_off_mode": {
+              "label": "Disable relay click in on off mode",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "off": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 4,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 4,
+                  "homes": 1
+                },
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "smart_bulb_mode": {
+              "label": "Smart bulb mode",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "off": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_type": {
+              "label": "Switch type",
+              "kind": "choice",
+              "quirks": {
+                "VZM31SN": 6
+              },
+              "values": {
+                "Single Pole": {
+                  "accepted": 6,
+                  "refused": 0,
+                  "works": {
+                    "yes": 6,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 6,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 6
+      },
+      "last_reported": "2026-12-12T17:53:12Z"
+    },
+    {
       "mode": "direct",
       "source": {
         "key": "ikea-of-sweden/tradfri-on-off-switch",
@@ -1591,6 +2223,678 @@
         "zha": 5
       },
       "last_reported": "2026-12-10T19:51:14Z"
+    },
+    {
+      "mode": "group",
+      "source": {
+        "key": "inovelli/vzm32-sn",
+        "manufacturer": "Inovelli",
+        "model": "VZM32-SN"
+      },
+      "target": {
+        "key": "inovelli/vzm32-sn",
+        "manufacturer": "Inovelli",
+        "model": "VZM32-SN"
+      },
+      "reports": 5,
+      "homes": 1,
+      "accepted": 5,
+      "refused": 0,
+      "works": {
+        "yes": 5,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x01030102|0x01030102": {
+          "source": "0x01030102",
+          "target": "0x01030102",
+          "accepted": 5,
+          "refused": 0,
+          "works": {
+            "yes": 5,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "VZM32SN": {
+              "builtin": null,
+              "accepted": 5,
+              "refused": 0,
+              "works": {
+                "yes": 5,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 5,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "VZM32SN": {
+              "builtin": null,
+              "accepted": 5,
+              "refused": 0,
+              "works": {
+                "yes": 5,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 5,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "aux_switch_scenes": {
+              "label": "Aux switch scenes",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "off": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "binding_off_to_on_sync_level": {
+              "label": "Binding off to on sync level",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "off": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "disable_clear_notifications_double_tap": {
+              "label": "Disable config 2x tap to clear notifications",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "off": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "double_tap_down_enabled": {
+              "label": "Double tap down enabled",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "off": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "double_tap_up_enabled": {
+              "label": "Double tap up enabled",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "off": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "firmware_progress_led": {
+              "label": "Firmware progress LED",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "on": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "increased_non_neutral_output": {
+              "label": "Increased non-neutral output",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "Low": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "invert_switch": {
+              "label": "Invert switch",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "off": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "led_scaling_mode": {
+              "label": "LED scaling mode",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "VZM31SN": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "light_on_presence_behavior": {
+              "label": "Light on presence behavior",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "Disabled": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "local_protection": {
+              "label": "Local protection",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "off": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "mmwave_detect_sensitivity": {
+              "label": "mmWave sensitivity",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "High": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "mmwave_detect_trigger": {
+              "label": "mmWave target speed",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "Fast": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "mmwave_room_size_preset": {
+              "label": "mmWave room size preset",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "Custom": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "mmwave_target_info_report": {
+              "label": "mmWave target info report",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "off": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "one_led_mode": {
+              "label": "Only 1 LED mode",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "off": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "output_mode": {
+              "label": "Output mode",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "Dimmer": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "remote_protection": {
+              "label": "Remote protection",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "off": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "smart_bulb_mode": {
+              "label": "Smart bulb mode",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "off": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_type": {
+              "label": "Switch type",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 5
+              },
+              "values": {
+                "Three Way AUX": {
+                  "accepted": 5,
+                  "refused": 0,
+                  "works": {
+                    "yes": 5,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 5,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 5
+      },
+      "last_reported": "2026-12-12T17:53:12Z"
     },
     {
       "mode": "direct",
@@ -2786,6 +4090,1242 @@
         "zha": 2
       },
       "last_reported": "2026-12-10T19:51:14Z"
+    },
+    {
+      "mode": "group",
+      "source": {
+        "key": "inovelli/vzm31-sn",
+        "manufacturer": "Inovelli",
+        "model": "VZM31-SN"
+      },
+      "target": {
+        "key": "inovelli/vzm32-sn",
+        "manufacturer": "Inovelli",
+        "model": "VZM32-SN"
+      },
+      "reports": 2,
+      "homes": 1,
+      "accepted": 2,
+      "refused": 0,
+      "works": {
+        "yes": 2,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x01020304|0x01030102": {
+          "source": "0x01020304",
+          "target": "0x01030102",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "VZM31SN": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "VZM32SN": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "aux_switch_scenes": {
+              "label": "Aux switch scenes",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "binding_off_to_on_sync_level": {
+              "label": "Binding off to on sync level",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "disable_clear_notifications_double_tap": {
+              "label": "Disable config 2x tap to clear notifications",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "double_tap_down_enabled": {
+              "label": "Double tap down enabled",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "double_tap_up_enabled": {
+              "label": "Double tap up enabled",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "firmware_progress_led": {
+              "label": "Firmware progress LED",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "increased_non_neutral_output": {
+              "label": "Increased non-neutral output",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "Low": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "invert_switch": {
+              "label": "Invert switch",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "led_scaling_mode": {
+              "label": "LED scaling mode",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "VZM31SN": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "light_on_presence_behavior": {
+              "label": "Light on presence behavior",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "Disabled": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "local_protection": {
+              "label": "Local protection",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "mmwave_detect_sensitivity": {
+              "label": "mmWave sensitivity",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "High": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "mmwave_detect_trigger": {
+              "label": "mmWave target speed",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "Fast": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "mmwave_room_size_preset": {
+              "label": "mmWave room size preset",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "Custom": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "mmwave_target_info_report": {
+              "label": "mmWave target info report",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "one_led_mode": {
+              "label": "Only 1 LED mode",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "output_mode": {
+              "label": "Output mode",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "Dimmer": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "remote_protection": {
+              "label": "Remote protection",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "smart_bulb_mode": {
+              "label": "Smart bulb mode",
+              "kind": "on_off",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_type": {
+              "label": "Switch type",
+              "kind": "choice",
+              "quirks": {
+                "VZM32SN": 2
+              },
+              "values": {
+                "Three Way AUX": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 2
+      },
+      "last_reported": "2026-12-12T17:53:12Z"
+    },
+    {
+      "mode": "group",
+      "source": {
+        "key": "inovelli/vzm32-sn",
+        "manufacturer": "Inovelli",
+        "model": "VZM32-SN"
+      },
+      "target": {
+        "key": "inovelli/vzm31-sn",
+        "manufacturer": "Inovelli",
+        "model": "VZM31-SN"
+      },
+      "reports": 2,
+      "homes": 1,
+      "accepted": 2,
+      "refused": 0,
+      "works": {
+        "yes": 2,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x01030102|0x01020304": {
+          "source": "0x01030102",
+          "target": "0x01020304",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "VZM32SN": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "VZM31SN": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "aux_switch_scenes": {
+              "label": "Aux switch scenes",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "binding_off_to_on_sync_level": {
+              "label": "Binding off to on sync level",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "disable_clear_notifications_double_tap": {
+              "label": "Disable config 2x tap to clear notifications",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "double_tap_down_enabled": {
+              "label": "Double tap down enabled",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "double_tap_up_enabled": {
+              "label": "Double tap up enabled",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "firmware_progress_led": {
+              "label": "Firmware progress LED",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "increased_non_neutral_output": {
+              "label": "Increased non-neutral output",
+              "kind": "choice",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "Low": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "invert_switch": {
+              "label": "Invert switch",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "leading_or_trailing_edge": {
+              "label": "Dimming mode",
+              "kind": "choice",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "LeadingEdge": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "led_scaling_mode": {
+              "label": "LED scaling mode",
+              "kind": "choice",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "VZM31SN": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "local_protection": {
+              "label": "Local protection",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "one_led_mode": {
+              "label": "Only 1 LED mode",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "output_mode": {
+              "label": "Output mode",
+              "kind": "choice",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "Dimmer": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "relay_click_in_on_off_mode": {
+              "label": "Disable relay click in on off mode",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "smart_bulb_mode": {
+              "label": "Smart bulb mode",
+              "kind": "on_off",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_type": {
+              "label": "Switch type",
+              "kind": "choice",
+              "quirks": {
+                "VZM31SN": 2
+              },
+              "values": {
+                "Single Pole": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 2
+      },
+      "last_reported": "2026-12-12T17:53:12Z"
     },
     {
       "mode": "direct",
