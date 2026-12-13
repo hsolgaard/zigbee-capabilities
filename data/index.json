@@ -10176,6 +10176,50 @@
     "homes": 0
   },
   {
+    "manufacturer_slug": "tz3210-ol1uhvza",
+    "model_slug": "ts130f",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x00000081",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-13T13:58:50.856Z",
+    "manufacturer": "_TZ3210_ol1uhvza",
+    "model": "TS130F",
+    "in_clusters": [
+      "0x0000",
+      "0x0004",
+      "0x0005",
+      "0x0102"
+    ],
+    "out_clusters": [
+      "0x000a",
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "tz3210-ol1uhvza",
+    "model_slug": "ts130f",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "0x00000081",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-13T13:58:50.856Z",
+    "manufacturer": "_TZ3210_ol1uhvza",
+    "model": "TS130F",
+    "in_clusters": [],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "tz3210-r5afgmkl",
     "model_slug": "ts0505b",
     "references": null,
