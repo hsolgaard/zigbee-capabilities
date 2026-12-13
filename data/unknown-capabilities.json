@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:23:17.091Z",
+  "generated_at": "2026-12-13T13:24:42.762Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -312,7 +312,7 @@
         {
           "manufacturer": "eWeLink",
           "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
-          "count": 1
+          "count": 2
         },
         {
           "manufacturer": "eWeLink",

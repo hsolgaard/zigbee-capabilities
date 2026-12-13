@@ -22785,6 +22785,112 @@
       "checked_model": "CK-BL702-AL-01(7009_Z102LG03-1)"
     },
     "endpoint": 1,
+    "firmware": "0x00001203",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-13T12:21:55.290Z",
+    "manufacturer": "eWeLink",
+    "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x0300",
+      "0x1000",
+      "0xef00",
+      "0xfc11",
+      "0xfc57"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0003": {
+        "name": "Identify",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0004": {
+        "name": "Groups",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0005": {
+        "name": "Scenes",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0006": {
+        "name": "On/Off",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0008": {
+        "name": "Level control",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0300": {
+        "name": "Color Control",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x1000": {
+        "name": "LightLink",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0xef00": {
+        "name": "Cluster",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0xfc11": {
+        "name": "Manufacturer Specific",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0xfc57": {
+        "name": "WorksWithAllHubs",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      }
+    },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "ewelink",
+    "model_slug": "ck-bl702-al-01-7009-z102lg03-1",
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/eWeLink_EZ-E14.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "eWeLink",
+      "checked_model": "CK-BL702-AL-01(7009_Z102LG03-1)"
+    },
+    "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
     "installations": 0,
@@ -22876,7 +22982,7 @@
         "attributes_confirmed": []
       }
     },
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "ewelink",
@@ -99828,7 +99934,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "i4",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "I4"
+    },
     "endpoint": 1,
     "firmware": "2.2.2-beta1",
     "scan_count": 1,
@@ -99941,7 +100051,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "i4",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "I4"
+    },
     "endpoint": 2,
     "firmware": "2.2.2-beta1",
     "scan_count": 1,
@@ -99981,7 +100095,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "i4",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "I4"
+    },
     "endpoint": 3,
     "firmware": "2.2.2-beta1",
     "scan_count": 1,
@@ -100021,7 +100139,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "i4",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "I4"
+    },
     "endpoint": 4,
     "firmware": "2.2.2-beta1",
     "scan_count": 1,
@@ -100061,7 +100183,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "i4",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "I4"
+    },
     "endpoint": 5,
     "firmware": "2.2.2-beta1",
     "scan_count": 1,
@@ -100084,7 +100210,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "i4",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "I4"
+    },
     "endpoint": 6,
     "firmware": "2.2.2-beta1",
     "scan_count": 1,
@@ -100107,7 +100237,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "i4",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "I4"
+    },
     "endpoint": 239,
     "firmware": "2.2.2-beta1",
     "scan_count": 1,
@@ -100140,7 +100274,11 @@
   {
     "manufacturer_slug": "shelly",
     "model_slug": "i4",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Shelly",
+      "checked_model": "I4"
+    },
     "endpoint": 242,
     "firmware": "2.2.2-beta1",
     "scan_count": 1,
