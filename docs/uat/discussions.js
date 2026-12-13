@@ -3,9 +3,9 @@
 // ?pair=a~b), with that filter shown and removable, plus category, source
 // and "answered" filters. See discussions-data.js.
 
-import { escapeHtml as esc } from "./issues-data.js?v=uat22";
-import { deviceUrl } from "./evidence.js?v=uat22";
-import { fetchDiscussions, threadHtml, aboutPair, aboutDevice, askHtml, kindOf, isOld, checkedLine, whereToAskHtml, aboutDiscussionsHtml } from "./discussions-data.js?v=uat22";
+import { escapeHtml as esc } from "./issues-data.js?v=uat23";
+import { deviceUrl } from "./evidence.js?v=uat23";
+import { fetchDiscussions, threadHtml, aboutPair, aboutDevice, askHtml, kindOf, isOld, checkedLine, whereToAskHtml, aboutDiscussionsHtml, externalSearchHtml, trackDiscussions, countEvent } from "./discussions-data.js?v=uat23";
 
 const PAGE = 40;
 const qs = new URLSearchParams(location.search);
@@ -71,7 +71,10 @@ function matches(t, { skipCats = false } = {}) {
   // Questions: an accepted answer. Support items: merged, or closed as done.
   if (state.answered && !(state.kind === "question" ? t.status === "answered" : ["merged", "done"].includes(t.status))) return false;
   if (state.q) {
-    const hay = `${t.title} ${t.where} ${t.devices.map(label).join(" ")}`.toLowerCase();
+    // Devices match by name, model and product codes (E2201 finds the
+    // RODRET's threads), as well as the thread's title (UAT 23).
+    const names = t.devices.map((k) => [label(k), ...((DOC.models || {})[k] || []), ...((DOC.aliases || {})[k] || [])].join(" "));
+    const hay = `${t.title} ${t.where} ${names.join(" ")}`.toLowerCase();
     if (!state.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
   }
   return true;
@@ -96,6 +99,9 @@ function contextHtml() {
   }
   return "";
 }
+
+let lastEmpty = null;
+const contextKeys = () => (state.pair.length ? [...state.pair] : state.device ? [state.device] : []);
 
 /** The sort in use: chosen, or "relevant" when there's a device, pair, search or topic. */
 function sortBy() {
@@ -200,17 +206,23 @@ function render() {
     ? askHtml({ device: state.device, names: [shortName(state.device)] })
     : `<div class="disc-ask"><h3>Want to ask about a device?</h3><p class="small">Open its page, or a pair on <a href="works-together.html">Works together</a>, and use <em>Ask about this</em>: it starts a post on the forum you choose, with the devices filled in.</p></div>`;
   $("disc-body").innerHTML = `
-    <p class="small muted">${list.length === 1 ? "1 shown" : `${list.length} shown`}${
-      hiddenOld ? `, ${hiddenOld} older unanswered ${hiddenOld === 1 ? "thread" : "threads"} hidden (<a href="#" data-older="1">show them</a>)` : ""
-    }. ${checkedLine(DOC)}</p>
+    <p class="small muted">${
+      list.length > shown.length ? `Showing ${shown.length} of ${list.length} matching` : `${list.length} matching`
+    }${hiddenOld ? `; ${hiddenOld} older ${hiddenOld === 1 ? "one" : "ones"} hidden (<a href="#" data-older="1">show</a>)` : ""}. ${checkedLine(DOC)}</p>
     ${
       shown.length
-        ? `<ul class="disc-list">${shown.map((t) => threadHtml(DOC, t, { withDevices: !state.device && !state.pair.length, deviceLink })).join("")}</ul>`
+        ? `<ul class="disc-list">${shown.map((t) => threadHtml(DOC, t, { withDevices: !state.device && !state.pair.length, deviceLink, context: contextKeys() })).join("")}</ul>`
         : `<p>Nothing matches.${state.cats.size || state.source || state.answered || state.q ? ` <a href="#" data-clear="filters">Clear the filters</a>` : ""}</p>`
     }
     ${list.length > shown.length ? `<p><button type="button" class="btn-secondary" id="disc-more">Show ${Math.min(PAGE, list.length - shown.length)} more</button></p>` : ""}
+    ${externalSearchHtml(DOC, contextKeys(), state.q)}
     ${ask}
     ${whereToAskHtml()}`;
+  // A search with no results is counted (not what was searched for).
+  if (state.q && !list.length && lastEmpty !== state.q) {
+    lastEmpty = state.q;
+    countEvent("no-results/feed");
+  }
   writeUrl();
 }
 
@@ -294,5 +306,6 @@ function bind() {
     return;
   }
   bind();
+  trackDiscussions("feed");
   render();
 })();

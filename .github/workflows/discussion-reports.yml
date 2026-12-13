@@ -1,0 +1,71 @@
+# Discussion reports (UAT 23). A thread's Report link opens an issue with
+# its Thread ID. Labelling that issue does the rest:
+#   remove-listing: the thread is taken off the site and never listed again;
+#   wrong-match:    it's no longer listed under the device(s) it was
+#                   reported from.
+# Both are recorded in data/discussion-exclusions.json (delete an entry to
+# reverse it). The site applies that list as it loads, so it takes effect
+# straight away; the next gathering run applies it to data/discussions.json.
+# Only the exclusions file is written here, so this can't clash with a
+# gathering run in progress. The issue is answered and closed.
+name: Discussion reports
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: discussion-reports-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: github.event.label.name == 'remove-listing' || github.event.label.name == 'wrong-match'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Apply the report
+        id: apply
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          LABEL: ${{ github.event.label.name }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          summary="$(node .github/scripts/discussion-report.cjs)"
+          echo "summary=$summary" >> "$GITHUB_OUTPUT"
+          if [ -z "$summary" ] || git diff --quiet -- data; then
+            echo "Nothing to change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/discussion-exclusions.json
+          git commit -m "Discussion report #${ISSUE}: ${summary}"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 15))
+          done
+          echo "::error::Couldn't push after 5 tries."
+          exit 1
+
+      - name: Answer and close the issue
+        uses: actions/github-script@v7
+        env:
+          SUMMARY: ${{ steps.apply.outputs.summary }}
+        with:
+          script: |
+            const summary = process.env.SUMMARY;
+            const body = summary
+              ? `Thanks for reporting this. ${summary} It's off the site from the next page load.`
+              : "I couldn't find which thread this is about (the report needs its \"Thread ID:\" line), so nothing was changed.";
+            await github.rest.issues.createComment({ ...context.repo, issue_number: context.issue.number, body });
+            if (summary) await github.rest.issues.update({ ...context.repo, issue_number: context.issue.number, state: "closed", state_reason: "completed" });

@@ -4,8 +4,8 @@
 // here: every item opens the original, and "Ask about this" opens a new post
 // on the forum the visitor picks, with a link back to the page it came from.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat22";
-import { escapeHtml as esc } from "./issues-data.js?v=uat22";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat23";
+import { escapeHtml as esc } from "./issues-data.js?v=uat23";
 
 const URL_ = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/discussions.json`;
 const LIVE = "https://zigbee.solgaard.uk/";
@@ -16,15 +16,56 @@ export const ASK_MARK = "Asked from the Zigbee Capabilities Database";
 // and recognised by the collector (LINK_LINE in discussions.cjs).
 export const LINK_LINE = "Device specifications and community test results";
 
+const EXCLUSIONS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/discussion-exclusions.json`;
+
+/**
+ * Threads taken off the site after a report (UAT 23). Applied here as the
+ * page loads, so a removal takes effect straight away; the next gathering
+ * run applies it to the data too (discussion-exclusions.cjs).
+ */
+function applyExclusions(doc, ex) {
+  if (!ex) return doc;
+  const removed = ex.removed || {};
+  const unlinked = ex.unlinked || {};
+  doc.threads = doc.threads
+    .filter((t) => !removed[t.id])
+    .map((t) => {
+      const no = new Set(((unlinked[t.id] || {}).devices) || []);
+      if (!no.size) return t;
+      return { ...t, devices: t.devices.filter((k) => !no.has(k)), pairs: (t.pairs || []).filter((p) => !p.split("~").some((k) => no.has(k))) };
+    })
+    .filter((t) => t.devices.length || (t.pairs || []).length);
+  return doc;
+}
+
 let cached = null;
 export function fetchDiscussions() {
-  if (!cached)
-    cached = fetch(URL_, { cache: "no-store" })
-      .then((r) => (r.ok ? r.json() : null))
-      .catch(() => null)
+  if (!cached) {
+    const get = (u) =>
+      fetch(u, { cache: "no-store" })
+        .then((r) => (r.ok ? r.json() : null))
+        .catch(() => null);
+    cached = Promise.all([get(URL_), get(EXCLUSIONS_URL)]).then(([d, ex]) =>
       // A failed load must never read as "no discussions" (UAT 22).
-      .then((d) => d || { failed: true, threads: [], categories: [], labels: {}, searched: {}, generated_at: null });
+      d ? applyExclusions(d, ex) : { failed: true, threads: [], categories: [], labels: {}, searched: {}, generated_at: null }
+    );
+  }
   return cached;
+}
+
+/**
+ * About how many days a full round of searches takes at the current size
+ * (devices that can be searched, at the gathering run's daily limit). Said
+ * in the site's wording instead of a fixed "weekly" (UAT 23).
+ */
+export function cycleDays(doc) {
+  const n = doc.searchable_devices || Object.keys(doc.labels || {}).length;
+  const per = doc.per_run || 50;
+  return n ? Math.max(1, Math.ceil(n / per)) : null;
+}
+export function cycleText(doc) {
+  const days = cycleDays(doc);
+  return days ? `devices are searched in turn, each about every ${days} day${days === 1 ? "" : "s"} at the current size` : "devices are searched in turn";
 }
 
 export const pairKey = (a, b) => `${a}~${b}`;
@@ -36,7 +77,16 @@ export const isQuestion = (t) => kindOf(t) === "question";
 
 /** No activity in two years and never answered: hidden unless asked for. */
 const TWO_YEARS = 2 * 365 * 24 * 3600 * 1000;
-export const isOld = (t) => t.status !== "answered" && Date.parse(t.active || 0) < Date.now() - TWO_YEARS;
+// Only questions without an accepted answer, and support requests still
+// unresolved, are hidden for age. Support changes, and requests that were
+// completed, are history worth keeping whatever their age (UAT 23).
+export const isOld = (t) => {
+  if (Date.parse(t.active || 0) >= Date.now() - TWO_YEARS) return false;
+  const kind = kindOf(t);
+  if (kind === "change") return false;
+  if (kind === "request") return !["done", "merged"].includes(t.status);
+  return t.status !== "answered";
+};
 
 /** Threads about one device, or a pair: { both, either } for a pair (both first). */
 export function aboutDevice(doc, key, { kind = "question" } = {}) {
@@ -94,7 +144,7 @@ const catLabel = (doc, id) => ((doc.categories || []).find((c) => c.id === id) |
  * link, or ask for a thread to be removed (UAT 22). Reuses the database's
  * own issue flow: nothing new to run.
  */
-export function reportUrl(doc, t) {
+export function reportUrl(doc, t, { context = [] } = {}) {
   const about = (t.devices || []).map((k) => (doc.labels || {})[k] || k).join(", ");
   const body = [
     "What's wrong? (tick one)",
@@ -110,20 +160,31 @@ export function reportUrl(doc, t) {
     `Link: ${t.url}`,
     `Listed under: ${about || "(no device)"}`,
     `Topic: ${(t.categories || []).join(", ") || "-"} · Status: ${t.status} · Kind: ${kindOf(t)}`,
+    // Read by the Discussion reports workflow when the issue is labelled
+    // remove-listing or wrong-match (UAT 23): keep these two lines as they are.
+    `Thread ID: ${t.id}`,
+    ...(context.length ? [`Reported from: ${context.join(", ")}`] : []),
   ].join("\n");
   return `https://github.com/${CAPABILITY_DB_REPO}/issues/new?${new URLSearchParams({ title: `Discussion listing: ${t.title}`.slice(0, 120), body, labels: "discussion-report" })}`;
 }
 
 /** One thread as a list item. withDevices adds which devices it's about (the feed). */
-export function threadHtml(doc, t, { withDevices = false, deviceLink = null } = {}) {
+export function threadHtml(doc, t, { withDevices = false, deviceLink = null, context = [] } = {}) {
   // Reply counts are as of the last check (see checkedLine), so the date is
   // the last post we saw, not "active".
   const meta = [esc(t.where), t.replies === 1 ? "1 reply" : `${t.replies} replies`, `last post ${esc(date(t.active))}`].join(" · ") +
-    ` · <a class="disc-report" href="${esc(reportUrl(doc, t))}" target="_blank" rel="noopener" title="Wrong device, wrong topic or status, a broken link, or remove it">Report</a>`;
+    ` · <a class="disc-report" data-track="report" href="${esc(reportUrl(doc, t, { context }))}" target="_blank" rel="noopener" title="Wrong device, wrong topic or status, a broken link, or remove it">Report</a>`;
   const status = STATUS[t.status] ? `<span class="disc-status disc-${esc(t.status)}" title="${esc(STATUS_TIP[t.status])}">${STATUS[t.status]}</span>` : "";
   const kindChip = KIND_LABEL[kindOf(t)] ? `<span class="disc-cat disc-kind">${KIND_LABEL[kindOf(t)]}</span>` : "";
   const cats = (t.categories || []).map((c) => `<span class="disc-cat">${esc(catLabel(doc, c))}</span>`).join("");
-  const asked = t.asked_here ? `<span class="disc-cat disc-asked" title="Asked with this site's Ask about this button">Asked from here</span>` : "";
+  // In a pair's context, say how the thread relates to the pair (UAT 23).
+  // Being asked about the pair isn't evidence that the two work together.
+  let asked = "";
+  if (context.length === 2 && t.pairs.includes(pairKey(context[0], context[1])))
+    asked = `<span class="disc-cat disc-asked" title="Posted with Ask about this from this pair's page. A question, not evidence that they work together.">Asked about this pair</span>`;
+  else if (context.length === 2 && context.every((k) => t.devices.includes(k)))
+    asked = `<span class="disc-cat" title="Names both devices, but may not be about using them together">Mentions both</span>`;
+  else if (t.asked_here) asked = `<span class="disc-cat disc-asked" title="Asked with this site's Ask about this button">Asked from here</span>`;
   const devs =
     withDevices && t.devices.length
       ? `<div class="disc-devs small muted">About: ${t.devices
@@ -132,7 +193,7 @@ export function threadHtml(doc, t, { withDevices = false, deviceLink = null } = 
           .join(", ")}${t.devices.length > 4 ? ` and ${t.devices.length - 4} more` : ""}</div>`
       : "";
   return `<li class="disc-item">
-    <a class="disc-title" href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a> ${status}
+    <a class="disc-title" data-track="open-thread" href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.title)}</a> ${status}
     <div class="disc-meta small muted">${meta}</div>
     <div class="disc-cats">${asked}${kindChip}${cats}</div>${devs}
   </li>`;
@@ -165,14 +226,76 @@ export function askLinks({ names, device, pair, prefer }) {
   return prefer === "z2m" ? [z2m, ha, reddit] : [ha, z2m, reddit];
 }
 
+// ---------------------------------------------------------------------------
+// Searching the communities directly (UAT 23): the index is a selection, so
+// before asking anything new, search the places themselves. Also the way
+// to reach Reddit, which isn't collected.
+
+/** What to search for: a device's Tuya code or model, both for a pair, plus any search words. */
+export function searchTermsFor(doc, keys, words = "") {
+  const term = (k) => {
+    const m = (doc.models || {})[k];
+    if (!m) return null;
+    const [maker, model] = m;
+    if (/^_T[ZY]/.test(maker)) return maker;
+    return /\s/.test(model) ? `"${model}"` : model;
+  };
+  return [...keys.map(term).filter(Boolean), String(words || "").trim()].filter(Boolean).join(" ");
+}
+
+export function externalSearchHtml(doc, keys, words = "") {
+  const q = searchTermsFor(doc, keys, words);
+  if (!q) return "";
+  const enc = encodeURIComponent;
+  const repos = "repo:Koenkk/zigbee2mqtt repo:Koenkk/zigbee-herdsman-converters repo:zigpy/zha-device-handlers repo:home-assistant/core";
+  const links = [
+    { id: "ha", label: "Home Assistant forum", url: `https://community.home-assistant.io/search?q=${enc(q)}` },
+    { id: "github", label: "GitHub (Zigbee2MQTT and ZHA)", url: `https://github.com/search?type=issues&q=${enc(`${q} ${repos}`)}` },
+    { id: "reddit", label: "Reddit", url: `https://www.reddit.com/search/?q=${enc(q)}` },
+  ];
+  return `<div class="disc-external">
+    <h3>Couldn't find it? Search the communities directly</h3>
+    <p class="small">The list here is a selection, not everything. These open each site's own search for <code>${esc(q)}</code>.</p>
+    <p class="disc-ask-links">${links
+      .map((l) => `<a class="btn-secondary" data-track="search-${l.id}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`)
+      .join(" ")}</p>
+  </div>`;
+}
+
+/**
+ * Count clicks on discussion links with GoatCounter (UAT 23), as events
+ * named by what was clicked and where: "discussions/open-thread/device".
+ * Counts only: no search words, devices or threads are recorded.
+ */
+let tracking = false;
+export function trackDiscussions(where) {
+  if (tracking) return;
+  tracking = true;
+  document.addEventListener(
+    "click",
+    (e) => {
+      const a = e.target.closest("[data-track]");
+      if (a) countEvent(`${a.dataset.track}/${where}`);
+    },
+    true
+  );
+}
+export function countEvent(name) {
+  try {
+    if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: `discussions/${name}`, title: name, event: true });
+  } catch (e) {
+    /* counting never gets in the way */
+  }
+}
+
 export function askHtml(opts) {
   const links = askLinks(opts);
   return `<div class="disc-ask">
     <h3>Ask about this</h3>
-    <p class="small">Check the discussions above first: it may already be answered. If not, this opens a new post on the forum you choose, with ${opts.pair ? "both devices" : "the device"} and a link to this page filled in. Edit anything you like; nothing is sent until you post it there, with your own account.</p>
+    <p class="small">If neither the discussions above nor a direct search answers it, this opens a new post on the forum you choose, with ${opts.pair ? "both devices" : "the device"} and a link to this page filled in. Edit anything you like; nothing is sent until you post it there, with your own account.</p>
     <p class="small muted">Posts on the Home Assistant forum or in Zigbee2MQTT's discussions that keep the link line are usually listed here after the next daily check. Reddit isn't searched, so a Reddit post won't appear here.</p>
     <p class="disc-ask-links">${links
-      .map((l, i) => `<a class="${i ? "btn-secondary" : "btn"}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`)
+      .map((l, i) => `<a class="${i ? "btn-secondary" : "btn"}" data-track="ask-${esc(l.id)}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`)
       .join(" ")}</p>
   </div>`;
 }
@@ -198,13 +321,16 @@ export async function discussionsSectionHtml(opts, { max = 5 } = {}) {
       const on = searchedOn(doc, k);
       const m = (doc.models || {})[k];
       const name = keys.length > 1 ? `${esc(m ? `${m[0]} ${m[1]}` : (doc.labels || {})[k] || k)}: ` : "";
-      return on ? `${name}searched ${esc(on)}` : `${name}not searched yet (each device is searched about once a week)`;
+      return on ? `${name}searched ${esc(on)}` : `${name}not searched yet (${cycleText(doc)})`;
     })
     .join(" · ");
   const recent = (list) => list.filter((t) => !isOld(t));
+  // The feed opens showing exactly what a link's count counts: these counts
+  // include older threads, so the feed opens with them shown (UAT 23).
   const feed = (extra = {}) =>
-    `discussions.html?${new URLSearchParams(opts.pair ? { pair: pairKey(...opts.pair), ...extra } : { device: opts.device, ...extra })}`;
-  const ul = (list) => `<ul class="disc-list">${list.map((t) => threadHtml(doc, t)).join("")}</ul>`;
+    `discussions.html?${new URLSearchParams(opts.pair ? { pair: pairKey(...opts.pair), older: "1", ...extra } : { device: opts.device, older: "1", ...extra })}`;
+  const context = opts.pair ? [...opts.pair] : [opts.device];
+  const ul = (list) => `<ul class="disc-list">${list.map((t) => threadHtml(doc, t, { context })).join("")}</ul>`;
   let body = "";
   if (opts.pair) {
     const g = aboutPair(doc, ...opts.pair);
@@ -247,6 +373,7 @@ export async function discussionsSectionHtml(opts, { max = 5 } = {}) {
     <p class="small muted">${freshness.charAt(0).toUpperCase() + freshness.slice(1)}. ${checkedLine(doc, { run: false })}</p>
     ${body}
     ${history}
+    ${externalSearchHtml(doc, context)}
     ${askHtml(opts)}
   </section>`;
 }
@@ -306,12 +433,12 @@ export function aboutDiscussionsHtml(doc) {
       <li><strong>What it is:</strong> a way to find existing questions and answers about a device, and go to the original conversation. It isn't a forum: nothing is posted, hosted, moderated or answered here.</li>
       <li><strong>Where they come from:</strong> the Home Assistant forum, and GitHub (Zigbee2MQTT, its device definitions, ZHA's quirks and Home Assistant). Reddit isn't included: it doesn't allow automated searches.</li>
       <li><strong>How they're found:</strong> automatically, by the device's model or Tuya code, or a product code it's sold under (IKEA's E2201 for the RODRET, say), in the title or opening post. Some will be missed, and now and then one will be matched that isn't really about the device.</li>
-      <li><strong>How much:</strong> up to 10 questions and 4 support items per device, the most useful first. It's a selection, not an archive: no listing here doesn't mean nobody has discussed it.</li>
-      <li><strong>How often:</strong> each device is searched about once a week, and each device page says when it last was. The last collection run was ${when}. Reply counts and statuses are as of each device's last search.</li>
+      <li><strong>How much:</strong> up to 10 questions and 4 support items per device, the most useful first. It's a selection, not an archive: no listing here doesn't mean nobody has discussed it. Each page has links to search the Home Assistant forum, GitHub and Reddit directly.</li>
+      <li><strong>How often:</strong> ${doc ? cycleText(doc) : "devices are searched in turn"}, and each device page says when it last was. The last collection run was ${when}. Reply counts and statuses are as of each device's last search.</li>
       <li><strong>What the statuses mean:</strong> <em>Answered</em> has an accepted answer; <em>Merged</em> is a change merged on GitHub (it may not be in a release yet); <em>Closed as done</em> is a GitHub issue closed as completed, which isn't the same as an answer; <em>Closed</em> is closed without either.</li>
-      <li><strong>How they're sorted:</strong> topics are worked out from the wording, so some will be in the wrong place. Code changes and new-device requests on GitHub are kept apart from questions, as a device's support history. Older threads with no activity in two years and no answer are hidden unless you ask for them.</li>
+      <li><strong>How they're sorted:</strong> topics are worked out from the wording, so some will be in the wrong place. Code changes and new-device requests on GitHub are kept apart from questions, as a device's support history. Questions with no activity in two years and no answer, and requests never resolved, are hidden unless you ask for them; support changes are always kept.</li>
       <li><strong>Not evidence:</strong> discussions never count towards a device's scan results, binding results or owner reports. Those come only from what owners share.</li>
-      <li><strong>Something wrong?</strong> Every thread has a <em>Report</em> link: for a wrong device, topic or status, a broken link, or to ask for a thread to be removed.</li>
+      <li><strong>Something wrong?</strong> Every thread has a <em>Report</em> link: for a wrong device, topic or status, a broken link, or to ask for a thread to be removed. A thread that's removed stays removed.</li>
     </ul>
   </details>`;
 }

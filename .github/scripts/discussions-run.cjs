@@ -30,6 +30,7 @@ const read = (f, fallback) => {
     sleep: (ms) => new Promise((r) => setTimeout(r, ms)),
     token: process.env.GITHUB_TOKEN || "",
     limit: Number(process.argv[2]) || 50,
+    exclusions: require("./discussion-exclusions.cjs").normalise(read("discussion-exclusions.json", null)),
   });
   fs.writeFileSync(path.join(root, "data", "discussions.json"), JSON.stringify(doc, null, 0) + "\n");
 })().catch((e) => {

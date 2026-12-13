@@ -88,7 +88,7 @@ const CATEGORIES = [
   {
     id: "lights",
     label: "Lights: brightness & colour",
-    re: /colou?rs?\b|colou?r (mode|temp)|brightness|\bdimm(ing|er)?\b|\bdim\b|colour temperature|color temperature|\bcct\b|flicker|transition|\bwarm white\b/i,
+    re: /colou?rs?\b|colou?r (mode|temp)|brightness|\bdimming\b|\bdim(s|med)?\b|colour temperature|color temperature|\bcct\b|flicker|transition|\bwarm white\b/i,
   },
   {
     id: "readings",
@@ -394,7 +394,7 @@ function rank(threads) {
   );
 }
 
-async function run({ doc, devices, http, sleep, token, limit = 50, log = console.log, now = new Date() }) {
+async function run({ doc, devices, http, sleep, token, limit = 50, log = console.log, now = new Date(), exclusions = null }) {
   doc = doc && Array.isArray(doc.threads) ? doc : emptyDoc();
   doc.categories = emptyDoc().categories;
   doc.kinds = KINDS;
@@ -418,6 +418,11 @@ async function run({ doc, devices, http, sleep, token, limit = 50, log = console
   // request as answered. Until their device is searched again: an issue
   // closed as done is "done", a pull request is just "closed" (whether it
   // was merged isn't known yet), and discussions keep "answered".
+  // Why "done" is exact for issues, not a guess: the old code only marked an
+  // issue "answered" when GitHub's state_reason was "completed" (closed for
+  // any other reason, it was stored as "closed"), so every stored answered
+  // issue was closed as completed. Pull requests were "answered" whenever
+  // closed, merged or not, so for them "closed" is the honest fallback.
   if ((doc.status_version || 1) < 2) {
     for (const t of doc.threads) {
       if (t.source !== "github" || t.status !== "answered") continue;
@@ -502,8 +507,14 @@ async function run({ doc, devices, http, sleep, token, limit = 50, log = console
       break;
     }
   }
+  // Threads taken off the site after a report stay off (UAT 23).
+  if (exclusions) require("./discussion-exclusions.cjs").apply(doc, exclusions);
   doc.threads.sort((a, b) => String(b.active).localeCompare(String(a.active)));
   doc.generated_at = now.toISOString();
+  // How long a full round of searches takes at this size, for the site's
+  // wording ("each device is searched about every N days").
+  doc.searchable_devices = devices.filter((d) => d.term).length;
+  doc.per_run = limit;
   log(`Searched ${done} device(s); ${doc.threads.length} threads on file.`);
   return doc;
 }

@@ -2,9 +2,9 @@
 // every way they were bound, the result, firmware, and how owners had them
 // set up (quirk and settings at both ends), from data/pairs.json.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat22";
-import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat22";
-import { deviceUrl } from "./evidence.js?v=uat22";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat23";
+import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat23";
+import { deviceUrl } from "./evidence.js?v=uat23";
 import {
   pairKind,
   KIND_TEXT,
@@ -18,9 +18,9 @@ import {
   humanValue,
   firmwareReader,
   firmwareRows,
-} from "./works-together-data.js?v=uat22";
-import { formatName } from "./firmware-updates.js?v=uat22";
-import { discussionsSectionHtml } from "./discussions-data.js?v=uat22";
+} from "./works-together-data.js?v=uat23";
+import { formatName } from "./firmware-updates.js?v=uat23";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=uat23";
 
 let READ_FW = null;
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
@@ -184,6 +184,7 @@ async function main() {
   // Discussions about these two (UAT 20): from the forums, plus Ask about this.
   const z2m = modes.reduce((n, m) => n + ((m.systems || {}).zigbee2mqtt || (m.systems || {}).z2m || 0), 0);
   const zha = modes.reduce((n, m) => n + ((m.systems || {}).zha || 0), 0);
+  trackDiscussions("pair");
   body.insertAdjacentHTML(
     "beforeend",
     await discussionsSectionHtml({ pair: [src.key, tgt.key], names: [`${src.manufacturer} ${src.model}`, `${tgt.manufacturer} ${tgt.model}`], prefer: z2m > zha ? "z2m" : "zha" })
