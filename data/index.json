@@ -25033,7 +25033,15 @@
   {
     "manufacturer_slug": "gledopto",
     "model_slug": "gl-c-009p",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Gledopto_GL-C-009P.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "GLEDOPTO",
+      "checked_model": "GL-C-009P"
+    },
     "endpoint": 11,
     "firmware": "0x31013001",
     "scan_count": 1,
