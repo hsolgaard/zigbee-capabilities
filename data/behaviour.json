@@ -5304,10 +5304,10 @@
     "model": "MINI-ZB2GS",
     "controlled_by": {
       "direct": {
-        "accepted": 3,
+        "accepted": 6,
         "refused": 0,
         "works": {
-          "yes": 3,
+          "yes": 6,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -5317,10 +5317,25 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 3,
+        "reports": 6,
         "homes": 1,
         "by_firmware": {
           "1.0.7": {
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 3,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "1.1.2": {
             "accepted": 3,
             "refused": 0,
             "works": {
@@ -5338,10 +5353,10 @@
         },
         "by_clusters": {
           "0x0006": {
-            "accepted": 3,
+            "accepted": 6,
             "refused": 0,
             "works": {
-              "yes": 3,
+              "yes": 6,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -5358,14 +5373,14 @@
             "label": "Detach relay",
             "kind": "choice",
             "quirks": {
-              "mini_zb2gs": 2
+              "mini_zb2gs": 4
             },
             "values": {
               "All channels disabled": {
-                "accepted": 2,
+                "accepted": 4,
                 "refused": 0,
                 "works": {
-                  "yes": 2,
+                  "yes": 4,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -5375,7 +5390,7 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 2,
+                "reports": 4,
                 "homes": 1
               }
             },
@@ -5385,14 +5400,14 @@
             "label": "External trigger mode",
             "kind": "choice",
             "quirks": {
-              "mini_zb2gs": 3
+              "mini_zb2gs": 6
             },
             "values": {
               "Edge trigger": {
-                "accepted": 3,
+                "accepted": 6,
                 "refused": 0,
                 "works": {
-                  "yes": 3,
+                  "yes": 6,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -5402,7 +5417,7 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 3,
+                "reports": 6,
                 "homes": 1
               }
             },
@@ -5412,14 +5427,14 @@
             "label": "Network LED",
             "kind": "on_off",
             "quirks": {
-              "mini_zb2gs": 2
+              "mini_zb2gs": 4
             },
             "values": {
               "on": {
-                "accepted": 2,
+                "accepted": 4,
                 "refused": 0,
                 "works": {
-                  "yes": 2,
+                  "yes": 4,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -5429,7 +5444,7 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 2,
+                "reports": 4,
                 "homes": 1
               }
             },
@@ -5439,14 +5454,14 @@
             "label": "Power-on behaviour",
             "kind": "choice",
             "quirks": {
-              "mini_zb2gs": 3
+              "mini_zb2gs": 6
             },
             "values": {
               "Off": {
-                "accepted": 3,
+                "accepted": 6,
                 "refused": 0,
                 "works": {
-                  "yes": 3,
+                  "yes": 6,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -5456,7 +5471,7 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 3,
+                "reports": 6,
                 "homes": 1
               }
             },
@@ -5466,14 +5481,14 @@
             "label": "Turbo mode",
             "kind": "on_off",
             "quirks": {
-              "mini_zb2gs": 2
+              "mini_zb2gs": 4
             },
             "values": {
               "on": {
-                "accepted": 2,
+                "accepted": 4,
                 "refused": 0,
                 "works": {
-                  "yes": 2,
+                  "yes": 4,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -5483,7 +5498,7 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 2,
+                "reports": 4,
                 "homes": 1
               }
             },
@@ -5493,10 +5508,10 @@
         "by_quirk": {
           "mini_zb2gs": {
             "builtin": null,
-            "accepted": 3,
+            "accepted": 6,
             "refused": 0,
             "works": {
-              "yes": 3,
+              "yes": 6,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -5506,7 +5521,7 @@
               "followed": 0,
               "missed": 0
             },
-            "reports": 3,
+            "reports": 6,
             "homes": 1
           }
         },
@@ -5514,6 +5529,24 @@
           "sonoff/snzb-01m": {
             "manufacturer": "SONOFF",
             "model": "SNZB-01M",
+            "reports": 4,
+            "accepted": 4,
+            "refused": 0,
+            "works": {
+              "yes": 4,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "sonoff/zbm5-1c-80-86": {
+            "manufacturer": "SONOFF",
+            "model": "ZBM5-1C-80/86",
             "reports": 2,
             "accepted": 2,
             "refused": 0,
@@ -5528,27 +5561,9 @@
               "followed": 0,
               "missed": 0
             }
-          },
-          "sonoff/zbm5-1c-80-86": {
-            "manufacturer": "SONOFF",
-            "model": "ZBM5-1C-80/86",
-            "reports": 1,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
           }
         },
-        "last_reported": "2026-12-12T23:53:53Z"
+        "last_reported": "2026-12-13T00:17:26Z"
       }
     }
   },
@@ -6023,11 +6038,11 @@
     },
     "direct_binding": {
       "counts": {
-        "works": 18
+        "works": 20
       },
       "by_firmware": {
         "0x00001100": {
-          "works": 18
+          "works": 20
         }
       },
       "by_clusters": {
@@ -6043,16 +6058,16 @@
         },
         "0x0006": {
           "counts": {
-            "works": 14
+            "works": 16
           },
           "by_firmware": {
             "0x00001100": {
-              "works": 14
+              "works": 16
             }
           }
         }
       },
-      "last_reported": "2026-12-12T23:53:24Z",
+      "last_reported": "2026-12-13T00:17:26Z",
       "homes": 0
     },
     "binding": {
@@ -6112,10 +6127,10 @@
         "last_reported": "2026-11-13T18:21:42.013Z"
       },
       "direct": {
-        "accepted": 18,
+        "accepted": 20,
         "refused": 0,
         "works": {
-          "yes": 18,
+          "yes": 20,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -6125,14 +6140,14 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 18,
+        "reports": 20,
         "homes": 1,
         "by_firmware": {
           "0x00001100": {
-            "accepted": 18,
+            "accepted": 20,
             "refused": 0,
             "works": {
-              "yes": 18,
+              "yes": 20,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -6161,10 +6176,10 @@
             }
           },
           "0x0006": {
-            "accepted": 14,
+            "accepted": 16,
             "refused": 0,
             "works": {
-              "yes": 14,
+              "yes": 16,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -6180,10 +6195,10 @@
         "by_quirk": {
           "snzb01m": {
             "builtin": true,
-            "accepted": 16,
+            "accepted": 18,
             "refused": 0,
             "works": {
-              "yes": 16,
+              "yes": 18,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -6193,7 +6208,7 @@
               "followed": 0,
               "missed": 0
             },
-            "reports": 16,
+            "reports": 18,
             "homes": 1
           }
         },
@@ -6237,11 +6252,11 @@
           "sonoff/mini-zb2gs": {
             "manufacturer": "SONOFF",
             "model": "MINI-ZB2GS",
-            "reports": 2,
-            "accepted": 2,
+            "reports": 4,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 2,
+              "yes": 4,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -6253,7 +6268,7 @@
             }
           }
         },
-        "last_reported": "2026-12-12T23:53:24Z"
+        "last_reported": "2026-12-13T00:17:26Z"
       }
     }
   },
@@ -6262,34 +6277,34 @@
     "model": "ZBM5-1C-80/86",
     "direct_binding": {
       "counts": {
-        "works": 8
+        "works": 9
       },
       "by_firmware": {
         "1.1.0": {
-          "works": 8
+          "works": 9
         }
       },
       "by_clusters": {
         "0x0006": {
           "counts": {
-            "works": 8
+            "works": 9
           },
           "by_firmware": {
             "1.1.0": {
-              "works": 8
+              "works": 9
             }
           }
         }
       },
-      "last_reported": "2026-12-12T23:53:53Z",
+      "last_reported": "2026-12-13T00:17:26Z",
       "homes": 0
     },
     "binding": {
       "direct": {
-        "accepted": 8,
+        "accepted": 9,
         "refused": 0,
         "works": {
-          "yes": 8,
+          "yes": 9,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -6299,14 +6314,14 @@
           "followed": 14,
           "missed": 1
         },
-        "reports": 8,
+        "reports": 9,
         "homes": 1,
         "by_firmware": {
           "1.1.0": {
-            "accepted": 8,
+            "accepted": 9,
             "refused": 0,
             "works": {
-              "yes": 8,
+              "yes": 9,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -6320,10 +6335,10 @@
         },
         "by_clusters": {
           "0x0006": {
-            "accepted": 8,
+            "accepted": 9,
             "refused": 0,
             "works": {
-              "yes": 8,
+              "yes": 9,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -6340,14 +6355,14 @@
             "label": "Detach relay",
             "kind": "on_off",
             "quirks": {
-              "zbm5": 6
+              "zbm5": 7
             },
             "values": {
               "on": {
-                "accepted": 6,
+                "accepted": 7,
                 "refused": 0,
                 "works": {
-                  "yes": 6,
+                  "yes": 7,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -6357,7 +6372,7 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 6,
+                "reports": 7,
                 "homes": 1
               }
             },
@@ -6367,14 +6382,14 @@
             "label": "Power-on behaviour",
             "kind": "choice",
             "quirks": {
-              "zbm5": 6
+              "zbm5": 7
             },
             "values": {
               "Off": {
-                "accepted": 6,
+                "accepted": 7,
                 "refused": 0,
                 "works": {
-                  "yes": 6,
+                  "yes": 7,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -6384,7 +6399,7 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 6,
+                "reports": 7,
                 "homes": 1
               }
             },
@@ -6394,10 +6409,10 @@
         "by_quirk": {
           "zbm5": {
             "builtin": null,
-            "accepted": 6,
+            "accepted": 7,
             "refused": 0,
             "works": {
-              "yes": 6,
+              "yes": 7,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -6407,7 +6422,7 @@
               "followed": 0,
               "missed": 0
             },
-            "reports": 6,
+            "reports": 7,
             "homes": 1
           }
         },
@@ -6487,11 +6502,11 @@
           "sonoff/mini-zb2gs": {
             "manufacturer": "SONOFF",
             "model": "MINI-ZB2GS",
-            "reports": 1,
-            "accepted": 1,
+            "reports": 2,
+            "accepted": 2,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 2,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -6503,7 +6518,7 @@
             }
           }
         },
-        "last_reported": "2026-12-12T23:53:53Z"
+        "last_reported": "2026-12-13T00:17:26Z"
       }
     }
   },
