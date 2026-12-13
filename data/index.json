@@ -94473,7 +94473,19 @@
   {
     "manufacturer_slug": "philips",
     "model_slug": "lct024",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Philips_LCT024.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Philips",
+      "checked_model": "LCT024",
+      "manufacturer": {
+        "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-play-light-bar-single-pack/7820130U7",
+        "confidence": "high"
+      }
+    },
     "endpoint": 11,
     "firmware": "0x01002800",
     "scan_count": 1,
@@ -94571,7 +94583,19 @@
   {
     "manufacturer_slug": "philips",
     "model_slug": "lct024",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Philips_LCT024.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Philips",
+      "checked_model": "LCT024",
+      "manufacturer": {
+        "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-play-light-bar-single-pack/7820130U7",
+        "confidence": "high"
+      }
+    },
     "endpoint": 242,
     "firmware": "0x01002800",
     "scan_count": 1,
