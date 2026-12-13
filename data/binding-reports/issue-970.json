@@ -1,0 +1,93 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "9db0f1b815a13dff",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "SONOFF",
+      "model": "Dongle Plus MG24",
+      "firmware": "8.0.2.0 build 397"
+    },
+    "card_version": "1.19.0",
+    "integration_version": "1.19.0"
+  },
+  "card_version": "1.19.0",
+  "bindings": [
+    {
+      "report_id": "e052ede308a423ed",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Philips",
+        "model": "RWL020",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x43007401"
+        },
+        "quirk": {
+          "name": "rwlfirstgen",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Signify Netherlands B.V.",
+            "model": "LCA003",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01002a00"
+            },
+            "quirk": null,
+            "settings": [
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 11
+              }
+            ],
+            "count": 2
+          },
+          {
+            "manufacturer": "Philips",
+            "model": "LCT024",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01002800"
+            },
+            "quirk": null,
+            "settings": [
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 11
+              }
+            ],
+            "count": 2
+          }
+        ],
+        "member_count": 4
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    }
+  ],
+  "provenance": {
+    "source_issue": 970,
+    "submitted_at": "2026-12-13T20:05:28Z"
+  }
+}
