@@ -1406,6 +1406,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Third Reality, Inc|3RSNL02043Z": {
+      "searched_at": "2026-12-13",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Third Reality, Inc|3RSP019BZ": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1842,5 +1847,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-13T14:34:33.321Z"
+  "generated_at": "2026-12-13T15:07:12.525Z"
 }
