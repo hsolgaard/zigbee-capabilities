@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:45:42.576Z",
+  "generated_at": "2026-12-13T00:23:17.091Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -489,6 +489,11 @@
       "seen_on": [
         {
           "manufacturer": "SONOFF",
+          "model": "MINI-ZB2GS",
+          "count": 4
+        },
+        {
+          "manufacturer": "SONOFF",
           "model": "ZBM5-2C-80/86",
           "count": 4
         },
@@ -501,11 +506,6 @@
           "manufacturer": "SONOFF",
           "model": "ZBMINIR2",
           "count": 3
-        },
-        {
-          "manufacturer": "SONOFF",
-          "model": "MINI-ZB2GS",
-          "count": 2
         },
         {
           "manufacturer": "SONOFF",
@@ -1919,6 +1919,27 @@
     },
     {
       "cluster_id_hex": "0xfc11",
+      "id_hex": "0x1fff",
+      "seen_on": [
+        {
+          "manufacturer": "SONOFF",
+          "model": "MINI-ZB2GS",
+          "count": 2
+        },
+        {
+          "manufacturer": "SONOFF",
+          "model": "SNZB-03PR2",
+          "count": 1
+        },
+        {
+          "manufacturer": "SONOFF",
+          "model": "SNZB-06P24",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc11",
       "id_hex": "0x0011",
       "seen_on": [
         {
@@ -2267,22 +2288,6 @@
           "manufacturer": "SONOFF",
           "model": "S60ZBTPG",
           "count": 2
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc11",
-      "id_hex": "0x1fff",
-      "seen_on": [
-        {
-          "manufacturer": "SONOFF",
-          "model": "SNZB-03PR2",
-          "count": 1
-        },
-        {
-          "manufacturer": "SONOFF",
-          "model": "SNZB-06P24",
-          "count": 1
         }
       ]
     },
