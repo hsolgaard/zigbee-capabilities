@@ -5320,7 +5320,7 @@
         "reports": 3,
         "homes": 1,
         "by_firmware": {
-          "0x00001007": {
+          "1.0.7": {
             "accepted": 3,
             "refused": 0,
             "works": {

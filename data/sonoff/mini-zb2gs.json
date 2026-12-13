@@ -1383,7 +1383,9 @@
                 {
                   "id": 16,
                   "name": "16",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "fault_code",
+                  "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
                 },
                 {
                   "id": 18,
@@ -1393,12 +1395,16 @@
                 {
                   "id": 20,
                   "name": "20",
-                  "access": "READ|WRITE|REPORT"
+                  "access": "READ|WRITE|REPORT",
+                  "resolved_name": "delayed_power_on_state",
+                  "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
                 },
                 {
                   "id": 21,
                   "name": "21",
-                  "access": "READ|WRITE|REPORT"
+                  "access": "READ|WRITE|REPORT",
+                  "resolved_name": "delayed_power_on_time",
+                  "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
                 },
                 {
                   "id": 22,
@@ -1418,12 +1424,16 @@
                 {
                   "id": 34,
                   "name": "34",
-                  "access": "READ|WRITE|REPORT"
+                  "access": "READ|WRITE|REPORT",
+                  "resolved_name": "programmable_stepper_sequence",
+                  "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
                 },
                 {
                   "id": 65533,
                   "name": "65533",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "cluster_revision",
+                  "resolved_source": "zcl-spec"
                 }
               ]
             },
@@ -1620,7 +1630,9 @@
                 {
                   "id": 16,
                   "name": "16",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "fault_code",
+                  "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
                 },
                 {
                   "id": 18,
@@ -1630,12 +1642,16 @@
                 {
                   "id": 20,
                   "name": "20",
-                  "access": "READ|WRITE|REPORT"
+                  "access": "READ|WRITE|REPORT",
+                  "resolved_name": "delayed_power_on_state",
+                  "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
                 },
                 {
                   "id": 21,
                   "name": "21",
-                  "access": "READ|WRITE|REPORT"
+                  "access": "READ|WRITE|REPORT",
+                  "resolved_name": "delayed_power_on_time",
+                  "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
                 },
                 {
                   "id": 22,
@@ -1655,12 +1671,16 @@
                 {
                   "id": 34,
                   "name": "34",
-                  "access": "READ|WRITE|REPORT"
+                  "access": "READ|WRITE|REPORT",
+                  "resolved_name": "programmable_stepper_sequence",
+                  "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
                 },
                 {
                   "id": 65533,
                   "name": "65533",
-                  "access": "READ|REPORT"
+                  "access": "READ|REPORT",
+                  "resolved_name": "cluster_revision",
+                  "resolved_source": "zcl-spec"
                 }
               ]
             }
@@ -2021,7 +2041,9 @@
             {
               "id": 16,
               "name": "16",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "fault_code",
+              "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
             },
             {
               "id": 18,
@@ -2031,12 +2053,16 @@
             {
               "id": 20,
               "name": "20",
-              "access": "READ|WRITE|REPORT"
+              "access": "READ|WRITE|REPORT",
+              "resolved_name": "delayed_power_on_state",
+              "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
             },
             {
               "id": 21,
               "name": "21",
-              "access": "READ|WRITE|REPORT"
+              "access": "READ|WRITE|REPORT",
+              "resolved_name": "delayed_power_on_time",
+              "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
             },
             {
               "id": 22,
@@ -2056,20 +2082,28 @@
             {
               "id": 34,
               "name": "34",
-              "access": "READ|WRITE|REPORT"
+              "access": "READ|WRITE|REPORT",
+              "resolved_name": "programmable_stepper_sequence",
+              "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
             },
             {
               "id": 65533,
               "name": "65533",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "cluster_revision",
+              "resolved_source": "zcl-spec"
             }
-          ]
+          ],
+          "resolved_name": "SonoffCluster",
+          "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
         },
         "0xfc57": {
           "name": "Cluster 0xfc57",
           "commands_received": [],
           "commands_received_scan_count": 0,
-          "attributes_confirmed": []
+          "attributes_confirmed": [],
+          "resolved_name": "WorksWithAllHubs (WWAH)",
+          "resolved_source": "zigpy"
         }
       }
     },
@@ -2270,7 +2304,9 @@
             {
               "id": 16,
               "name": "16",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "fault_code",
+              "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
             },
             {
               "id": 18,
@@ -2280,12 +2316,16 @@
             {
               "id": 20,
               "name": "20",
-              "access": "READ|WRITE|REPORT"
+              "access": "READ|WRITE|REPORT",
+              "resolved_name": "delayed_power_on_state",
+              "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
             },
             {
               "id": 21,
               "name": "21",
-              "access": "READ|WRITE|REPORT"
+              "access": "READ|WRITE|REPORT",
+              "resolved_name": "delayed_power_on_time",
+              "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
             },
             {
               "id": 22,
@@ -2305,12 +2345,16 @@
             {
               "id": 34,
               "name": "34",
-              "access": "READ|WRITE|REPORT"
+              "access": "READ|WRITE|REPORT",
+              "resolved_name": "programmable_stepper_sequence",
+              "resolved_source": "zha-device-handlers + zigbee-herdsman-converters"
             },
             {
               "id": 65533,
               "name": "65533",
-              "access": "READ|REPORT"
+              "access": "READ|REPORT",
+              "resolved_name": "cluster_revision",
+              "resolved_source": "zcl-spec"
             }
           ]
         }

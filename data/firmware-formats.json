@@ -1,8 +1,8 @@
 {
   "sonoff": {
     "format": "nibble.nibble.byte",
-    "pairs": 13,
-    "models": 8,
+    "pairs": 14,
+    "models": 9,
     "example": {
       "number": "0x00001101",
       "name": "1.1.1"
