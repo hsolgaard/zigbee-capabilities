@@ -1077,6 +1077,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Shelly|I4": {
+      "searched_at": "2026-12-13",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Shelly|Mini1PM": {
       "searched_at": "2026-12-12",
       "manufacturer_candidate": null,
@@ -1812,5 +1817,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-13T06:37:14.980Z"
+  "generated_at": "2026-12-13T13:23:52.338Z"
 }
