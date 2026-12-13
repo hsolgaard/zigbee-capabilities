@@ -354,6 +354,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "ADEO|LDSENK02F": {
+      "searched_at": "2026-12-13",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Adeo|ZBEK-5": {
       "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
@@ -1861,7 +1866,11 @@
     "https://itead.cc/product/sonoff-snzb-02d-zigbee-lcd-smart-temperature-humidity-sensor/": {
       "title": "SONOFF SNZB-02D Zigbee LCD Smart Temperature Humidity Sensor",
       "shop": true
+    },
+    "https://itead.cc/product/sonoff-snzb-03-zigbee-motion-sensor/": {
+      "title": "SONOFF SNZB-03 &#8211; Zigbee Motion Sensor",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-13T15:08:56.169Z"
+  "generated_at": "2026-12-13T17:13:12.844Z"
 }
