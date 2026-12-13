@@ -6,7 +6,7 @@
 <title>Guide - Zigbee Capabilities</title>
 <meta name="description" content="How to use Zigbee Capabilities: choosing a device, checking one before you buy, bind or update it, finding devices that work together, finding out why something stopped working, and how to read the evidence.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=2026.12.13">
+<link rel="stylesheet" href="style.css?v=2026.12.13b">
 <script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -20,7 +20,7 @@
       <a href="find.html">Find the right device</a>
       <a href="devices.html">Explore devices</a>
       <a href="works-together.html">Works together</a>
-      <a href="discussions.html">Discussions</a>
+      <a href="discussions.html">Find discussions</a>
       <a href="insights.html">Real-world insights</a>
       <a href="manufacturers.html">For manufacturers</a>
       <a href="contribute.html">Contribute</a>
@@ -36,6 +36,7 @@
     <a href="#explore">Explore a device</a>
     <a href="#together">Works together</a>
     <a href="#insights">Real-world insights</a>
+    <a href="#discussions">Community discussions</a>
     <a href="#manufacturers">For manufacturers</a>
     <a href="#evidence">Reading the evidence</a>
     <a href="#limits">What it can't tell you</a>
@@ -135,6 +136,36 @@
       accepted but ignored and on a newer one it worked, but a group binding went the other way. The results came from
       different homes, so it isn't settled, but it shows why checking your firmware matters. The site only says
       <strong>fixed in</strong> when the same home saw something fail before an update and work after it.</p>
+  </section>
+
+  <section id="discussions">
+    <h2>Community discussions <span class="muted small">"Has someone already asked about this?"</span></h2>
+    <p><a href="discussions.html">Find discussions</a> brings together existing questions and answers about each device
+      from the Home Assistant forum and GitHub (Zigbee2MQTT, its device definitions, ZHA's quirks and Home Assistant).
+      It helps you find a conversation that already exists, then sends you to it. Nothing is posted, hosted or
+      moderated here, and leaving the site to read the original is the point.</p>
+    <ul>
+      <li><strong>Where you'll see them:</strong> on every device and pair page, under <em>Community discussions</em>,
+        and on the Find discussions page, where you can filter by device, pair, topic and source.</li>
+      <li><strong>How they're found and sorted:</strong> automatically, by a device's model, Tuya code or product code,
+        so some are missed and now and then one is matched wrongly. With a device or search in mind, they're sorted by
+        relevance: an old thread with an accepted answer comes before a new one without.</li>
+      <li><strong>Pairs:</strong> <em>Asked about this pair</em> means someone posted with <em>Ask about this</em> from
+        that pair's page. <em>Mentions both</em> only means both devices are named. Neither is evidence that the two
+        work together: that comes only from binding tests.</li>
+      <li><strong>Statuses:</strong> <em>Answered</em> has an accepted answer, <em>Merged</em> is a change merged on
+        GitHub (not necessarily released), <em>Closed as done</em> is an issue closed as completed, and
+        <em>Closed</em> is neither.</li>
+      <li><strong>Not evidence:</strong> discussions never count towards scan results, binding results or owner
+        reports.</li>
+      <li><strong>Not finding it?</strong> Each page has links to search the Home Assistant forum, GitHub and Reddit
+        directly. If nobody has asked, <em>Ask about this</em> starts a post on the forum you choose, with the devices
+        filled in; you edit and post it yourself.</li>
+      <li><strong>Something wrong?</strong> Every thread has a <em>Report</em> link, for a wrong match, a wrong topic
+        or status, a broken link, or a removal request. A removed thread stays removed.</li>
+    </ul>
+    <p class="small muted">The details, including how often devices are searched, are in <em>About these
+      discussions</em> at the top of the <a href="discussions.html">Find discussions</a> page.</p>
   </section>
 
   <section id="manufacturers">
@@ -245,7 +276,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="small">Release 2026.12.13</p>
+    <p class="small">Release 2026.12.13b</p>
     <p class="footer-links"><a href="guide.html">Guide</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
     <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
     <p>Data is community-submitted and openly licensed - see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository.</p>

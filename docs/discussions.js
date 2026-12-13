@@ -3,9 +3,9 @@
 // ?pair=a~b), with that filter shown and removable, plus category, source
 // and "answered" filters. See discussions-data.js.
 
-import { escapeHtml as esc } from "./issues-data.js?v=2026.12.13";
-import { deviceUrl } from "./evidence.js?v=2026.12.13";
-import { fetchDiscussions, threadHtml, aboutPair, aboutDevice, askHtml, kindOf, isOld, checkedLine, whereToAskHtml, aboutDiscussionsHtml } from "./discussions-data.js?v=2026.12.13";
+import { escapeHtml as esc } from "./issues-data.js?v=2026.12.13b";
+import { deviceUrl } from "./evidence.js?v=2026.12.13b";
+import { fetchDiscussions, threadHtml, aboutPair, aboutDevice, askHtml, kindOf, isOld, checkedLine, whereToAskHtml, aboutDiscussionsHtml, externalSearchHtml, trackDiscussions, countEvent } from "./discussions-data.js?v=2026.12.13b";
 
 const PAGE = 40;
 const qs = new URLSearchParams(location.search);
@@ -17,7 +17,9 @@ const state = {
   source: qs.get("source") || "",
   answered: qs.get("answered") === "1",
   q: qs.get("q") || "",
-  sort: qs.get("sort") || "active",
+  // "relevant" is the default whenever there's something to be relevant to
+  // (a device, pair, search or topic); otherwise latest activity (UAT 22).
+  sort: ["relevant", "active", "replies", "created"].includes(qs.get("sort")) ? qs.get("sort") : null,
   kind: ["question", "request", "change"].includes(qs.get("kind")) ? qs.get("kind") : "question",
   older: qs.get("older") === "1",
   shown: PAGE,
@@ -45,7 +47,7 @@ function writeUrl() {
   if (state.source) p.set("source", state.source);
   if (state.answered) p.set("answered", "1");
   if (state.q) p.set("q", state.q);
-  if (state.sort !== "active") p.set("sort", state.sort);
+  if (state.sort) p.set("sort", state.sort);
   if (state.kind !== "question") p.set("kind", state.kind);
   if (state.older) p.set("older", "1");
   history.replaceState(null, "", `${location.pathname}${p.toString() ? `?${p}` : ""}`);
@@ -55,8 +57,8 @@ function writeUrl() {
 function inContext() {
   const kind = { kind: state.kind };
   if (state.pair.length) {
-    const { both, either } = aboutPair(DOC, ...state.pair, kind);
-    return state.together ? both : both.concat(either);
+    const { asked, both, either } = aboutPair(DOC, ...state.pair, kind);
+    return state.together ? asked.concat(both) : asked.concat(both, either);
   }
   if (state.device) return aboutDevice(DOC, state.device, kind);
   return DOC.threads.filter((t) => kindOf(t) === state.kind);
@@ -66,9 +68,13 @@ function matches(t, { skipCats = false } = {}) {
   if (!state.older && isOld(t)) return false;
   if (!skipCats && state.cats.size && !t.categories.some((c) => state.cats.has(c))) return false;
   if (state.source && t.source !== state.source) return false;
-  if (state.answered && t.status !== "answered") return false;
+  // Questions: an accepted answer. Support items: merged, or closed as done.
+  if (state.answered && !(state.kind === "question" ? t.status === "answered" : ["merged", "done"].includes(t.status))) return false;
   if (state.q) {
-    const hay = `${t.title} ${t.where} ${t.devices.map(label).join(" ")}`.toLowerCase();
+    // Devices match by name, model and product codes (E2201 finds the
+    // RODRET's threads), as well as the thread's title (UAT 23).
+    const names = t.devices.map((k) => [label(k), ...((DOC.models || {})[k] || []), ...((DOC.aliases || {})[k] || [])].join(" "));
+    const hay = `${t.title} ${t.where} ${names.join(" ")}`.toLowerCase();
     if (!state.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
   }
   return true;
@@ -92,6 +98,46 @@ function contextHtml() {
     </div>`;
   }
   return "";
+}
+
+let lastCounted = null;
+let countTimer = null;
+const contextKeys = () => (state.pair.length ? [...state.pair] : state.device ? [state.device] : []);
+
+/** The sort in use: chosen, or "relevant" when there's a device, pair, search or topic. */
+function sortBy() {
+  if (state.sort) return state.sort;
+  return state.device || state.pair.length || state.q || state.cats.size ? "relevant" : "active";
+}
+
+/**
+ * Relevance, roughly in this order (UAT 22): asked about this very pair,
+ * names the device or pair in its title, matches the search words, has an
+ * accepted answer, is about binding, then recent activity and replies. An
+ * old thread with the answer beats a recent one without.
+ */
+function relevance(t) {
+  let score = 0;
+  const title = t.title.toLowerCase();
+  const squash = (x) => String(x || "").toLowerCase().replace(/[^a-z0-9]/g, "");
+  const named = (k) => {
+    const m = (DOC.models || {})[k];
+    const names = [m && m[1], ...((DOC.aliases || {})[k] || [])].filter(Boolean);
+    return names.some((n) => squash(n).length >= 3 && squash(title).includes(squash(n)));
+  };
+  if (state.pair.length) {
+    if (t.pairs.includes(state.pair.join("~"))) score += 100;
+    else if (t.devices.includes(state.pair[0]) && t.devices.includes(state.pair[1])) score += 40;
+    score += state.pair.filter(named).length * 15;
+  } else if (state.device && named(state.device)) score += 30;
+  if (state.q) score += state.q.toLowerCase().split(/\s+/).filter((w) => w && title.includes(w)).length * 20;
+  if (t.status === "answered") score += 35;
+  else if (t.status === "merged" || t.status === "done") score += 15;
+  if (t.categories.includes("binding")) score += 10;
+  const years = (Date.now() - Date.parse(t.active || 0)) / (365 * 864e5);
+  score += Math.max(0, 15 - years * 5);
+  score += Math.min(8, Math.log2((t.replies || 0) + 1) * 2);
+  return score;
 }
 
 /** How many threads of a kind are in the current device or pair context. */
@@ -138,9 +184,10 @@ function render() {
         <option value="github"${state.source === "github" ? " selected" : ""}>GitHub</option>
       </select>
       <select id="disc-sort" aria-label="Sort">
-        <option value="active">Latest activity</option>
-        <option value="replies"${state.sort === "replies" ? " selected" : ""}>Most replies</option>
-        <option value="created"${state.sort === "created" ? " selected" : ""}>Newest</option>
+        <option value="relevant"${sortBy() === "relevant" ? " selected" : ""}>Most relevant</option>
+        <option value="active"${sortBy() === "active" ? " selected" : ""}>Latest activity</option>
+        <option value="replies"${sortBy() === "replies" ? " selected" : ""}>Most replies</option>
+        <option value="created"${sortBy() === "created" ? " selected" : ""}>Newest</option>
       </select>
       <label class="small"><input type="checkbox" id="disc-answered" ${state.answered ? "checked" : ""}> ${state.kind === "question" ? "Answered only" : "Done only"}</label>
       <label class="small"><input type="checkbox" id="disc-older" ${state.older ? "checked" : ""}> Include older discussions${hiddenOld ? ` (${hiddenOld})` : ""}</label>
@@ -148,23 +195,43 @@ function render() {
 
   let list = ctx.filter((t) => matches(t));
   const by = { active: (t) => t.active, created: (t) => t.created };
-  list = [...list].sort((a, b) => (state.sort === "replies" ? b.replies - a.replies : String(by[state.sort](b)).localeCompare(String(by[state.sort](a)))));
+  const sort = sortBy();
+  list =
+    sort === "relevant"
+      ? [...list].sort((a, b) => relevance(b) - relevance(a) || String(b.active).localeCompare(String(a.active)))
+      : [...list].sort((a, b) => (sort === "replies" ? b.replies - a.replies : String(by[sort](b)).localeCompare(String(by[sort](a)))));
   const shown = list.slice(0, state.shown);
   const ask = state.pair.length
     ? askHtml({ pair: state.pair, names: state.pair.map(shortName) })
     : state.device
     ? askHtml({ device: state.device, names: [shortName(state.device)] })
-    : `<div class="disc-ask"><h3>Want to ask about a device?</h3><p class="small">Open its page, or a pair on <a href="works-together.html">Works together</a>, and use <em>Ask about this</em>: it starts a post on the forum you choose, with the devices filled in, and it shows up here.</p></div>`;
+    : `<div class="disc-ask"><h3>Want to ask about a device?</h3><p class="small">Open its page, or a pair on <a href="works-together.html">Works together</a>, and use <em>Ask about this</em>: it starts a post on the forum you choose, with the devices filled in.</p></div>`;
   $("disc-body").innerHTML = `
-    <p class="small muted">${list.length === 1 ? "1 shown" : `${list.length} shown`}. ${checkedLine(DOC)}</p>
+    <p class="small muted">${
+      list.length > shown.length ? `Showing ${shown.length} of ${list.length} matching` : `${list.length} matching`
+    }${hiddenOld ? `; ${hiddenOld} older ${hiddenOld === 1 ? "one" : "ones"} hidden (<a href="#" data-older="1">show</a>)` : ""}. ${checkedLine(DOC)}</p>
     ${
       shown.length
-        ? `<ul class="disc-list">${shown.map((t) => threadHtml(DOC, t, { withDevices: !state.device && !state.pair.length, deviceLink })).join("")}</ul>`
+        ? `<ul class="disc-list">${shown.map((t) => threadHtml(DOC, t, { withDevices: !state.device && !state.pair.length, deviceLink, context: contextKeys() })).join("")}</ul>`
         : `<p>Nothing matches.${state.cats.size || state.source || state.answered || state.q ? ` <a href="#" data-clear="filters">Clear the filters</a>` : ""}</p>`
     }
     ${list.length > shown.length ? `<p><button type="button" class="btn-secondary" id="disc-more">Show ${Math.min(PAGE, list.length - shown.length)} more</button></p>` : ""}
+    ${externalSearchHtml(DOC, contextKeys(), state.q)}
     ${ask}
     ${whereToAskHtml()}`;
+  // Searches are counted once each, after typing stops, and whether they
+  // found anything; never what was searched for (UAT 24).
+  if (state.q && state.q !== lastCounted) {
+    clearTimeout(countTimer);
+    const q = state.q;
+    const found = list.length;
+    countTimer = setTimeout(() => {
+      if (state.q !== q || q === lastCounted) return;
+      lastCounted = q;
+      countEvent("search/feed");
+      if (!found) countEvent("no-results/feed");
+    }, 1500);
+  }
   writeUrl();
 }
 
@@ -175,6 +242,11 @@ function bind() {
       const id = cat.dataset.cat;
       state.cats.has(id) ? state.cats.delete(id) : state.cats.add(id);
       state.shown = PAGE;
+      return render();
+    }
+    if (e.target.closest("[data-older]")) {
+      e.preventDefault();
+      state.older = true;
       return render();
     }
     const kind = e.target.closest("[data-kind]");
@@ -233,10 +305,18 @@ function bind() {
 (async () => {
   DOC = await fetchDiscussions();
   $("disc-filters").insertAdjacentHTML("beforebegin", aboutDiscussionsHtml(DOC));
+  // A failed load is said as such, never as "no discussions" (UAT 22).
+  if (DOC.failed) {
+    // The direct searches still work without the data (UAT 24).
+    $("disc-body").innerHTML = `<p>Discussions couldn't be loaded just now. Try again in a little while, or search the communities directly.</p>${externalSearchHtml(DOC, contextKeys(), state.q)}`;
+    trackDiscussions("feed");
+    return;
+  }
   if (!DOC.threads.length) {
     $("disc-body").innerHTML = `<p>No discussions gathered yet. They're collected once a day.</p>`;
     return;
   }
   bind();
+  trackDiscussions("feed");
   render();
 })();

@@ -1,14 +1,14 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { discussionsSectionHtml } from "./discussions-data.js?v=2026.12.13";
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.13";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.13";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.13";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.13";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=2026.12.13";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.13";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=2026.12.13";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2026.12.13b";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.13b";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.13b";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.13b";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.13b";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=2026.12.13b";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.13b";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=2026.12.13b";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -19,7 +19,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=2026.12.13";
+} from "./evidence.js?v=2026.12.13b";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -494,7 +494,8 @@ async function init() {
   ctx.aliases = aliases.map((a) => ({ key: a, label: label(a), url: linkTo(a) }));
   render(ctx);
   // Discussions about this device (UAT 20): from the forums, plus Ask about this.
-  body.insertAdjacentHTML("beforeend", await discussionsSectionHtml({ device: key, names: [`${ctx.manufacturer} ${ctx.model}`] }));
+  trackDiscussions("device");
+  body.insertAdjacentHTML("beforeend", await discussionsSectionHtml({ device: key, names: [`${ctx.manufacturer} ${ctx.model}`], models: [[ctx.manufacturer, ctx.model]] }));
   fixRelativeLinks(body);
 }
 
