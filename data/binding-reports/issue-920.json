@@ -1,0 +1,69 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "b1a1cdcf45c30f7e",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "zigpy_version": "2.5.2",
+    "radio_type": "znp",
+    "coordinator": {
+      "manufacturer": "Texas Instruments",
+      "model": "CC2652",
+      "firmware": "Z-Stack 20261209"
+    },
+    "card_version": "1.19.0",
+    "integration_version": "1.19.0"
+  },
+  "card_version": "1.19.0",
+  "bindings": [
+    {
+      "report_id": "80ceb19bede09fd3",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001100"
+        },
+        "quirk": {
+          "name": "snzb01m",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "GLEDOPTO",
+        "model": "GL-C-008P",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x31013001"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 11
+          }
+        ],
+        "endpoint": 11
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "some",
+      "how": "made"
+    }
+  ],
+  "provenance": {
+    "source_issue": 920,
+    "submitted_at": "2026-12-13T02:24:25Z"
+  }
+}
