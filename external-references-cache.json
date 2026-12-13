@@ -324,6 +324,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE284_eekpf0ft|TS0601": {
+      "searched_at": "2026-12-13",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "18ejxno0|Moes-2-gang": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1832,5 +1837,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-13T14:15:29.730Z"
+  "generated_at": "2026-12-13T14:16:45.921Z"
 }
