@@ -3,6 +3,7 @@
  "source_version": "26.142.0",
  "also_from": "Blakadder's Zigbee Device Compatibility Repository (github.com/blakadder/zigbee, MIT licence)",
  "names": {
+  "adeo/ldsenk02f": "10A/16A EU smart plug",
   "adeo/zbek-5": "ENKI LEXMAN E27 LED white",
   "al001/wg001-z01": "Range extender Zi",
   "aoyan/ay-303z": "Soil moisture sensor",
