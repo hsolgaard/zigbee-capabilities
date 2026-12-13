@@ -26,18 +26,54 @@ const SITE = "zigbee.solgaard.uk";
 const ASK_MARK = "Asked from the Zigbee Capabilities Database";
 
 // ---------------------------------------------------------------------------
-// Categories: from words in the title and opening text. A thread gets up to
-// two, in this order of priority. Nothing is categorised by hand.
+// Kinds (UAT 21). Not everything found is a discussion: GitHub also holds
+// code changes (pull requests adding or fixing a device's support) and
+// requests to support a new device. Those are kept apart from questions, so
+// the feed stays about people's questions and the device page can show a
+// short support history instead.
+const CHANGE_TITLE = /^(feat|fix|chore|refactor|docs|build|perf|revert)(\([^)]*\))?!?:|^(add(ed|s)?|bump|initial support|update[ds]?|support) |whitelabel/i;
+const REQUEST_TITLE = /new device support|device support request|support request|^\[?request\]?|add support for|please add|^\[?(feature|device) request/i;
+
+/** "question" | "request" | "change". Only GitHub items can be the last two. */
+function kindOf({ source, title, isPullRequest }) {
+  if (source !== "github") return "question";
+  if (isPullRequest || CHANGE_TITLE.test(String(title || ""))) return "change";
+  if (REQUEST_TITLE.test(String(title || ""))) return "request";
+  return "question";
+}
+
+/**
+ * The opening text with GitHub's issue-template scaffolding taken out: its
+ * headings ("### What happened?"), prompts, checkboxes, HTML comments and
+ * fenced code. Left in, a template that mentions binding or configuring
+ * made every new-device request look like a binding or settings question.
+ */
+function openingText(body, max = 600) {
+  return String(body || "")
+    .replace(/<!--[\s\S]*?-->/g, " ")
+    .replace(/```[\s\S]*?```/g, " ")
+    .split(/\r?\n/)
+    .filter((l) => !/^\s*(#{1,6}\s|\*\*[^*]+\*\*\s*:?\s*$|[-*]\s*\[[ xX]\]|_?no response_?$|>)/i.test(l))
+    .join(" ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .slice(0, max);
+}
+
+// ---------------------------------------------------------------------------
+// Topics, for questions: from words in the title first, then the opening
+// text. A question gets up to two, in this order of priority. Nothing is
+// categorised by hand.
 const CATEGORIES = [
   {
     id: "binding",
-    label: "Binding & direct control",
-    re: /\b(un)?bind(s|ing|ed)?\b|\bbindings?\b|direct(ly)? control|\bzigbee groups?\b|\bgroups? binding|without (home assistant|ha|the hub|a hub|the coordinator)|even when (home assistant|ha) is (down|off)|control(s|ling)? (the |a |my )?(light|lights|bulb|bulbs|relay|switch)/i,
+    label: "Binding & working together",
+    re: /\b(un)?bind(s|ing|ed)?\b|\bbindings?\b|two[- ]way|multi[- ]?way|work(s|ing)? together|\bin sync\b|keep .* in sync|direct(ly)? control|\bzigbee groups?\b|\bgroups? binding|without (home assistant|ha|the hub|a hub|the coordinator)|even when (home assistant|ha) is (down|off)|control(s|ling)? (the |a |my )?(light|lights|bulb|bulbs|relay|switch)|(remote|switch|button|dimmer)s? (with|to control) /i,
   },
   {
     id: "pairing",
     label: "Pairing & adding",
-    re: /\bpair(s|ing|ed)?\b|\bre-?pair|\bjoin(s|ing|ed)?\b|interview|factory reset|\breset(ting)?\b|add(ing)? (the |a |my |new )?device|can'?t (add|find|detect|see)|not (detected|discovered|found|showing)|won'?t (pair|join|connect)/i,
+    re: /\bpair(s|ing|ed)?\b|\bre-?pair|\bjoin(s|ing|ed)?\b|interview|factory reset|\breset(ting)?\b|add(ing)? (the |a |my |new )?device|can'?t (add|find|detect|see)|not (detected|discovered|found|showing)|won'?t (pair|join|connect)|detected as|wrong (device|model|image)/i,
   },
   {
     id: "settings",
@@ -45,19 +81,14 @@ const CATEGORIES = [
     re: /detach|decoupl|relay mode|switch (type|mode)|operat(ion|ing) mode|power[- ]on (behaviou?r|state)|\bsettings?\b|configur|parameter|indicator|backlight|\bled (mode|light)|calibrat|sensitivity|reporting interval|child lock|inching|countdown/i,
   },
   {
-    id: "support",
-    label: "Support, quirks & converters",
-    re: /\bquirks?\b|converter|not supported|unsupported|support for|device handler|new device|missing (entit|feature|option|button|sensor)|no entities|zhaquirks|definition|not recogni[sz]ed|unknown device/i,
-  },
-  {
-    id: "firmware",
-    label: "Firmware & updates",
-    re: /firmware|\bota\b|over[- ]the[- ]air|update (file|available|failed)|\bupgrad/i,
+    id: "lights",
+    label: "Lights: brightness & colour",
+    re: /colou?rs?\b|colou?r (mode|temp)|brightness|\bdimm(ing|er)?\b|\bdim\b|colour temperature|color temperature|\bcct\b|flicker|transition|\bwarm white\b/i,
   },
   {
     id: "readings",
-    label: "Readings & values",
-    re: /wrong (value|reading|data|unit)|\breadings?\b|\bvalues?\b|power (usage|consumption|monitoring|measurement)|\benergy\b|\bvoltage\b|\bcurrent\b|\bwatts?\b|temperature|humidity|\blux\b|illuminance|battery (level|percent|%)|occupancy|presence/i,
+    label: "Readings & state",
+    re: /wrong (value|reading|data|unit)|\breadings?\b|\bvalues?\b|power (usage|consumption|monitoring|measurement)|\benergy\b|\bvoltage\b|\bcurrent\b|\bwatts?\b|summation|temperature|humidity|\blux\b|illuminance|battery (level|percent|%)|occupancy|presence|(state|status) (not|never|doesn.?t|isn.?t|stays|always)|not updat|doesn.?t update|unknown state|wrong state/i,
   },
   {
     id: "automations",
@@ -67,20 +98,38 @@ const CATEGORIES = [
   {
     id: "reliability",
     label: "Drop-outs & reliability",
-    re: /unavailable|drop(s|ping|ped)? (off|out)|disconnect|offline|keeps? (losing|dropping|disconnecting)|stops? (working|responding|reporting)|\brange\b|\bmesh\b|\brouters?\b|repeater|\blqi\b|interference|\bdelay|\bslow\b|\blag|unreliable|\blost\b|randomly/i,
+    re: /unavailable|drop(s|ping|ped)? (off|out)|disconnect|offline|keeps? (losing|dropping|disconnecting)|stops? (working|responding|reporting)|\brange\b|\bmesh\b|\brouters?\b|repeater|\blqi\b|interference|\bdelay|\bslow\b|\blag|unreliable|\blost\b|randomly|chatty/i,
+  },
+  {
+    id: "firmware",
+    label: "Firmware & updates",
+    re: /firmware|\bota\b|over[- ]the[- ]air|update (file|available|failed)|\bupgrad|\bfw\b/i,
   },
   {
     id: "choosing",
-    label: "Choosing & experiences",
-    re: /advice|recommend|looking for|which (one|device|switch|sensor|bulb)|does (it|this|the|anyone)|works? for anyone|anyone (use|using|tried|have)|experiences?|\breview\b|alternative|worth (it|buying)|\bvs\.?\b|compatible|planning/i,
+    label: "Choosing & compatibility",
+    re: /advice|recommend|looking for|which (one|device|switch|sensor|bulb)|does (it|this|the|anyone)|works? for anyone|will .{1,40} work|work(s)? with|out of the box|compatib|anyone (use|using|tried|have)|experiences?|\breview\b|alternative|worth (it|buying)|\bvs\.?\b|planning/i,
   },
 ];
 const OTHER = { id: "other", label: "Other" };
+const KINDS = [
+  { id: "question", label: "Questions & problems" },
+  { id: "request", label: "Support requests" },
+  { id: "change", label: "Support changes" },
+];
 
-function categorise(text) {
-  const t = String(text || "");
-  const hits = CATEGORIES.filter((c) => c.re.test(t)).map((c) => c.id);
+/** Topics for a question: the title's first, then the opening text's. */
+function categorise(title, opening = "") {
+  const fromTitle = CATEGORIES.filter((c) => c.re.test(String(title || ""))).map((c) => c.id);
+  const fromText = CATEGORIES.filter((c) => !fromTitle.includes(c.id) && c.re.test(String(opening || ""))).map((c) => c.id);
+  const hits = [...fromTitle, ...fromText];
   return hits.length ? hits.slice(0, 2) : [OTHER.id];
+}
+
+/** kind + categories for one thread (categories only for questions). */
+function classify({ source, title, opening, isPullRequest }) {
+  const kind = kindOf({ source, title, isPullRequest });
+  return { kind, categories: kind === "question" ? categorise(title, opening) : [] };
 }
 
 // ---------------------------------------------------------------------------
@@ -159,7 +208,7 @@ function linksBack(text) {
 //   asked_here }.
 
 function emptyDoc() {
-  return { generated_at: null, sources: [], categories: [...CATEGORIES.map(({ id, label }) => ({ id, label })), OTHER], labels: {}, models: {}, searched: {}, threads: [] };
+  return { generated_at: null, sources: [], kinds: KINDS, categories: [...CATEGORIES.map(({ id, label }) => ({ id, label })), OTHER], labels: {}, models: {}, searched: {}, threads: [] };
 }
 
 /** Replace what one device's search found. Threads no device points at any more are dropped. */
@@ -242,7 +291,7 @@ function forumThreads(json) {
       active: t.last_posted_at || t.bumped_at || t.created_at,
       replies: Math.max(0, (t.posts_count || 1) - 1),
       status: t.has_accepted_answer ? "answered" : t.closed ? "closed" : "open",
-      categories: categorise(`${t.title} ${t.excerpt || ""} ${blurbs.get(t.id) || ""}`),
+      ...classify({ source: "ha_forum", title: t.title, opening: `${t.excerpt || ""} ${blurbs.get(t.id) || ""}` }),
       text: `${t.title} ${t.excerpt || ""} ${blurbs.get(t.id) || ""}`,
     }));
 }
@@ -268,7 +317,7 @@ function githubIssueThread(i) {
     active: i.updated_at,
     replies: i.comments || 0,
     status: i.state === "closed" ? (i.state_reason === "completed" || i.pull_request ? "answered" : "closed") : "open",
-    categories: categorise(`${i.title} ${String(i.body || "").slice(0, 600)}`),
+    ...classify({ source: "github", title: i.title, opening: openingText(i.body), isPullRequest: !!i.pull_request }),
     text: `${i.title} ${i.body || ""}`,
   };
 }
@@ -303,13 +352,14 @@ async function searchGithubDiscussions(http, sleep, token, term, max) {
       active: d.updatedAt,
       replies: (d.comments || {}).totalCount || 0,
       status: d.isAnswered ? "answered" : d.closed ? "closed" : "open",
-      categories: categorise(`${d.title} ${String(d.body || "").slice(0, 600)}`),
+      ...classify({ source: "github", title: d.title, opening: openingText(d.body) }),
       body: d.body,
       text: `${d.title} ${d.body || ""}`,
     }));
 }
 
 const PER_DEVICE = 10;
+const PER_DEVICE_SUPPORT = 4;
 
 /** Most useful first: binding questions, then answered, then most recent. */
 function rank(threads) {
@@ -324,7 +374,23 @@ function rank(threads) {
 async function run({ doc, devices, http, sleep, token, limit = 50, log = console.log, now = new Date() }) {
   doc = doc && Array.isArray(doc.threads) ? doc : emptyDoc();
   doc.categories = emptyDoc().categories;
+  doc.kinds = KINDS;
   doc.sources = ["Home Assistant forum", ...(token ? Object.values(GITHUB_REPOS) : [])];
+  // Threads stored before kinds existed: classified from their titles until
+  // their device's next search brings the opening text too.
+  // Until then, a question keeps the topics its text gave it before, behind
+  // its title's; "support" is no longer a topic.
+  const ids = new Set(CATEGORIES.map((c) => c.id));
+  for (const t of doc.threads) {
+    if (t.kind) continue;
+    const prev = (t.categories || []).filter((c) => ids.has(c));
+    const r = classify({ source: t.source, title: t.title });
+    if (r.kind === "question") {
+      const merged = [...r.categories.filter((c) => c !== OTHER.id), ...prev.filter((c) => !r.categories.includes(c))];
+      r.categories = merged.length ? merged.slice(0, 2) : [OTHER.id];
+    }
+    Object.assign(t, r);
+  }
   doc.models = doc.models || {};
   for (const d of devices) {
     doc.labels[d.key] = d.label;
@@ -368,9 +434,13 @@ async function run({ doc, devices, http, sleep, token, limit = 50, log = console
         gh = gh.concat((await searchGithubDiscussions(http, sleep, token, d.term, 4)).filter((t) => mentions(t.text, d.needle)));
       }
       const seen = new Set();
-      const all = rank([...binding, ...plain, ...gh].filter((t) => !seen.has(t.id) && seen.add(t.id)))
-        .slice(0, PER_DEVICE)
-        .map(({ text, body, ...t }) => t);
+      const found = [...binding, ...plain, ...gh].filter((t) => !seen.has(t.id) && seen.add(t.id));
+      // Up to 10 questions, plus a few support requests and changes for the
+      // device page's support history.
+      const all = [
+        ...rank(found.filter((t) => t.kind === "question")).slice(0, PER_DEVICE),
+        ...found.filter((t) => t.kind !== "question").sort((a, b) => String(b.active).localeCompare(String(a.active))).slice(0, PER_DEVICE_SUPPORT),
+      ].map(({ text, body, ...t }) => t);
       setDeviceThreads(doc, d.key, all);
       doc.searched[d.key] = now.toISOString();
       done++;
@@ -399,4 +469,4 @@ function devicesFrom({ index, behaviour, answers, names }) {
   return [...out.values()];
 }
 
-module.exports = { mentions, needleOf, ASK_MARK, SITE, CATEGORIES, OTHER, categorise, searchTerm, linksBack, setDeviceThreads, addLinkBack, pickDevices, forumThreads, githubIssueThread, rank, run, devicesFrom, emptyDoc };
+module.exports = { kindOf, openingText, classify, KINDS, mentions, needleOf, ASK_MARK, SITE, CATEGORIES, OTHER, categorise, searchTerm, linksBack, setDeviceThreads, addLinkBack, pickDevices, forumThreads, githubIssueThread, rank, run, devicesFrom, emptyDoc };

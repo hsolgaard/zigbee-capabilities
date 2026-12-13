@@ -10,7 +10,7 @@ test("categories come from the words used, binding first, at most two", () => {
   assert.deepStrictEqual(d.categorise("Won't pair after factory reset"), ["pairing"]);
   assert.deepStrictEqual(d.categorise("Keeps going unavailable"), ["reliability"]);
   assert.deepStrictEqual(d.categorise("OTA firmware for the RODRET"), ["firmware"]);
-  assert.deepStrictEqual(d.categorise("Quirk needed for new device"), ["support"]);
+  
   assert.deepStrictEqual(d.categorise("Hello from Norway"), ["other"]);
 });
 
@@ -78,6 +78,36 @@ test("a GitHub issue closed as done counts as answered", () => {
 
 test("buying questions and button automations have their own categories", () => {
   assert.deepStrictEqual(d.categorise("Advice needed: Zigbee, Wi-Fi, or Matter ceiling lights"), ["choosing"]);
+  assert.deepStrictEqual(d.categorise("Will Sonoff S26 Zigbee plug work with HA SkyConnect out of the box?"), ["choosing"]);
   assert.deepStrictEqual(d.categorise("Does HOBEIAN ZG-102ZM door sensor work for anyone?"), ["choosing"]);
   assert.deepStrictEqual(d.categorise("SNZB-01P short_double_long press actions"), ["automations"]);
+});
+
+test("kinds: code changes and new-device requests on GitHub are kept apart from questions", () => {
+  assert.strictEqual(d.kindOf({ source: "github", title: "feat(add): Tuya air quality sensor _TZE204_c2fmom5z" }), "change");
+  assert.strictEqual(d.kindOf({ source: "github", title: "fix(detect): Detect `CCT Light` as Paulmann" }), "change");
+  assert.strictEqual(d.kindOf({ source: "github", title: "Added whiteLabel entries for AOYAN AY-302Z" }), "change");
+  assert.strictEqual(d.kindOf({ source: "github", title: "Anything at all", isPullRequest: true }), "change");
+  assert.strictEqual(d.kindOf({ source: "github", title: "[New device support]: TRADFRI bulb E27 WW G95" }), "request");
+  assert.strictEqual(d.kindOf({ source: "github", title: "[Device Support Request] Schneider Wiser 2AX Switch" }), "request");
+  assert.strictEqual(d.kindOf({ source: "github", title: "Aqara bulbs lose their colour" }), "question");
+  assert.strictEqual(d.kindOf({ source: "ha_forum", title: "feat: something" }), "question");
+  assert.deepStrictEqual(d.classify({ source: "github", title: "[New device support]: X" }).categories, []);
+});
+
+test("an issue template's wording doesn't decide the topic", () => {
+  const body = "### What happened?\n\nThe light flickers when dimmed.\n\n### Did you try binding or configuring?\n\n_No response_\n\n- [x] I read the docs\n<!-- configure reporting -->";
+  assert.strictEqual(d.openingText(body), "The light flickers when dimmed.");
+  assert.deepStrictEqual(d.classify({ source: "github", title: "Bulb problem", opening: d.openingText(body) }).categories, ["lights"]);
+});
+
+test("topics that used to fall into Other: state, colour, two-way and work together", () => {
+  assert.deepStrictEqual(d.categorise("Smoke alarm sounds locally but entity state never changes in ZHA"), ["readings"]);
+  assert.deepStrictEqual(d.categorise("Aqara E26 bulbs lose their color"), ["lights"]);
+  assert.deepStrictEqual(d.categorise("UK ZBMINIL2 two way switch with ZBMINIL2"), ["binding"]);
+  assert.deepStrictEqual(d.categorise("TRADFRI bulb + STYRBAR remote: get it to work together?"), ["binding"]);
+});
+
+test("the title's topics come before the opening text's", () => {
+  assert.deepStrictEqual(d.categorise("Firmware update failed", "it also drops off the network and the binding is lost"), ["firmware", "binding"]);
 });
