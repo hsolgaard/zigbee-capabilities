@@ -21,6 +21,7 @@ const read = (f, fallback) => {
     behaviour: read("behaviour.json", {}),
     answers: read("answers.json", {}),
     names: (read("device-names.json", {}) || {}).names || {},
+    z2mModels: (read("z2m-models.json", {}) || {}).models || {},
   });
   const doc = await disc.run({
     doc: read("discussions.json", null),

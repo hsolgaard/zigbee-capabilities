@@ -70,10 +70,46 @@ test("forum results become threads with replies, answered state and a link", () 
   assert.deepStrictEqual(t.categories, ["binding"]);
 });
 
-test("a GitHub issue closed as done counts as answered", () => {
-  const t = d.githubIssueThread({ repository_url: "https://api.github.com/repos/zigpy/zha-device-handlers", number: 9, html_url: "h", title: "Quirk for X", state: "closed", state_reason: "completed", comments: 2, created_at: "c", updated_at: "u" });
-  assert.strictEqual(t.where, "ZHA quirks");
-  assert.strictEqual(t.status, "answered");
+test("GitHub states mean what they say: closed isn't answered, and closed isn't merged", () => {
+  const base = { repository_url: "https://api.github.com/repos/zigpy/zha-device-handlers", number: 9, html_url: "h", title: "Quirk for X", comments: 2, created_at: "c", updated_at: "u" };
+  assert.strictEqual(d.githubIssueThread({ ...base, state: "closed", state_reason: "completed" }).status, "done");
+  assert.strictEqual(d.githubIssueThread({ ...base, state: "closed", state_reason: "not_planned" }).status, "closed");
+  assert.strictEqual(d.githubIssueThread({ ...base, state: "open" }).status, "open");
+  assert.strictEqual(d.githubIssueThread({ ...base, state: "closed", pull_request: { merged_at: "2026-12-01T00:00:00Z" } }).status, "merged");
+  assert.strictEqual(d.githubIssueThread({ ...base, state: "closed", pull_request: { merged_at: null } }).status, "closed");
+  assert.strictEqual(d.githubIssueThread({ ...base, state: "closed" }).where, "ZHA quirks");
+});
+
+test("statuses stored before this change are corrected once, without guessing merges", async () => {
+  const doc = d.emptyDoc();
+  doc.threads = [
+    { id: "gh:a#1", source: "github", url: "https://github.com/a/b/pull/1", status: "answered", devices: ["x/y"], pairs: [], kind: "change", categories: [] },
+    { id: "gh:a#2", source: "github", url: "https://github.com/a/b/issues/2", status: "answered", devices: ["x/y"], pairs: [], kind: "question", categories: ["other"] },
+    { id: "gh:a#3", source: "github", url: "https://github.com/a/b/discussions/3", status: "answered", devices: ["x/y"], pairs: [], kind: "question", categories: ["other"] },
+    { id: "ha:4", source: "ha_forum", url: "https://community.home-assistant.io/t/x/4", status: "answered", devices: ["x/y"], pairs: [], kind: "question", categories: ["other"] },
+  ];
+  const out = await d.run({ doc, devices: [], http: async () => ({ ok: false, status: 404 }), sleep: async () => {}, token: "", limit: 0, log: () => {} });
+  const st = Object.fromEntries(out.threads.map((t) => [t.id, t.status]));
+  assert.deepStrictEqual(st, { "gh:a#1": "closed", "gh:a#2": "done", "gh:a#3": "answered", "ha:4": "answered" });
+  assert.strictEqual(out.status_version, 2);
+});
+
+test("the new neutral link line ties a post back, and so does the old one", () => {
+  const url = "https://zigbee.solgaard.uk/d/ikea-of-sweden/rodret-dimmer.html";
+  assert.deepStrictEqual(d.linksBack(`Question\n\n${d.LINK_LINE}: ${url}`).devices, ["ikea-of-sweden/rodret-dimmer"]);
+  assert.deepStrictEqual(d.linksBack(`Question\n\nAsked from the Zigbee Capabilities Database: ${url}`).devices, ["ikea-of-sweden/rodret-dimmer"]);
+});
+
+test("product codes are searched as aliases, but never for Tuya-style devices or generic codes", () => {
+  const models = { "RODRET Dimmer": "E2201", TS011F: "TS011F_plug_1", ZBMINIR2: "ZBMINIR2", "lumi.x": "WS-E1" };
+  assert.deepStrictEqual(d.aliasesOf("IKEA of Sweden", "RODRET Dimmer", models), ["E2201"]);
+  assert.deepStrictEqual(d.aliasesOf("_TZ3000_abc", "TS011F", models), []);
+  assert.deepStrictEqual(d.aliasesOf("SONOFF", "ZBMINIR2", models), []);
+  assert.deepStrictEqual(d.aliasesOf("Aqara", "lumi.motion.ac01", { "lumi.motion.ac01": "RTCZCGQ11LM" }), ["RTCZCGQ11LM"]);
+  for (const bad of ["99106", "E22xx", "E22x4", "E2001/E2002/E2313", "WS-E1"]) assert.deepStrictEqual(d.aliasesOf("Maker", "m", { m: bad }), [], bad);
+  const [dev] = d.devicesFrom({ index: [{ manufacturer_slug: "ikea-of-sweden", model_slug: "rodret-dimmer", manufacturer: "IKEA of Sweden", model: "RODRET Dimmer" }], z2mModels: models });
+  assert.deepStrictEqual(dev.aliases, ["E2201"]);
+  assert.ok(d.mentionsAny("My E2201 won't bind", [dev.needle, ...dev.aliases]));
 });
 
 test("buying questions and button automations have their own categories", () => {

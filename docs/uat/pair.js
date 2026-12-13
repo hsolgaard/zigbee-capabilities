@@ -2,9 +2,9 @@
 // every way they were bound, the result, firmware, and how owners had them
 // set up (quirk and settings at both ends), from data/pairs.json.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat21";
-import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat21";
-import { deviceUrl } from "./evidence.js?v=uat21";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat22";
+import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat22";
+import { deviceUrl } from "./evidence.js?v=uat22";
 import {
   pairKind,
   KIND_TEXT,
@@ -18,9 +18,9 @@ import {
   humanValue,
   firmwareReader,
   firmwareRows,
-} from "./works-together-data.js?v=uat21";
-import { formatName } from "./firmware-updates.js?v=uat21";
-import { discussionsSectionHtml } from "./discussions-data.js?v=uat21";
+} from "./works-together-data.js?v=uat22";
+import { formatName } from "./firmware-updates.js?v=uat22";
+import { discussionsSectionHtml } from "./discussions-data.js?v=uat22";
 
 let READ_FW = null;
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;

@@ -24,6 +24,11 @@ const SITE = "zigbee.solgaard.uk";
 // address. Only posts with it are tied to a page by their link: a post that
 // merely mentions the site (an announcement, say) isn't about that device.
 const ASK_MARK = "Asked from the Zigbee Capabilities Database";
+// UAT 22: the prefilled post's last line is now neutral and useful in its
+// own right ("Device specifications and community test results: <link>").
+// Posts made before still carry ASK_MARK, so both are recognised.
+const LINK_LINE = "Device specifications and community test results";
+const ASK_MARKS = [LINK_LINE, ASK_MARK];
 
 // ---------------------------------------------------------------------------
 // Kinds (UAT 21). Not everything found is a discussion: GitHub also holds
@@ -164,6 +169,8 @@ function mentions(text, needle) {
   return n.length >= 3 && squash(text).includes(n);
 }
 
+const mentionsAny = (text, needles) => [].concat(needles).some((n) => mentions(text, n));
+
 // ---------------------------------------------------------------------------
 // Links back to this site, in a post's text: which device pages and pairs it
 // points at. Device keys are "<manufacturer slug>/<model slug>".
@@ -174,7 +181,7 @@ const slugify = (s) =>
     .replace(/^-+|-+$/g, "");
 
 function linksBack(text) {
-  if (!String(text || "").includes(ASK_MARK)) return { devices: [], pairs: [] };
+  if (!ASK_MARKS.some((m) => String(text || "").includes(m))) return { devices: [], pairs: [] };
   const devices = new Set();
   const pairs = new Set();
   const re = new RegExp(`https?://${SITE.replace(/\./g, "\\.")}/[^\\s"'<>)\\]]+`, "gi");
@@ -204,7 +211,8 @@ function linksBack(text) {
 // ---------------------------------------------------------------------------
 // The file: { generated_at, sources, categories, labels, searched, threads }.
 // threads: { id, source, where, url, title, created, active, replies,
-//   status: "answered" | "closed" | "open", categories, devices, pairs,
+//   status: "answered" | "merged" | "done" | "closed" | "open" (see
+//   githubStatus), categories, devices, pairs,
 //   asked_here }.
 
 function emptyDoc() {
@@ -298,11 +306,26 @@ function forumThreads(json) {
 
 // Opening posts only: a model named once deep inside a 1,000-reply thread
 // doesn't make the thread about that device.
-async function searchForum(http, sleep, term, needle, max) {
+async function searchForum(http, sleep, term, needles, max) {
   const json = await getJson(http, `${FORUM}/search.json?q=${encodeURIComponent(`${term} in:first`)}`, { headers: { Accept: "application/json" } }, sleep);
   return forumThreads(json)
-    .filter((t) => mentions(t.text, needle))
+    .filter((t) => mentionsAny(t.text, needles))
     .slice(0, max);
+}
+
+/**
+ * What a GitHub issue or pull request's state really means (UAT 22). A
+ * closed issue isn't an answered question, and a closed pull request isn't
+ * a merged one:
+ *   pull request: "merged" (merged_at set), "closed" (closed unmerged), "open";
+ *   issue: "done" (closed as completed), "closed" (closed otherwise), "open".
+ * "answered" is kept for an accepted answer: the forum's solved mark, or a
+ * GitHub discussion marked answered.
+ */
+function githubStatus(i) {
+  if (i.pull_request) return i.pull_request.merged_at ? "merged" : i.state === "closed" ? "closed" : "open";
+  if (i.state !== "closed") return "open";
+  return i.state_reason === "completed" ? "done" : "closed";
 }
 
 function githubIssueThread(i) {
@@ -316,18 +339,18 @@ function githubIssueThread(i) {
     created: i.created_at,
     active: i.updated_at,
     replies: i.comments || 0,
-    status: i.state === "closed" ? (i.state_reason === "completed" || i.pull_request ? "answered" : "closed") : "open",
+    status: githubStatus(i),
     ...classify({ source: "github", title: i.title, opening: openingText(i.body), isPullRequest: !!i.pull_request }),
     text: `${i.title} ${i.body || ""}`,
   };
 }
 
-async function searchGithubIssues(http, sleep, token, term, needle, max) {
+async function searchGithubIssues(http, sleep, token, term, needles, max) {
   if (!token) return [];
   const repos = Object.keys(GITHUB_REPOS).map((r) => `repo:${r}`).join(" ");
   const url = `https://api.github.com/search/issues?per_page=${max}&q=${encodeURIComponent(`${term} ${repos}`)}`;
   const json = await getJson(http, url, { headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json" } }, sleep);
-  return (json.items || []).map(githubIssueThread).filter((t) => mentions(t.text, needle));
+  return (json.items || []).map(githubIssueThread).filter((t) => mentionsAny(t.text, needles));
 }
 
 async function searchGithubDiscussions(http, sleep, token, term, max) {
@@ -366,7 +389,7 @@ function rank(threads) {
   return [...threads].sort(
     (a, b) =>
       (b.categories.includes("binding") ? 1 : 0) - (a.categories.includes("binding") ? 1 : 0) ||
-      (b.status === "answered" ? 1 : 0) - (a.status === "answered" ? 1 : 0) ||
+      (b.status === "answered" ? 2 : b.status === "done" ? 1 : 0) - (a.status === "answered" ? 2 : a.status === "done" ? 1 : 0) ||
       String(b.active).localeCompare(String(a.active))
   );
 }
@@ -391,16 +414,35 @@ async function run({ doc, devices, http, sleep, token, limit = 50, log = console
     }
     Object.assign(t, r);
   }
+  // Statuses stored before UAT 22 counted any closed GitHub issue or pull
+  // request as answered. Until their device is searched again: an issue
+  // closed as done is "done", a pull request is just "closed" (whether it
+  // was merged isn't known yet), and discussions keep "answered".
+  if ((doc.status_version || 1) < 2) {
+    for (const t of doc.threads) {
+      if (t.source !== "github" || t.status !== "answered") continue;
+      if (/\/pull\//.test(t.url)) t.status = "closed";
+      else if (/\/issues\//.test(t.url)) t.status = "done";
+    }
+    doc.status_version = 2;
+  }
   doc.models = doc.models || {};
+  doc.aliases = {};
   for (const d of devices) {
+    if (d.aliases && d.aliases.length) doc.aliases[d.key] = d.aliases;
     doc.labels[d.key] = d.label;
     doc.models[d.key] = [d.manufacturer, d.model];
   }
 
   // Posts made from the site's "Ask about this" button.
   try {
-    const forum = await getJson(http, `${FORUM}/search.json?q=${encodeURIComponent(`"${ASK_MARK}" order:latest`)}`, { headers: { Accept: "application/json" } }, sleep);
-    for (const t of forumThreads(forum)) {
+    const found = [];
+    for (const mark of ASK_MARKS) {
+      const forum = await getJson(http, `${FORUM}/search.json?q=${encodeURIComponent(`"${mark}" order:latest`)}`, { headers: { Accept: "application/json" } }, sleep);
+      for (const t of forumThreads(forum)) if (!found.some((f) => f.id === t.id)) found.push(t);
+      await sleep(2500);
+    }
+    for (const t of found) {
       const id = t.id.slice(3);
       await sleep(2500);
       const topic = await getJson(http, `${FORUM}/t/${id}.json`, { headers: { Accept: "application/json" } }, sleep).catch(() => null);
@@ -411,10 +453,11 @@ async function run({ doc, devices, http, sleep, token, limit = 50, log = console
     log(`Links back (forum): ${e.message}`);
   }
   try {
-    for (const t of await searchGithubDiscussions(http, sleep, token, `"${ASK_MARK}"`, 20)) {
-      const { body, ...thread } = t;
-      addLinkBack(doc, thread, linksBack(body));
-    }
+    for (const mark of ASK_MARKS)
+      for (const t of await searchGithubDiscussions(http, sleep, token, `"${mark}"`, 20)) {
+        const { body, ...thread } = t;
+        addLinkBack(doc, thread, linksBack(body));
+      }
   } catch (e) {
     log(`Links back (GitHub): ${e.message}`);
   }
@@ -423,18 +466,28 @@ async function run({ doc, devices, http, sleep, token, limit = 50, log = console
   for (const d of pickDevices(devices, doc.searched, limit)) {
     try {
       await sleep(3000);
-      const plain = await searchForum(http, sleep, d.term, d.needle, 8);
+      // A thread counts if it names the device by its model (or Tuya code)
+      // or by a known product code (aliases, see devicesFrom).
+      const needles = [d.needle, ...(d.aliases || [])];
+      const plain = await searchForum(http, sleep, d.term, needles, 8);
       await sleep(3000);
-      const binding = await searchForum(http, sleep, `${d.term} bind`, d.needle, 5);
+      const binding = await searchForum(http, sleep, `${d.term} bind`, needles, 5);
+      let byAlias = [];
+      for (const alias of d.aliases || []) {
+        await sleep(3000);
+        byAlias = byAlias.concat(await searchForum(http, sleep, alias, needles, 5));
+      }
       let gh = [];
       if (token) {
-        await sleep(2200);
-        gh = await searchGithubIssues(http, sleep, token, d.term, d.needle, 6);
-        await sleep(2200);
-        gh = gh.concat((await searchGithubDiscussions(http, sleep, token, d.term, 4)).filter((t) => mentions(t.text, d.needle)));
+        for (const term of [d.term, ...(d.aliases || [])]) {
+          await sleep(2200);
+          gh = gh.concat(await searchGithubIssues(http, sleep, token, term, needles, 6));
+          await sleep(2200);
+          gh = gh.concat((await searchGithubDiscussions(http, sleep, token, term, 4)).filter((t) => mentionsAny(t.text, needles)));
+        }
       }
       const seen = new Set();
-      const found = [...binding, ...plain, ...gh].filter((t) => !seen.has(t.id) && seen.add(t.id));
+      const found = [...binding, ...plain, ...byAlias, ...gh].filter((t) => !seen.has(t.id) && seen.add(t.id));
       // Up to 10 questions, plus a few support requests and changes for the
       // device page's support history.
       const all = [
@@ -456,12 +509,37 @@ async function run({ doc, devices, http, sleep, token, limit = 50, log = console
 }
 
 /** The devices to search, from the database's own files. */
-function devicesFrom({ index, behaviour, answers, names }) {
+/**
+ * Other names a device goes by in discussions (UAT 22): the product code
+ * Zigbee2MQTT knows it by when that differs from what it reports, e.g. IKEA
+ * "RODRET Dimmer" is sold as E2201. Not for Tuya-style devices, whose codes
+ * are shared by many products, and never a generic or very short code.
+ */
+function aliasesOf(manufacturer, model, z2mModels) {
+  if (TUYA_CODE.test(String(manufacturer || "")) || !z2mModels) return [];
+  const code = z2mModels[model];
+  if (!code || GENERIC_MODEL.test(code) || squash(code) === squash(model)) return [];
+  // A usable search term: letters and digits, at least 5 characters, not a
+  // wildcard ("E22xx") or a list ("E2001/E2002").
+  const c = squash(code);
+  if (c.length < 5 || !/[a-z]/.test(c) || !/\d/.test(c) || /x{2}|\dx\d/i.test(code) || /[/,]/.test(code)) return [];
+  return [code];
+}
+
+function devicesFrom({ index, behaviour, answers, names, z2mModels }) {
   const out = new Map();
   const add = (key, manufacturer, model) => {
     if (!key || out.has(key) || !manufacturer || !model) return;
     const name = names && names[key];
-    out.set(key, { key, manufacturer, model, label: name ? `${name} (${manufacturer} ${model})` : `${manufacturer} ${model}`, term: searchTerm(manufacturer, model), needle: needleOf(manufacturer, model) });
+    out.set(key, {
+      key,
+      manufacturer,
+      model,
+      label: name ? `${name} (${manufacturer} ${model})` : `${manufacturer} ${model}`,
+      term: searchTerm(manufacturer, model),
+      needle: needleOf(manufacturer, model),
+      aliases: aliasesOf(manufacturer, model, z2mModels),
+    });
   };
   for (const e of index || []) add(`${e.manufacturer_slug}/${e.model_slug}`, e.manufacturer, e.model);
   for (const src of [behaviour, answers])
@@ -469,4 +547,4 @@ function devicesFrom({ index, behaviour, answers, names }) {
   return [...out.values()];
 }
 
-module.exports = { kindOf, openingText, classify, KINDS, mentions, needleOf, ASK_MARK, SITE, CATEGORIES, OTHER, categorise, searchTerm, linksBack, setDeviceThreads, addLinkBack, pickDevices, forumThreads, githubIssueThread, rank, run, devicesFrom, emptyDoc };
+module.exports = { githubStatus, aliasesOf, LINK_LINE, ASK_MARKS, mentionsAny, kindOf, openingText, classify, KINDS, mentions, needleOf, ASK_MARK, SITE, CATEGORIES, OTHER, categorise, searchTerm, linksBack, setDeviceThreads, addLinkBack, pickDevices, forumThreads, githubIssueThread, rank, run, devicesFrom, emptyDoc };

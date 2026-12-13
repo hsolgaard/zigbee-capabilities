@@ -691,3 +691,7 @@ table.wt-models td { text-align: center; }
 .disc-places li { padding: 8px 0; border-bottom: 1px solid var(--border); }
 .disc-places li:last-child { border-bottom: 0; }
 .disc-row-label { align-self: center; min-width: 44px; font-weight: 600; }
+.disc-sub { font-size: 0.95em; margin: 12px 0 2px; }
+.disc-report { color: var(--muted); }
+.disc-merged { background: rgba(46, 160, 67, 0.14); color: #1f7a33; }
+.disc-done { background: var(--border); color: var(--fg); }
