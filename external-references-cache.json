@@ -143,6 +143,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_qeuvnohg|TS011F": {
+      "searched_at": "2026-12-13",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_qja6nq5z|TS004F": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -436,6 +441,17 @@
         "title": "SONOFF Zigbee Wireless Switch - SNZB-01P",
         "shop": true,
         "evidence": "page mentions \"snzb01p\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
+    "eWeLink|SNZB-03": {
+      "searched_at": "2026-12-13",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-orb-4-in-1-zigbee-smart-scene-button-snzb-01m",
+        "title": "SONOFF Orb 4-In-1 Zigbee Smart Scene Button - SNZB-01M",
+        "shop": true,
+        "evidence": "page mentions \"snzb03\"",
         "method": "shop search on sonoff.tech"
       },
       "buy_candidate": null
@@ -1847,5 +1863,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-13T15:07:12.525Z"
+  "generated_at": "2026-12-13T15:08:56.169Z"
 }

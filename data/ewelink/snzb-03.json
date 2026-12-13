@@ -147,5 +147,18 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Sonoff_SNZB-03.html",
+      "match_method": "vendor_alias_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "eWeLink",
+    "checked_model": "SNZB-03",
+    "manufacturer": {
+      "url": "https://itead.cc/product/sonoff-snzb-03-zigbee-motion-sensor/",
+      "confidence": "high"
+    }
   }
 }
