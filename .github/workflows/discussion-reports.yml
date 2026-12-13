@@ -40,32 +40,43 @@ jobs:
           LABEL: ${{ github.event.label.name }}
           ISSUE: ${{ github.event.issue.number }}
         run: |
-          summary="$(node .github/scripts/discussion-report.cjs)"
-          echo "summary=$summary" >> "$GITHUB_OUTPUT"
-          if [ -z "$summary" ] || git diff --quiet -- data; then
-            echo "Nothing to change."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/discussion-exclusions.json
-          git commit -m "Discussion report #${ISSUE}: ${summary}"
-          for i in 1 2 3 4 5; do
-            git pull --rebase origin main && git push origin HEAD:main && exit 0
-            sleep $((i * 15))
+          # Reports labelled at the same moment both edit the exclusions file.
+          # Instead of merging, each attempt starts from the latest main and
+          # applies this report again: applying it twice gives the same result,
+          # so nothing is lost and nothing is doubled (UAT 24).
+          for i in 1 2 3 4 5 6; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            summary="$(node .github/scripts/discussion-report.cjs)"
+            echo "summary=$summary" > "$GITHUB_OUTPUT"
+            # git status also sees the file if it's new; git diff wouldn't.
+            if [ -z "$summary" ] || [ -z "$(git status --porcelain -- data/discussion-exclusions.json)" ]; then
+              echo "Nothing to change."
+              exit 0
+            fi
+            git add data/discussion-exclusions.json
+            git commit -q -m "Discussion report #${ISSUE}: ${summary}"
+            if git push -q origin HEAD:main; then exit 0; fi
+            sleep $((i * 10))
           done
-          echo "::error::Couldn't push after 5 tries."
+          echo "summary=" > "$GITHUB_OUTPUT"
+          echo "::error::Couldn't record the report after 6 tries. Remove and re-add the label to try again."
           exit 1
 
       - name: Answer and close the issue
+        if: always()
         uses: actions/github-script@v7
         env:
           SUMMARY: ${{ steps.apply.outputs.summary }}
         with:
           script: |
             const summary = process.env.SUMMARY;
-            const body = summary
+            const failed = "${{ steps.apply.outcome }}" === "failure";
+            const body = failed
+              ? "Recording this didn't work this time, so nothing was changed yet. Removing and re-adding the label will try again."
+              : summary
               ? `Thanks for reporting this. ${summary} It's off the site from the next page load.`
-              : "I couldn't find which thread this is about (the report needs its \"Thread ID:\" line), so nothing was changed.";
+              : "I couldn't find which thread this is about, or it was already recorded (the report needs its \"Thread ID:\" line), so nothing was changed.";
             await github.rest.issues.createComment({ ...context.repo, issue_number: context.issue.number, body });
-            if (summary) await github.rest.issues.update({ ...context.repo, issue_number: context.issue.number, state: "closed", state_reason: "completed" });
+            if (summary && !failed) await github.rest.issues.update({ ...context.repo, issue_number: context.issue.number, state: "closed", state_reason: "completed" });

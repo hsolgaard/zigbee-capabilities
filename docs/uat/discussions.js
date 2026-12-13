@@ -3,9 +3,9 @@
 // ?pair=a~b), with that filter shown and removable, plus category, source
 // and "answered" filters. See discussions-data.js.
 
-import { escapeHtml as esc } from "./issues-data.js?v=uat23";
-import { deviceUrl } from "./evidence.js?v=uat23";
-import { fetchDiscussions, threadHtml, aboutPair, aboutDevice, askHtml, kindOf, isOld, checkedLine, whereToAskHtml, aboutDiscussionsHtml, externalSearchHtml, trackDiscussions, countEvent } from "./discussions-data.js?v=uat23";
+import { escapeHtml as esc } from "./issues-data.js?v=uat24";
+import { deviceUrl } from "./evidence.js?v=uat24";
+import { fetchDiscussions, threadHtml, aboutPair, aboutDevice, askHtml, kindOf, isOld, checkedLine, whereToAskHtml, aboutDiscussionsHtml, externalSearchHtml, trackDiscussions, countEvent } from "./discussions-data.js?v=uat24";
 
 const PAGE = 40;
 const qs = new URLSearchParams(location.search);
@@ -100,7 +100,8 @@ function contextHtml() {
   return "";
 }
 
-let lastEmpty = null;
+let lastCounted = null;
+let countTimer = null;
 const contextKeys = () => (state.pair.length ? [...state.pair] : state.device ? [state.device] : []);
 
 /** The sort in use: chosen, or "relevant" when there's a device, pair, search or topic. */
@@ -218,10 +219,18 @@ function render() {
     ${externalSearchHtml(DOC, contextKeys(), state.q)}
     ${ask}
     ${whereToAskHtml()}`;
-  // A search with no results is counted (not what was searched for).
-  if (state.q && !list.length && lastEmpty !== state.q) {
-    lastEmpty = state.q;
-    countEvent("no-results/feed");
+  // Searches are counted once each, after typing stops, and whether they
+  // found anything; never what was searched for (UAT 24).
+  if (state.q && state.q !== lastCounted) {
+    clearTimeout(countTimer);
+    const q = state.q;
+    const found = list.length;
+    countTimer = setTimeout(() => {
+      if (state.q !== q || q === lastCounted) return;
+      lastCounted = q;
+      countEvent("search/feed");
+      if (!found) countEvent("no-results/feed");
+    }, 1500);
   }
   writeUrl();
 }
@@ -298,7 +307,9 @@ function bind() {
   $("disc-filters").insertAdjacentHTML("beforebegin", aboutDiscussionsHtml(DOC));
   // A failed load is said as such, never as "no discussions" (UAT 22).
   if (DOC.failed) {
-    $("disc-body").innerHTML = `<p>Discussions couldn't be loaded just now. Try again in a little while.</p>`;
+    // The direct searches still work without the data (UAT 24).
+    $("disc-body").innerHTML = `<p>Discussions couldn't be loaded just now. Try again in a little while, or search the communities directly.</p>${externalSearchHtml(DOC, contextKeys(), state.q)}`;
+    trackDiscussions("feed");
     return;
   }
   if (!DOC.threads.length) {

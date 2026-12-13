@@ -1,12 +1,12 @@
 // For manufacturers: one manufacturer's models, the evidence for each, the
 // problems people found and what works. Worked out from the data files;
 // nothing is curated by hand.
-import { fetchCapabilityIndex } from "./capexplorer.js?v=uat23";
-import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=uat23";
-import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=uat23";
-import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat23";
-import { makeCtx } from "./capabilities.js?v=uat23";
-import { buildFindings, isFinding } from "./findings.js?v=uat23";
+import { fetchCapabilityIndex } from "./capexplorer.js?v=uat24";
+import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=uat24";
+import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=uat24";
+import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat24";
+import { makeCtx } from "./capabilities.js?v=uat24";
+import { buildFindings, isFinding } from "./findings.js?v=uat24";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;

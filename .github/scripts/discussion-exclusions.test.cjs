@@ -43,3 +43,35 @@ test("the next gathering run doesn't bring a removed thread back", async () => {
   assert.strictEqual(out.searchable_devices, 1);
   assert.strictEqual(out.per_run, 5);
 });
+
+test("a wrong match reported from a pair page only takes it off the pair", () => {
+  const list = ex.empty();
+  assert.match(ex.record(list, { label: "wrong-match", report: ex.parseReport(body("ha:5", "a/1, b/2")) }), /each device's own page/);
+  const doc = ex.apply({ threads: [thread("ha:5", ["a/1", "b/2"], ["a/1~b/2"])] }, list);
+  assert.deepStrictEqual(doc.threads[0].devices, ["a/1", "b/2"]);
+  assert.deepStrictEqual(doc.threads[0].pairs, []);
+  assert.deepStrictEqual(doc.threads[0].not_pairs, ["a/1~b/2"]);
+});
+
+test("excluded threads never take a device's places in the search", async () => {
+  const list = ex.empty();
+  ex.record(list, { label: "wrong-match", report: ex.parseReport(body("ha:1", "ikea/rodret")) });
+  const topics = Array.from({ length: 8 }, (_, i) => ({ id: i + 1, slug: "x", title: `RODRET question ${i + 1}`, posts_count: 1, created_at: "2026-01-01", last_posted_at: `2026-02-0${(i % 9) + 1}` }));
+  const forum = { topics, posts: topics.map((t) => ({ topic_id: t.id, blurb: "RODRET" })) };
+  const http = async () => ({ ok: true, status: 200, json: async () => forum });
+  const out = await d.run({ doc: null, devices: [{ key: "ikea/rodret", term: "RODRET", needle: "RODRET", label: "IKEA RODRET", manufacturer: "IKEA", model: "RODRET" }], http, sleep: async () => {}, token: "", limit: 5, log: () => {}, exclusions: list });
+  const ids = out.threads.filter((t) => t.devices.includes("ikea/rodret")).map((t) => t.id);
+  assert.ok(!ids.includes("ha:1"));
+  assert.strictEqual(ids.length, 7);
+});
+
+test("deleting an exclusion lets the thread back in, and leaves the others alone", () => {
+  const list = ex.empty();
+  ex.record(list, { label: "remove-listing", report: ex.parseReport(body("ha:1")) });
+  ex.record(list, { label: "remove-listing", report: ex.parseReport(body("ha:2")) });
+  delete list.removed["ha:1"];
+  const doc = ex.apply({ threads: [thread("ha:1", ["a/1"]), thread("ha:2", ["a/1"])] }, list);
+  assert.deepStrictEqual(doc.threads.map((t) => t.id), ["ha:1"]);
+  const back = ex.apply({ threads: [{ ...thread("ha:3", ["a/1", "b/2"], []), not_pairs: ["a/1~b/2"] }] }, ex.empty());
+  assert.strictEqual(back.threads[0].not_pairs, undefined);
+});

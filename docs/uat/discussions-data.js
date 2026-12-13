@@ -4,8 +4,8 @@
 // here: every item opens the original, and "Ask about this" opens a new post
 // on the forum the visitor picks, with a link back to the page it came from.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat23";
-import { escapeHtml as esc } from "./issues-data.js?v=uat23";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat24";
+import { escapeHtml as esc } from "./issues-data.js?v=uat24";
 
 const URL_ = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/discussions.json`;
 const LIVE = "https://zigbee.solgaard.uk/";
@@ -24,15 +24,18 @@ const EXCLUSIONS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/
  * run applies it to the data too (discussion-exclusions.cjs).
  */
 function applyExclusions(doc, ex) {
-  if (!ex) return doc;
   const removed = ex.removed || {};
   const unlinked = ex.unlinked || {};
+  const unpaired = ex.unpaired || {};
   doc.threads = doc.threads
     .filter((t) => !removed[t.id])
     .map((t) => {
       const no = new Set(((unlinked[t.id] || {}).devices) || []);
-      if (!no.size) return t;
-      return { ...t, devices: t.devices.filter((k) => !no.has(k)), pairs: (t.pairs || []).filter((p) => !p.split("~").some((k) => no.has(k))) };
+      const notPairs = ((unpaired[t.id] || {}).pairs) || [];
+      let out = t;
+      if (no.size) out = { ...out, devices: out.devices.filter((k) => !no.has(k)), pairs: (out.pairs || []).filter((p) => !p.split("~").some((k) => no.has(k))) };
+      if (notPairs.length) out = { ...out, pairs: (out.pairs || []).filter((p) => !notPairs.includes(p)), not_pairs: [...new Set([...(out.not_pairs || []), ...notPairs])] };
+      return out;
     })
     .filter((t) => t.devices.length || (t.pairs || []).length);
   return doc;
@@ -45,10 +48,14 @@ export function fetchDiscussions() {
       fetch(u, { cache: "no-store" })
         .then((r) => (r.ok ? r.json() : null))
         .catch(() => null);
-    cached = Promise.all([get(URL_), get(EXCLUSIONS_URL)]).then(([d, ex]) =>
-      // A failed load must never read as "no discussions" (UAT 22).
-      d ? applyExclusions(d, ex) : { failed: true, threads: [], categories: [], labels: {}, searched: {}, generated_at: null }
-    );
+    cached = Promise.all([get(URL_), get(EXCLUSIONS_URL)]).then(([d, ex]) => {
+      // A failed load must never read as "no discussions" (UAT 22). And if
+      // the list of removed threads can't be loaded, the discussions aren't
+      // shown either, so a removed thread can't reappear (UAT 24). Device
+      // names are kept, for the direct-search links.
+      if (d && ex) return applyExclusions(d, ex);
+      return { failed: true, threads: [], categories: [], labels: {}, searched: {}, generated_at: null, models: (d && d.models) || {}, aliases: (d && d.aliases) || {} };
+    });
   }
   return cached;
 }
@@ -105,7 +112,8 @@ export function aboutPair(doc, a, b, { kind = "question" } = {}) {
   const ofKind = doc.threads.filter((t) => kind === "any" || kindOf(t) === kind);
   const asked = ofKind.filter((t) => t.pairs.includes(pk));
   const seen = new Set(asked.map((t) => t.id));
-  const both = ofKind.filter((t) => !seen.has(t.id) && t.devices.includes(a) && t.devices.includes(b));
+  // A thread reported as not about this pair stays out of its "both" group.
+  const both = ofKind.filter((t) => !seen.has(t.id) && t.devices.includes(a) && t.devices.includes(b) && !(t.not_pairs || []).includes(pk));
   both.forEach((t) => seen.add(t.id));
   const either = ofKind.filter((t) => !seen.has(t.id) && (t.devices.includes(a) || t.devices.includes(b)));
   return { asked, both, either };
@@ -182,8 +190,19 @@ export function threadHtml(doc, t, { withDevices = false, deviceLink = null, con
   let asked = "";
   if (context.length === 2 && t.pairs.includes(pairKey(context[0], context[1])))
     asked = `<span class="disc-cat disc-asked" title="Posted with Ask about this from this pair's page. A question, not evidence that they work together.">Asked about this pair</span>`;
-  else if (context.length === 2 && context.every((k) => t.devices.includes(k)))
+  else if (context.length === 2 && context.every((k) => t.devices.includes(k)) && !(t.not_pairs || []).includes(pairKey(context[0], context[1])))
     asked = `<span class="disc-cat" title="Names both devices, but may not be about using them together">Mentions both</span>`;
+  else if (context.length === 2) {
+    // About just one of the pair: say which (UAT 24).
+    const short = (k) => {
+      const m = (doc.models || {})[k];
+      return m ? m[1] : (doc.labels || {})[k] || k;
+    };
+    asked = context
+      .filter((k) => t.devices.includes(k))
+      .map((k) => `<span class="disc-cat" title="About this device on its own">About ${esc(short(k))}</span>`)
+      .join("");
+  }
   else if (t.asked_here) asked = `<span class="disc-cat disc-asked" title="Asked with this site's Ask about this button">Asked from here</span>`;
   const devs =
     withDevices && t.devices.length
@@ -231,34 +250,50 @@ export function askLinks({ names, device, pair, prefer }) {
 // before asking anything new, search the places themselves. Also the way
 // to reach Reddit, which isn't collected.
 
-/** What to search for: a device's Tuya code or model, both for a pair, plus any search words. */
-export function searchTermsFor(doc, keys, words = "") {
-  const term = (k) => {
-    const m = (doc.models || {})[k];
-    if (!m) return null;
-    const [maker, model] = m;
-    if (/^_T[ZY]/.test(maker)) return maker;
-    return /\s/.test(model) ? `"${model}"` : model;
-  };
-  return [...keys.map(term).filter(Boolean), String(words || "").trim()].filter(Boolean).join(" ");
+/**
+ * What to search for: a device's Tuya code or model, both for a pair, plus
+ * any search words. models: [[maker, model], ...] from the page itself, used
+ * when the discussions data couldn't be loaded (UAT 24).
+ */
+const termOf = ([maker, model]) => (/^_T[ZY]/.test(maker) ? maker : /\s/.test(model) ? `"${model}"` : model);
+export function searchTermsFor(doc, keys, words = "", models = null) {
+  const pairs = models || keys.map((k) => (doc.models || {})[k]).filter(Boolean);
+  return [...pairs.map(termOf), String(words || "").trim()].filter(Boolean).join(" ");
 }
 
-export function externalSearchHtml(doc, keys, words = "") {
-  const q = searchTermsFor(doc, keys, words);
-  if (!q) return "";
+const searchLinks = (q) => {
   const enc = encodeURIComponent;
   const repos = "repo:Koenkk/zigbee2mqtt repo:Koenkk/zigbee-herdsman-converters repo:zigpy/zha-device-handlers repo:home-assistant/core";
-  const links = [
+  return [
     { id: "ha", label: "Home Assistant forum", url: `https://community.home-assistant.io/search?q=${enc(q)}` },
-    { id: "github", label: "GitHub (Zigbee2MQTT and ZHA)", url: `https://github.com/search?type=issues&q=${enc(`${q} ${repos}`)}` },
+    { id: "github", label: "GitHub issues", url: `https://github.com/search?type=issues&q=${enc(`${q} ${repos}`)}` },
+    { id: "github-discussions", label: "GitHub discussions", url: `https://github.com/search?type=discussions&q=${enc(`${q} ${repos}`)}` },
     { id: "reddit", label: "Reddit", url: `https://www.reddit.com/search/?q=${enc(q)}` },
   ];
+};
+
+export function externalSearchHtml(doc, keys, words = "", models = null) {
+  const q = searchTermsFor(doc, keys, words, models);
+  if (!q) return "";
+  // Other names a device is sold under (E2201 for the RODRET), as a second
+  // try rather than folded into one narrow search (UAT 24). One device only:
+  // for a pair, the combinations would multiply.
+  const aliases = keys.length === 1 ? (doc.aliases || {})[keys[0]] || [] : [];
+  const alt = aliases
+    .map((a) => {
+      const aq = [a, String(words || "").trim()].filter(Boolean).join(" ");
+      return `<p class="small">Also sold as <code>${esc(a)}</code>: ${searchLinks(aq)
+        .map((l) => `<a data-track="search-${l.id}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`)
+        .join(" · ")}</p>`;
+    })
+    .join("");
   return `<div class="disc-external">
     <h3>Couldn't find it? Search the communities directly</h3>
     <p class="small">The list here is a selection, not everything. These open each site's own search for <code>${esc(q)}</code>.</p>
-    <p class="disc-ask-links">${links
+    <p class="disc-ask-links">${searchLinks(q)
       .map((l) => `<a class="btn-secondary" data-track="search-${l.id}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)}</a>`)
       .join(" ")}</p>
+    ${alt}
   </div>`;
 }
 
@@ -311,7 +346,8 @@ export async function discussionsSectionHtml(opts, { max = 5 } = {}) {
   // A failed load is said as such, never as "no discussions" (UAT 22).
   if (doc.failed) {
     return `<section class="disc-section" id="discussions">${head}
-      <p class="small">Discussions couldn't be loaded just now. Try again in a little while.</p>
+      <p class="small">Discussions couldn't be loaded just now. Try again in a little while, or search the communities directly.</p>
+      ${externalSearchHtml(doc, opts.pair ? [...opts.pair] : [opts.device], "", opts.models || null)}
       ${askHtml(opts)}</section>`;
   }
   const keys = opts.pair || [opts.device];
@@ -373,7 +409,7 @@ export async function discussionsSectionHtml(opts, { max = 5 } = {}) {
     <p class="small muted">${freshness.charAt(0).toUpperCase() + freshness.slice(1)}. ${checkedLine(doc, { run: false })}</p>
     ${body}
     ${history}
-    ${externalSearchHtml(doc, context)}
+    ${externalSearchHtml(doc, context, "", opts.models || null)}
     ${askHtml(opts)}
   </section>`;
 }

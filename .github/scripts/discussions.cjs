@@ -492,7 +492,12 @@ async function run({ doc, devices, http, sleep, token, limit = 50, log = console
         }
       }
       const seen = new Set();
-      const found = [...binding, ...plain, ...byAlias, ...gh].filter((t) => !seen.has(t.id) && seen.add(t.id));
+      // Excluded threads are dropped before ranking, so they never take one
+      // of the device's places (UAT 24).
+      const exLib = exclusions ? require("./discussion-exclusions.cjs") : null;
+      const found = [...binding, ...plain, ...byAlias, ...gh].filter(
+        (t) => !seen.has(t.id) && seen.add(t.id) && !(exLib && exLib.excludedFor(exclusions, t.id, d.key))
+      );
       // Up to 10 questions, plus a few support requests and changes for the
       // device page's support history.
       const all = [
