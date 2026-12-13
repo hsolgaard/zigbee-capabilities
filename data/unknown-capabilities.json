@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T15:09:05.432Z",
+  "generated_at": "2026-12-13T17:14:42.762Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -175,6 +175,11 @@
       "id_hex": "0xfc01",
       "seen_on": [
         {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG",
+          "count": 2
+        },
+        {
           "manufacturer": "iMagic by GreatStar",
           "model": "1117-S",
           "count": 1
@@ -197,11 +202,6 @@
         {
           "manufacturer": "LEDVANCE",
           "model": "A19 W 10 year",
-          "count": 1
-        },
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "PLUG",
           "count": 1
         },
         {
@@ -392,6 +392,16 @@
       ]
     },
     {
+      "id_hex": "0xfc08",
+      "seen_on": [
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG",
+          "count": 2
+        }
+      ]
+    },
+    {
       "id_hex": "0xffff",
       "seen_on": [
         {
@@ -442,16 +452,6 @@
         {
           "manufacturer": "LEDVANCE",
           "model": "PLUG EU EM T",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id_hex": "0xfc08",
-      "seen_on": [
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "PLUG",
           "count": 1
         }
       ]
