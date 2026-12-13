@@ -24680,7 +24680,71 @@
         "attributes_confirmed": []
       }
     },
-    "homes": 1
+    "homes": 2
+  },
+  {
+    "manufacturer_slug": "ewelink",
+    "model_slug": "ck-bl702-al-01-7009-z102lg03-1",
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/eWeLink_EZ-E14.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "eWeLink",
+      "checked_model": "CK-BL702-AL-01(7009_Z102LG03-1)"
+    },
+    "endpoint": 1,
+    "firmware": "0x00001306",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-13T16:32:27.849Z",
+    "manufacturer": "eWeLink",
+    "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x0300",
+      "0x1000",
+      "0xef00",
+      "0xfc11",
+      "0xfc57"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 2
+  },
+  {
+    "manufacturer_slug": "ewelink",
+    "model_slug": "ck-bl702-al-01-7009-z102lg03-1",
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/eWeLink_EZ-E14.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "eWeLink",
+      "checked_model": "CK-BL702-AL-01(7009_Z102LG03-1)"
+    },
+    "endpoint": 242,
+    "firmware": "0x00001306",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-13T16:32:27.849Z",
+    "manufacturer": "eWeLink",
+    "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
+    "in_clusters": [],
+    "out_clusters": [],
+    "clusters": {},
+    "homes": 2
   },
   {
     "manufacturer_slug": "ewelink",
@@ -24786,7 +24850,7 @@
         "attributes_confirmed": []
       }
     },
-    "homes": 1
+    "homes": 2
   },
   {
     "manufacturer_slug": "ewelink",
