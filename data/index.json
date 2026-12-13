@@ -14878,7 +14878,19 @@
   {
     "manufacturer_slug": "adeo",
     "model_slug": "ldsenk02f",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/ADEO_LDSENK01F.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "ADEO",
+      "checked_model": "LDSENK02F",
+      "manufacturer": {
+        "url": "https://media.adeo.com/marketplace/LMFR/82428893/f56661b8-ebdd-48a4-828b-af2323b9f79b.pdf",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "0x21326230",
     "scan_count": 1,
@@ -14957,7 +14969,19 @@
   {
     "manufacturer_slug": "adeo",
     "model_slug": "ldsenk02f",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/ADEO_LDSENK01F.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "ADEO",
+      "checked_model": "LDSENK02F",
+      "manufacturer": {
+        "url": "https://media.adeo.com/marketplace/LMFR/82428893/f56661b8-ebdd-48a4-828b-af2323b9f79b.pdf",
+        "confidence": "high"
+      }
+    },
     "endpoint": 242,
     "firmware": "0x21326230",
     "scan_count": 1,
