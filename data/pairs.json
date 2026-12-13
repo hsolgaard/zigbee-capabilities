@@ -7416,6 +7416,270 @@
       "last_reported": "2026-12-12T13:35:52Z"
     },
     {
+      "mode": "group",
+      "source": {
+        "key": "philips/rwl020",
+        "manufacturer": "Philips",
+        "model": "RWL020"
+      },
+      "target": {
+        "key": "philips/lct024",
+        "manufacturer": "Philips",
+        "model": "LCT024"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x43007401|0x01002800": {
+          "source": "0x43007401",
+          "target": "0x01002800",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "rwlfirstgen": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 1
+      },
+      "last_reported": "2026-12-13T20:05:28Z"
+    },
+    {
+      "mode": "group",
+      "source": {
+        "key": "philips/rwl020",
+        "manufacturer": "Philips",
+        "model": "RWL020"
+      },
+      "target": {
+        "key": "signify-netherlands-b-v/lca003",
+        "manufacturer": "Signify Netherlands B.V.",
+        "model": "LCA003"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x43007401|0x01002a00": {
+          "source": "0x43007401",
+          "target": "0x01002a00",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "rwlfirstgen": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 1
+      },
+      "last_reported": "2026-12-13T20:05:28Z"
+    },
+    {
       "mode": "direct",
       "source": {
         "key": "sonoff/zbm5-1c-80-86",
