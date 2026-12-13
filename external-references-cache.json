@@ -1148,6 +1148,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Signify Netherlands B.V.|LCB001": {
+      "searched_at": "2026-12-13",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Signify Netherlands B.V.|LCB002": {
       "searched_at": "2026-12-11",
       "manufacturer_candidate": null,
@@ -1876,5 +1881,5 @@
       "shop": false
     }
   },
-  "generated_at": "2026-12-13T17:13:58.637Z"
+  "generated_at": "2026-12-13T20:50:15.314Z"
 }
