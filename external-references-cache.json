@@ -1025,6 +1025,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Philips|LCT024": {
+      "searched_at": "2026-12-13",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Philips|LWV001": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1881,5 +1886,5 @@
       "shop": false
     }
   },
-  "generated_at": "2026-12-13T20:50:15.314Z"
+  "generated_at": "2026-12-13T21:33:16.944Z"
 }
