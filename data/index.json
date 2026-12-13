@@ -12627,6 +12627,49 @@
     "homes": 0
   },
   {
+    "manufacturer_slug": "tze204-t1blo2bj",
+    "model_slug": "ts0601",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x0000004a",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-13T14:15:19.324Z",
+    "manufacturer": "_TZE204_t1blo2bj",
+    "model": "TS0601",
+    "in_clusters": [
+      "0x0004",
+      "0x0005",
+      "0xef00",
+      "0x0000",
+      "0x0001"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000a"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "tze204-t1blo2bj",
+    "model_slug": "ts0601",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "0x0000004a",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-13T14:15:19.324Z",
+    "manufacturer": "_TZE204_t1blo2bj",
+    "model": "TS0601",
+    "in_clusters": [],
+    "out_clusters": [],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "tze204-ztc6ggyl",
     "model_slug": "ts0601",
     "references": {
