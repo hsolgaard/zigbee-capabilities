@@ -7034,6 +7034,45 @@
       }
     },
     "endpoint": 1,
+    "firmware": "0x00000046",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-13T13:57:28.861Z",
+    "manufacturer": "_TZ3000_xr3htd96",
+    "model": "TS0201",
+    "in_clusters": [
+      "0x0001",
+      "0x0003",
+      "0x0402",
+      "0x0405",
+      "0x0000"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0019",
+      "0x000a"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "tz3000-xr3htd96",
+    "model_slug": "ts0201",
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Tuya_WSD500A.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_xr3htd96",
+      "checked_model": "TS0201",
+      "manufacturer": {
+        "url": "https://expo.tuya.com/product/897026",
+        "confidence": "high"
+      }
+    },
+    "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
     "installations": 0,
@@ -7054,7 +7093,7 @@
       "0x000a"
     ],
     "clusters": {},
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "tz3000-xwh1e22x",
@@ -12862,6 +12901,35 @@
         ]
       }
     },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "tze284-eekpf0ft",
+    "model_slug": "ts0601",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x0000004d",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-13T13:58:50.642Z",
+    "manufacturer": "_TZE284_eekpf0ft",
+    "model": "TS0601",
+    "in_clusters": [
+      "0x0004",
+      "0x0005",
+      "0x0000",
+      "0xef00",
+      "0x0201",
+      "0x0204",
+      "0xfd00",
+      "0x0001"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000a"
+    ],
+    "clusters": {},
     "homes": 1
   },
   {
