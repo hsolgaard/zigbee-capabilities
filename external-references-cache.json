@@ -314,6 +314,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE204_t1blo2bj|TS0601": {
+      "searched_at": "2026-12-13",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE204_ztc6ggyl|TS0601": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1837,5 +1842,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-13T14:16:45.921Z"
+  "generated_at": "2026-12-13T14:34:33.321Z"
 }

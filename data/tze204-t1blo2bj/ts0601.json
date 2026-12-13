@@ -115,5 +115,14 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Neo_NAS-AB02B2.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZE204_t1blo2bj",
+    "checked_model": "TS0601"
   }
 }
