@@ -81,5 +81,14 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Gledopto_GL-C-009P.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "GLEDOPTO",
+    "checked_model": "GL-C-009P"
   }
 }

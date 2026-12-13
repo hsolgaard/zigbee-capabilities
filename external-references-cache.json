@@ -469,6 +469,17 @@
       },
       "buy_candidate": null
     },
+    "GLEDOPTO|GL-C-009P": {
+      "searched_at": "2026-12-13",
+      "manufacturer_candidate": {
+        "url": "https://www.gledopto.com/GL-C-009P.html",
+        "title": "(GL-C-009P) Dimmer LED Controller",
+        "shop": true,
+        "evidence": "page mentions \"glc009p\"",
+        "method": "sitemap of gledopto.com"
+      },
+      "buy_candidate": null
+    },
     "GLEDOPTO|GL-LB-001P": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": {
@@ -1801,5 +1812,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-12T13:50:44.696Z"
+  "generated_at": "2026-12-13T06:37:14.980Z"
 }
