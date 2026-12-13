@@ -3667,7 +3667,15 @@
   {
     "manufacturer_slug": "tz3000-fllyghyj",
     "model_slug": "ts0201",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Tuya_WL-TH02.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_fllyghyj",
+      "checked_model": "TS0201"
+    },
     "endpoint": 1,
     "firmware": "0x00000046",
     "scan_count": 1,
@@ -4077,6 +4085,36 @@
         ]
       }
     },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "tz3000-gjrubzje",
+    "model_slug": "ts0001",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x00000048",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-13T13:58:50.862Z",
+    "manufacturer": "_TZ3000_gjrubzje",
+    "model": "TS0001",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0702",
+      "0x0b04",
+      "0xe000",
+      "0xe001"
+    ],
+    "out_clusters": [
+      "0x000a",
+      "0x0019"
+    ],
+    "clusters": {},
     "homes": 1
   },
   {
