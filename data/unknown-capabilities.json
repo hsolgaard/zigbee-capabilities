@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T13:24:42.762Z",
+  "generated_at": "2026-12-13T15:09:05.432Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -369,6 +369,11 @@
     {
       "id_hex": "0xfc82",
       "seen_on": [
+        {
+          "manufacturer": "ADEO",
+          "model": "LDSENK02F",
+          "count": 1
+        },
         {
           "manufacturer": "Adeo",
           "model": "ZBEK-5",
