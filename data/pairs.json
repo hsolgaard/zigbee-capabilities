@@ -4076,6 +4076,291 @@
     {
       "mode": "direct",
       "source": {
+        "key": "ikea-of-sweden/tradfri-remote-control",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tradfri-bulb-e27-ws-opal-1000lm",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E27 WS opal 1000lm"
+      },
+      "reports": 2,
+      "homes": 1,
+      "accepted": 2,
+      "refused": 0,
+      "works": {
+        "yes": 2,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 9,
+        "followed": 9,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x24040005|0x23095631": {
+          "source": "0x24040005",
+          "target": "0x23095631",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 9,
+            "followed": 9,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "fivebtnremote": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 9,
+                "followed": 9,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 9,
+                "followed": 9,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Adfærd ved tænding",
+              "kind": "choice",
+              "quirks": {
+                "none": 2
+              },
+              "values": {
+                "On": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 9,
+                    "followed": 9,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 2
+      },
+      "systems": {
+        "zha": 2
+      },
+      "last_reported": "2026-12-14T10:46:16Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "ikea-of-sweden/tradfri-remote-control",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tradfri-bulb-e27-ws-opal-980lm",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E27 WS�opal 980lm"
+      },
+      "reports": 2,
+      "homes": 1,
+      "accepted": 2,
+      "refused": 0,
+      "works": {
+        "yes": 2,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 8,
+        "followed": 7,
+        "missed": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x24040005|0x23095631": {
+          "source": "0x24040005",
+          "target": "0x23095631",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 8,
+            "followed": 7,
+            "missed": 1
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "fivebtnremote": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 8,
+                "followed": 7,
+                "missed": 1
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 8,
+                "followed": 7,
+                "missed": 1
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Adfærd ved tænding",
+              "kind": "choice",
+              "quirks": {
+                "none": 2
+              },
+              "values": {
+                "On": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 6,
+                    "followed": 5,
+                    "missed": 1
+                  },
+                  "reports": 1,
+                  "homes": 1
+                },
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 2,
+                    "followed": 2,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 2
+      },
+      "systems": {
+        "zha": 2
+      },
+      "last_reported": "2026-12-14T10:46:16Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
         "key": "sonoff/zbm5-3c-80-86",
         "manufacturer": "SONOFF",
         "model": "ZBM5-3C-80/86"
@@ -6536,6 +6821,542 @@
     {
       "mode": "direct",
       "source": {
+        "key": "ikea-of-sweden/tradfri-remote-control",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tradfri-bulb-e14-ws-opal-400lm",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E14 WS opal 400lm"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 6,
+        "followed": 6,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x24040005|0x23087631": {
+          "source": "0x24040005",
+          "target": "0x23087631",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 6,
+            "followed": 6,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "fivebtnremote": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 6,
+                "followed": 6,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 6,
+                "followed": 6,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Adfærd ved tænding",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "On": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 6,
+                    "followed": 6,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 1
+      },
+      "systems": {
+        "zha": 1
+      },
+      "last_reported": "2026-12-14T10:46:16Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "ikea-of-sweden/tradfri-remote-control",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tradfri-bulb-gu10-ws-400lm",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb GU10 WS 400lm"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 6,
+        "followed": 6,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x24040005|0x23087631": {
+          "source": "0x24040005",
+          "target": "0x23087631",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 6,
+            "followed": 6,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "fivebtnremote": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 6,
+                "followed": 6,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 6,
+                "followed": 6,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Adfærd ved tænding",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "On": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 6,
+                    "followed": 6,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 1
+      },
+      "systems": {
+        "zha": 1
+      },
+      "last_reported": "2026-12-14T10:46:16Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "ikea-of-sweden/tradfri-remote-control",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control"
+      },
+      "target": {
+        "key": "ledvance/p40-tw-value",
+        "manufacturer": "LEDVANCE",
+        "model": "P40 TW Value"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 6,
+        "followed": 6,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x24040005|0x03177310": {
+          "source": "0x24040005",
+          "target": "0x03177310",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 6,
+            "followed": 6,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "fivebtnremote": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 6,
+                "followed": 6,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 6,
+                "followed": 6,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Adfærd ved tænding",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "On": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 6,
+                    "followed": 6,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 1
+      },
+      "systems": {
+        "zha": 1
+      },
+      "last_reported": "2026-12-14T10:46:16Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "ikea-of-sweden/tradfri-remote-control",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control"
+      },
+      "target": {
+        "key": "nordtronic-a-s/boxdimz-98425031",
+        "manufacturer": "Nordtronic A/S",
+        "model": "BoxDIMZ 98425031"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 6,
+        "followed": 6,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x24040005|0x00000031": {
+          "source": "0x24040005",
+          "target": "0x00000031",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 6,
+            "followed": 6,
+            "missed": 0
+          }
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "fivebtnremote": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 6,
+                "followed": 6,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 6,
+                "followed": 6,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Adfærd ved tænding",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 6,
+                    "followed": 6,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 1
+      },
+      "systems": {
+        "zha": 1
+      },
+      "last_reported": "2026-12-14T10:46:16Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
         "key": "ikea-of-sweden/rodret-wireless-dimmer",
         "manufacturer": "IKEA of Sweden",
         "model": "RODRET wireless dimmer"
@@ -7418,7 +8239,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -7550,7 +8371,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },

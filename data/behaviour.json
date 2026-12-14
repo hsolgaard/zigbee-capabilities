@@ -1081,6 +1081,133 @@
       }
     }
   },
+  "ikea-of-sweden/tradfri-bulb-e14-ws-opal-400lm": {
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb E14 WS opal 400lm",
+    "controlled_by": {
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 6,
+          "followed": 6,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "0x23087631": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {
+          "start_up_on_off": {
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "quirks": {
+              "none": 1
+            },
+            "values": {
+              "On": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 6,
+                  "followed": 6,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          }
+        },
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "ikea-of-sweden/tradfri-remote-control": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRADFRI remote control",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-14T10:46:16Z"
+      }
+    }
+  },
   "ikea-of-sweden/tradfri-bulb-e26-cws-800lm": {
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E26 CWS 800lm",
@@ -1238,6 +1365,404 @@
           }
         },
         "last_reported": "2026-12-08T16:38:24Z"
+      }
+    }
+  },
+  "ikea-of-sweden/tradfri-bulb-e27-ws-opal-1000lm": {
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb E27 WS opal 1000lm",
+    "controlled_by": {
+      "direct": {
+        "accepted": 2,
+        "refused": 0,
+        "works": {
+          "yes": 2,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 9,
+          "followed": 9,
+          "missed": 0
+        },
+        "reports": 2,
+        "homes": 1,
+        "by_firmware": {
+          "0x23095631": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 9,
+              "followed": 9,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 9,
+              "followed": 9,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {
+          "start_up_on_off": {
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "quirks": {
+              "none": 2
+            },
+            "values": {
+              "On": {
+                "accepted": 2,
+                "refused": 0,
+                "works": {
+                  "yes": 2,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 9,
+                  "followed": 9,
+                  "missed": 0
+                },
+                "reports": 2,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          }
+        },
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 9,
+              "followed": 9,
+              "missed": 0
+            },
+            "reports": 2,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "ikea-of-sweden/tradfri-remote-control": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRADFRI remote control",
+            "reports": 2,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 9,
+              "followed": 9,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-14T10:46:16Z"
+      }
+    }
+  },
+  "ikea-of-sweden/tradfri-bulb-e27-ws-opal-980lm": {
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb E27 WS�opal 980lm",
+    "controlled_by": {
+      "direct": {
+        "accepted": 2,
+        "refused": 0,
+        "works": {
+          "yes": 2,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 8,
+          "followed": 7,
+          "missed": 1
+        },
+        "reports": 2,
+        "homes": 1,
+        "by_firmware": {
+          "0x23095631": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 8,
+              "followed": 7,
+              "missed": 1
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 8,
+              "followed": 7,
+              "missed": 1
+            }
+          }
+        },
+        "by_setting": {
+          "start_up_on_off": {
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "quirks": {
+              "none": 2
+            },
+            "values": {
+              "On": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 6,
+                  "followed": 5,
+                  "missed": 1
+                },
+                "reports": 1,
+                "homes": 1
+              },
+              "Off": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 2,
+                  "followed": 2,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          }
+        },
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 8,
+              "followed": 7,
+              "missed": 1
+            },
+            "reports": 2,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "ikea-of-sweden/tradfri-remote-control": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRADFRI remote control",
+            "reports": 2,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 8,
+              "followed": 7,
+              "missed": 1
+            }
+          }
+        },
+        "last_reported": "2026-12-14T10:46:16Z"
+      }
+    }
+  },
+  "ikea-of-sweden/tradfri-bulb-gu10-ws-400lm": {
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb GU10 WS 400lm",
+    "controlled_by": {
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 6,
+          "followed": 6,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "0x23087631": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {
+          "start_up_on_off": {
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "quirks": {
+              "none": 1
+            },
+            "values": {
+              "On": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 6,
+                  "followed": 6,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          }
+        },
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "ikea-of-sweden/tradfri-remote-control": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRADFRI remote control",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-14T10:46:16Z"
       }
     }
   },
@@ -2207,6 +2732,30 @@
         "homes": 0
       }
     },
+    "direct_binding": {
+      "counts": {
+        "works": 8
+      },
+      "by_firmware": {
+        "0x24040005": {
+          "works": 8
+        }
+      },
+      "by_clusters": {
+        "0x0006,0x0008": {
+          "counts": {
+            "works": 8
+          },
+          "by_firmware": {
+            "0x24040005": {
+              "works": 8
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-14T10:46:16Z",
+      "homes": 0
+    },
     "binding": {
       "group": {
         "accepted": 0,
@@ -2262,6 +2811,189 @@
         "by_quirk": {},
         "partners": {},
         "last_reported": "2026-11-16T17:25:14.962Z"
+      },
+      "direct": {
+        "accepted": 8,
+        "refused": 0,
+        "works": {
+          "yes": 8,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 41,
+          "followed": 40,
+          "missed": 1
+        },
+        "reports": 8,
+        "homes": 1,
+        "by_firmware": {
+          "0x24040005": {
+            "accepted": 8,
+            "refused": 0,
+            "works": {
+              "yes": 8,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 41,
+              "followed": 40,
+              "missed": 1
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 8,
+            "refused": 0,
+            "works": {
+              "yes": 8,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 41,
+              "followed": 40,
+              "missed": 1
+            }
+          }
+        },
+        "by_setting": {},
+        "by_quirk": {
+          "fivebtnremote": {
+            "builtin": true,
+            "accepted": 8,
+            "refused": 0,
+            "works": {
+              "yes": 8,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 41,
+              "followed": 40,
+              "missed": 1
+            },
+            "reports": 8,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "ikea-of-sweden/tradfri-bulb-e27-ws-opal-980lm": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRADFRI bulb E27 WS�opal 980lm",
+            "reports": 2,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 8,
+              "followed": 7,
+              "missed": 1
+            }
+          },
+          "ikea-of-sweden/tradfri-bulb-e14-ws-opal-400lm": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRADFRI bulb E14 WS opal 400lm",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          },
+          "nordtronic-a-s/boxdimz-98425031": {
+            "manufacturer": "Nordtronic A/S",
+            "model": "BoxDIMZ 98425031",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          },
+          "ikea-of-sweden/tradfri-bulb-gu10-ws-400lm": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRADFRI bulb GU10 WS 400lm",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          },
+          "ikea-of-sweden/tradfri-bulb-e27-ws-opal-1000lm": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRADFRI bulb E27 WS opal 1000lm",
+            "reports": 2,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 9,
+              "followed": 9,
+              "missed": 0
+            }
+          },
+          "ledvance/p40-tw-value": {
+            "manufacturer": "LEDVANCE",
+            "model": "P40 TW Value",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-14T10:46:16Z"
       }
     }
   },
@@ -4661,6 +5393,260 @@
       }
     }
   },
+  "ledvance/p40-tw-value": {
+    "manufacturer": "LEDVANCE",
+    "model": "P40 TW Value",
+    "controlled_by": {
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 6,
+          "followed": 6,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "0x03177310": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {
+          "start_up_on_off": {
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "quirks": {
+              "none": 1
+            },
+            "values": {
+              "On": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 6,
+                  "followed": 6,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          }
+        },
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "ikea-of-sweden/tradfri-remote-control": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRADFRI remote control",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-14T10:46:16Z"
+      }
+    }
+  },
+  "nordtronic-a-s/boxdimz-98425031": {
+    "manufacturer": "Nordtronic A/S",
+    "model": "BoxDIMZ 98425031",
+    "controlled_by": {
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 6,
+          "followed": 6,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "0x00000031": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {
+          "start_up_on_off": {
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "quirks": {
+              "none": 1
+            },
+            "values": {
+              "PreviousValue": {
+                "accepted": 1,
+                "refused": 0,
+                "works": {
+                  "yes": 1,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 6,
+                  "followed": 6,
+                  "missed": 0
+                },
+                "reports": 1,
+                "homes": 1
+              }
+            },
+            "per_endpoint": true
+          }
+        },
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "ikea-of-sweden/tradfri-remote-control": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRADFRI remote control",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 6,
+              "followed": 6,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-14T10:46:16Z"
+      }
+    }
+  },
   "osram/surface-light-w-c-lightify": {
     "manufacturer": "OSRAM",
     "model": "Surface Light W �C LIGHTIFY",
@@ -4864,7 +5850,7 @@
           }
         },
         "partners": {
-          "philips/rwl021": {
+          "philips/rwl020": {
             "manufacturer": "Philips",
             "model": "RWL020",
             "reports": 1,
@@ -4887,88 +5873,41 @@
       }
     }
   },
-  "philips/rwl021": {
+  "philips/rwl020": {
     "manufacturer": "Philips",
-    "model": "RWL021",
+    "model": "RWL020",
     "group_binding": {
       "counts": {
-        "stored_ignored": 1,
-        "works": 3
+        "works": 1
       },
       "by_firmware": {
         "0x43007401": {
-          "stored_ignored": 1,
-          "works": 2
-        },
-        "0x42006f9d": {
           "works": 1
         }
       },
       "by_clusters": {
         "0x0006,0x0008": {
           "counts": {
-            "stored_ignored": 1,
-            "works": 3
+            "works": 1
           },
           "by_firmware": {
             "0x43007401": {
-              "stored_ignored": 1,
-              "works": 2
-            },
-            "0x42006f9d": {
               "works": 1
             }
           }
         }
       },
       "last_reported": "2026-12-13T20:05:28Z",
-      "homes": 2,
-      "older": {
-        "counts": {
-          "stored_ignored": 1,
-          "works": 2
-        },
-        "homes": 2
-      }
-    },
-    "direct_binding": {
-      "counts": {
-        "stored_ignored": 1
-      },
-      "by_firmware": {
-        "0x43007401": {
-          "stored_ignored": 1
-        }
-      },
-      "by_clusters": {
-        "0x0006,0x0008": {
-          "counts": {
-            "stored_ignored": 1
-          },
-          "by_firmware": {
-            "0x43007401": {
-              "stored_ignored": 1
-            }
-          }
-        }
-      },
-      "last_reported": "2026-12-01T17:55:17.394Z",
-      "homes": 0,
-      "older": {
-        "counts": {
-          "stored_ignored": 1
-        },
-        "homes": 0
-      }
+      "homes": 0
     },
     "binding": {
       "group": {
-        "accepted": 4,
+        "accepted": 1,
         "refused": 0,
         "works": {
-          "yes": 3,
+          "yes": 1,
           "some": 0,
-          "no": 1,
+          "no": 0,
           "not_sure": 0
         },
         "seen": {
@@ -4976,25 +5915,10 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 4,
-        "homes": 3,
+        "reports": 1,
+        "homes": 1,
         "by_firmware": {
           "0x43007401": {
-            "accepted": 3,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          },
-          "0x42006f9d": {
             "accepted": 1,
             "refused": 0,
             "works": {
@@ -5012,12 +5936,12 @@
         },
         "by_clusters": {
           "0x0006,0x0008": {
-            "accepted": 4,
+            "accepted": 1,
             "refused": 0,
             "works": {
-              "yes": 3,
+              "yes": 1,
               "some": 0,
-              "no": 1,
+              "no": 0,
               "not_sure": 0
             },
             "seen": {
@@ -5087,6 +6011,153 @@
           }
         },
         "last_reported": "2026-12-13T20:05:28Z"
+      }
+    }
+  },
+  "philips/rwl021": {
+    "manufacturer": "Philips",
+    "model": "RWL021",
+    "group_binding": {
+      "counts": {
+        "stored_ignored": 1,
+        "works": 2
+      },
+      "by_firmware": {
+        "0x43007401": {
+          "stored_ignored": 1,
+          "works": 1
+        },
+        "0x42006f9d": {
+          "works": 1
+        }
+      },
+      "by_clusters": {
+        "0x0006,0x0008": {
+          "counts": {
+            "stored_ignored": 1,
+            "works": 2
+          },
+          "by_firmware": {
+            "0x43007401": {
+              "stored_ignored": 1,
+              "works": 1
+            },
+            "0x42006f9d": {
+              "works": 1
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-07T18:09:57.781Z",
+      "homes": 2,
+      "older": {
+        "counts": {
+          "stored_ignored": 1,
+          "works": 2
+        },
+        "homes": 2
+      }
+    },
+    "direct_binding": {
+      "counts": {
+        "stored_ignored": 1
+      },
+      "by_firmware": {
+        "0x43007401": {
+          "stored_ignored": 1
+        }
+      },
+      "by_clusters": {
+        "0x0006,0x0008": {
+          "counts": {
+            "stored_ignored": 1
+          },
+          "by_firmware": {
+            "0x43007401": {
+              "stored_ignored": 1
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-01T17:55:17.394Z",
+      "homes": 0,
+      "older": {
+        "counts": {
+          "stored_ignored": 1
+        },
+        "homes": 0
+      }
+    },
+    "binding": {
+      "group": {
+        "accepted": 3,
+        "refused": 0,
+        "works": {
+          "yes": 2,
+          "some": 0,
+          "no": 1,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 3,
+        "homes": 2,
+        "by_firmware": {
+          "0x43007401": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x42006f9d": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {},
+        "by_quirk": {},
+        "partners": {},
+        "last_reported": "2026-12-07T18:09:57.781Z"
       },
       "direct": {
         "accepted": 1,
@@ -5537,7 +6608,7 @@
           }
         },
         "partners": {
-          "philips/rwl021": {
+          "philips/rwl020": {
             "manufacturer": "Philips",
             "model": "RWL020",
             "reports": 1,
