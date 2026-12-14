@@ -156,3 +156,10 @@ test("a statement made on 0x00001100 isn't new when scans say 1.1.0, and answers
   assert.equal(r.status, "confirmed");
   assert.deepEqual(r.firmware, ["1.1.1"]);
 });
+
+test("a binding statement marked 'any' is confirmed by direct or group binding", () => {
+  const s = { devices: ["acme/one"], firmware_then: ["1.0"], confirmed_by: { binding: "any", result: "works" } };
+  const index = [{ manufacturer_slug: "acme", model_slug: "one", firmware: "2.0" }];
+  assert.equal(statementStatus(s, { index, behaviour: { "acme/one": { group_binding: { by_firmware: { "2.0": { works: 1 } } } } } }).status, "confirmed");
+  assert.equal(statementStatus(s, { index, behaviour: { "acme/one": { direct_binding: { by_firmware: { "2.0": { works: 1 } } } } } }).status, "confirmed");
+});

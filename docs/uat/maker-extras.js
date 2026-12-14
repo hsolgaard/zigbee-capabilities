@@ -139,9 +139,11 @@ export function statementStatus(st, { index = [], answers = {}, behaviour = {}, 
     if (c.answer)
       for (const [fw, f] of Object.entries((answers[key] || {}).by_firmware || {}))
         if (isNew(fw) && Object.values(f.by_use || {}).some((u) => ((u.answers || {})[c.answer] || {})[c.value] > 0)) confirmed = true;
+    // "any": confirmed by either direct or group binding working.
     if (c.binding)
-      for (const [fw, counts] of Object.entries(((behaviour[key] || {})[c.binding] || {}).by_firmware || {}))
-        if (isNew(fw) && (counts[c.result] || 0) > 0) confirmed = true;
+      for (const part of c.binding === "any" ? ["direct_binding", "group_binding"] : [c.binding])
+        for (const [fw, counts] of Object.entries(((behaviour[key] || {})[part] || {}).by_firmware || {}))
+          if (isNew(fw) && (counts[c.result] || 0) > 0) confirmed = true;
   }
   return { status: confirmed ? "confirmed" : "new", firmware: [...newer.keys()] };
 }

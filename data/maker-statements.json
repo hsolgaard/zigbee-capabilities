@@ -8,10 +8,10 @@
     "sonoff/snzb-01m"
    ],
    "finding": "A single press alternates On and Off instead of sending Toggle, so the first press after the light was switched elsewhere does nothing.",
-   "said": "SONOFF has said a firmware update will let single press send Toggle, alongside the current On/Off behaviour.",
-   "by": "SONOFF, in reply to the finding",
+   "said": "SONOFF says its binding improvements for the SNZB-01M will let users switch between On/Off and Toggle modes, with firmware submitted to Zigbee2MQTT and ZHA.",
+   "by": "PeterDrinksCoffee (SONOFF), 3 Dec 2026",
    "where": "Zigbee2MQTT discussion #33739",
-   "url": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097781",
+   "url": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820",
    "firmware_then": [
     "0x00001100"
    ],
@@ -19,6 +19,26 @@
    "confirmed_by": {
     "answer": "press_sends",
     "value": "toggle"
+   }
+  },
+  {
+   "id": "sonoff-snzb-01p-binding",
+   "maker": "SONOFF",
+   "devices": [
+    "ewelink/snzb-01p"
+   ],
+   "finding": "The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored).",
+   "said": "SONOFF says the SNZB-01P will get a firmware update adding binding support, for on/off, toggle and level control.",
+   "by": "PeterDrinksCoffee (SONOFF), 3 Dec 2026",
+   "where": "Zigbee2MQTT discussion #33739",
+   "url": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820",
+   "firmware_then": [
+    "0x00002200"
+   ],
+   "verify": "Bound to a light or a group, does a press switch it?",
+   "confirmed_by": {
+    "binding": "any",
+    "result": "works"
    }
   }
  ]
