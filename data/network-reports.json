@@ -1,5 +1,5 @@
 {
-  "reports": 9,
+  "reports": 10,
   "superseded": 0,
   "by_coordinator": {
     "Generic Zigbee Coordinator (EZSP)|unknown": {
@@ -26,6 +26,11 @@
       "reports": 1,
       "devices": 69,
       "address_changes": 1
+    },
+    "ZBDongle-E|9.1.1.0 build 0": {
+      "reports": 1,
+      "devices": 7,
+      "address_changes": 3
     }
   },
   "by_model": {
@@ -781,14 +786,19 @@
       }
     },
     "Philips|RWL021": {
-      "devices": 2,
-      "devices_with_changes": 0,
-      "address_changes": 0,
+      "devices": 5,
+      "devices_with_changes": 2,
+      "address_changes": 2,
       "by_firmware": {
         "0x42006f9d": {
           "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
+        },
+        "0x43007401": {
+          "devices": 3,
+          "devices_with_changes": 2,
+          "address_changes": 2
         }
       }
     },
@@ -1041,9 +1051,9 @@
       }
     },
     "Signify Netherlands B.V.|RWL022": {
-      "devices": 10,
-      "devices_with_changes": 0,
-      "address_changes": 0,
+      "devices": 12,
+      "devices_with_changes": 1,
+      "address_changes": 1,
       "by_firmware": {
         "0x02002c00": {
           "devices": 2,
@@ -1054,6 +1064,11 @@
           "devices": 8,
           "devices_with_changes": 0,
           "address_changes": 0
+        },
+        "0x02005501": {
+          "devices": 2,
+          "devices_with_changes": 1,
+          "address_changes": 1
         }
       }
     },
@@ -1261,6 +1276,18 @@
       "by_firmware": {
         "0x00000045": {
           "devices": 8,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "_TZ3000_qgwcxxws|TS0041": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000043": {
+          "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1655,6 +1682,18 @@
           "devices": 1,
           "devices_with_changes": 1,
           "address_changes": 1
+        }
+      }
+    },
+    "frient A/S|SIRZB-111": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00020004": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
         }
       }
     },
