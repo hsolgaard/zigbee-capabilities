@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:54:43.670Z",
+  "generated_at": "2026-12-14T22:41:58.183Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -221,6 +221,11 @@
         },
         {
           "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA014",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
           "model": "LCB001",
           "count": 1
         },
@@ -257,6 +262,11 @@
         {
           "manufacturer": "Signify Netherlands B.V.",
           "model": "LCA005",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA014",
           "count": 1
         },
         {
@@ -307,6 +317,11 @@
         {
           "manufacturer": "Signify Netherlands B.V.",
           "model": "LCA005",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA014",
           "count": 1
         },
         {
