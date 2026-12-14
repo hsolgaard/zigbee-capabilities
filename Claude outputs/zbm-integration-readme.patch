@@ -1,0 +1,322 @@
+From 24f15357d3c327e5c1eb4bb8629f2cdc2c9dc3de Mon Sep 17 00:00:00 2001
+From: hsolgaard <hans@solgaard.uk>
+Date: Tue, 27 Oct 2026 21:34:10 +0000
+Subject: [PATCH] README: rewrite in the style of the card README
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01B3ukqY2dWkLJqp2n4fcEiR
+---
+ README.md | 240 +++++++++++++++++++++++++++++++++++++++++++-----------
+ 1 file changed, 193 insertions(+), 47 deletions(-)
+
+diff --git a/README.md b/README.md
+index 4da16ed..6982b1c 100644
+--- a/README.md
++++ b/README.md
+@@ -1,98 +1,235 @@
+-# ZHA Bindings Manager (integration)
++# ZHA Bindings Manager — integration
+ 
+-The Home Assistant integration for [ZHA Bindings Manager](https://github.com/hsolgaard/zha-bindings-manager), the visual manager for ZHA Zigbee direct bindings.
++The complete install of [ZHA Bindings Manager](https://github.com/hsolgaard/zha-bindings-manager), the visual topology, binding and endpoint diagnostic tool for Home Assistant's ZHA integration.
+ 
+-It includes the ZHA Bindings Manager card and adds:
++Install it once and you get the full ZHA Bindings Manager card on its own **ZHA Bindings** page in the sidebar, with your data shared across every browser and device, a heads-up when removing a device leaves bindings behind, and updates that always load fresh.
+ 
+-- a **ZHA Bindings** page in the sidebar (admins only), so there's no dashboard to set up,
+-- **shared storage**, so the card's data (bindings, floor plan, settings) is the same in every browser and on every device,
+-- a **notice when you remove a device that others are bound to**, so leftover bindings don't use up binding-table slots unnoticed,
+-- **no stale-cache problems after updates**: the integration serves the card itself, and every update loads fresh.
++![release](https://img.shields.io/github/v/release/hsolgaard/zha-bindings-manager-integration)
++![HACS](https://img.shields.io/badge/HACS-Custom-41BDF5)
++![license](https://img.shields.io/badge/license-MIT-blue)
+ 
+-Each of these can be switched off under **Configure**.
++> [!NOTE]
++> ZHA Bindings Manager comes in two forms that run the same card and share one version number: this **integration**, and the [**card on its own**](https://github.com/hsolgaard/zha-bindings-manager). Install one or the other, not both. Not sure which? See [Card or integration?](#card-or-integration)
+ 
+-> **Card or integration?** ZHA Bindings Manager comes in two forms that run the same card and share one version number. The [card on its own](https://github.com/hsolgaard/zha-bindings-manager) needs no restart and keeps its data in each browser. This integration is the full version. Install one or the other, not both. See [Installed the card from HACS too?](#installed-the-card-from-hacs-too)
++![ZHA Bindings Manager map view](https://github.com/user-attachments/assets/63a7c281-5043-40a2-a19c-23ec6ceab3cf)
++
++## Why use it?
++
++Direct Zigbee bindings let devices talk to each other without Home Assistant in the loop. That makes them fast and resilient, but also hard to see and troubleshoot. ZHA Bindings Manager answers questions such as:
++
++- What does this switch control, and what controls this light?
++- Did re-pairing a device leave an old binding behind?
++- Is a binding missing, duplicated or pointing at something that no longer exists?
++- Does the target device actually support the command the source sends?
++
++The [card's README](https://github.com/hsolgaard/zha-bindings-manager#what-you-can-do) has the full tour. This integration delivers that same card, and adds what a card on its own can't do:
++
++| | What you get |
++|---|---|
++| **A ZHA Bindings sidebar page** | The card full-page, one click away. No dashboard to build, no YAML. Visible to admins only. |
++| **Shared storage** | Scans, floor plan, Map layout, endpoint notes and settings are saved in Home Assistant, so your phone, tablet and laptop all see the same thing. |
++| **Removed-device notices** | Remove a device that other devices are still bound to and Home Assistant tells you which ones, so dead bindings don't quietly use up binding-table slots. |
++| **Updates that just work** | The integration serves the card itself, with the version in its address. No stale browser caches and no Lovelace resource to manage. |
++
++Every one of these can be switched off under **Configure**.
++
++## Card or integration?
++
++| | **Integration** (this repository) | **Card only** ([`zha-bindings-manager`](https://github.com/hsolgaard/zha-bindings-manager)) |
++|---|---|---|
++| Install | HACS → Integrations, restart, then **Add integration** | HACS → Frontend. No restart. |
++| Where your data is saved | In Home Assistant, the same everywhere (can be switched off) | Only in the browser you're using |
++| Sidebar page | Added automatically | Set up yourself with a dashboard |
++| Removed-device notices | Yes | No |
++| After an update | Restart Home Assistant | Hard-refresh each browser |
++
++Choose the **integration** if you use Home Assistant on more than one device, or want the sidebar page without any setup. Choose the **card** if you'd rather not add an integration and are happy with per-browser data.
+ 
+ ## Requirements
+ 
+ - Home Assistant **2024.7 or newer**, using the **ZHA** integration
+-- [`zha-toolkit`](https://github.com/mdeweerd/zha-toolkit) installed and working (the card uses it to read and change binding tables)
++- [`zha-toolkit`](https://github.com/mdeweerd/zha-toolkit) installed and working. The card uses it to read and change device binding tables.
++
++## Installation
+ 
+-## Installing
++### HACS — recommended
+ 
+-### Via HACS
++The integration is not in the default HACS store yet, so add it as a custom repository first:
+ 
+-1. This integration isn't in the default HACS list yet, so add it as a custom repository: **HACS → ⋮ → Custom repositories**, add `https://github.com/hsolgaard/zha-bindings-manager-integration` with type **Integration**.
+-2. Install **ZHA Bindings Manager** from HACS.
+-3. Restart Home Assistant.
+-4. **Settings → Devices & services → Add integration**, search for **ZHA Bindings Manager**, confirm. There's nothing to fill in.
++1. Open **HACS → ⋮ → Custom repositories**.
++2. Add `https://github.com/hsolgaard/zha-bindings-manager-integration` with type **Integration**.
++3. Search HACS for **ZHA Bindings Manager** (the integration, not the dashboard card) and select **Download**.
++4. **Restart Home Assistant.**
++5. Go to **Settings → Devices & services → Add integration**, search for **ZHA Bindings Manager** and confirm. There's nothing to fill in.
+ 
+-**ZHA Bindings** then appears in the sidebar.
++**ZHA Bindings** now appears in the sidebar.
+ 
+-### Manual
++> [!IMPORTANT]
++> Already have the ZHA Bindings Manager **card** installed from HACS? Remove it once the integration is set up: the integration includes the card. See [Installed the card from HACS too?](#installed-the-card-from-hacs-too)
+ 
+-1. Copy `custom_components/zha_bindings_manager/` into your Home Assistant config directory's `custom_components/` folder.
+-2. Restart Home Assistant and add it as in step 4 above.
++### Manual installation
++
++1. Download the latest release and copy `custom_components/zha_bindings_manager/` into the `custom_components/` folder of your Home Assistant config directory.
++2. Restart Home Assistant.
++3. Add the integration as in step 5 above.
+ 
+ ### Updating
+ 
+-Update in HACS (or copy the folder again) and restart Home Assistant. The new card is picked up automatically; no hard refresh is needed.
++Update in HACS (or copy the folder again) and restart Home Assistant. The new card is picked up automatically. No hard refresh is needed, on any device.
++
++## First use
++
++1. Open **ZHA Bindings** in the sidebar. Your ZHA devices and groups load immediately.
++2. The first time each browser opens it, you're asked once whether to use **shared storage**. Say yes, and anything this browser had saved before is copied in without overwriting what's already shared.
++3. Select **Scan bindings** to read each device's binding table.
++4. Explore the **Map**, **Bindings** and **Devices** views. Select a connection on the Map to inspect or remove it, or drag one device onto another to create a binding.
++
++Reading binding tables is a real Zigbee operation. Battery-powered buttons and remotes may need to be woken (press a button) before they respond. If one device fails, wake it and use its own **Rescan** rather than scanning the whole network again.
++
++The [card's README](https://github.com/hsolgaard/zha-bindings-manager#first-use) covers the views in detail, including endpoint inspection, supported-command checks and the Zigbee Capability Explorer.
+ 
+ ## Options
+ 
+-**Settings → Devices & services → ZHA Bindings Manager → Configure.** Changes apply straight away; refresh any open browser tabs afterwards.
++Go to **Settings → Devices & services → ZHA Bindings Manager → Configure**. Changes apply straight away; refresh any open browser tabs afterwards.
+ 
+ | Option | Default | What it does |
+ |---|---|---|
+-| Show the ZHA Bindings page in the sidebar | On | A full-page **ZHA Bindings** page, visible to admins only. The card's file loads only when you open it. |
+-| Load the card on every page | **Off** | See below. |
+-| Shared storage | On | Saves the card's data in Home Assistant, the same in every browser. When off, each browser keeps its own copy. |
+-| Notify when a removed device still has bindings pointing to it | On | See [Removed-device notices](#removed-device-notices). |
++| **Show the ZHA Bindings page in the sidebar** | On | The card full-page at `/zha-bindings-manager`, visible to admins only. The card is loaded only when you open the page. |
++| **Load the card on every page** | Off | Needed only to put the card on your own dashboards. See below. |
++| **Shared storage** | On | Saves the card's data in Home Assistant, the same in every browser. When off, each browser keeps its own copy. |
++| **Notify when a removed device still has bindings pointing to it** | On | See [Removed-device notices](#removed-device-notices). |
+ 
+-### "Load the card on every page": when you need it
++### Using the card on your own dashboards
+ 
+-You **only** need this to put the card on your own dashboards (`type: custom:zha-binding-map-card`), for example a bindings card on a room dashboard. The sidebar page works without it.
++The sidebar page works without any dashboard setup. If you also want the card on one of your own dashboards, turn on **Load the card on every page**, then add:
++
++```yaml
++type: custom:zha-binding-map-card
++```
+ 
+-It's off by default because the card is large: about 380 KB (about 100 KB compressed). With it on, **every** dashboard page loads the card, including on phones and tablets that never open it. If you only use the sidebar page, leave it off.
++> [!TIP]
++> This option is off by default for a reason. The card is about 380 KB (about 100 KB compressed), and with the option on, **every** dashboard page loads it, including on phones and tablets that never open it. If you only use the sidebar page, leave it off.
+ 
+ ## Shared storage
+ 
+-A badge in the card's toolbar shows which mode is active: 🔒 **This browser only** or ☁ **Shared in Home Assistant**. The first time a browser finds shared storage, it asks once whether to use it. If shared storage already holds data from another device, it's never overwritten: only what's missing is filled in from this browser. You can switch either way in the card's ⚙ panel.
++A badge in the card's toolbar always shows which mode is active: 🔒 **This browser only** or ☁ **Shared in Home Assistant**.
+ 
+-Data is stored with Home Assistant's own storage helper, in `.storage/zha_bindings_manager.state` in your config directory. If two browsers save at nearly the same moment, the second save is refused and that browser reloads, rather than silently overwriting the first.
++- Each browser asks once before switching to shared storage. Nothing changes without confirming.
++- If shared storage already has data from another device, it's never overwritten. Only what's missing is filled in from this browser.
++- You can switch either way at any time in the card's ⚙ panel, under **Storage**.
++- If two browsers save at nearly the same moment, the second save is refused and that browser reloads, rather than silently overwriting the first.
++
++Data is saved with Home Assistant's own storage helper, in `.storage/zha_bindings_manager.state` in your config directory, so it's included in Home Assistant backups.
+ 
+ ## Removed-device notices
+ 
+-When you remove a ZHA device and other devices still have bindings to it (going by the card's last scan of those devices), Home Assistant shows a notification naming them. Those bindings use slots in each device's binding table and send commands to nobody.
++When you remove a ZHA device that other devices still have bindings to, Home Assistant shows a notification naming those devices and how many bindings each still has. Those bindings use slots in each device's binding table (often only 8 to 16 slots) and send commands to nobody.
++
++- **Pairing the device again?** Ignore the notice. A re-paired device keeps its address, so the bindings work again, and the notice is dismissed automatically.
++- **Gone for good?** Open **ZHA Bindings**, go to the **Bindings** tab and select **Unbind all** in the banner above the table. Wake any battery-powered devices first.
+ 
+-- **Pairing the device again?** Ignore the notice. Once it's back with the same address, the bindings work again and the notice is dismissed automatically.
+-- **Gone for good?** Open **ZHA Bindings**, go to the Bindings tab and click **Unbind all** in the banner above the table.
++The notice is based on the card's most recent scan of those devices. The integration never unbinds anything by itself.
+ 
+-The integration never unbinds anything itself, and only reads the card's saved data to write the notice.
++The card also cleans up after removed devices on its own: a full **Scan bindings** forgets saved data for devices that are no longer in ZHA, and each leftover row has a **Forget** button until then.
+ 
+ ## Installed the card from HACS too?
+ 
+-This integration already includes the card, so the separate ZHA Bindings Manager card from HACS isn't needed. If both are installed, two copies of the card compete for the page and the one that runs may be out of date. The integration raises a **Repairs** notice when it finds both, and the card's ⚙ → About says which version is running.
++The integration already includes the card, so the separately installed card isn't needed. If both are installed, two copies of the card compete for the same page, and the one that runs may be out of date. The integration raises a **Repairs** notice (under Settings) when it finds both, and the card's ⚙ → **About** says which version is actually running.
+ 
+ To fix it:
+ 
+-1. If you use the card on your own dashboards, turn on **Load the card on every page** first (see [Options](#options)).
++1. If you use the card on your own dashboards, first turn on **Load the card on every page** (see [Options](#options)).
+ 2. Remove **ZHA Bindings Manager** from **HACS → Frontend**. HACS also removes its Lovelace resource.
+ 3. Restart Home Assistant. The Repairs notice disappears.
+ 
+-If you set up the old `zha-binding-map-dashboard.yaml` sidebar dashboard, you can remove it from `configuration.yaml` too: the **ZHA Bindings** page replaces it.
++If you had set up the card's full-page YAML dashboard (the `zha-bindings` entry under `lovelace: dashboards:` in `configuration.yaml`), you can remove that too: the **ZHA Bindings** sidebar page replaces it.
++
++## Upgrading from ZHA Bindings Manager Backend
++
++This integration used to be **ZHA Bindings Manager Backend**, in the `zha-bindings-manager-backend` repository. GitHub redirects the old address, so HACS keeps finding it.
++
++1. Update it in HACS and restart Home Assistant.
++2. Your saved data stays exactly where it is, and the integration entry is renamed **ZHA Bindings Manager** automatically.
++3. **ZHA Bindings** appears in the sidebar.
++4. Follow [Installed the card from HACS too?](#installed-the-card-from-hacs-too) to remove the separate card.
++5. Optional tidy-up: in HACS, remove the old custom repository and add `https://github.com/hsolgaard/zha-bindings-manager-integration` instead.
++
++## Screenshots
++
++<details>
++<summary><strong>Map, bindings and health</strong></summary>
++
++### Map overview
++
++Every device and binding, colour-coded by cluster type.
++
++![Map overview](https://github.com/user-attachments/assets/63a7c281-5043-40a2-a19c-23ec6ceab3cf)
+ 
+-## Moving from "ZHA Bindings Manager Backend"
++### Bindings table
+ 
+-This integration used to be called ZHA Bindings Manager Backend, in the `zha-bindings-manager-backend` repository (GitHub redirects the old address). Update it in HACS and restart: your saved data stays where it is, and the entry is renamed automatically. Then follow [Installed the card from HACS too?](#installed-the-card-from-hacs-too) if you also have the card.
++A searchable and sortable view of every binding, including Binding Health.
++
++![Bindings view](https://github.com/user-attachments/assets/d8179c72-1c5f-40f8-9689-8194413b7017)
++
++### Health details
++
++Plain-English explanations of what is wrong, why it matters and what to do next.
++
++![Binding Health details](https://github.com/user-attachments/assets/0e5b8a3d-172c-422e-a9f4-05466e427ee7)
++
++</details>
++
++<details>
++<summary><strong>Devices and endpoints</strong></summary>
++
++### Exploded device view
++
++A live, per-endpoint view of the device's roles and relationships.
++
++![Exploded device view](https://github.com/user-attachments/assets/96cc4e6c-7d0e-41ff-be4f-0d7dbb62b1ff)
++
++</details>
++
++More screenshots are in the [card's README](https://github.com/hsolgaard/zha-bindings-manager#screenshots).
++
++## Important limitations
++
++- The sidebar page is visible to **admins only**, because the card can create and remove Zigbee bindings.
++- Removed-device notices only know about bindings the card has scanned. A binding added since a device's last scan isn't included until that device is rescanned.
++- Every update needs a Home Assistant restart, as with any integration.
++- Removing the integration doesn't copy shared data back into browsers. If you'll keep using the card on its own, scan again afterwards.
++- Everything that applies to the card applies here too, for example sleepy battery devices and partial binding-table reads. See the [card's limitations](https://github.com/hsolgaard/zha-bindings-manager#important-limitations).
++
++<details>
++<summary><strong>Troubleshooting</strong></summary>
++
++**The sidebar page is missing.** Check **Configure** → *Show the ZHA Bindings page in the sidebar* is on, and that you're signed in as an admin. If another dashboard already uses the address `/zha-bindings-manager`, the page isn't added and a warning is logged.
++
++**The toolbar shows an older version than you installed.** Another copy of the card loaded first. Check **Settings → Repairs** and ⚙ → **About**, and see [Installed the card from HACS too?](#installed-the-card-from-hacs-too)
++
++**Something fails in the card.** Open the browser's developer console and look for lines beginning `[ZHA Bindings Manager]`. They contain the full request and the raw `zha-toolkit` response.
++
++**Something fails in the integration.** Turn on debug logging, restart, and include the log in your bug report. Add this to `configuration.yaml` (merge it into an existing `logger:` block if you have one):
++
++```yaml
++logger:
++  default: warning
++  logs:
++    custom_components.zha_bindings_manager: debug
++```
++
++</details>
+ 
+ ## Removing it
+ 
+-Removing the integration removes the sidebar page. It doesn't delete anything the card saved in a browser. Data in shared storage isn't copied back into browsers first, so if you'll keep using the card on its own, re-scan afterwards.
++1. Go to **Settings → Devices & services → ZHA Bindings Manager → ⋮ → Delete**.
++2. Remove it in HACS (or delete the `custom_components/zha_bindings_manager/` folder) and restart Home Assistant.
++
++The sidebar page goes with it. Anything a browser had saved locally stays in that browser.
+ 
+ ## Development
+ 
+-The card is developed in [`zha-bindings-manager`](https://github.com/hsolgaard/zha-bindings-manager). This repository carries a copy of a released card build in `custom_components/zha_bindings_manager/frontend/`, and both share one version number. When a new card release exists, the **Update bundled card** workflow opens a pull request that copies it in and sets this integration's version to match.
++The card is developed in [`zha-bindings-manager`](https://github.com/hsolgaard/zha-bindings-manager). This repository carries a copy of a released card build in `custom_components/zha_bindings_manager/frontend/`, and both repositories always share one version number. When a new card release exists, the **Update bundled card** workflow opens a pull request that copies it in and sets this integration's version to match.
+ 
+ Tests run against a real Home Assistant core:
+ 
+@@ -103,11 +240,20 @@ pytest
+ 
+ ## Related projects
+ 
+-- [`zha-bindings-manager`](https://github.com/hsolgaard/zha-bindings-manager): the card on its own.
+-- [`zigbee-capabilities`](https://github.com/hsolgaard/zigbee-capabilities): the community device-capability dataset behind the card's Zigbee Capability Explorer.
++- [`zha-bindings-manager`](https://github.com/hsolgaard/zha-bindings-manager): the card on its own, and where the card is developed.
++- [`zigbee-capabilities`](https://github.com/hsolgaard/zigbee-capabilities): the openly licensed community device-capability dataset behind the card's Zigbee Capability Explorer.
+ 
+ ## Credits
+ 
+-Designed, specified, and tested by [H Solgaard](https://github.com/hsolgaard).
+-Development assisted by [Claude](https://www.anthropic.com/claude)
+-(Anthropic).
++Designed, specified and tested by [Hans Solgaard](https://github.com/hsolgaard) against a real ZHA network.
++
++Development assisted by [Claude](https://www.anthropic.com/claude) (Anthropic).
++
++Built on:
++
++- [ZHA](https://www.home-assistant.io/integrations/zha/) in Home Assistant
++- [`zha-toolkit`](https://github.com/mdeweerd/zha-toolkit) by mdeweerd and contributors
++
++## Licence
++
++ZHA Bindings Manager is open source and released under the [MIT Licence](LICENSE).
+-- 
+2.43.0
+

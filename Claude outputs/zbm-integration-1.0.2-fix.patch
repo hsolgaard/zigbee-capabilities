@@ -1,0 +1,87 @@
+From 72eaa3758027fc4d22ba835ebba25ed0dce4fa11 Mon Sep 17 00:00:00 2001
+From: hsolgaard <hans@solgaard.uk>
+Date: Fri, 30 Oct 2026 11:15:49 +0000
+Subject: [PATCH] Use the supported device registry lookup at startup (1.0.2)
+
+removal_watch read registry.devices.values(), which HA 2026.10 deprecates
+("uses device_registry.devices as a mapping"; stops working in 2027.9).
+Existing ZHA devices are now found with dr.async_entries_for_config_entry
+for each ZHA config entry, which works on every supported HA version.
+A test fails if any module reads registry.devices directly again.
+Reported by MattWestb.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01B3ukqY2dWkLJqp2n4fcEiR
+---
+ CHANGELOG.md                                      | 11 +++++++++++
+ .../zha_bindings_manager/removal_watch.py         |  9 +++++++--
+ tests/test_removal_watch.py                       | 15 +++++++++++++++
+ 3 files changed, 33 insertions(+), 2 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 67345a7..fceb56d 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,16 @@
+ # Changelog
+ 
++## [1.0.2]
++
++### Fixed
++
++- **No more deprecation warning in the Home Assistant log.** At startup the integration looked up existing ZHA
++  devices in a way Home Assistant deprecated in 2026.10 (it logged "uses `device_registry.devices` as a mapping",
++  and it would stop working in 2027.9). It now uses the supported lookup. Nothing else changes. Thanks to MattWestb
++  for the report.
++
++Includes card [1.0.2](https://github.com/hsolgaard/zha-bindings-manager/releases/tag/v1.0.2), which has no changes.
++
+ ## [1.0.1]
+ 
+ Includes card [1.0.1](https://github.com/hsolgaard/zha-bindings-manager/releases/tag/v1.0.1): removing a device from ZHA is
+diff --git a/custom_components/zha_bindings_manager/removal_watch.py b/custom_components/zha_bindings_manager/removal_watch.py
+index 9dcd203..bf58bb2 100644
+--- a/custom_components/zha_bindings_manager/removal_watch.py
++++ b/custom_components/zha_bindings_manager/removal_watch.py
+@@ -63,8 +63,13 @@ def async_setup_removal_watch(hass: HomeAssistant) -> CALLBACK_TYPE:
+         if ieee:
+             known[device.id] = (ieee, _device_name(device))
+ 
+-    for device in registry.devices.values():
+-        remember(device)
++    # ZHA devices that already exist, found through ZHA's own config entries.
++    # (Reading registry.devices as a mapping is deprecated from HA 2026.10 and
++    # stops working in 2027.9; async_entries_for_config_entry works on every
++    # supported version.) Devices added later arrive through the events below.
++    for zha_entry in hass.config_entries.async_entries(ZHA_DOMAIN):
++        for device in dr.async_entries_for_config_entry(registry, zha_entry.entry_id):
++            remember(device)
+ 
+     def names_by_ieee() -> dict[str, str]:
+         return {ieee: name for ieee, name in known.values()}
+diff --git a/tests/test_removal_watch.py b/tests/test_removal_watch.py
+index a472628..41f97be 100644
+--- a/tests/test_removal_watch.py
++++ b/tests/test_removal_watch.py
+@@ -96,3 +96,18 @@ async def test_stops_watching_after_unload(hass: HomeAssistant):
+     reg.async_remove_device(devices[BULB].id)
+     await hass.async_block_till_done()
+     assert notification_id(DOMAIN, BULB) not in _notices(hass)
++
++
++
++def test_no_direct_registry_devices_access():
++    """registry.devices as a mapping is deprecated from HA 2026.10 and stops
++    working in 2027.9. Use dr.async_entries_for_config_entry / async_get.
++    (Pre-existing devices being found is covered by the notice tests above,
++    which create the devices before the integration is set up.)"""
++    import re
++    from pathlib import Path
++
++    src_dir = Path(__file__).parent.parent / "custom_components" / DOMAIN
++    for path in src_dir.glob("*.py"):
++        code = "\n".join(line for line in path.read_text().splitlines() if not line.lstrip().startswith("#"))
++        assert not re.search(r"\.devices\s*(\.|\[)", code), f"{path.name} reads registry.devices directly"
+-- 
+2.43.0
+

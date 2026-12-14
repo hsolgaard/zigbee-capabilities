@@ -1,0 +1,174 @@
+From cd584ab23542382da07d30072199028d640a3b69 Mon Sep 17 00:00:00 2001
+From: hsolgaard <hans@solgaard.uk>
+Date: Tue, 27 Oct 2026 16:57:08 +0000
+Subject: [PATCH] Show bindings from a removed device as Error with Forget even
+ if it failed its last scan (0.36.5)
+
+The health rules checked "did not respond to the last scan" and
+"partial scan" before "source no longer exists". A device that was
+offline before it was removed (common) therefore showed its leftover
+rows as Info with an Unbind button that can't work. source_missing is
+now checked first, and skipped while the device list is empty so nothing
+reads as missing before ZHA has loaded.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01B3ukqY2dWkLJqp2n4fcEiR
+---
+ CHANGELOG.md            |  8 ++++++++
+ package.json            |  2 +-
+ src/card.js             | 31 ++++++++++++++++++-------------
+ src/constants.js        |  2 +-
+ zha-binding-map-card.js | 22 +++++++++++-----------
+ 5 files changed, 39 insertions(+), 26 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 2f68641..5b30968 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -3,6 +3,14 @@
+ All notable changes to ZHA Bindings Manager are documented here.
+ 
+ 
++## [0.36.5]
++
++### Fixed
++
++- **Bindings from a removed device now always show as an Error with a Forget button.** If the device had also failed
++  to respond to its last scan (common, since a device is often offline before it's removed), its rows showed as Info
++  ("did not respond, wake it and rescan") with an Unbind button instead. "No longer in ZHA" is now checked first.
++
+ ## [0.36.4]
+ 
+ ### Added
+diff --git a/package.json b/package.json
+index 8210c95..071d292 100644
+--- a/package.json
++++ b/package.json
+@@ -1,7 +1,7 @@
+ {
+   "name": "zha-bindings-manager",
+   "private": true,
+-  "version": "0.36.4",
++  "version": "0.36.5",
+   "description": "Build tooling for the ZHA Bindings Manager Lovelace card — bundles src/index.js into the single zha-binding-map-card.js Home Assistant loads.",
+   "scripts": {
+     "build": "node build.js",
+diff --git a/src/card.js b/src/card.js
+index 9c07d0c..3681922 100644
+--- a/src/card.js
++++ b/src/card.js
+@@ -1520,6 +1520,24 @@ export class ZhaBindingMapCard extends HTMLElement {
+   _evalBindingHealth(b, coord, dupCounts) {
+     const sourceIeeeN = normIeee(b.sourceIeee);
+ 
++    // Mirrors Rule 1, for the source side (implied by "source device exists"
++    // being an OK condition) — reachable when a device is removed/re-paired
++    // after being scanned, since scan results are cached across reloads.
++    // Checked before Rule 7 and partial_scan: a removed device that also
++    // failed its last scan (it was often offline before removal) is still
++    // gone, and needs the Forget button rather than "wake it and rescan".
++    // Skipped while the device list is empty so nothing reads as missing
++    // before ZHA has loaded.
++    if (this._devices.length && !this._devices.some((d) => normIeee(d.ieee) === sourceIeeeN)) {
++      return {
++        level: "error",
++        code: "source_missing",
++        message: "The source device no longer exists.",
++        why: "This binding was read from a device that's since been removed from ZHA, so it's leftover saved data rather than something currently controllable. Unbinding isn't possible because there's no device left to send the command to.",
++        recommendation: "Click Forget to remove the leftover data (nothing is sent to your Zigbee network). The next full scan also clears it automatically.",
++      };
++    }
++
+     // Rule 7 — source didn't respond to the most recent scan attempt. Short-
+     // circuits everything else: we're looking at possibly-stale cached data,
+     // so no other rule is allowed to escalate this to Warning/Error.
+@@ -1552,19 +1570,6 @@ export class ZhaBindingMapCard extends HTMLElement {
+       };
+     }
+ 
+-    // Mirrors Rule 1, for the source side (implied by "source device exists"
+-    // being an OK condition) — reachable when a device is removed/re-paired
+-    // after being scanned, since scan results are cached across reloads.
+-    if (!this._devices.some((d) => normIeee(d.ieee) === sourceIeeeN)) {
+-      return {
+-        level: "error",
+-        code: "source_missing",
+-        message: "The source device no longer exists.",
+-        why: "This binding was read from a device that's since been removed from ZHA, so it's leftover saved data rather than something currently controllable. Unbinding isn't possible because there's no device left to send the command to.",
+-        recommendation: "Click Forget to remove the leftover data (nothing is sent to your Zigbee network). The next full scan also clears it automatically.",
+-      };
+-    }
+-
+     if (b.isGroup) {
+       const groupExists = this._groups.some((g) => g.group_id === b.groupId);
+       if (!groupExists) {
+diff --git a/src/constants.js b/src/constants.js
+index 7b0d617..9269346 100644
+--- a/src/constants.js
++++ b/src/constants.js
+@@ -14,7 +14,7 @@ export const ZTK_DOMAIN = "zha_toolkit";
+ // provenance, so a community-database record can be judged against what the
+ // scanning card actually knew how to verify at the time. Keep in sync with
+ // package.json's "version" when cutting a release.
+-export const CARD_VERSION = "0.36.4";
++export const CARD_VERSION = "0.36.5";
+ 
+ // Where the toolbar version label and the ⚙ panel's About line link to.
+ export const CHANGELOG_URL = "https://github.com/hsolgaard/zha-bindings-manager/blob/main/CHANGELOG.md";
+diff --git a/zha-binding-map-card.js b/zha-binding-map-card.js
+index 64acff7..33c34aa 100644
+--- a/zha-binding-map-card.js
++++ b/zha-binding-map-card.js
+@@ -21,7 +21,7 @@
+  * zha_toolkit MUST be installed (via HACS) and working for bind/unbind/scan
+  * to function. See README.md for details.
+  *
+- * Version: 0.36.4
++ * Version: 0.36.5
+  */
+ (() => {
+   // src/capexplorer-constants.js
+@@ -78,7 +78,7 @@
+ 
+   // src/constants.js
+   var ZTK_DOMAIN = "zha_toolkit";
+-  var CARD_VERSION = "0.36.4";
++  var CARD_VERSION = "0.36.5";
+   var CHANGELOG_URL = "https://github.com/hsolgaard/zha-bindings-manager/blob/main/CHANGELOG.md";
+   var DEFAULT_BINDABLE_OUT_CLUSTERS = [5, 6, 8, 258, 768];
+   var MEMBERSHIP_EDGE_COLOR = "#8e24aa";
+@@ -3475,6 +3475,15 @@ a.btn { display:inline-block; text-decoration:none; }
+      *  Rule 7 in particular must never be overridden by a Warning/Error). */
+     _evalBindingHealth(b, coord, dupCounts) {
+       const sourceIeeeN = normIeee(b.sourceIeee);
++      if (this._devices.length && !this._devices.some((d) => normIeee(d.ieee) === sourceIeeeN)) {
++        return {
++          level: "error",
++          code: "source_missing",
++          message: "The source device no longer exists.",
++          why: "This binding was read from a device that's since been removed from ZHA, so it's leftover saved data rather than something currently controllable. Unbinding isn't possible because there's no device left to send the command to.",
++          recommendation: "Click Forget to remove the leftover data (nothing is sent to your Zigbee network). The next full scan also clears it automatically."
++        };
++      }
+       if (this._scanFailures.has(sourceIeeeN)) {
+         return {
+           level: "info",
+@@ -3495,15 +3504,6 @@ a.btn { display:inline-block; text-decoration:none; }
+           recommendation: "Rescan this device to try retrieving the rest of its binding table."
+         };
+       }
+-      if (!this._devices.some((d) => normIeee(d.ieee) === sourceIeeeN)) {
+-        return {
+-          level: "error",
+-          code: "source_missing",
+-          message: "The source device no longer exists.",
+-          why: "This binding was read from a device that's since been removed from ZHA, so it's leftover saved data rather than something currently controllable. Unbinding isn't possible because there's no device left to send the command to.",
+-          recommendation: "Click Forget to remove the leftover data (nothing is sent to your Zigbee network). The next full scan also clears it automatically."
+-        };
+-      }
+       if (b.isGroup) {
+         const groupExists = this._groups.some((g) => g.group_id === b.groupId);
+         if (!groupExists) {
+-- 
+2.43.0
+

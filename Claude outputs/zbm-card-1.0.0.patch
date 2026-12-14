@@ -1,0 +1,889 @@
+From f1321b57fc6b25e65fc65f3ebd9a176ad579d761 Mon Sep 17 00:00:00 2001
+From: hsolgaard <hans@solgaard.uk>
+Date: Tue, 27 Oct 2026 19:22:21 +0000
+Subject: [PATCH] Card 1.0.0: sidebar panel element, define-twice guard,
+ integration-aware About
+
+Prepares the card for the ZHA Bindings Manager integration, which ships
+this card's built file and from now on shares its version number.
+
+- panel.js: zha-bindings-manager-panel, the full-page sidebar wrapper the
+  integration registers (HA header + ha-menu-button, one card with the
+  default config so it shares a dashboard card's saved data).
+- index.js: if zha-binding-map-card is already defined (HACS card plus the
+  integration's copy), the second copy steps aside and logs both
+  versions instead of throwing.
+- HaStorageProvider.probe() reports installed/available/version/
+  bundledCardVersion; shared storage counts as unavailable when the
+  integration's options switch it off.
+- About (about.js, unit tested): card-only install, integration version,
+  and a warning when the running card differs from the bundled one.
+- "Backend" renamed to "integration" in UI text and README; README gains
+  "Two ways to install" and explains "Load the card on every page".
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01B3ukqY2dWkLJqp2n4fcEiR
+---
+ CHANGELOG.md                       |  23 +++-
+ README.md                          |  36 ++++--
+ package.json                       |   2 +-
+ smoke-test.js                      |   9 +-
+ src/about.js                       |  16 +++
+ src/card.js                        |  28 +++--
+ src/constants.js                   |   2 +-
+ src/index.js                       |  48 ++++++--
+ src/panel.js                       |  87 ++++++++++++++
+ src/storage/ha-storage-provider.js |  27 +++--
+ src/template.js                    |   6 +-
+ test/about.test.js                 |  28 +++++
+ test/ha-storage-provider.test.js   |  38 ++++++-
+ zha-binding-map-card.js            | 177 ++++++++++++++++++++++++-----
+ 14 files changed, 451 insertions(+), 76 deletions(-)
+ create mode 100644 src/about.js
+ create mode 100644 src/panel.js
+ create mode 100644 test/about.test.js
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 5b30968..93b0f59 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -3,7 +3,28 @@
+ All notable changes to ZHA Bindings Manager are documented here.
+ 
+ 
+-## [0.36.5]
++## [1.0.0]
++
++ZHA Bindings Manager now comes in two forms that share one version number: this card on its own, and the
++[ZHA Bindings Manager integration](https://github.com/hsolgaard/zha-bindings-manager-integration), which includes this
++card plus shared storage, an automatic sidebar page and removed-device notices. See "Two ways to install" in the README.
++
++### Added
++
++- **Sidebar page support.** The integration's **ZHA Bindings** sidebar page runs this card full-page, with Home
++  Assistant's usual header and menu button. It uses the same saved data as a dashboard card.
++- **⚙ → About shows the integration** and its version, or "Card-only install". If the page is running a different card
++  version from the one the integration includes, it says so: another copy of the card loaded first.
++
++### Changed
++
++- **Installing the card twice no longer breaks the page.** If a second copy loads (for example the HACS card and the
++  integration's copy), it steps aside and logs which version is running instead of failing.
++- **Shared storage respects the integration's setting.** If shared storage is switched off in the integration's
++  options, the card uses this browser's storage.
++- "ZHA Bindings Manager Backend" is now called the ZHA Bindings Manager integration throughout.
++
++
+ 
+ ### Fixed
+ 
+diff --git a/README.md b/README.md
+index 9f95148..a9adc48 100644
+--- a/README.md
++++ b/README.md
+@@ -31,25 +31,45 @@ A real example: an outside light kept turning on when the wrong switch was press
+ ## Requirements
+ 
+ - Home Assistant using the **ZHA** integration
+-- Home Assistant Core **2023.7 or newer**
++- Home Assistant Core **2023.7 or newer** for the card on its own, **2024.7 or newer** for the integration
+ - [`zha-toolkit`](https://github.com/mdeweerd/zha-toolkit) installed and working
+ 
+ ZHA Bindings Manager is a frontend-only Lovelace card. It uses Home Assistant's built-in ZHA websocket API to read devices, endpoints, clusters and groups, and uses `zha-toolkit` to read and modify device binding tables.
+ 
+-## Optional: shared storage across devices
++## Two ways to install
+ 
+-By default, everything the card saves — bindings and health data, floor plan (image and device placements), Map positions, endpoint annotations, filters, and the other settings in the ⚙ panel — lives only in the browser you're using. Open the dashboard on your phone and it starts from scratch.
++ZHA Bindings Manager comes in two forms. Both run exactly the same card, built from this repository, and both carry the same version number.
+ 
+-If you'd rather every browser and device see the same thing, install the companion integration [`zha-bindings-manager-backend`](https://github.com/hsolgaard/zha-bindings-manager-backend). It isn't in the default HACS store yet, so add it as a custom repository: **HACS → ⋮ → Custom repositories**, add `https://github.com/hsolgaard/zha-bindings-manager-backend` with category **Integration**, then install and add it (no configuration needed) and reload this card — it detects the backend automatically.
++| | **Card only** (this repository) | **Integration** ([`zha-bindings-manager-integration`](https://github.com/hsolgaard/zha-bindings-manager-integration)) |
++|---|---|---|
++| Install | HACS → Frontend. No restart. | HACS → Integrations, restart, then **Add integration**. |
++| Where your data is saved | Only in the browser you're using | Shared in Home Assistant, the same on every browser and device (can be switched off) |
++| Sidebar page | Set up yourself (see [Dedicated full-page dashboard](#dedicated-full-page-dashboard)) | Added automatically: **ZHA Bindings**, admins only (can be switched off) |
++| Notice when you remove a device others are bound to | No | Yes (can be switched off) |
++| After an update | Hard-refresh your browser | Restart Home Assistant; the browser always picks up the new card |
+ 
+-A small badge in the toolbar always shows which mode is active — 🔒 **This browser only** or ☁ **Shared in Home Assistant**. The first time a browser detects the backend, it asks once whether to switch to shared storage; nothing changes without confirming, and if shared storage already has data from another device, this browser's copy is never overwritten — only whatever's actually missing gets filled in. You can switch either direction at any time from the ⚙ settings panel's Storage section, using the **Use shared storage** / **Use this browser only** buttons.
++**Install one or the other, not both.** If you have the integration, remove this card from HACS. The integration already includes it, and having both means two copies compete for the same page (the integration raises a Repairs notice if it finds both).
+ 
+-This is entirely optional. Skip it and the card keeps working exactly as before, saved only in the current browser.
++### Using the card on your own dashboards with the integration
++
++The integration's sidebar page works on its own. To also place the card on your own dashboards (`type: custom:zha-binding-map-card`), open **Settings → Devices & services → ZHA Bindings Manager → Configure** and turn on **Load the card on every page**.
++
++It's off by default for a reason: the card is about 380 KB (about 100 KB compressed), and with this option on, every dashboard page loads it, including on phones and tablets that never open it. Leave it off unless you want the card outside the sidebar page.
++
++### Where your data is saved
++
++Everything the card saves (bindings and health data, the floor plan and device placements, Map positions, endpoint annotations, filters and the other ⚙ settings) lives in the browser you're using, unless the integration is installed with shared storage on.
++
++A badge in the toolbar always shows which mode is active: 🔒 **This browser only** or ☁ **Shared in Home Assistant**. The first time a browser finds shared storage, it asks once whether to use it. Nothing changes without confirming, and if shared storage already has data from another device, it's never overwritten: only what's missing is filled in from this browser. You can switch either way at any time in the ⚙ panel's Storage section.
++
++⚙ → **About** shows the card version and, if the integration is installed, its version too.
+ 
+ ## Installation
+ 
+ ### HACS — recommended
+ 
++These steps install the card only. For the integration, follow the installation steps in [its README](https://github.com/hsolgaard/zha-bindings-manager-integration) instead.
++
+ This repository is in the default HACS store, so no custom repository step is needed:
+ 
+ 1. Open **HACS**.
+@@ -234,7 +254,7 @@ Endpoint- and cluster-aware manual binding with existing-binding context.
+ 
+ ## Dedicated full-page dashboard
+ 
+-The repository includes `zha-binding-map-dashboard.yaml`, which creates a ready-made Panel dashboard.
++With the integration installed, you don't need this: it adds the **ZHA Bindings** sidebar page for you. For a card-only install, the repository includes `zha-binding-map-dashboard.yaml`, which creates a ready-made Panel dashboard.
+ 
+ 1. Copy `zha-binding-map-dashboard.yaml` into your Home Assistant config directory, alongside `configuration.yaml`.
+ 2. Add the following, merging it into an existing `lovelace:` block where necessary:
+@@ -345,7 +365,7 @@ A GitHub Action (`.github/workflows/build.yml`) runs the build (plus tests) auto
+ - Home Assistant's native **ZHA → Manage Zigbee Device → Bindings** interface can create bindings, but does not provide a network-wide view of existing binding tables.
+ - [`zigbee-floorplan-card`](https://github.com/TheLarsinator/zigbee-floorplan-card) visualises Zigbee mesh routing and link quality, primarily for Zigbee2MQTT. It does not read or manage ZHA binding tables.
+ - [`zigbee-capabilities`](https://github.com/hsolgaard/zigbee-capabilities) is the openly licensed community device-capability dataset behind the Zigbee Capability Explorer view. ZHA Bindings Manager is one contributor and one consumer of it, not the other way around — the dataset itself is usable independently of this card, and of Home Assistant entirely.
+-- [`zha-bindings-manager-backend`](https://github.com/hsolgaard/zha-bindings-manager-backend) is the optional companion integration for shared storage described above.
++- [`zha-bindings-manager-integration`](https://github.com/hsolgaard/zha-bindings-manager-integration) is the integration version described in [Two ways to install](#two-ways-to-install). It includes this card.
+ 
+ ## Credits
+ 
+diff --git a/package.json b/package.json
+index 071d292..4e1233d 100644
+--- a/package.json
++++ b/package.json
+@@ -1,7 +1,7 @@
+ {
+   "name": "zha-bindings-manager",
+   "private": true,
+-  "version": "0.36.5",
++  "version": "1.0.0",
+   "description": "Build tooling for the ZHA Bindings Manager Lovelace card — bundles src/index.js into the single zha-binding-map-card.js Home Assistant loads.",
+   "scripts": {
+     "build": "node build.js",
+diff --git a/smoke-test.js b/smoke-test.js
+index 3a6481f..9c10ed2 100644
+--- a/smoke-test.js
++++ b/smoke-test.js
+@@ -23,7 +23,14 @@ global.localStorage = {
+ };
+ let CapturedClass = null;
+ global.window = { customCards: [] };
+-global.customElements = { define: (name, cls) => { CapturedClass = cls; } };
++const definedElements = new Map();
++global.customElements = {
++  define: (name, cls) => {
++    definedElements.set(name, cls);
++    if (name === "zha-binding-map-card") CapturedClass = cls;
++  },
++  get: (name) => definedElements.get(name),
++};
+ global.HTMLElement = class {
+   attachShadow() {
+     return { innerHTML: "", querySelector: () => null, querySelectorAll: () => [] };
+diff --git a/src/about.js b/src/about.js
+new file mode 100644
+index 0000000..e6f5848
+--- /dev/null
++++ b/src/about.js
+@@ -0,0 +1,16 @@
++/** The ⚙ → About line about the ZHA Bindings Manager integration. Plain
++ *  function so it can be unit tested without the card. */
++export function aboutIntegrationText({ checked, installed, storageOn, version, bundledCardVersion, cardVersion }) {
++  if (!checked) return "";
++  if (!installed) {
++    return "Card-only install. The ZHA Bindings Manager integration adds shared storage, a sidebar page and notices when a bound device is removed.";
++  }
++  const parts = [`ZHA Bindings Manager integration ${version ? "v" + version : "(version not reported)"} is installed.`];
++  if (bundledCardVersion && bundledCardVersion !== cardVersion) {
++    parts.push(
++      `This page is running card v${cardVersion}, but the integration includes card v${bundledCardVersion}: another copy of the card loaded first. See Settings → Repairs.`
++    );
++  }
++  if (!storageOn) parts.push("Shared storage is switched off in the integration's options.");
++  return parts.join(" ");
++}
+diff --git a/src/card.js b/src/card.js
+index 3681922..0508033 100644
+--- a/src/card.js
++++ b/src/card.js
+@@ -42,6 +42,7 @@ import { SHELL_HTML } from "./template.js";
+ import { LocalStorageProvider } from "./storage/local-storage-provider.js";
+ import { HaStorageProvider } from "./storage/ha-storage-provider.js";
+ import { removedSources, deadTargetBindings, pruneRemovedSources, forgetSource } from "./stale-bindings.js";
++import { aboutIntegrationText } from "./about.js";
+ import { STYLE } from "./styles.js";
+ import {
+   DIRECTION_ALL,
+@@ -203,7 +204,9 @@ export class ZhaBindingMapCard extends HTMLElement {
+     this._localStorage = new LocalStorageProvider();
+     this._storage = this._localStorage;
+     this._backendAvailable = null; // null = not checked yet this load
+-    this._backendVersion = null; // backend integration's version, when it reports one
++    this._backendVersion = null; // integration's version, when it reports one
++    this._backendInstalled = false; // integration answered, even if shared storage is switched off
++    this._bundledCardVersion = null; // card version the integration ships (1.0.0+)
+     this._storageMode = null; // "local" | "shared", set by _resolveStorageProvider
+ 
+     // Binding Health: which devices failed to respond on the *most recent*
+@@ -510,7 +513,9 @@ export class ZhaBindingMapCard extends HTMLElement {
+   async _resolveStorageProvider() {
+     const probe = await HaStorageProvider.probe(this._hass);
+     this._backendAvailable = probe.available;
++    this._backendInstalled = probe.installed;
+     this._backendVersion = probe.version;
++    this._bundledCardVersion = probe.bundledCardVersion;
+     if (!this._backendAvailable) {
+       this._storageMode = "local";
+       this._storage = this._localStorage;
+@@ -540,7 +545,7 @@ export class ZhaBindingMapCard extends HTMLElement {
+     }
+ 
+     const useShared = confirm(
+-      "ZHA Bindings Manager found a shared storage backend on this Home Assistant instance.\n\n" +
++      "ZHA Bindings Manager found shared storage (the ZHA Bindings Manager integration) on this Home Assistant instance.\n\n" +
+         "Use shared storage? Anything shared storage is missing (bindings, floor plan, filters, and other settings) " +
+         "will be filled in from this browser's local copy. Anything already saved there — e.g. from another browser " +
+         "or device — will NOT be overwritten.\n\n" +
+@@ -640,7 +645,7 @@ export class ZhaBindingMapCard extends HTMLElement {
+     if (badge) {
+       if (this._storageMode === "shared") {
+         badge.textContent = "☁ Shared in Home Assistant";
+-        badge.title = "This card's scan data is saved centrally via the ZHA Bindings Manager Backend integration — available from any browser or device.";
++        badge.title = "This card's scan data is saved centrally via the ZHA Bindings Manager integration — available from any browser or device.";
+       } else if (this._storageMode === "local") {
+         badge.textContent = "🔒 This browser only";
+         badge.title = this._backendAvailable
+@@ -656,22 +661,25 @@ export class ZhaBindingMapCard extends HTMLElement {
+     if (detail) {
+       detail.textContent =
+         this._storageMode === "shared"
+-          ? "Using shared storage: this browser's scan data is saved via the ZHA Bindings Manager Backend integration, so it's the same data in every browser and device that opens this card."
++          ? "Using shared storage: this browser's scan data is saved via the ZHA Bindings Manager integration, so it's the same data in every browser and device that opens this card."
+           : "Using this browser's local storage: scan data is only available here, not shared with other browsers or devices.";
+     }
+ 
+     const backendLine = this._q("#backend-version-line");
+     if (backendLine) {
+-      backendLine.textContent = this._backendAvailable
+-        ? `ZHA Bindings Manager Backend ${this._backendVersion ? "v" + this._backendVersion : "(version not reported)"} is installed.`
+-        : this._backendAvailable === false
+-          ? "ZHA Bindings Manager Backend is not installed."
+-          : "";
++      backendLine.textContent = aboutIntegrationText({
++        checked: this._backendAvailable !== null,
++        installed: this._backendInstalled,
++        storageOn: this._backendAvailable,
++        version: this._backendVersion,
++        bundledCardVersion: this._bundledCardVersion,
++        cardVersion: CARD_VERSION,
++      });
+     }
+ 
+     const hint = this._q("#storage-backend-hint");
+     if (hint) {
+-      const show = !this._backendAvailable && !this._loadStorageHintDismissed();
++      const show = !this._backendInstalled && !this._backendAvailable && !this._loadStorageHintDismissed();
+       hint.style.display = show ? "" : "none";
+     }
+ 
+diff --git a/src/constants.js b/src/constants.js
+index 9269346..705335d 100644
+--- a/src/constants.js
++++ b/src/constants.js
+@@ -14,7 +14,7 @@ export const ZTK_DOMAIN = "zha_toolkit";
+ // provenance, so a community-database record can be judged against what the
+ // scanning card actually knew how to verify at the time. Keep in sync with
+ // package.json's "version" when cutting a release.
+-export const CARD_VERSION = "0.36.5";
++export const CARD_VERSION = "1.0.0";
+ 
+ // Where the toolbar version label and the ⚙ panel's About line link to.
+ export const CHANGELOG_URL = "https://github.com/hsolgaard/zha-bindings-manager/blob/main/CHANGELOG.md";
+diff --git a/src/index.js b/src/index.js
+index dc1e80d..3016957 100644
+--- a/src/index.js
++++ b/src/index.js
+@@ -11,6 +11,7 @@
+ /* eslint-disable no-console */
+ 
+ import { ZhaBindingMapCard } from "./card.js";
++import { ZhaBindingsPanel } from "./panel.js";
+ import { CARD_VERSION } from "./constants.js";
+ 
+ // Logged once per script load (not per card instance) so you can confirm
+@@ -23,15 +24,40 @@ console.info(
+   "color: #039be5; background: white; font-weight: 700; border-radius: 0 3px 3px 0;"
+ );
+ 
+-customElements.define("zha-binding-map-card", ZhaBindingMapCard);
++// A browser can define an element only once. If another copy of this card
++// already did (typically the HACS card plus the copy the ZHA Bindings
++// Manager integration ships), step aside instead of throwing, and say which
++// version is actually running. The integration raises a Repairs issue for
++// this case too.
++const CARD_TAG = "zha-binding-map-card";
++const existingCard = customElements.get(CARD_TAG);
++if (existingCard) {
++  console.warn(
++    `ZHA Bindings Manager: card v${CARD_VERSION} was not loaded because v${existingCard.cardVersion || "unknown"} ` +
++      "is already loaded on this page. This happens when the card is installed twice (from HACS and through " +
++      "the ZHA Bindings Manager integration). See Settings → Repairs."
++  );
++} else {
++  ZhaBindingMapCard.cardVersion = CARD_VERSION;
++  customElements.define(CARD_TAG, ZhaBindingMapCard);
++  registerCardPicker();
++}
+ 
+-window.customCards = window.customCards || [];
+-window.customCards.push({
+-  // NOTE: "type" and the customElements.define() name above must never change —
+-  // existing dashboards reference `custom:zha-binding-map-card` in their YAML.
+-  // Only the display name/description below (shown in the card picker and HACS)
+-  // reflect the "ZHA Bindings Manager" project name.
+-  type: "zha-binding-map-card",
+-  name: "ZHA Bindings Manager",
+-  description: "Visual manager for ZHA Zigbee direct bindings — graph/table overview plus drag-and-drop bind/unbind, built on top of zha-toolkit.",
+-});
++// The integration's sidebar panel (see panel.js). Harmless in a card-only
++// install: nothing uses it unless the integration registers the panel.
++if (!customElements.get("zha-bindings-manager-panel")) {
++  customElements.define("zha-bindings-manager-panel", ZhaBindingsPanel);
++}
++
++function registerCardPicker() {
++  window.customCards = window.customCards || [];
++  window.customCards.push({
++    // NOTE: "type" and the customElements.define() name above must never change —
++    // existing dashboards reference `custom:zha-binding-map-card` in their YAML.
++    // Only the display name/description below (shown in the card picker and HACS)
++    // reflect the "ZHA Bindings Manager" project name.
++    type: "zha-binding-map-card",
++    name: "ZHA Bindings Manager",
++    description: "Visual manager for ZHA Zigbee direct bindings — graph/table overview plus drag-and-drop bind/unbind, built on top of zha-toolkit.",
++  });
++}
+diff --git a/src/panel.js b/src/panel.js
+new file mode 100644
+index 0000000..c636ad6
+--- /dev/null
++++ b/src/panel.js
+@@ -0,0 +1,87 @@
++/**
++ * Full-page sidebar panel for the ZHA Bindings Manager integration.
++ *
++ * The integration registers this element as a custom panel ("ZHA Bindings"
++ * in the sidebar) and loads this file only when the panel is opened. It's a
++ * thin wrapper: a header like Home Assistant's own pages (with the menu
++ * button phones need to open the sidebar) around one zha-binding-map-card.
++ * The card gets the same config as a dashboard card without an id, so it
++ * reads and writes the same saved data as an existing dashboard card.
++ *
++ * Home Assistant sets hass, narrow, route and panel on this element.
++ */
++const STYLE = `
++:host { display: block; min-height: 100vh; background: var(--primary-background-color); }
++.header {
++  display: flex; align-items: center; gap: 4px; height: var(--header-height, 56px); padding: 0 12px;
++  background: var(--app-header-background-color, var(--primary-color));
++  color: var(--app-header-text-color, var(--text-primary-color, #fff));
++  border-bottom: var(--app-header-border-bottom, none);
++  box-sizing: border-box; position: sticky; top: 0; z-index: 2;
++}
++.title { font-size: 20px; font-weight: 400; margin-left: 8px; }
++.content { padding: 8px; box-sizing: border-box; }
++`;
++
++export class ZhaBindingsPanel extends HTMLElement {
++  constructor() {
++    super();
++    this.attachShadow({ mode: "open" });
++    this._hass = null;
++    this._narrow = false;
++    this._card = null;
++    this._menu = null;
++  }
++
++  connectedCallback() {
++    if (this._card) return;
++    this.shadowRoot.innerHTML = `<style>${STYLE}</style>
++      <div class="header"><span class="menu"></span><div class="title">ZHA Bindings</div></div>
++      <div class="content"></div>`;
++    // ha-menu-button is Home Assistant's own sidebar toggle; it only shows
++    // itself when it's needed (narrow screens or a hidden sidebar).
++    this._menu = document.createElement("ha-menu-button");
++    this.shadowRoot.querySelector(".menu").appendChild(this._menu);
++    this._card = document.createElement("zha-binding-map-card");
++    if (typeof this._card.setConfig === "function") {
++      this._card.setConfig({ type: "custom:zha-binding-map-card" });
++    }
++    this.shadowRoot.querySelector(".content").appendChild(this._card);
++    this._apply();
++  }
++
++  set hass(hass) {
++    this._hass = hass;
++    this._apply();
++  }
++
++  get hass() {
++    return this._hass;
++  }
++
++  set narrow(narrow) {
++    this._narrow = !!narrow;
++    this._apply();
++  }
++
++  get narrow() {
++    return this._narrow;
++  }
++
++  // route and panel are set by Home Assistant; nothing here needs them yet.
++  set route(route) {
++    this._route = route;
++  }
++
++  set panel(panel) {
++    this._panel = panel;
++  }
++
++  _apply() {
++    if (this._menu) {
++      this._menu.hass = this._hass;
++      this._menu.narrow = this._narrow;
++    }
++    if (this._card && this._hass) this._card.hass = this._hass;
++  }
++}
+diff --git a/src/storage/ha-storage-provider.js b/src/storage/ha-storage-provider.js
+index 5b56242..7be0877 100644
+--- a/src/storage/ha-storage-provider.js
++++ b/src/storage/ha-storage-provider.js
+@@ -42,18 +42,29 @@ export class HaStorageProvider extends StorageProvider {
+     return (await HaStorageProvider.probe(hass)).available;
+   }
+ 
+-  /** Same check as isAvailable(), plus the backend's own version string
+-   *  (get_capabilities has returned it since backend 0.1.0), so the ⚙
+-   *  panel can show which backend build is installed. version is null
+-   *  when the backend isn't installed or didn't report one. */
++  /** What the ZHA Bindings Manager integration reports about itself.
++   *  - installed: the integration answered at all.
++   *  - available: shared storage can be used (installed, and not switched
++   *    off in the integration's options; integrations older than 1.0.0
++   *    don't report features, so storage counts as on).
++   *  - version: the integration's version (reported since 0.1.0).
++   *  - bundledCardVersion: the card version the integration ships (1.0.0+).
++   *  Unknown values are null. */
+   static async probe(hass) {
++    const none = { installed: false, available: false, version: null, bundledCardVersion: null };
+     try {
+       const res = await hass.connection.sendMessagePromise({ type: WS_GET_CAPABILITIES });
+-      const available = !!(res && res.available);
+-      const version = available && res && typeof res.version === "string" && res.version ? res.version : null;
+-      return { available, version };
++      if (!res || !res.available) return none;
++      const str = (v) => (typeof v === "string" && v ? v : null);
++      const storageOff = !!(res.features && res.features.shared_storage === false);
++      return {
++        installed: true,
++        available: !storageOff,
++        version: str(res.version),
++        bundledCardVersion: str(res.bundled_card_version),
++      };
+     } catch (e) {
+-      return { available: false, version: null };
++      return none;
+     }
+   }
+ 
+diff --git a/src/template.js b/src/template.js
+index 4161797..73b1687 100644
+--- a/src/template.js
++++ b/src/template.js
+@@ -48,9 +48,9 @@ export const SHELL_HTML = `
+       <button type="button" class="btn btn-small" id="btn-use-shared-storage" style="display:none">Use shared storage</button>
+       <button type="button" class="btn btn-small" id="btn-use-local-storage" style="display:none">Use this browser only</button>
+       <div id="storage-backend-hint" class="hint" style="display:none">
+-        Your data is only saved in this browser. An optional backend integration can save it centrally in
+-        Home Assistant instead, so it's available from every browser and device.
+-        <a href="https://github.com/hsolgaard/zha-bindings-manager-backend" target="_blank" rel="noopener">Learn more →</a>
++        Your data is only saved in this browser. The optional ZHA Bindings Manager integration can save it
++        centrally in Home Assistant instead, so it's available from every browser and device.
++        <a href="https://github.com/hsolgaard/zha-bindings-manager-integration" target="_blank" rel="noopener">Learn more →</a>
+         <button type="button" class="btn btn-small" id="btn-dismiss-storage-hint">Dismiss</button>
+       </div>
+     </div>
+diff --git a/test/about.test.js b/test/about.test.js
+new file mode 100644
+index 0000000..6f88402
+--- /dev/null
++++ b/test/about.test.js
+@@ -0,0 +1,28 @@
++import { describe, it, expect } from "vitest";
++import { aboutIntegrationText } from "../src/about.js";
++
++const base = { checked: true, installed: true, storageOn: true, version: "1.0.0", bundledCardVersion: "1.0.0", cardVersion: "1.0.0" };
++
++describe("aboutIntegrationText", () => {
++  it("is empty until the integration check has run", () => {
++    expect(aboutIntegrationText({ ...base, checked: false })).toBe("");
++  });
++  it("describes a card-only install", () => {
++    expect(aboutIntegrationText({ ...base, installed: false, storageOn: false })).toMatch(/^Card-only install/);
++  });
++  it("names the integration version when everything matches", () => {
++    expect(aboutIntegrationText(base)).toBe("ZHA Bindings Manager integration v1.0.0 is installed.");
++  });
++  it("warns when another copy of the card loaded first", () => {
++    const t = aboutIntegrationText({ ...base, cardVersion: "0.36.5" });
++    expect(t).toMatch(/running card v0\.36\.5, but the integration includes card v1\.0\.0/);
++  });
++  it("doesn't warn for integrations that don't report a bundled card", () => {
++    expect(aboutIntegrationText({ ...base, version: "0.2.0", bundledCardVersion: null })).toBe(
++      "ZHA Bindings Manager integration v0.2.0 is installed."
++    );
++  });
++  it("says when shared storage is switched off", () => {
++    expect(aboutIntegrationText({ ...base, storageOn: false })).toMatch(/Shared storage is switched off/);
++  });
++});
+diff --git a/test/ha-storage-provider.test.js b/test/ha-storage-provider.test.js
+index 7cb1d77..3db8056 100644
+--- a/test/ha-storage-provider.test.js
++++ b/test/ha-storage-provider.test.js
+@@ -43,18 +43,50 @@ describe("HaStorageProvider.probe", () => {
+   it("returns the backend's version alongside availability", async () => {
+     const connection = makeFakeConnection();
+     connection.on("zha_bindings_manager/get_capabilities", async () => ({ available: true, version: "0.1.0" }));
+-    expect(await HaStorageProvider.probe({ connection })).toEqual({ available: true, version: "0.1.0" });
++    expect(await HaStorageProvider.probe({ connection })).toEqual({
++      installed: true,
++      available: true,
++      version: "0.1.0",
++      bundledCardVersion: null,
++    });
+   });
+ 
+   it("returns a null version when the backend doesn't report one", async () => {
+     const connection = makeFakeConnection();
+     connection.on("zha_bindings_manager/get_capabilities", async () => ({ available: true }));
+-    expect(await HaStorageProvider.probe({ connection })).toEqual({ available: true, version: null });
++    expect(await HaStorageProvider.probe({ connection })).toEqual({
++      installed: true,
++      available: true,
++      version: null,
++      bundledCardVersion: null,
++    });
+   });
+ 
+   it("returns unavailable with no version when the integration isn't installed", async () => {
+     const connection = makeFakeConnection();
+-    expect(await HaStorageProvider.probe({ connection })).toEqual({ available: false, version: null });
++    expect(await HaStorageProvider.probe({ connection })).toEqual({
++      installed: false,
++      available: false,
++      version: null,
++      bundledCardVersion: null,
++    });
++  });
++
++  it("reports the bundled card version, and storage as unavailable when switched off in the integration", async () => {
++    const connection = makeFakeConnection();
++    connection.on("zha_bindings_manager/get_capabilities", async () => ({
++      available: true,
++      version: "1.0.0",
++      bundled_card_version: "1.0.0",
++      features: { shared_storage: false },
++    }));
++    expect(await HaStorageProvider.probe({ connection })).toEqual({
++      installed: true,
++      available: false,
++      version: "1.0.0",
++      bundledCardVersion: "1.0.0",
++    });
++    expect(await HaStorageProvider.isAvailable({ connection })).toBe(false);
+   });
+ });
+ 
+diff --git a/zha-binding-map-card.js b/zha-binding-map-card.js
+index 33c34aa..3d6dd6b 100644
+--- a/zha-binding-map-card.js
++++ b/zha-binding-map-card.js
+@@ -21,7 +21,7 @@
+  * zha_toolkit MUST be installed (via HACS) and working for bind/unbind/scan
+  * to function. See README.md for details.
+  *
+- * Version: 0.36.5
++ * Version: 1.0.0
+  */
+ (() => {
+   // src/capexplorer-constants.js
+@@ -78,7 +78,7 @@
+ 
+   // src/constants.js
+   var ZTK_DOMAIN = "zha_toolkit";
+-  var CARD_VERSION = "0.36.5";
++  var CARD_VERSION = "1.0.0";
+   var CHANGELOG_URL = "https://github.com/hsolgaard/zha-bindings-manager/blob/main/CHANGELOG.md";
+   var DEFAULT_BINDABLE_OUT_CLUSTERS = [5, 6, 8, 258, 768];
+   var MEMBERSHIP_EDGE_COLOR = "#8e24aa";
+@@ -850,9 +850,9 @@
+       <button type="button" class="btn btn-small" id="btn-use-shared-storage" style="display:none">Use shared storage</button>
+       <button type="button" class="btn btn-small" id="btn-use-local-storage" style="display:none">Use this browser only</button>
+       <div id="storage-backend-hint" class="hint" style="display:none">
+-        Your data is only saved in this browser. An optional backend integration can save it centrally in
+-        Home Assistant instead, so it's available from every browser and device.
+-        <a href="https://github.com/hsolgaard/zha-bindings-manager-backend" target="_blank" rel="noopener">Learn more \u2192</a>
++        Your data is only saved in this browser. The optional ZHA Bindings Manager integration can save it
++        centrally in Home Assistant instead, so it's available from every browser and device.
++        <a href="https://github.com/hsolgaard/zha-bindings-manager-integration" target="_blank" rel="noopener">Learn more \u2192</a>
+         <button type="button" class="btn btn-small" id="btn-dismiss-storage-hint">Dismiss</button>
+       </div>
+     </div>
+@@ -1130,18 +1130,29 @@
+     static async isAvailable(hass) {
+       return (await _HaStorageProvider.probe(hass)).available;
+     }
+-    /** Same check as isAvailable(), plus the backend's own version string
+-     *  (get_capabilities has returned it since backend 0.1.0), so the ⚙
+-     *  panel can show which backend build is installed. version is null
+-     *  when the backend isn't installed or didn't report one. */
++    /** What the ZHA Bindings Manager integration reports about itself.
++     *  - installed: the integration answered at all.
++     *  - available: shared storage can be used (installed, and not switched
++     *    off in the integration's options; integrations older than 1.0.0
++     *    don't report features, so storage counts as on).
++     *  - version: the integration's version (reported since 0.1.0).
++     *  - bundledCardVersion: the card version the integration ships (1.0.0+).
++     *  Unknown values are null. */
+     static async probe(hass) {
++      const none = { installed: false, available: false, version: null, bundledCardVersion: null };
+       try {
+         const res = await hass.connection.sendMessagePromise({ type: WS_GET_CAPABILITIES });
+-        const available = !!(res && res.available);
+-        const version = available && res && typeof res.version === "string" && res.version ? res.version : null;
+-        return { available, version };
++        if (!res || !res.available) return none;
++        const str = (v) => typeof v === "string" && v ? v : null;
++        const storageOff = !!(res.features && res.features.shared_storage === false);
++        return {
++          installed: true,
++          available: !storageOff,
++          version: str(res.version),
++          bundledCardVersion: str(res.bundled_card_version)
++        };
+       } catch (e) {
+-        return { available: false, version: null };
++        return none;
+       }
+     }
+     async _ensureLoaded() {
+@@ -1292,6 +1303,22 @@
+     return dropped;
+   }
+ 
++  // src/about.js
++  function aboutIntegrationText({ checked, installed, storageOn, version, bundledCardVersion, cardVersion }) {
++    if (!checked) return "";
++    if (!installed) {
++      return "Card-only install. The ZHA Bindings Manager integration adds shared storage, a sidebar page and notices when a bound device is removed.";
++    }
++    const parts = [`ZHA Bindings Manager integration ${version ? "v" + version : "(version not reported)"} is installed.`];
++    if (bundledCardVersion && bundledCardVersion !== cardVersion) {
++      parts.push(
++        `This page is running card v${cardVersion}, but the integration includes card v${bundledCardVersion}: another copy of the card loaded first. See Settings \u2192 Repairs.`
++      );
++    }
++    if (!storageOn) parts.push("Shared storage is switched off in the integration's options.");
++    return parts.join(" ");
++  }
++
+   // src/styles.js
+   var STYLE = `
+ :host { display:block; max-width:100%; }
+@@ -2359,6 +2386,8 @@ a.btn { display:inline-block; text-decoration:none; }
+       this._storage = this._localStorage;
+       this._backendAvailable = null;
+       this._backendVersion = null;
++      this._backendInstalled = false;
++      this._bundledCardVersion = null;
+       this._storageMode = null;
+       this._scanFailures = /* @__PURE__ */ new Set();
+       this._scanPartial = /* @__PURE__ */ new Map();
+@@ -2605,7 +2634,9 @@ a.btn { display:inline-block; text-decoration:none; }
+     async _resolveStorageProvider() {
+       const probe = await HaStorageProvider.probe(this._hass);
+       this._backendAvailable = probe.available;
++      this._backendInstalled = probe.installed;
+       this._backendVersion = probe.version;
++      this._bundledCardVersion = probe.bundledCardVersion;
+       if (!this._backendAvailable) {
+         this._storageMode = "local";
+         this._storage = this._localStorage;
+@@ -2631,7 +2662,7 @@ a.btn { display:inline-block; text-decoration:none; }
+         return;
+       }
+       const useShared = confirm(
+-        "ZHA Bindings Manager found a shared storage backend on this Home Assistant instance.\n\nUse shared storage? Anything shared storage is missing (bindings, floor plan, filters, and other settings) will be filled in from this browser's local copy. Anything already saved there \u2014 e.g. from another browser or device \u2014 will NOT be overwritten.\n\nOK \u2014 use shared storage\nCancel \u2014 keep using this browser only"
++        "ZHA Bindings Manager found shared storage (the ZHA Bindings Manager integration) on this Home Assistant instance.\n\nUse shared storage? Anything shared storage is missing (bindings, floor plan, filters, and other settings) will be filled in from this browser's local copy. Anything already saved there \u2014 e.g. from another browser or device \u2014 will NOT be overwritten.\n\nOK \u2014 use shared storage\nCancel \u2014 keep using this browser only"
+       );
+       if (useShared) {
+         await this._fillMissingBackendDataFromLocal(haStorage);
+@@ -2716,7 +2747,7 @@ a.btn { display:inline-block; text-decoration:none; }
+       if (badge) {
+         if (this._storageMode === "shared") {
+           badge.textContent = "\u2601 Shared in Home Assistant";
+-          badge.title = "This card's scan data is saved centrally via the ZHA Bindings Manager Backend integration \u2014 available from any browser or device.";
++          badge.title = "This card's scan data is saved centrally via the ZHA Bindings Manager integration \u2014 available from any browser or device.";
+         } else if (this._storageMode === "local") {
+           badge.textContent = "\u{1F512} This browser only";
+           badge.title = this._backendAvailable ? "This card's scan data is saved only in this browser. A shared backend is installed but you've chosen not to use it \u2014 see the \u2699 settings panel to change that." : "This card's scan data is saved only in this browser. See the \u2699 settings panel for an optional way to share it across devices.";
+@@ -2727,15 +2758,22 @@ a.btn { display:inline-block; text-decoration:none; }
+       }
+       const detail = this._q("#storage-mode-detail");
+       if (detail) {
+-        detail.textContent = this._storageMode === "shared" ? "Using shared storage: this browser's scan data is saved via the ZHA Bindings Manager Backend integration, so it's the same data in every browser and device that opens this card." : "Using this browser's local storage: scan data is only available here, not shared with other browsers or devices.";
++        detail.textContent = this._storageMode === "shared" ? "Using shared storage: this browser's scan data is saved via the ZHA Bindings Manager integration, so it's the same data in every browser and device that opens this card." : "Using this browser's local storage: scan data is only available here, not shared with other browsers or devices.";
+       }
+       const backendLine = this._q("#backend-version-line");
+       if (backendLine) {
+-        backendLine.textContent = this._backendAvailable ? `ZHA Bindings Manager Backend ${this._backendVersion ? "v" + this._backendVersion : "(version not reported)"} is installed.` : this._backendAvailable === false ? "ZHA Bindings Manager Backend is not installed." : "";
++        backendLine.textContent = aboutIntegrationText({
++          checked: this._backendAvailable !== null,
++          installed: this._backendInstalled,
++          storageOn: this._backendAvailable,
++          version: this._backendVersion,
++          bundledCardVersion: this._bundledCardVersion,
++          cardVersion: CARD_VERSION
++        });
+       }
+       const hint = this._q("#storage-backend-hint");
+       if (hint) {
+-        const show = !this._backendAvailable && !this._loadStorageHintDismissed();
++        const show = !this._backendInstalled && !this._backendAvailable && !this._loadStorageHintDismissed();
+         hint.style.display = show ? "" : "none";
+       }
+       const useSharedBtn = this._q("#btn-use-shared-storage");
+@@ -7406,21 +7444,102 @@ a.btn { display:inline-block; text-decoration:none; }
+     }
+   };
+ 
++  // src/panel.js
++  var STYLE2 = `
++:host { display: block; min-height: 100vh; background: var(--primary-background-color); }
++.header {
++  display: flex; align-items: center; gap: 4px; height: var(--header-height, 56px); padding: 0 12px;
++  background: var(--app-header-background-color, var(--primary-color));
++  color: var(--app-header-text-color, var(--text-primary-color, #fff));
++  border-bottom: var(--app-header-border-bottom, none);
++  box-sizing: border-box; position: sticky; top: 0; z-index: 2;
++}
++.title { font-size: 20px; font-weight: 400; margin-left: 8px; }
++.content { padding: 8px; box-sizing: border-box; }
++`;
++  var ZhaBindingsPanel = class extends HTMLElement {
++    constructor() {
++      super();
++      this.attachShadow({ mode: "open" });
++      this._hass = null;
++      this._narrow = false;
++      this._card = null;
++      this._menu = null;
++    }
++    connectedCallback() {
++      if (this._card) return;
++      this.shadowRoot.innerHTML = `<style>${STYLE2}</style>
++      <div class="header"><span class="menu"></span><div class="title">ZHA Bindings</div></div>
++      <div class="content"></div>`;
++      this._menu = document.createElement("ha-menu-button");
++      this.shadowRoot.querySelector(".menu").appendChild(this._menu);
++      this._card = document.createElement("zha-binding-map-card");
++      if (typeof this._card.setConfig === "function") {
++        this._card.setConfig({ type: "custom:zha-binding-map-card" });
++      }
++      this.shadowRoot.querySelector(".content").appendChild(this._card);
++      this._apply();
++    }
++    set hass(hass) {
++      this._hass = hass;
++      this._apply();
++    }
++    get hass() {
++      return this._hass;
++    }
++    set narrow(narrow) {
++      this._narrow = !!narrow;
++      this._apply();
++    }
++    get narrow() {
++      return this._narrow;
++    }
++    // route and panel are set by Home Assistant; nothing here needs them yet.
++    set route(route) {
++      this._route = route;
++    }
++    set panel(panel) {
++      this._panel = panel;
++    }
++    _apply() {
++      if (this._menu) {
++        this._menu.hass = this._hass;
++        this._menu.narrow = this._narrow;
++      }
++      if (this._card && this._hass) this._card.hass = this._hass;
++    }
++  };
++
+   // src/index.js
+   console.info(
+     `%c ZHA-BINDING-MAP-CARD %c v${CARD_VERSION} `,
+     "color: white; background: #039be5; font-weight: 700; border-radius: 3px 0 0 3px;",
+     "color: #039be5; background: white; font-weight: 700; border-radius: 0 3px 3px 0;"
+   );
+-  customElements.define("zha-binding-map-card", ZhaBindingMapCard);
+-  window.customCards = window.customCards || [];
+-  window.customCards.push({
+-    // NOTE: "type" and the customElements.define() name above must never change —
+-    // existing dashboards reference `custom:zha-binding-map-card` in their YAML.
+-    // Only the display name/description below (shown in the card picker and HACS)
+-    // reflect the "ZHA Bindings Manager" project name.
+-    type: "zha-binding-map-card",
+-    name: "ZHA Bindings Manager",
+-    description: "Visual manager for ZHA Zigbee direct bindings \u2014 graph/table overview plus drag-and-drop bind/unbind, built on top of zha-toolkit."
+-  });
++  var CARD_TAG = "zha-binding-map-card";
++  var existingCard = customElements.get(CARD_TAG);
++  if (existingCard) {
++    console.warn(
++      `ZHA Bindings Manager: card v${CARD_VERSION} was not loaded because v${existingCard.cardVersion || "unknown"} is already loaded on this page. This happens when the card is installed twice (from HACS and through the ZHA Bindings Manager integration). See Settings \u2192 Repairs.`
++    );
++  } else {
++    ZhaBindingMapCard.cardVersion = CARD_VERSION;
++    customElements.define(CARD_TAG, ZhaBindingMapCard);
++    registerCardPicker();
++  }
++  if (!customElements.get("zha-bindings-manager-panel")) {
++    customElements.define("zha-bindings-manager-panel", ZhaBindingsPanel);
++  }
++  function registerCardPicker() {
++    window.customCards = window.customCards || [];
++    window.customCards.push({
++      // NOTE: "type" and the customElements.define() name above must never change —
++      // existing dashboards reference `custom:zha-binding-map-card` in their YAML.
++      // Only the display name/description below (shown in the card picker and HACS)
++      // reflect the "ZHA Bindings Manager" project name.
++      type: "zha-binding-map-card",
++      name: "ZHA Bindings Manager",
++      description: "Visual manager for ZHA Zigbee direct bindings \u2014 graph/table overview plus drag-and-drop bind/unbind, built on top of zha-toolkit."
++    });
++  }
+ })();
+-- 
+2.43.0
+

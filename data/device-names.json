@@ -454,7 +454,10 @@
   "philips/lct024": "Philips",
   "philips/ltw010": "Philips",
   "philips/lwv001": "Philips",
+<<<<<<< HEAD
   "philips/rwl020": "Philips",
+=======
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
   "philips/rwl021": "Philips",
   "phoscon/hive": "Phoscon",
   "repenic-ltd/rd-250zg": "Repenic Ltd.",
@@ -476,6 +479,7 @@
   "shyugj/dimmer-switch-zb3-0": "HZC Electric",
   "signify-netherlands-b-v/lca003": "Philips",
   "signify-netherlands-b-v/lca005": "Philips",
+<<<<<<< HEAD
   "signify-netherlands-b-v/lca014": "Philips",
   "signify-netherlands-b-v/lcb001": "Philips",
   "signify-netherlands-b-v/lcb002": "Philips",
@@ -484,6 +488,13 @@
   "signify-netherlands-b-v/lcg008": "Philips",
   "signify-netherlands-b-v/lta002": "Philips",
   "signify-netherlands-b-v/lto004": "Philips",
+=======
+  "signify-netherlands-b-v/lcb001": "Philips",
+  "signify-netherlands-b-v/lcb002": "Philips",
+  "signify-netherlands-b-v/lcd006": "Philips",
+  "signify-netherlands-b-v/lcg008": "Philips",
+  "signify-netherlands-b-v/lta002": "Philips",
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
   "signify-netherlands-b-v/lwv006": "Philips",
   "signify-netherlands-b-v/rwl022": "Philips",
   "sinope-technologies/sp2600zb": "Sinopé",
@@ -567,7 +578,10 @@
   "tze204-ztc6ggyl/ts0601": "Tuya",
   "tze284-aao3yzhs/ts0601": "Tuya",
   "tze284-eekpf0ft/ts0601": "Tuya",
+<<<<<<< HEAD
   "zbeacon/th01": "Zbeacon",
+=======
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
   "zbeacon/ts0505": "Tuya",
   "zen-within/zen-01": "Zen",
   "zunzunbee/sswz8t": "zunzunbee"

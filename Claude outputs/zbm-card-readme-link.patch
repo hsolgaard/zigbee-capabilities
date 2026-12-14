@@ -1,0 +1,27 @@
+From b313979068c4bb72ffad37647106131e1a6bcba8 Mon Sep 17 00:00:00 2001
+From: hsolgaard <hans@solgaard.uk>
+Date: Tue, 27 Oct 2026 21:34:10 +0000
+Subject: [PATCH] README: fix a link to the renamed shared storage section
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01B3ukqY2dWkLJqp2n4fcEiR
+---
+ README.md | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/README.md b/README.md
+index 99b1162..6088482 100644
+--- a/README.md
++++ b/README.md
+@@ -161,7 +161,7 @@ Completed scans can also be reviewed and shared with the public [`zigbee-capabil
+ 
+ Nothing is submitted automatically. The card prepares a GitHub issue for the user to review and submit using their own GitHub account.
+ 
+-The physical-load annotation is saved locally by default, the same as everything else the card stores — see [Optional: shared storage across devices](#optional-shared-storage-across-devices) above if you'd like it, along with the rest of the card's data, to follow you across browsers and devices.
++The physical-load annotation is saved locally by default, the same as everything else the card stores — see [Where your data is saved](#where-your-data-is-saved) above if you'd like it, along with the rest of the card's data, to follow you across browsers and devices.
+ 
+ ### Explore device capabilities
+ 
+-- 
+2.43.0
+

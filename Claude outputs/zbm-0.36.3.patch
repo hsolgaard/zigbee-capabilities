@@ -1,0 +1,516 @@
+From d31f1f98e3fec6966d418cfb8ae143278fa4dd12 Mon Sep 17 00:00:00 2001
+From: hsolgaard <hans@solgaard.uk>
+Date: Tue, 27 Oct 2026 15:35:31 +0000
+Subject: [PATCH] Show the card version in the GUI and make search filter the
+ Devices tab (0.36.3)
+
+Adds a small version label at the end of the toolbar (links to the
+changelog) and an About section in the settings panel that also shows the
+backend integration's version when it is installed. get_capabilities
+already returns the backend version; HaStorageProvider.probe() now passes
+it through, and isAvailable() is built on it.
+
+The toolbar search now filters the Devices tab by either name,
+manufacturer, model, area or IEEE, with an empty state that says how many
+devices the search hides. The search box is hidden on Floor Plan, the
+Capability Explorer and Advanced, where it did nothing. Search box flex
+basis reduced so the version label fits on one line at 1280px.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01B3ukqY2dWkLJqp2n4fcEiR
+---
+ CHANGELOG.md                       | 21 +++++++++++
+ README.md                          |  2 +-
+ package.json                       |  2 +-
+ src/card.js                        | 43 ++++++++++++++++++++--
+ src/constants.js                   |  5 ++-
+ src/storage/ha-storage-provider.js | 14 ++++++--
+ src/styles.js                      |  4 ++-
+ src/template.js                    | 10 +++++-
+ test/ha-storage-provider.test.js   | 19 ++++++++++
+ zha-binding-map-card.js            | 58 +++++++++++++++++++++++++-----
+ 10 files changed, 159 insertions(+), 19 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 1e0af66..7316f43 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -3,6 +3,27 @@
+ All notable changes to ZHA Bindings Manager are documented here.
+ 
+ 
++## [0.36.3]
++
++### Added
++
++- **The card's version is now shown in the GUI.** A small `v0.36.3` label sits in the toolbar next to the storage
++  badge, so you can see which build a browser has actually loaded without opening the developer console. This helps
++  when one system seems to be running an older copy after an update (usually a cached Lovelace resource). Clicking the
++  label opens this changelog.
++- **New "About" section in the ⚙ settings panel.** It shows the card version with a changelog link and, when the
++  optional ZHA Bindings Manager Backend integration is installed, the backend's version too.
++
++### Fixed
++
++- **The search box now filters the Devices tab.** It already filtered the Map and Bindings tabs but did nothing on
++  Devices, which made a long device list hard to work through. It matches the name you gave the device, ZHA's own
++  name, manufacturer, model, area or IEEE address. If nothing matches, the table says so and tells you how many
++  devices the search is hiding.
++- **The search box is hidden on tabs it doesn't apply to.** Floor Plan and Advanced don't use it, and the Zigbee
++  Capability Explorer has its own search, so the toolbar box no longer appears there. Whatever you typed is kept for
++  when you switch back.
++
+ ## [0.36.2]
+ 
+ ### Added
+diff --git a/README.md b/README.md
+index 1f1b7b6..9f95148 100644
+--- a/README.md
++++ b/README.md
+@@ -273,7 +273,7 @@ A **ZHA Bindings** entry should then appear in the sidebar.
+ 
+ ### Browser caching after a manual update
+ 
+-A browser may continue serving an older copy of a manually installed `/local/` resource. Try a hard refresh first: **Ctrl/Cmd+Shift+R**.
++A browser may continue serving an older copy of a manually installed `/local/` resource. The version label in the card's toolbar shows which build is actually loaded. If it isn't the version you installed, try a hard refresh first: **Ctrl/Cmd+Shift+R**.
+ 
+ When necessary, add and increment a version query to the resource URL:
+ 
+diff --git a/package.json b/package.json
+index 3b1dd0a..46870e8 100644
+--- a/package.json
++++ b/package.json
+@@ -1,7 +1,7 @@
+ {
+   "name": "zha-bindings-manager",
+   "private": true,
+-  "version": "0.36.2",
++  "version": "0.36.3",
+   "description": "Build tooling for the ZHA Bindings Manager Lovelace card — bundles src/index.js into the single zha-binding-map-card.js Home Assistant loads.",
+   "scripts": {
+     "build": "node build.js",
+diff --git a/src/card.js b/src/card.js
+index a39215b..336fa45 100644
+--- a/src/card.js
++++ b/src/card.js
+@@ -123,6 +123,9 @@ function manufacturerDisplayLabel(m) {
+ // ---------------------------------------------------------------------------
+ // The card itself
+ // ---------------------------------------------------------------------------
++// Tabs the toolbar search box filters. It is hidden on every other tab.
++const SEARCHABLE_VIEWS = new Set(["graph", "table", "devices"]);
++
+ export class ZhaBindingMapCard extends HTMLElement {
+   constructor() {
+     super();
+@@ -199,6 +202,7 @@ export class ZhaBindingMapCard extends HTMLElement {
+     this._localStorage = new LocalStorageProvider();
+     this._storage = this._localStorage;
+     this._backendAvailable = null; // null = not checked yet this load
++    this._backendVersion = null; // backend integration's version, when it reports one
+     this._storageMode = null; // "local" | "shared", set by _resolveStorageProvider
+ 
+     // Binding Health: which devices failed to respond on the *most recent*
+@@ -503,7 +507,9 @@ export class ZhaBindingMapCard extends HTMLElement {
+    *  inventing new dialog UI for something that happens at most once per
+    *  browser. */
+   async _resolveStorageProvider() {
+-    this._backendAvailable = await HaStorageProvider.isAvailable(this._hass);
++    const probe = await HaStorageProvider.probe(this._hass);
++    this._backendAvailable = probe.available;
++    this._backendVersion = probe.version;
+     if (!this._backendAvailable) {
+       this._storageMode = "local";
+       this._storage = this._localStorage;
+@@ -653,6 +659,15 @@ export class ZhaBindingMapCard extends HTMLElement {
+           : "Using this browser's local storage: scan data is only available here, not shared with other browsers or devices.";
+     }
+ 
++    const backendLine = this._q("#backend-version-line");
++    if (backendLine) {
++      backendLine.textContent = this._backendAvailable
++        ? `ZHA Bindings Manager Backend ${this._backendVersion ? "v" + this._backendVersion : "(version not reported)"} is installed.`
++        : this._backendAvailable === false
++          ? "ZHA Bindings Manager Backend is not installed."
++          : "";
++    }
++
+     const hint = this._q("#storage-backend-hint");
+     if (hint) {
+       const show = !this._backendAvailable && !this._loadStorageHintDismissed();
+@@ -1660,6 +1675,12 @@ export class ZhaBindingMapCard extends HTMLElement {
+   _switchView(view) {
+     this._view = view;
+     this._qa(".tab").forEach((b) => b.classList.toggle("active", b.dataset.view === view));
++    // The toolbar search only filters the Map, Bindings and Devices tabs.
++    // Hide it elsewhere so it never looks like it should do something it
++    // doesn't (Floor Plan, the Capability Explorer, which has its own
++    // search, and Advanced). The typed term is kept for when you come back.
++    const search = this._q("#search");
++    if (search) search.style.display = SEARCHABLE_VIEWS.has(view) ? "" : "none";
+     this._qa(".view").forEach((v) => v.classList.toggle("active", v.id === `view-${view}`));
+     this._render();
+   }
+@@ -1731,6 +1752,7 @@ export class ZhaBindingMapCard extends HTMLElement {
+       this._filters.search = e.target.value.toLowerCase();
+       this._renderGraph();
+       this._renderTable();
++      if (this._view === "devices") this._renderDevicesTab();
+     });
+ 
+     ["coordinator", "routers", "endDevices", "unbound", "groups", "hideCoordinatorBindings", "showReportingBindings"].forEach((key) => {
+@@ -2116,6 +2138,18 @@ export class ZhaBindingMapCard extends HTMLElement {
+     return "💡";
+   }
+ 
++  /** Toolbar search for the Devices tab: matches either name (the one you
++   *  gave the device or ZHA's own), manufacturer, model, area or IEEE, so a
++   *  device can be found in a long list by whatever you remember about it. */
++  _deviceMatchesSearch(d, s) {
++    if (!s) return true;
++    const hay = [d.user_given_name, d.name, d.manufacturer, d.model, this._areaName(d.area_id), d.ieee]
++      .filter(Boolean)
++      .join(" ")
++      .toLowerCase();
++    return hay.includes(s.trim());
++  }
++
+   _deviceLabel(d) {
+     return d.user_given_name || d.name || d.model || d.ieee;
+   }
+@@ -4019,7 +4053,8 @@ export class ZhaBindingMapCard extends HTMLElement {
+       wrap.innerHTML = `<tr><td colspan="9" class="muted">Loading devices…</td></tr>`;
+       return;
+     }
+-    let rows = this._devices.map((d) => {
++    const search = (this._filters.search || "").trim();
++    let rows = this._devices.filter((d) => this._deviceMatchesSearch(d, search)).map((d) => {
+       const scanCell = this._lastScanCellInfo(d);
+       return {
+         device: d,
+@@ -4038,7 +4073,9 @@ export class ZhaBindingMapCard extends HTMLElement {
+     rows = this._devicesSort.key ? this._sortRows(rows, this._devicesSort) : rows.sort((a, b) => a.name.localeCompare(b.name));
+ 
+     if (!rows.length) {
+-      wrap.innerHTML = `<tr><td colspan="9" class="muted">No devices found.</td></tr>`;
++      wrap.innerHTML = search
++        ? `<tr><td colspan="9" class="muted">No devices match “${escapeHtml(search)}”. Clear the search box to see all ${this._devices.length} devices.</td></tr>`
++        : `<tr><td colspan="9" class="muted">No devices found.</td></tr>`;
+       return;
+     }
+     wrap.innerHTML = rows
+diff --git a/src/constants.js b/src/constants.js
+index ae5937d..3970ea7 100644
+--- a/src/constants.js
++++ b/src/constants.js
+@@ -14,7 +14,10 @@ export const ZTK_DOMAIN = "zha_toolkit";
+ // provenance, so a community-database record can be judged against what the
+ // scanning card actually knew how to verify at the time. Keep in sync with
+ // package.json's "version" when cutting a release.
+-export const CARD_VERSION = "0.36.2";
++export const CARD_VERSION = "0.36.3";
++
++// Where the toolbar version label and the ⚙ panel's About line link to.
++export const CHANGELOG_URL = "https://github.com/hsolgaard/zha-bindings-manager/blob/main/CHANGELOG.md";
+ 
+ // Clusters zha-toolkit binds by default when no explicit cluster is given.
+ export const DEFAULT_BINDABLE_OUT_CLUSTERS = [0x0005, 0x0006, 0x0008, 0x0102, 0x0300];
+diff --git a/src/storage/ha-storage-provider.js b/src/storage/ha-storage-provider.js
+index e9ac2dd..5b56242 100644
+--- a/src/storage/ha-storage-provider.js
++++ b/src/storage/ha-storage-provider.js
+@@ -39,11 +39,21 @@ export class HaStorageProvider extends StorageProvider {
+    *  error) for "not installed", same as for any other failure — the
+    *  caller only needs yes/no, not why. */
+   static async isAvailable(hass) {
++    return (await HaStorageProvider.probe(hass)).available;
++  }
++
++  /** Same check as isAvailable(), plus the backend's own version string
++   *  (get_capabilities has returned it since backend 0.1.0), so the ⚙
++   *  panel can show which backend build is installed. version is null
++   *  when the backend isn't installed or didn't report one. */
++  static async probe(hass) {
+     try {
+       const res = await hass.connection.sendMessagePromise({ type: WS_GET_CAPABILITIES });
+-      return !!(res && res.available);
++      const available = !!(res && res.available);
++      const version = available && res && typeof res.version === "string" && res.version ? res.version : null;
++      return { available, version };
+     } catch (e) {
+-      return false;
++      return { available: false, version: null };
+     }
+   }
+ 
+diff --git a/src/styles.js b/src/styles.js
+index ada9b89..b0a3988 100644
+--- a/src/styles.js
++++ b/src/styles.js
+@@ -21,7 +21,7 @@ export const STYLE = `
+ }
+ .tab.active { background: var(--primary-color); color: var(--text-primary-color, #fff); }
+ .search {
+-  flex: 1 1 160px; min-width: 120px; padding: 6px 10px; border-radius: 8px;
++  flex: 1 1 120px; min-width: 120px; padding: 6px 10px; border-radius: 8px;
+   border: 1px solid var(--divider-color, #ccc); background: var(--card-background-color);
+   color: var(--primary-text-color);
+ }
+@@ -59,6 +59,8 @@ a.btn { display:inline-block; text-decoration:none; }
+ .spacer { flex:1; }
+ .scan-info { font-size: 0.85em; white-space: nowrap; }
+ .storage-mode-badge { font-size: 0.8em; white-space: nowrap; }
++.card-version { font-size: 0.8em; white-space: nowrap; text-decoration: none; }
++.card-version:hover { text-decoration: underline; }
+ .filter-panel { display:none; border:1px solid var(--divider-color, #e0e0e0); border-radius:10px;
+   padding:10px 12px 12px; margin-bottom:10px; background: var(--secondary-background-color, #fafafa); }
+ .filter-panel.open { display:block; }
+diff --git a/src/template.js b/src/template.js
+index 2eabca0..c035aa8 100644
+--- a/src/template.js
++++ b/src/template.js
+@@ -1,4 +1,4 @@
+-import { DEFAULT_SCAN_BATCH_SIZE, DEFAULT_RETRY_COUNT } from "./constants.js";
++import { DEFAULT_SCAN_BATCH_SIZE, DEFAULT_RETRY_COUNT, CARD_VERSION, CHANGELOG_URL } from "./constants.js";
+ 
+ export const SHELL_HTML = `
+ <div class="card">
+@@ -16,6 +16,8 @@ export const SHELL_HTML = `
+     <button class="btn" id="btn-refresh-devices" title="Reload device list">⟳ Devices</button>
+     <button class="btn btn-primary" id="btn-scan" title="Read current bindings from your Zigbee devices">Scan bindings</button>
+     <button class="btn btn-small" id="btn-rescan-settings" title="Scan settings">⚙</button>
++    <a id="card-version" class="card-version muted" href="${CHANGELOG_URL}" target="_blank" rel="noopener"
++      title="ZHA Bindings Manager v${CARD_VERSION}. Click to open the changelog.">v${CARD_VERSION}</a>
+   </div>
+   <div id="rescan-settings-panel" class="filter-panel">
+     <div class="filter-group">
+@@ -52,6 +54,12 @@ export const SHELL_HTML = `
+         <button type="button" class="btn btn-small" id="btn-dismiss-storage-hint">Dismiss</button>
+       </div>
+     </div>
++    <div class="filter-group">
++      <div class="filter-group-title">About</div>
++      <div class="hint">ZHA Bindings Manager v${CARD_VERSION} ·
++        <a href="${CHANGELOG_URL}" target="_blank" rel="noopener">Changelog</a></div>
++      <div id="backend-version-line" class="hint"></div>
++    </div>
+   </div>
+   <div id="status" class="status" style="display:none"></div>
+ 
+diff --git a/test/ha-storage-provider.test.js b/test/ha-storage-provider.test.js
+index f047f2e..7cb1d77 100644
+--- a/test/ha-storage-provider.test.js
++++ b/test/ha-storage-provider.test.js
+@@ -39,6 +39,25 @@ describe("HaStorageProvider.isAvailable", () => {
+   });
+ });
+ 
++describe("HaStorageProvider.probe", () => {
++  it("returns the backend's version alongside availability", async () => {
++    const connection = makeFakeConnection();
++    connection.on("zha_bindings_manager/get_capabilities", async () => ({ available: true, version: "0.1.0" }));
++    expect(await HaStorageProvider.probe({ connection })).toEqual({ available: true, version: "0.1.0" });
++  });
++
++  it("returns a null version when the backend doesn't report one", async () => {
++    const connection = makeFakeConnection();
++    connection.on("zha_bindings_manager/get_capabilities", async () => ({ available: true }));
++    expect(await HaStorageProvider.probe({ connection })).toEqual({ available: true, version: null });
++  });
++
++  it("returns unavailable with no version when the integration isn't installed", async () => {
++    const connection = makeFakeConnection();
++    expect(await HaStorageProvider.probe({ connection })).toEqual({ available: false, version: null });
++  });
++});
++
+ describe("HaStorageProvider — reads", () => {
+   it("getScanState returns the default shape when the backend has nothing stored yet", async () => {
+     const connection = makeFakeConnection();
+diff --git a/zha-binding-map-card.js b/zha-binding-map-card.js
+index 9b07c54..71e5bc0 100644
+--- a/zha-binding-map-card.js
++++ b/zha-binding-map-card.js
+@@ -21,7 +21,7 @@
+  * zha_toolkit MUST be installed (via HACS) and working for bind/unbind/scan
+  * to function. See README.md for details.
+  *
+- * Version: 0.36.2
++ * Version: 0.36.3
+  */
+ (() => {
+   // src/capexplorer-constants.js
+@@ -78,7 +78,8 @@
+ 
+   // src/constants.js
+   var ZTK_DOMAIN = "zha_toolkit";
+-  var CARD_VERSION = "0.36.2";
++  var CARD_VERSION = "0.36.3";
++  var CHANGELOG_URL = "https://github.com/hsolgaard/zha-bindings-manager/blob/main/CHANGELOG.md";
+   var DEFAULT_BINDABLE_OUT_CLUSTERS = [5, 6, 8, 258, 768];
+   var MEMBERSHIP_EDGE_COLOR = "#8e24aa";
+   var HISTORY_LIMIT = 10;
+@@ -817,6 +818,8 @@
+     <button class="btn" id="btn-refresh-devices" title="Reload device list">\u27F3 Devices</button>
+     <button class="btn btn-primary" id="btn-scan" title="Read current bindings from your Zigbee devices">Scan bindings</button>
+     <button class="btn btn-small" id="btn-rescan-settings" title="Scan settings">\u2699</button>
++    <a id="card-version" class="card-version muted" href="${CHANGELOG_URL}" target="_blank" rel="noopener"
++      title="ZHA Bindings Manager v${CARD_VERSION}. Click to open the changelog.">v${CARD_VERSION}</a>
+   </div>
+   <div id="rescan-settings-panel" class="filter-panel">
+     <div class="filter-group">
+@@ -853,6 +856,12 @@
+         <button type="button" class="btn btn-small" id="btn-dismiss-storage-hint">Dismiss</button>
+       </div>
+     </div>
++    <div class="filter-group">
++      <div class="filter-group-title">About</div>
++      <div class="hint">ZHA Bindings Manager v${CARD_VERSION} \xB7
++        <a href="${CHANGELOG_URL}" target="_blank" rel="noopener">Changelog</a></div>
++      <div id="backend-version-line" class="hint"></div>
++    </div>
+   </div>
+   <div id="status" class="status" style="display:none"></div>
+ 
+@@ -1100,7 +1109,7 @@
+   var WS_SAVE_STATE = "zha_bindings_manager/save_state";
+   var WS_GET_CAPABILITIES = "zha_bindings_manager/get_capabilities";
+   var SAVE_DEBOUNCE_MS = 1500;
+-  var HaStorageProvider = class extends StorageProvider {
++  var HaStorageProvider = class _HaStorageProvider extends StorageProvider {
+     constructor(hass, cardId) {
+       super();
+       this._hass = hass;
+@@ -1118,11 +1127,20 @@
+      *  error) for "not installed", same as for any other failure — the
+      *  caller only needs yes/no, not why. */
+     static async isAvailable(hass) {
++      return (await _HaStorageProvider.probe(hass)).available;
++    }
++    /** Same check as isAvailable(), plus the backend's own version string
++     *  (get_capabilities has returned it since backend 0.1.0), so the ⚙
++     *  panel can show which backend build is installed. version is null
++     *  when the backend isn't installed or didn't report one. */
++    static async probe(hass) {
+       try {
+         const res = await hass.connection.sendMessagePromise({ type: WS_GET_CAPABILITIES });
+-        return !!(res && res.available);
++        const available = !!(res && res.available);
++        const version = available && res && typeof res.version === "string" && res.version ? res.version : null;
++        return { available, version };
+       } catch (e) {
+-        return false;
++        return { available: false, version: null };
+       }
+     }
+     async _ensureLoaded() {
+@@ -1257,7 +1275,7 @@
+ }
+ .tab.active { background: var(--primary-color); color: var(--text-primary-color, #fff); }
+ .search {
+-  flex: 1 1 160px; min-width: 120px; padding: 6px 10px; border-radius: 8px;
++  flex: 1 1 120px; min-width: 120px; padding: 6px 10px; border-radius: 8px;
+   border: 1px solid var(--divider-color, #ccc); background: var(--card-background-color);
+   color: var(--primary-text-color);
+ }
+@@ -1295,6 +1313,8 @@ a.btn { display:inline-block; text-decoration:none; }
+ .spacer { flex:1; }
+ .scan-info { font-size: 0.85em; white-space: nowrap; }
+ .storage-mode-badge { font-size: 0.8em; white-space: nowrap; }
++.card-version { font-size: 0.8em; white-space: nowrap; text-decoration: none; }
++.card-version:hover { text-decoration: underline; }
+ .filter-panel { display:none; border:1px solid var(--divider-color, #e0e0e0); border-radius:10px;
+   padding:10px 12px 12px; margin-bottom:10px; background: var(--secondary-background-color, #fafafa); }
+ .filter-panel.open { display:block; }
+@@ -2236,6 +2256,7 @@ a.btn { display:inline-block; text-decoration:none; }
+     if (!m) return "\u2014";
+     return isGenericTuyaManufacturer(m) ? `${GENERIC_TUYA_LABEL} (${m})` : m;
+   }
++  var SEARCHABLE_VIEWS = /* @__PURE__ */ new Set(["graph", "table", "devices"]);
+   var ZhaBindingMapCard = class extends HTMLElement {
+     constructor() {
+       super();
+@@ -2292,6 +2313,7 @@ a.btn { display:inline-block; text-decoration:none; }
+       this._localStorage = new LocalStorageProvider();
+       this._storage = this._localStorage;
+       this._backendAvailable = null;
++      this._backendVersion = null;
+       this._storageMode = null;
+       this._scanFailures = /* @__PURE__ */ new Set();
+       this._scanPartial = /* @__PURE__ */ new Map();
+@@ -2536,7 +2558,9 @@ a.btn { display:inline-block; text-decoration:none; }
+      *  inventing new dialog UI for something that happens at most once per
+      *  browser. */
+     async _resolveStorageProvider() {
+-      this._backendAvailable = await HaStorageProvider.isAvailable(this._hass);
++      const probe = await HaStorageProvider.probe(this._hass);
++      this._backendAvailable = probe.available;
++      this._backendVersion = probe.version;
+       if (!this._backendAvailable) {
+         this._storageMode = "local";
+         this._storage = this._localStorage;
+@@ -2660,6 +2684,10 @@ a.btn { display:inline-block; text-decoration:none; }
+       if (detail) {
+         detail.textContent = this._storageMode === "shared" ? "Using shared storage: this browser's scan data is saved via the ZHA Bindings Manager Backend integration, so it's the same data in every browser and device that opens this card." : "Using this browser's local storage: scan data is only available here, not shared with other browsers or devices.";
+       }
++      const backendLine = this._q("#backend-version-line");
++      if (backendLine) {
++        backendLine.textContent = this._backendAvailable ? `ZHA Bindings Manager Backend ${this._backendVersion ? "v" + this._backendVersion : "(version not reported)"} is installed.` : this._backendAvailable === false ? "ZHA Bindings Manager Backend is not installed." : "";
++      }
+       const hint = this._q("#storage-backend-hint");
+       if (hint) {
+         const show = !this._backendAvailable && !this._loadStorageHintDismissed();
+@@ -3536,6 +3564,8 @@ a.btn { display:inline-block; text-decoration:none; }
+     _switchView(view) {
+       this._view = view;
+       this._qa(".tab").forEach((b) => b.classList.toggle("active", b.dataset.view === view));
++      const search = this._q("#search");
++      if (search) search.style.display = SEARCHABLE_VIEWS.has(view) ? "" : "none";
+       this._qa(".view").forEach((v) => v.classList.toggle("active", v.id === `view-${view}`));
+       this._render();
+     }
+@@ -3603,6 +3633,7 @@ a.btn { display:inline-block; text-decoration:none; }
+         this._filters.search = e.target.value.toLowerCase();
+         this._renderGraph();
+         this._renderTable();
++        if (this._view === "devices") this._renderDevicesTab();
+       });
+       ["coordinator", "routers", "endDevices", "unbound", "groups", "hideCoordinatorBindings", "showReportingBindings"].forEach((key) => {
+         const el = this._q(`#f-${key}`);
+@@ -3945,6 +3976,14 @@ a.btn { display:inline-block; text-decoration:none; }
+       if (battery) return "\u{1F518}";
+       return "\u{1F4A1}";
+     }
++    /** Toolbar search for the Devices tab: matches either name (the one you
++     *  gave the device or ZHA's own), manufacturer, model, area or IEEE, so a
++     *  device can be found in a long list by whatever you remember about it. */
++    _deviceMatchesSearch(d, s) {
++      if (!s) return true;
++      const hay = [d.user_given_name, d.name, d.manufacturer, d.model, this._areaName(d.area_id), d.ieee].filter(Boolean).join(" ").toLowerCase();
++      return hay.includes(s.trim());
++    }
+     _deviceLabel(d) {
+       return d.user_given_name || d.name || d.model || d.ieee;
+     }
+@@ -5495,7 +5534,8 @@ a.btn { display:inline-block; text-decoration:none; }
+         wrap.innerHTML = `<tr><td colspan="9" class="muted">Loading devices\u2026</td></tr>`;
+         return;
+       }
+-      let rows = this._devices.map((d) => {
++      const search = (this._filters.search || "").trim();
++      let rows = this._devices.filter((d) => this._deviceMatchesSearch(d, search)).map((d) => {
+         const scanCell = this._lastScanCellInfo(d);
+         return {
+           device: d,
+@@ -5513,7 +5553,7 @@ a.btn { display:inline-block; text-decoration:none; }
+       });
+       rows = this._devicesSort.key ? this._sortRows(rows, this._devicesSort) : rows.sort((a, b) => a.name.localeCompare(b.name));
+       if (!rows.length) {
+-        wrap.innerHTML = `<tr><td colspan="9" class="muted">No devices found.</td></tr>`;
++        wrap.innerHTML = search ? `<tr><td colspan="9" class="muted">No devices match \u201C${escapeHtml(search)}\u201D. Clear the search box to see all ${this._devices.length} devices.</td></tr>` : `<tr><td colspan="9" class="muted">No devices found.</td></tr>`;
+         return;
+       }
+       wrap.innerHTML = rows.map(
+-- 
+2.43.0
+

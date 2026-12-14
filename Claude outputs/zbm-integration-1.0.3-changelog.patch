@@ -1,0 +1,31 @@
+From 221d0a685748c5617f7d60a7f598a5528fb07894 Mon Sep 17 00:00:00 2001
+From: hsolgaard <hans@solgaard.uk>
+Date: Fri, 30 Oct 2026 14:28:53 +0000
+Subject: [PATCH] CHANGELOG: 1.0.3
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01B3ukqY2dWkLJqp2n4fcEiR
+---
+ CHANGELOG.md | 7 +++++++
+ 1 file changed, 7 insertions(+)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index fceb56d..e12f0f3 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -1,5 +1,12 @@
+ # Changelog
+ 
++## [1.0.3]
++
++Includes card [1.0.3](https://github.com/hsolgaard/zha-bindings-manager/releases/tag/v1.0.3): a scan where nothing
++responds now says zha-toolkit is the likely cause and shows the actual error, instead of blaming sleepy devices
++([#2](https://github.com/hsolgaard/zha-bindings-manager-integration/issues/2)). Scanning without zha-toolkit stops with
++a clear message, and the scan summary separates battery devices from mains-powered ones. No integration changes.
++
+ ## [1.0.2]
+ 
+ ### Fixed
+-- 
+2.43.0
+

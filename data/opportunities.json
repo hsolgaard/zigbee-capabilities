@@ -1,6 +1,10 @@
 {
  "version": 1,
+<<<<<<< HEAD
  "generated_at": "2026-12-14T22:51:35.069Z",
+=======
+ "generated_at": "2026-12-14T18:40:00.644Z",
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -3395,9 +3399,15 @@
    "first_seen": "2026-12-14T18:30:41.823Z"
   },
   {
+<<<<<<< HEAD
    "id": "pair-group-philips-rwl020--philips-lct024",
    "source": {
     "key": "philips/rwl020",
+=======
+   "id": "pair-group-philips-rwl021--philips-lct024",
+   "source": {
+    "key": "philips/rwl021",
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -3407,7 +3417,11 @@
     "model": "LCT024"
    },
    "devices": [
+<<<<<<< HEAD
     "philips/rwl020",
+=======
+    "philips/rwl021",
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
     "philips/lct024"
    ],
    "mode": "group",
@@ -3436,7 +3450,11 @@
    },
    "needs": {
     "devices": [
+<<<<<<< HEAD
      "philips/rwl020",
+=======
+     "philips/rwl021",
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
      "philips/lct024"
     ],
     "mode": "group",
@@ -3446,7 +3464,11 @@
     ]
    },
    "links": {
+<<<<<<< HEAD
     "pair": "pair.html?source=philips%2Frwl020&target=philips%2Flct024"
+=======
+    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Flct024"
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
    },
    "category": "confirm",
    "priority": 51,
@@ -3471,12 +3493,21 @@
     "positive": 1,
     "negative": 0
    },
+<<<<<<< HEAD
    "first_seen": "2026-12-14T22:51:35.069Z"
   },
   {
    "id": "pair-group-philips-rwl020--signify-netherlands-b-v-lca003",
    "source": {
     "key": "philips/rwl020",
+=======
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-philips-rwl021--signify-netherlands-b-v-lca003",
+   "source": {
+    "key": "philips/rwl021",
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -3486,7 +3517,11 @@
     "model": "LCA003"
    },
    "devices": [
+<<<<<<< HEAD
     "philips/rwl020",
+=======
+    "philips/rwl021",
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
     "signify-netherlands-b-v/lca003"
    ],
    "mode": "group",
@@ -3515,7 +3550,11 @@
    },
    "needs": {
     "devices": [
+<<<<<<< HEAD
      "philips/rwl020",
+=======
+     "philips/rwl021",
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
      "signify-netherlands-b-v/lca003"
     ],
     "mode": "group",
@@ -3525,7 +3564,11 @@
     ]
    },
    "links": {
+<<<<<<< HEAD
     "pair": "pair.html?source=philips%2Frwl020&target=signify-netherlands-b-v%2Flca003"
+=======
+    "pair": "pair.html?source=philips%2Frwl021&target=signify-netherlands-b-v%2Flca003"
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
    },
    "category": "confirm",
    "priority": 51,
@@ -3550,7 +3593,11 @@
     "positive": 1,
     "negative": 0
    },
+<<<<<<< HEAD
    "first_seen": "2026-12-14T22:51:35.069Z"
+=======
+   "first_seen": "2026-12-14T18:30:41.823Z"
+>>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
   },
   {
    "id": "pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp019bz",

@@ -1,0 +1,83 @@
+From 0068d5fd161bb6883186441218e27fac3cebb56b Mon Sep 17 00:00:00 2001
+From: hsolgaard <hans@solgaard.uk>
+Date: Fri, 30 Oct 2026 11:16:03 +0000
+Subject: [PATCH] Version 1.0.2, no card changes (lockstep with integration
+ 1.0.2)
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01B3ukqY2dWkLJqp2n4fcEiR
+---
+ CHANGELOG.md            | 6 ++++++
+ package.json            | 2 +-
+ src/constants.js        | 2 +-
+ zha-binding-map-card.js | 4 ++--
+ 4 files changed, 10 insertions(+), 4 deletions(-)
+
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 184b227..c078736 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -3,6 +3,12 @@
+ All notable changes to ZHA Bindings Manager are documented here.
+ 
+ 
++## [1.0.2]
++
++No card changes. This release keeps the card's version in step with the
++[ZHA Bindings Manager integration 1.0.2](https://github.com/hsolgaard/zha-bindings-manager-integration/releases/tag/v1.0.2),
++which fixes a deprecation warning in the Home Assistant log.
++
+ ## [1.0.1]
+ 
+ ### Fixed
+diff --git a/package.json b/package.json
+index 6f2ebe1..7672c14 100644
+--- a/package.json
++++ b/package.json
+@@ -1,7 +1,7 @@
+ {
+   "name": "zha-bindings-manager",
+   "private": true,
+-  "version": "1.0.1",
++  "version": "1.0.2",
+   "description": "Build tooling for the ZHA Bindings Manager Lovelace card — bundles src/index.js into the single zha-binding-map-card.js Home Assistant loads.",
+   "scripts": {
+     "build": "node build.js",
+diff --git a/src/constants.js b/src/constants.js
+index 69b1e32..617eb5b 100644
+--- a/src/constants.js
++++ b/src/constants.js
+@@ -14,7 +14,7 @@ export const ZTK_DOMAIN = "zha_toolkit";
+ // provenance, so a community-database record can be judged against what the
+ // scanning card actually knew how to verify at the time. Keep in sync with
+ // package.json's "version" when cutting a release.
+-export const CARD_VERSION = "1.0.1";
++export const CARD_VERSION = "1.0.2";
+ 
+ // Where the toolbar version label and the ⚙ panel's About line link to.
+ export const CHANGELOG_URL = "https://github.com/hsolgaard/zha-bindings-manager/blob/main/CHANGELOG.md";
+diff --git a/zha-binding-map-card.js b/zha-binding-map-card.js
+index a71d567..33bab9b 100644
+--- a/zha-binding-map-card.js
++++ b/zha-binding-map-card.js
+@@ -21,7 +21,7 @@
+  * zha_toolkit MUST be installed (via HACS) and working for bind/unbind/scan
+  * to function. See README.md for details.
+  *
+- * Version: 1.0.1
++ * Version: 1.0.2
+  */
+ (() => {
+   // src/capexplorer-constants.js
+@@ -78,7 +78,7 @@
+ 
+   // src/constants.js
+   var ZTK_DOMAIN = "zha_toolkit";
+-  var CARD_VERSION = "1.0.1";
++  var CARD_VERSION = "1.0.2";
+   var CHANGELOG_URL = "https://github.com/hsolgaard/zha-bindings-manager/blob/main/CHANGELOG.md";
+   var DEFAULT_BINDABLE_OUT_CLUSTERS = [5, 6, 8, 258, 768];
+   var MEMBERSHIP_EDGE_COLOR = "#8e24aa";
+-- 
+2.43.0
+
