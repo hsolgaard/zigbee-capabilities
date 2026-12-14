@@ -163,3 +163,13 @@ test("a binding statement marked 'any' is confirmed by direct or group binding",
   assert.equal(statementStatus(s, { index, behaviour: { "acme/one": { group_binding: { by_firmware: { "2.0": { works: 1 } } } } } }).status, "confirmed");
   assert.equal(statementStatus(s, { index, behaviour: { "acme/one": { direct_binding: { by_firmware: { "2.0": { works: 1 } } } } } }).status, "confirmed");
 });
+
+test("the maker's latest update is shown, newest last in the file", async () => {
+  const { latestUpdateHtml } = await import("../../docs/uat/maker-extras.js");
+  const esc = (x) => String(x);
+  assert.equal(latestUpdateHtml({}, esc), "");
+  const html = latestUpdateHtml({ updates: [{ date: "2026-12-03", text: "old" }, { date: "2026-12-10", text: "By the end of December.", url: "https://example.com" }] }, esc);
+  assert.match(html, /10 Dec 2026/);
+  assert.match(html, /By the end of December\./);
+  assert.doesNotMatch(html, /old/);
+});

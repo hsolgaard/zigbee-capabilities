@@ -148,6 +148,14 @@ export function statementStatus(st, { index = [], answers = {}, behaviour = {}, 
   return { status: confirmed ? "confirmed" : "new", firmware: [...newer.keys()] };
 }
 
+/** The maker's latest progress update on a statement, as HTML, or "". */
+export function latestUpdateHtml(st, esc) {
+  const u = (st.updates || []).slice(-1)[0];
+  if (!u) return "";
+  const when = Number.isNaN(Date.parse(u.date)) ? "" : new Date(u.date).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+  return `<p><span class="muted">Latest from the maker${when ? `, ${esc(when)}` : ""}:</span> ${esc(u.text)}${u.url ? ` <a href="${esc(u.url)}" target="_blank" rel="noopener">Source ↗</a>` : ""}</p>`;
+}
+
 /** Statements about any of these devices, with their status. */
 export function statementsFor(doc, keys, data) {
   return ((doc && doc.statements) || [])

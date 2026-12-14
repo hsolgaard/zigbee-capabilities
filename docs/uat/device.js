@@ -2,7 +2,7 @@
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
 import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=uat25";
-import { statementsFor, STATEMENT_TEXT } from "./maker-extras.js?v=uat25";
+import { statementsFor, STATEMENT_TEXT, latestUpdateHtml } from "./maker-extras.js?v=uat25";
 import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat25";
 import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat25";
 import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat25";
@@ -514,6 +514,7 @@ async function init() {
             <div><span class="chip ${st.status === "confirmed" ? "chip-good" : st.status === "new" ? "chip-warn" : "chip-part"}">${esc(STATEMENT_TEXT[st.status])}</span></div>
             <p><span class="muted">Finding:</span> ${esc(st.finding)}</p>
             <p><span class="muted">What the maker said:</span> ${esc(st.said)} <a href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.where)} ↗</a></p>
+            ${latestUpdateHtml(st, esc)}
             ${st.status === "new" ? `<p class="st-prompt"><strong>New firmware seen (${esc(st.firmware.map(readFw).join(", "))}).</strong> ${esc(st.verify)} <a href="contribute.html#experience">Help check it</a>.</p>` : st.status === "confirmed" ? `<p class="st-prompt">Owners on firmware ${esc(st.firmware.map(readFw).join(", "))} report the change.</p>` : `<p class="small muted">Not treated as a fix until owners on new firmware confirm it.</p>`}
           </li>`
         )

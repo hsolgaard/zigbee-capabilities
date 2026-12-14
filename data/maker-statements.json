@@ -1,5 +1,5 @@
 {
- "about": "Public statements by manufacturers about changes to their devices, each linked to where it was said. The site shows them on the maker and device pages, works out from the data when new firmware has been seen, and when owners have confirmed the change. A statement is never treated as a fix until owners confirm it. Add one only with a public, attributable source.",
+ "about": "Public statements by manufacturers about changes to their devices, each linked to where it was said. The site shows them on the maker and device pages, works out from the data when new firmware has been seen, and when owners have confirmed the change. A statement is never treated as a fix until owners confirm it. Add one only with a public, attributable source. Later progress from the maker goes in updates[], newest last.",
  "statements": [
   {
    "id": "sonoff-snzb-01m-toggle",
@@ -19,7 +19,14 @@
    "confirmed_by": {
     "answer": "press_sends",
     "value": "toggle"
-   }
+   },
+   "updates": [
+    {
+     "date": "2026-12-10",
+     "text": "SONOFF expects to finish testing and release the firmware by the end of December, then submit it to ZHA and Zigbee2MQTT as an OTA update.",
+     "url": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20278771"
+    }
+   ]
   },
   {
    "id": "sonoff-snzb-01p-binding",
@@ -39,7 +46,14 @@
    "confirmed_by": {
     "binding": "any",
     "result": "works"
-   }
+   },
+   "updates": [
+    {
+     "date": "2026-12-10",
+     "text": "SONOFF expects to finish testing and release the firmware by the end of December, then submit it to ZHA and Zigbee2MQTT as an OTA update.",
+     "url": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20278771"
+    }
+   ]
   }
  ]
 }

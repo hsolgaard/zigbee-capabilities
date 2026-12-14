@@ -7,7 +7,7 @@ import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=
 import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat25";
 import { makeCtx } from "./capabilities.js?v=uat25";
 import { buildFindings, isFinding } from "./findings.js?v=uat25";
-import { makerPairs, helpConfirm, recentActivity, statementsFor, STATEMENT_TEXT, makerDiscussions, KIND_TEXT } from "./maker-extras.js?v=uat25";
+import { makerPairs, helpConfirm, recentActivity, statementsFor, STATEMENT_TEXT, latestUpdateHtml, makerDiscussions, KIND_TEXT } from "./maker-extras.js?v=uat25";
 import { KIND_CHIP, pairUrl } from "./works-together-data.js?v=uat25";
 import { fileVersionInt, formatName } from "./firmware-updates.js?v=uat25";
 import { fetchDiscussions, threadHtml, cycleText } from "./discussions-data.js?v=uat25";
@@ -242,6 +242,7 @@ function statementLi(st, { withDevice = true } = {}) {
     <div>${devs ? `${devs}: ` : ""}<span class="chip ${st.status === "confirmed" ? "chip-good" : st.status === "new" ? "chip-warn" : "chip-part"}">${esc(STATEMENT_TEXT[st.status])}</span></div>
     <p><span class="muted">Finding:</span> ${esc(st.finding)}</p>
     <p><span class="muted">What the maker said:</span> ${esc(st.said)} <a href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.where)} ↗</a></p>
+            ${latestUpdateHtml(st, esc)}
     ${prompt}
   </li>`;
 }
