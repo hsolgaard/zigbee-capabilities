@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T06:56:44.139Z",
+  "generated_at": "2026-12-14T14:54:43.670Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -2227,6 +2227,54 @@
       ]
     },
     {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0000",
+      "seen_on": [
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "Plug 01",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0001",
+      "seen_on": [
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "Plug 01",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0002",
+      "seen_on": [
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "Plug 01",
+          "count": 1
+        }
+      ]
+    },
+    {
       "cluster_id_hex": "0xfc11",
       "id_hex": "0x4004",
       "seen_on": [
@@ -3058,39 +3106,6 @@
         {
           "manufacturer": "LUMI",
           "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0000",
-      "seen_on": [
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0001",
-      "seen_on": [
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0002",
-      "seen_on": [
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
           "count": 1
         }
       ]
