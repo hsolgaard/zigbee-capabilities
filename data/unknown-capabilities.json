@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:42:33.829Z",
+  "generated_at": "2026-12-14T22:43:20.396Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -407,6 +407,11 @@
         {
           "manufacturer": "Philips",
           "model": "LWV001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LTO004",
           "count": 1
         }
       ]
