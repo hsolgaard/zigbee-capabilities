@@ -133382,7 +133382,11 @@
   {
     "manufacturer_slug": "zbeacon",
     "model_slug": "th01",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Zbeacon",
+      "checked_model": "TH01"
+    },
     "endpoint": 1,
     "firmware": "0122052017",
     "scan_count": 1,
