@@ -1,0 +1,699 @@
+{
+  "kind": "network_report",
+  "schema": 2,
+  "installation_id": "bc1bc93767f1998a",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "Nabu Casa",
+      "model": "Home Assistant Connect ZBT-2",
+      "firmware": "7.5.1.0 build 0 (20260224005837)"
+    },
+    "card_version": "1.19.0",
+    "integration_version": "1.19.0"
+  },
+  "card_version": "1.19.0",
+  "period": {
+    "days": 30.4
+  },
+  "system": "zha",
+  "coordinator": {
+    "manufacturer": "Nabu Casa",
+    "model": "Home Assistant Connect ZBT-2",
+    "firmware": "7.5.1.0 build 0 (20260224005837)"
+  },
+  "network": {
+    "devices": 59,
+    "routers": 39,
+    "end_devices": 19
+  },
+  "devices": [
+    {
+      "id": "d1",
+      "manufacturer": "Nabu Casa",
+      "model": "Home Assistant Connect ZBT-2",
+      "firmware": "",
+      "power": "mains",
+      "role": "coordinator",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d2",
+      "manufacturer": "eWeLink",
+      "model": "DS01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d3",
+      "manufacturer": "eWeLink",
+      "model": "DS01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d4",
+      "manufacturer": "eWeLink",
+      "model": "DS01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d5",
+      "manufacturer": "frient A/S",
+      "model": "EMIZB-141",
+      "firmware": "0x00030102",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 2,
+      "changes": [
+        {
+          "after_hours": 109.6,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 464.7,
+          "seen": "snapshot"
+        }
+      ]
+    },
+    {
+      "id": "d6",
+      "manufacturer": "LUMI",
+      "model": "lumi.curtain.acn002",
+      "firmware": "0x00000f20",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d7",
+      "manufacturer": "LUMI",
+      "model": "lumi.curtain.acn002",
+      "firmware": "0x00000f20",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d8",
+      "manufacturer": "LUMI",
+      "model": "lumi.curtain.acn002",
+      "firmware": "0x00000f20",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d9",
+      "manufacturer": "eWeLink",
+      "model": "MS01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d10",
+      "manufacturer": "Aqara",
+      "model": "Presence Sensor FP300",
+      "firmware": "0x0000412a",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 2,
+      "changes": [
+        {
+          "after_hours": 590.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 616.1,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d11",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "SML003",
+      "firmware": "0x02005501",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d12",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "SML003",
+      "firmware": "0x02005501",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 5,
+      "changes": [
+        {
+          "after_hours": 163.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 163.4,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 163.8,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 167,
+          "seen": "snapshot"
+        },
+        {
+          "after_hours": 183,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d13",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "SML003",
+      "firmware": "0x02005501",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 183,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d14",
+      "manufacturer": "eWeLink",
+      "model": "TH01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d15",
+      "manufacturer": "eWeLink",
+      "model": "TH01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d16",
+      "manufacturer": "eWeLink",
+      "model": "TH01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d17",
+      "manufacturer": "eWeLink",
+      "model": "TH01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d18",
+      "manufacturer": "eWeLink",
+      "model": "TH01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 2,
+      "changes": [
+        {
+          "after_hours": 0.7,
+          "seen": "joined"
+        },
+        {
+          "after_hours": 12.4,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d19",
+      "manufacturer": "eWeLink",
+      "model": "TH01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 183.1,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d20",
+      "manufacturer": "eWeLink",
+      "model": "TH01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 183.1,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d21",
+      "manufacturer": "innr",
+      "model": "FL 142 C",
+      "firmware": "0x30022162",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 160.2,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d22",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-C-008P",
+      "firmware": "0x30013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d23",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-C-008P",
+      "firmware": "0x31013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d24",
+      "manufacturer": "GLEDOPTO",
+      "model": "GL-C-008P",
+      "firmware": "0x31013001",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d25",
+      "manufacturer": "innr",
+      "model": "RS 232 C",
+      "firmware": "0x22151511",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d26",
+      "manufacturer": "innr",
+      "model": "RS 232 C",
+      "firmware": "0x22151511",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d27",
+      "manufacturer": "innr",
+      "model": "RS 242 C",
+      "firmware": "0x19363685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d28",
+      "manufacturer": "innr",
+      "model": "RS 242 C",
+      "firmware": "0x19363685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d29",
+      "manufacturer": "innr",
+      "model": "RS 242 C",
+      "firmware": "0x19363685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d30",
+      "manufacturer": "innr",
+      "model": "RS 242 C",
+      "firmware": "0x19363685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d31",
+      "manufacturer": "innr",
+      "model": "SP 242",
+      "firmware": "0x19433685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d32",
+      "manufacturer": "innr",
+      "model": "SP 242",
+      "firmware": "0x19433685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d33",
+      "manufacturer": "innr",
+      "model": "SP 242",
+      "firmware": "0x19433685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d34",
+      "manufacturer": "innr",
+      "model": "SP 242",
+      "firmware": "0x19443685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d35",
+      "manufacturer": "innr",
+      "model": "SP 242",
+      "firmware": "0x19443685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d36",
+      "manufacturer": "innr",
+      "model": "SP 242",
+      "firmware": "0x19443685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d37",
+      "manufacturer": "innr",
+      "model": "SP 242",
+      "firmware": "0x19433685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d38",
+      "manufacturer": "innr",
+      "model": "SP 242",
+      "firmware": "0x19433685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d39",
+      "manufacturer": "innr",
+      "model": "SP 242",
+      "firmware": "0x19443685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d40",
+      "manufacturer": "innr",
+      "model": "SP 242",
+      "firmware": "0x19433685",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d41",
+      "manufacturer": "_TZ3000_1h2x4akh",
+      "model": "TS011F",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d42",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d43",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d44",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d45",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d46",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d47",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d48",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d49",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d50",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d51",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d52",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d53",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d54",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d55",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d56",
+      "manufacturer": "_TZ3210_rcggc0ys",
+      "model": "TS0505B",
+      "firmware": "0x00000064",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d57",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "firmware": "0x00001101",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d58",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "firmware": "0x00001101",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d59",
+      "manufacturer": "SONOFF",
+      "model": "ZBMINIR2",
+      "firmware": "0x00001101",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    }
+  ],
+  "pairs": [],
+  "misses": [],
+  "provenance": {
+    "source_issue": 986,
+    "submitted_at": "2026-12-14T11:07:13Z"
+  }
+}
