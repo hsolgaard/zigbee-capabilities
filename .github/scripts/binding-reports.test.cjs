@@ -236,3 +236,9 @@ test("pairs and summaries count a model reported under another name as one devic
     br.setAliases({});
   }
 });
+
+test("home tags are a short one-way hash of the installation ID", () => {
+  const { homeTag } = require("./binding-reports.cjs");
+  assert.equal(homeTag("0123456789abcdef"), require("crypto").createHash("sha256").update("0123456789abcdef").digest("hex").slice(0, 12));
+  assert.match(homeTag("x"), /^[0-9a-f]{12}$/);
+});

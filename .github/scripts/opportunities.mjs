@@ -142,7 +142,7 @@ export function firmwareSeen(key, { index = [], behaviour = {}, answers = {}, pa
 export function promiseEvidence(promise, keys, candidates, data, maker, rules) {
   const c = promise.confirmed_by || {};
   const isCand = (fw) => candidates.has(fwName(maker, fw, rules));
-  const ev = { positive: 0, negative: 0, homes: 0, reports: 0, origin: null, firmware: new Set() };
+  const ev = { positive: 0, negative: 0, homes: 0, reports: 0, origin: null, firmware: new Set(), home_tags: new Set() };
   for (const key of keys) {
     if (c.answer) {
       for (const [fw, f] of Object.entries((data.answers[key] || {}).by_firmware || {})) {
@@ -176,6 +176,7 @@ export function promiseEvidence(promise, keys, candidates, data, maker, rules) {
           // up across pairs (one home can test several), so this is the
           // most any one pair has: "at least".
           if (w.yes) ev.homes = Math.max(ev.homes, v.homes || 0);
+          (v.home_tags || []).forEach((t) => ev.home_tags.add(t));
         }
       }
       ev.origin = "community_tested";
@@ -195,6 +196,7 @@ export function promiseEvidence(promise, keys, candidates, data, maker, rules) {
     }
   }
   ev.firmware = [...ev.firmware].sort();
+  ev.home_tags = [...ev.home_tags].sort();
   return ev;
 }
 
@@ -279,7 +281,7 @@ export function pairOpportunities(pairs, nameOf = (d) => d.model) {
       mode: p.mode,
       clusters: p.clusters || [],
       origin: "automatic",
-      evidence: { reports: p.reports || 0, homes: p.homes || 0, accepted: p.accepted || 0, refused: p.refused || 0, works: w, seen: p.seen || null, last_reported: p.last_reported || null },
+      evidence: { reports: p.reports || 0, homes: p.homes || 0, home_tags: p.home_tags || [], accepted: p.accepted || 0, refused: p.refused || 0, works: w, seen: p.seen || null, last_reported: p.last_reported || null },
       needs: { devices: [p.source.key, p.target.key], mode: p.mode, clusters: p.clusters || [] },
       links: { pair: `pair.html?source=${encodeURIComponent(p.source.key)}&target=${encodeURIComponent(p.target.key)}` },
     };

@@ -33,6 +33,14 @@
 
 const { cleanContext, realFirmware } = require("./context.cjs");
 const { firmwareName } = require("./firmware-names.cjs");
+const crypto = require("crypto");
+
+// A short one-way tag for an installation (first 12 hex of SHA-256 of its
+// ID), so a card can tell "my home already counts here" without the
+// database listing installation IDs next to devices. The card computes the
+// same tag from its own ID, locally.
+const homeTag = (id) => crypto.createHash("sha256").update(String(id)).digest("hex").slice(0, 12);
+const tagsOf = (set) => [...set].map(homeTag).sort();
 
 const str = (v, n = 80) => (typeof v === "string" ? v.trim().slice(0, n) : "");
 const int = (v, max = 1e6) => (Number.isInteger(v) && v >= 0 && v <= max ? v : null);
@@ -385,7 +393,11 @@ function pairs(events, { pairsByKey = {} } = {}) {
       for (const q of Object.values(end.by_quirk)) finishCounted(q);
       for (const st of Object.values(end.by_setting)) for (const v of Object.values(st.values)) finishCounted(v);
     }
-    for (const f of Object.values(p.by_firmware)) finishCounted(f);
+    for (const f of Object.values(p.by_firmware)) {
+      f.home_tags = tagsOf(f._homes);
+      finishCounted(f);
+    }
+    p.home_tags = tagsOf(p._homes);
     p.homes = p._homes.size;
     p.clusters = [...p._cl].sort();
     delete p._homes;
@@ -397,4 +409,5 @@ function pairs(events, { pairsByKey = {} } = {}) {
   return { pairs: list };
 }
 
-module.exports = { validate, eventsFromReport, eventFromBehaviourReport, latestPerReport, summarise, pairs, slugify, setAliases, canonicalKey };
+module.exports = {
+  homeTag, validate, eventsFromReport, eventFromBehaviourReport, latestPerReport, summarise, pairs, slugify, setAliases, canonicalKey };

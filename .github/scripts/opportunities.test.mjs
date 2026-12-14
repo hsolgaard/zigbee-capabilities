@@ -124,3 +124,8 @@ test("buildAll groups by brand and writes a feed", () => {
   assert.match(feed, /<feed xmlns="http:\/\/www.w3.org\/2005\/Atom">/);
   assert.match(feed, /Help wanted: Q\?/);
 });
+
+test("pair requests carry the contributing homes' tags, so a card can skip its own", () => {
+  const P = { mode: "direct", source: { key: "a/s", model: "S" }, target: { key: "b/t", model: "T" }, works: { yes: 1, no: 0, some: 0 }, homes: 1, reports: 1, home_tags: ["abc123def456"] };
+  assert.deepEqual(pairOpportunities([P])[0].evidence.home_tags, ["abc123def456"]);
+});
