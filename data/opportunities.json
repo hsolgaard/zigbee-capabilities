@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-14T23:23:34.991Z",
+ "generated_at": "2026-12-14T23:47:19.227Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -140,7 +140,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "19eafee7af9a"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -220,7 +222,9 @@
    "evidence": {
     "reports": 14,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 14,
     "refused": 0,
     "works": {
@@ -298,7 +302,9 @@
    "evidence": {
     "reports": 12,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 12,
     "refused": 0,
     "works": {
@@ -376,7 +382,9 @@
    "evidence": {
     "reports": 6,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 6,
     "refused": 0,
     "works": {
@@ -455,7 +463,9 @@
    "evidence": {
     "reports": 6,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 6,
     "refused": 0,
     "works": {
@@ -534,7 +544,9 @@
    "evidence": {
     "reports": 6,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "04f8c1f3b570"
+    ],
     "accepted": 6,
     "refused": 0,
     "works": {
@@ -613,7 +625,9 @@
    "evidence": {
     "reports": 5,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "6781009c9f3d"
+    ],
     "accepted": 5,
     "refused": 0,
     "works": {
@@ -691,7 +705,9 @@
    "evidence": {
     "reports": 5,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 5,
     "refused": 0,
     "works": {
@@ -770,7 +786,9 @@
    "evidence": {
     "reports": 5,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "04f8c1f3b570"
+    ],
     "accepted": 5,
     "refused": 0,
     "works": {
@@ -849,7 +867,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -928,7 +948,9 @@
    "evidence": {
     "reports": 4,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 4,
     "refused": 0,
     "works": {
@@ -1007,7 +1029,9 @@
    "evidence": {
     "reports": 4,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 4,
     "refused": 0,
     "works": {
@@ -1086,7 +1110,9 @@
    "evidence": {
     "reports": 4,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 4,
     "refused": 0,
     "works": {
@@ -1164,7 +1190,9 @@
    "evidence": {
     "reports": 3,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 3,
     "refused": 0,
     "works": {
@@ -1243,7 +1271,9 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "6781009c9f3d"
+    ],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1322,7 +1352,9 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "6781009c9f3d"
+    ],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1401,7 +1433,9 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "b396d3d4e424"
+    ],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1481,7 +1515,9 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "b396d3d4e424"
+    ],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1561,7 +1597,9 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "9b43a0ec00e6"
+    ],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1640,7 +1678,9 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1718,7 +1758,9 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1796,7 +1838,9 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1874,7 +1918,9 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1953,7 +1999,9 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "04f8c1f3b570"
+    ],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -2033,7 +2081,9 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "04f8c1f3b570"
+    ],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -2112,7 +2162,9 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -2191,7 +2243,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "6781009c9f3d"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2271,7 +2325,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "6781009c9f3d"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2350,7 +2406,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "4a2df4643c7e"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2429,7 +2487,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "6781009c9f3d"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2509,7 +2569,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "b396d3d4e424"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2589,7 +2651,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "b396d3d4e424"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2669,7 +2733,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "b396d3d4e424"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2750,7 +2816,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "b396d3d4e424"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2830,7 +2898,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "4a2df4643c7e"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2908,7 +2978,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2986,7 +3058,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3064,7 +3138,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3143,7 +3219,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3221,7 +3299,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "bef29b8943c4"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3300,7 +3380,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "e73ff20fc914"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3379,7 +3461,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "43c429b3f074"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3459,7 +3543,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "43c429b3f074"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3515,9 +3601,9 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-group-philips-rwl021--philips-lct024",
+   "id": "pair-group-philips-rwl020--philips-lct024",
    "source": {
-    "key": "philips/rwl021",
+    "key": "philips/rwl020",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -3527,7 +3613,7 @@
     "model": "LCT024"
    },
    "devices": [
-    "philips/rwl021",
+    "philips/rwl020",
     "philips/lct024"
    ],
    "mode": "group",
@@ -3539,7 +3625,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "74acfd51319e"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3557,7 +3645,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl021",
+     "philips/rwl020",
      "philips/lct024"
     ],
     "mode": "group",
@@ -3567,7 +3655,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Flct024"
+    "pair": "pair.html?source=philips%2Frwl020&target=philips%2Flct024"
    },
    "category": "confirm",
    "priority": 51,
@@ -3592,12 +3680,12 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T23:23:04.489Z"
+   "first_seen": "2026-12-14T23:47:19.227Z"
   },
   {
-   "id": "pair-group-philips-rwl021--signify-netherlands-b-v-lca003",
+   "id": "pair-group-philips-rwl020--signify-netherlands-b-v-lca003",
    "source": {
-    "key": "philips/rwl021",
+    "key": "philips/rwl020",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -3607,7 +3695,7 @@
     "model": "LCA003"
    },
    "devices": [
-    "philips/rwl021",
+    "philips/rwl020",
     "signify-netherlands-b-v/lca003"
    ],
    "mode": "group",
@@ -3619,7 +3707,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "74acfd51319e"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3637,7 +3727,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl021",
+     "philips/rwl020",
      "signify-netherlands-b-v/lca003"
     ],
     "mode": "group",
@@ -3647,7 +3737,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl021&target=signify-netherlands-b-v%2Flca003"
+    "pair": "pair.html?source=philips%2Frwl020&target=signify-netherlands-b-v%2Flca003"
    },
    "category": "confirm",
    "priority": 51,
@@ -3672,7 +3762,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T23:23:04.489Z"
+   "first_seen": "2026-12-14T23:47:19.227Z"
   },
   {
    "id": "pair-group-sonoff-zbm5-3c-80-86--sonoff-zbm5-3c-80-86",
@@ -3698,7 +3788,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "60d7815a6784"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3776,7 +3868,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "e73ff20fc914"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3854,7 +3948,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "e73ff20fc914"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3932,7 +4028,9 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
-    "home_tags": [],
+    "home_tags": [
+     "e73ff20fc914"
+    ],
     "accepted": 1,
     "refused": 0,
     "works": {
