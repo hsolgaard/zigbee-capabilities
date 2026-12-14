@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:41:58.183Z",
+  "generated_at": "2026-12-14T22:42:33.829Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -437,6 +437,21 @@
       ]
     },
     {
+      "id_hex": "0xfcc0",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
       "id_hex": "0xfc08",
       "seen_on": [
         {
@@ -462,11 +477,41 @@
       ]
     },
     {
-      "id_hex": "0xfcc0",
+      "id_hex": "0xfc0f",
       "seen_on": [
         {
           "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xfcc1",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xfcc2",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xfcc3",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
           "count": 1
         }
       ]
@@ -666,6 +711,339 @@
           "count": 1
         },
         {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0006",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0007",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00f3",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00f6",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00fa",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00fc",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00fe",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00ff",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
           "manufacturer": "LUMI",
           "model": "lumi.plug.maeu01",
           "count": 1
@@ -710,7 +1088,7 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0006",
+      "id_hex": "0x0002",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -733,8 +1111,44 @@
           "count": 1
         },
         {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
           "manufacturer": "LUMI",
           "model": "lumi.plug.maeu01",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x000c",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
           "count": 1
         },
         {
@@ -746,7 +1160,7 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0007",
+      "id_hex": "0x00ee",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -769,8 +1183,8 @@
           "count": 1
         },
         {
-          "manufacturer": "LUMI",
-          "model": "lumi.plug.maeu01",
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
           "count": 1
         },
         {
@@ -782,7 +1196,7 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00f3",
+      "id_hex": "0x0700",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -805,8 +1219,8 @@
           "count": 1
         },
         {
-          "manufacturer": "LUMI",
-          "model": "lumi.plug.maeu01",
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
           "count": 1
         },
         {
@@ -818,7 +1232,7 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00f6",
+      "id_hex": "0x0701",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -841,152 +1255,8 @@
           "count": 1
         },
         {
-          "manufacturer": "LUMI",
-          "model": "lumi.plug.maeu01",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00fa",
-      "seen_on": [
-        {
           "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.plug.maeu01",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00fc",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.plug.maeu01",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00fe",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.plug.maeu01",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00ff",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.plug.maeu01",
+          "model": "lumi.models.4447_6219",
           "count": 1
         },
         {
@@ -1019,7 +1289,7 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0002",
+      "id_hex": "0x0001",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -1042,8 +1312,39 @@
           "count": 1
         },
         {
-          "manufacturer": "LUMI",
-          "model": "lumi.plug.maeu01",
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0005",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
           "count": 1
         }
       ]
@@ -1081,37 +1382,6 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x000c",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
       "id_hex": "0x000e",
       "seen_on": [
         {
@@ -1143,7 +1413,7 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00ee",
+      "id_hex": "0x0012",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -1166,8 +1436,225 @@
           "count": 1
         },
         {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0080",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
           "manufacturer": "LUMI",
           "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0081",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00da",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00dd",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00de",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00e6",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00e8",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
           "count": 1
         }
       ]
@@ -1205,7 +1692,7 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0700",
+      "id_hex": "0x00f7",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -1228,15 +1715,15 @@
           "count": 1
         },
         {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
           "count": 1
         }
       ]
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0701",
+      "id_hex": "0x0524",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -1256,6 +1743,161 @@
         {
           "manufacturer": "Aqara",
           "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0525",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0800",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0801",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0802",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0xfff2",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
           "count": 1
         },
         {
@@ -1360,58 +2002,6 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0001",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0005",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
       "id_hex": "0x0009",
       "seen_on": [
         {
@@ -1439,32 +2029,6 @@
     {
       "cluster_id_hex": "0xfcc0",
       "id_hex": "0x000b",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0012",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -1542,7 +2106,7 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0080",
+      "id_hex": "0x0016",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -1560,15 +2124,15 @@
           "count": 1
         },
         {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
           "count": 1
         }
       ]
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0081",
+      "id_hex": "0x00df",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -1586,15 +2150,15 @@
           "count": 1
         },
         {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
           "count": 1
         }
       ]
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00da",
+      "id_hex": "0x00e5",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -1612,294 +2176,8 @@
           "count": 1
         },
         {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00dd",
-      "seen_on": [
-        {
           "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00de",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00e6",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00e8",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00f7",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0524",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0525",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0800",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0801",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0802",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0xfff2",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
+          "model": "lumi.models.4447_6219",
           "count": 1
         }
       ]
@@ -2021,69 +2299,6 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0016",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00df",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00e5",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
       "id_hex": "0x0527",
       "seen_on": [
         {
@@ -2099,6 +2314,69 @@
         {
           "manufacturer": "Aqara",
           "model": "lumi.light.agl003",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0000",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "Plug 01",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0001",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "Plug 01",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0002",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "Plug 01",
           "count": 1
         }
       ]
@@ -2183,6 +2461,86 @@
       ]
     },
     {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0003",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0004",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0005",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0006",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0007",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        }
+      ]
+    },
+    {
       "cluster_id_hex": "0xfc31",
       "id_hex": "0x0104",
       "seen_on": [
@@ -2237,54 +2595,6 @@
         {
           "manufacturer": "LUMI",
           "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0000",
-      "seen_on": [
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
-          "count": 1
-        },
-        {
-          "manufacturer": "OSRAM",
-          "model": "Plug 01",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0001",
-      "seen_on": [
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
-          "count": 1
-        },
-        {
-          "manufacturer": "OSRAM",
-          "model": "Plug 01",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0002",
-      "seen_on": [
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
-          "count": 1
-        },
-        {
-          "manufacturer": "OSRAM",
-          "model": "Plug 01",
           "count": 1
         }
       ]
@@ -2648,6 +2958,325 @@
         {
           "manufacturer": "Aqara",
           "model": "lumi.light.agl003",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0008",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0009",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x000a",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x000b",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x000c",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x000d",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0010",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x001c",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x001d",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0020",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0xfffc",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0017",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0020",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00a0",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc1",
+      "id_hex": "0x0000",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc1",
+      "id_hex": "0x0001",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc1",
+      "id_hex": "0x0002",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc1",
+      "id_hex": "0x0003",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc1",
+      "id_hex": "0x0004",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc1",
+      "id_hex": "0x0005",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc1",
+      "id_hex": "0x0006",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc2",
+      "id_hex": "0x0000",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc2",
+      "id_hex": "0x0001",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc3",
+      "id_hex": "0x0000",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc3",
+      "id_hex": "0x0001",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc3",
+      "id_hex": "0x0002",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc3",
+      "id_hex": "0x0003",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc3",
+      "id_hex": "0x0004",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc3",
+      "id_hex": "0xfffa",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
           "count": 1
         }
       ]
@@ -3121,61 +3750,6 @@
         {
           "manufacturer": "LUMI",
           "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0003",
-      "seen_on": [
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0004",
-      "seen_on": [
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0005",
-      "seen_on": [
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0006",
-      "seen_on": [
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0007",
-      "seen_on": [
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
           "count": 1
         }
       ]
