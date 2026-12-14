@@ -3,12 +3,12 @@
   <title>Gledopto: Zigbee Capabilities Database</title>
   <id>https://zigbee.solgaard.uk/feeds/gledopto</id>
   <link href="https://zigbee.solgaard.uk/manufacturers.html?m=Gledopto"/>
-  <updated>2026-12-14T18:40:00.644Z</updated>
+  <updated>2026-12-14T23:11:53.697Z</updated>
   <entry>
     <title>Help wanted: Why does SNZB-01M → GL-C-008P (direct binding) only partly work?</title>
     <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-snzb-01m--gledopto-gl-c-008p</id>
     <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-snzb-01m--gledopto-gl-c-008p"/>
-    <updated>2026-12-14T18:40:00.644Z</updated>
+    <updated>2026-12-14T23:11:53.697Z</updated>
     <summary>Partly working usually means some presses or functions get through and others don't. Knowing which, and on what firmware, tells buyers what to expect.</summary>
   </entry>
 </feed>

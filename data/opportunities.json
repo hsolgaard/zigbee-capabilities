@@ -1,10 +1,6 @@
 {
  "version": 1,
-<<<<<<< HEAD
- "generated_at": "2026-12-14T22:51:35.069Z",
-=======
- "generated_at": "2026-12-14T18:40:00.644Z",
->>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
+ "generated_at": "2026-12-14T23:11:53.697Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -197,7 +193,7 @@
     "positive": 0,
     "negative": 1
    },
-   "first_seen": "2026-12-14T18:40:00.644Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminir2",
@@ -274,7 +270,7 @@
     "positive": 14,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-snzb-01m--sonoff-zbminir2",
@@ -351,7 +347,7 @@
     "positive": 12,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-rodret-wireless-dimmer--sonoff-zbminir2",
@@ -429,7 +425,7 @@
     "positive": 6,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-group-inovelli-vzm31-sn--inovelli-vzm31-sn",
@@ -508,7 +504,7 @@
     "positive": 6,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-control-outlet",
@@ -585,7 +581,7 @@
     "positive": 5,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-2c-80-86--sonoff-zbm5-2c-80-86",
@@ -662,7 +658,7 @@
     "positive": 5,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-group-inovelli-vzm32-sn--inovelli-vzm32-sn",
@@ -741,7 +737,7 @@
     "positive": 5,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-group-sonoff-zbm5-2c-80-86--repenic-ltd-rs-r03azg",
@@ -819,7 +815,7 @@
     "positive": 0,
     "negative": 1
    },
-   "first_seen": "2026-12-14T18:40:00.644Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-snzb-01m--sonoff-mini-zb2gs",
@@ -896,7 +892,7 @@
     "positive": 4,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-snzb-01m--sonoff-mini-zbdim",
@@ -975,7 +971,7 @@
     "positive": 4,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-2c-80-86--sonoff-mini-zbdim",
@@ -1052,7 +1048,7 @@
     "positive": 4,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-3c-80-86--sonoff-mini-zb2gs-l",
@@ -1129,7 +1125,7 @@
     "positive": 2,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbminir2",
@@ -1206,7 +1202,7 @@
     "positive": 3,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-bulb-e14-ws-globe-470lm",
@@ -1285,7 +1281,7 @@
     "positive": 2,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tretakt-smart-plug",
@@ -1362,7 +1358,7 @@
     "positive": 2,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-tradfri-remote-control--ikea-of-sweden-tradfri-bulb-e27-ws-opal-1000lm",
@@ -1441,7 +1437,7 @@
     "positive": 2,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-tradfri-remote-control--ikea-of-sweden-tradfri-bulb-e27-ws-opal-980lm",
@@ -1520,7 +1516,7 @@
     "positive": 2,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-jasco-products-45857--jasco-products-45857",
@@ -1599,7 +1595,7 @@
     "positive": 2,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-mini-zb2gs",
@@ -1676,7 +1672,7 @@
     "positive": 2,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbminil2",
@@ -1753,7 +1749,7 @@
     "positive": 2,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbm5-2c-80-86",
@@ -1830,7 +1826,7 @@
     "positive": 2,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminil2",
@@ -1907,7 +1903,7 @@
     "positive": 2,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-group-inovelli-vzm31-sn--inovelli-vzm32-sn",
@@ -1986,7 +1982,7 @@
     "positive": 2,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-group-inovelli-vzm32-sn--inovelli-vzm31-sn",
@@ -2065,7 +2061,7 @@
     "positive": 2,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-10w",
@@ -2144,7 +2140,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-30w",
@@ -2223,7 +2219,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-rodret-wireless-dimmer--ikea-of-sweden-tretakt-smart-plug",
@@ -2300,7 +2296,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-driver-10w",
@@ -2379,7 +2375,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-tradfri-remote-control--ikea-of-sweden-tradfri-bulb-e14-ws-opal-400lm",
@@ -2458,7 +2454,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-tradfri-remote-control--ikea-of-sweden-tradfri-bulb-gu10-ws-400lm",
@@ -2537,7 +2533,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-tradfri-remote-control--ledvance-p40-tw-value",
@@ -2617,7 +2613,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-tradfri-remote-control--nordtronic-a-s-boxdimz-98425031",
@@ -2697,7 +2693,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-vallhorn-wireless-motion-sensor--ikea-of-sweden-jetstrom-40100",
@@ -2774,7 +2770,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-s60zbtpg",
@@ -2851,7 +2847,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbm5-2c-80-86",
@@ -2928,7 +2924,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-2c-80-86--repenic-ltd-rs-r03azg",
@@ -3006,7 +3002,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbm5-3c-80-86",
@@ -3083,7 +3079,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbminir2--osram-surface-light-w-c-lightify",
@@ -3161,7 +3157,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-third-reality-inc-3rsb22bz--third-reality-inc-3rss009z",
@@ -3238,7 +3234,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-group-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-bulb-e26-cws-800lm",
@@ -3317,7 +3313,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-group-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-bulb-e26-cws-globe-800lm",
@@ -3396,18 +3392,12 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-<<<<<<< HEAD
    "id": "pair-group-philips-rwl020--philips-lct024",
    "source": {
     "key": "philips/rwl020",
-=======
-   "id": "pair-group-philips-rwl021--philips-lct024",
-   "source": {
-    "key": "philips/rwl021",
->>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -3417,11 +3407,7 @@
     "model": "LCT024"
    },
    "devices": [
-<<<<<<< HEAD
     "philips/rwl020",
-=======
-    "philips/rwl021",
->>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
     "philips/lct024"
    ],
    "mode": "group",
@@ -3450,11 +3436,7 @@
    },
    "needs": {
     "devices": [
-<<<<<<< HEAD
      "philips/rwl020",
-=======
-     "philips/rwl021",
->>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
      "philips/lct024"
     ],
     "mode": "group",
@@ -3464,11 +3446,7 @@
     ]
    },
    "links": {
-<<<<<<< HEAD
     "pair": "pair.html?source=philips%2Frwl020&target=philips%2Flct024"
-=======
-    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Flct024"
->>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
    },
    "category": "confirm",
    "priority": 51,
@@ -3493,21 +3471,12 @@
     "positive": 1,
     "negative": 0
    },
-<<<<<<< HEAD
-   "first_seen": "2026-12-14T22:51:35.069Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-group-philips-rwl020--signify-netherlands-b-v-lca003",
    "source": {
     "key": "philips/rwl020",
-=======
-   "first_seen": "2026-12-14T18:30:41.823Z"
-  },
-  {
-   "id": "pair-group-philips-rwl021--signify-netherlands-b-v-lca003",
-   "source": {
-    "key": "philips/rwl021",
->>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -3517,11 +3486,7 @@
     "model": "LCA003"
    },
    "devices": [
-<<<<<<< HEAD
     "philips/rwl020",
-=======
-    "philips/rwl021",
->>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
     "signify-netherlands-b-v/lca003"
    ],
    "mode": "group",
@@ -3550,11 +3515,7 @@
    },
    "needs": {
     "devices": [
-<<<<<<< HEAD
      "philips/rwl020",
-=======
-     "philips/rwl021",
->>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
      "signify-netherlands-b-v/lca003"
     ],
     "mode": "group",
@@ -3564,11 +3525,7 @@
     ]
    },
    "links": {
-<<<<<<< HEAD
     "pair": "pair.html?source=philips%2Frwl020&target=signify-netherlands-b-v%2Flca003"
-=======
-    "pair": "pair.html?source=philips%2Frwl021&target=signify-netherlands-b-v%2Flca003"
->>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
    },
    "category": "confirm",
    "priority": 51,
@@ -3593,11 +3550,7 @@
     "positive": 1,
     "negative": 0
    },
-<<<<<<< HEAD
-   "first_seen": "2026-12-14T22:51:35.069Z"
-=======
-   "first_seen": "2026-12-14T18:30:41.823Z"
->>>>>>> a773a71a (UAT 26: community testing opportunities, brands, per-promise verification, maker dashboard rework)
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp019bz",
@@ -3674,7 +3627,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp02028bz",
@@ -3751,7 +3704,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp02064z",
@@ -3828,7 +3781,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "firmware-sonoff-zbminir2-1-1-1",
@@ -3881,7 +3834,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-group-sonoff-zbm5-3c-80-86--sonoff-zbminir2",
@@ -3958,7 +3911,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "firmware-ikea-of-sweden-remote-control-n2-2-4-16",
@@ -4010,7 +3963,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "firmware-ikea-of-sweden-rodret-wireless-dimmer-1-0-57",
@@ -4061,7 +4014,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "firmware-ikea-of-sweden-tradfri-remote-control-24-4-5",
@@ -4112,7 +4065,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "firmware-ikea-of-sweden-vallhorn-wireless-motion-sensor-1-0-64",
@@ -4163,7 +4116,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "firmware-inovelli-vzm31-sn-3-07",
@@ -4215,7 +4168,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "firmware-inovelli-vzm32-sn-1-02",
@@ -4266,7 +4219,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "firmware-sonoff-zbm5-1c-80-86-1-0-6",
@@ -4317,7 +4270,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "verify-sonoff-snzb-01m-toggle-toggle",
@@ -4370,7 +4323,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "verify-sonoff-snzb-01p-binding-level",
@@ -4425,7 +4378,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "verify-sonoff-snzb-01p-binding-switching",
@@ -4480,7 +4433,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "verify-sonoff-snzb-01p-binding-toggle",
@@ -4533,7 +4486,7 @@
     "positive": 0,
     "negative": 0
    },
-   "first_seen": "2026-12-14T18:30:41.823Z"
+   "first_seen": "2026-12-14T23:11:53.697Z"
   }
  ],
  "completed": []
