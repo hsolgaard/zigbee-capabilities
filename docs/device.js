@@ -1,14 +1,15 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2026.12.13b";
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.13b";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.13b";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.13b";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.13b";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=2026.12.13b";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.13b";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=2026.12.13b";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2026.12.14";
+import { fetchOpportunities, promiseChip, helpWantedHtml } from "./opportunities-data.js?v=2026.12.14";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.14";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.14";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.14";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.14";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=2026.12.14";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.14";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=2026.12.14";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -19,7 +20,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=2026.12.13b";
+} from "./evidence.js?v=2026.12.14";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -493,6 +494,36 @@ async function init() {
   ctx.sameAs = canon ? { key: canon, label: label(canon), url: linkTo(canon) } : null;
   ctx.aliases = aliases.map((a) => ({ key: a, label: label(a), url: linkTo(a) }));
   render(ctx);
+  // What the maker said in public about a finding on this device, each
+  // promised change with its own status, and requests owners could help with
+  // (UAT 26, from data/opportunities.json).
+  const opp = await fetchOpportunities();
+  const keysHere = new Set([key, ...(canon ? [canon] : []), ...aliases]);
+  const said = opp.failed ? [] : opp.statements.filter((st) => (st.devices || []).some((k) => keysHere.has(k)));
+  const problems = document.getElementById("problems");
+  if (said.length && problems && !ctx.issues.length) {
+    const empty = problems.querySelector("p.muted");
+    if (empty) empty.textContent = "No problem has been confirmed by owners' answers or binding tests yet. A finding the maker has responded to is below.";
+  }
+  if (said.length && problems)
+    problems.insertAdjacentHTML(
+      "beforeend",
+      `<h3 id="improving">What the maker has said</h3><ul class="statement-list">${said
+        .map((st) => {
+          const u = (st.updates || []).slice(-1)[0];
+          return `<li class="statement st-${esc(st.status)}">
+            <p><span class="muted">Finding:</span> ${esc(st.finding)}</p>
+            <p><span class="muted">What the maker said:</span> ${esc(st.said)} <a href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.where)} ↗</a></p>
+            ${u ? `<p><span class="muted">Latest from the maker, ${esc(new Date(u.date).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }))}:</span> ${esc(u.text)}${u.url ? ` <a href="${esc(u.url)}" target="_blank" rel="noopener">Source ↗</a>` : ""}</p>` : ""}
+            ${st.candidate_firmware.length ? `<p class="st-prompt"><strong>New firmware seen (${esc(st.candidate_firmware.join(", "))}).</strong> Owners on it can help check each change.</p>` : ""}
+            <ul class="promise-list">${(st.promises || []).map((p) => `<li>${esc(p.label)} ${promiseChip(p)} <a class="small" href="opportunity.html?id=${encodeURIComponent(`verify-${st.id}-${p.id}`)}">How to check</a></li>`).join("")}</ul>
+            <p class="small muted">Each change is checked on its own, on newer firmware. Nothing is treated as fixed until owners confirm it.</p>
+          </li>`;
+        })
+        .join("")}</ul>`
+    );
+  const wanted = helpWantedHtml(opp, keysHere, { title: "Help wanted: owners of this device could answer" });
+  if (wanted) body.insertAdjacentHTML("beforeend", wanted);
   // Discussions about this device (UAT 20): from the forums, plus Ask about this.
   trackDiscussions("device");
   body.insertAdjacentHTML("beforeend", await discussionsSectionHtml({ device: key, names: [`${ctx.manufacturer} ${ctx.model}`], models: [[ctx.manufacturer, ctx.model]] }));
