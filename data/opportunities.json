@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-14T23:23:04.489Z",
+ "generated_at": "2026-12-14T23:23:34.991Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -140,6 +140,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -219,6 +220,7 @@
    "evidence": {
     "reports": 14,
     "homes": 1,
+    "home_tags": [],
     "accepted": 14,
     "refused": 0,
     "works": {
@@ -296,6 +298,7 @@
    "evidence": {
     "reports": 12,
     "homes": 1,
+    "home_tags": [],
     "accepted": 12,
     "refused": 0,
     "works": {
@@ -373,6 +376,7 @@
    "evidence": {
     "reports": 6,
     "homes": 1,
+    "home_tags": [],
     "accepted": 6,
     "refused": 0,
     "works": {
@@ -451,6 +455,7 @@
    "evidence": {
     "reports": 6,
     "homes": 1,
+    "home_tags": [],
     "accepted": 6,
     "refused": 0,
     "works": {
@@ -529,6 +534,7 @@
    "evidence": {
     "reports": 6,
     "homes": 1,
+    "home_tags": [],
     "accepted": 6,
     "refused": 0,
     "works": {
@@ -607,6 +613,7 @@
    "evidence": {
     "reports": 5,
     "homes": 1,
+    "home_tags": [],
     "accepted": 5,
     "refused": 0,
     "works": {
@@ -684,6 +691,7 @@
    "evidence": {
     "reports": 5,
     "homes": 1,
+    "home_tags": [],
     "accepted": 5,
     "refused": 0,
     "works": {
@@ -762,6 +770,7 @@
    "evidence": {
     "reports": 5,
     "homes": 1,
+    "home_tags": [],
     "accepted": 5,
     "refused": 0,
     "works": {
@@ -840,6 +849,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -918,6 +928,7 @@
    "evidence": {
     "reports": 4,
     "homes": 1,
+    "home_tags": [],
     "accepted": 4,
     "refused": 0,
     "works": {
@@ -996,6 +1007,7 @@
    "evidence": {
     "reports": 4,
     "homes": 1,
+    "home_tags": [],
     "accepted": 4,
     "refused": 0,
     "works": {
@@ -1074,6 +1086,7 @@
    "evidence": {
     "reports": 4,
     "homes": 1,
+    "home_tags": [],
     "accepted": 4,
     "refused": 0,
     "works": {
@@ -1151,6 +1164,7 @@
    "evidence": {
     "reports": 3,
     "homes": 1,
+    "home_tags": [],
     "accepted": 3,
     "refused": 0,
     "works": {
@@ -1229,6 +1243,7 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
+    "home_tags": [],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1307,6 +1322,7 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
+    "home_tags": [],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1385,6 +1401,7 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
+    "home_tags": [],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1464,6 +1481,7 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
+    "home_tags": [],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1543,6 +1561,7 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
+    "home_tags": [],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1621,6 +1640,7 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
+    "home_tags": [],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1698,6 +1718,7 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
+    "home_tags": [],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1775,6 +1796,7 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
+    "home_tags": [],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1852,6 +1874,7 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
+    "home_tags": [],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -1930,6 +1953,7 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
+    "home_tags": [],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -2009,6 +2033,7 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
+    "home_tags": [],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -2087,6 +2112,7 @@
    "evidence": {
     "reports": 2,
     "homes": 1,
+    "home_tags": [],
     "accepted": 2,
     "refused": 0,
     "works": {
@@ -2165,6 +2191,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2244,6 +2271,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2322,6 +2350,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2400,6 +2429,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2479,6 +2509,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2558,6 +2589,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2637,6 +2669,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2717,6 +2750,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2796,6 +2830,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2873,6 +2908,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -2950,6 +2986,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3027,6 +3064,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3105,6 +3143,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3182,6 +3221,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3260,6 +3300,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3338,6 +3379,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3417,6 +3459,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3496,6 +3539,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3575,6 +3619,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3653,6 +3698,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3730,6 +3776,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3807,6 +3854,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
@@ -3884,6 +3932,7 @@
    "evidence": {
     "reports": 1,
     "homes": 1,
+    "home_tags": [],
     "accepted": 1,
     "refused": 0,
     "works": {
