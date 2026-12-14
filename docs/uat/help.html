@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Help the Zigbee community - Zigbee Capabilities</title>
+<meta name="description" content="What Zigbee devices really do - observed on real devices by the people who own them, not taken from manufacturer claims.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css?v=uat26">
+<script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a> <span class="uat-tag" title="Test version 26, 14 Dec 2026">UAT 26</span></p>
+    <h1>Help the Zigbee community</h1>
+    <p class="tagline">Specific questions where the devices you already own could provide the answer.</p>
+    <nav class="site-nav" aria-label="Site">
+      <a href="index.html">Home</a>
+      <a href="find.html">Find the right device</a>
+      <a href="devices.html">Explore devices</a>
+      <a href="works-together.html">Works together</a>
+      <a href="discussions.html">Find discussions</a>
+      <a href="help.html" aria-current="page">Help the community</a>
+      <a href="insights.html">Real-world insights</a>
+      <a href="manufacturers.html">For manufacturers</a>
+      <a href="contribute.html">Contribute</a>
+      <a href="guide.html">Guide</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="help-intro">
+    <p>The devices you already own could help someone else make a better buying decision, sort out a device that won't work with another, or help a manufacturer improve its products.</p>
+    <p class="hint">Each item below is one specific question, found automatically from gaps in the evidence or asked by a manufacturer or owner. Progress counts homes with a result, not views or replies. Results that don't work are just as useful.</p>
+  </section>
+  <section class="help-filters" aria-label="Filter">
+    <label>Device or maker <input id="h-q" type="search" placeholder="e.g. SNZB-01M, IKEA, dimmer" autocomplete="off"></label>
+    <label>Manufacturer <select id="h-brand"><option value="">All</option></select></label>
+    <label>Kind of help <select id="h-cat"><option value="">All</option></select></label>
+    <label>Status <select id="h-status"><option value="open">Open</option><option value="completed">Answered</option><option value="all">All</option></select></label>
+  </section>
+  <div id="help-body"><p class="muted">Loading&hellip;</p></div>
+  <section class="help-how">
+    <h2>How this works</h2>
+    <ul>
+      <li><strong>Found from the evidence.</strong> A pair that works in one home, a binding nobody has tried, results that disagree, firmware that hasn't been tested, or a manufacturer's promised change waiting for its firmware.</li>
+      <li><strong>Matched automatically.</strong> Share a result the usual way; if it matches the devices, firmware and binding, it counts here. No need to pick the request first.</li>
+      <li><strong>Nothing about your home is collected to find you.</strong> ZHA Bindings Manager checks this list against your own devices on your own system, and shows what you could help with.</li>
+      <li><strong>Answered questions stay.</strong> Once enough homes agree, the outcome is kept and shows on the device pages.</li>
+      <li><strong>Want to ask something?</strong> <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=test-request.yml" target="_blank" rel="noopener">Request community testing</a>. It's reviewed before it's listed.</li>
+    </ul>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="small">UAT version 26 (14 Dec 2026)</p>
+    <p class="footer-links"><a href="guide.html">Guide</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
+    <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
+    <p>Data is community-submitted and openly licensed - see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository for the full dataset, schema, and license.</p>
+    <p>Coverage is limited to devices someone has scanned and shared. An empty result usually means nobody has shared evidence yet; where a device was tested and something didn't work, the site says so.</p>
+    <p>Not affiliated with the Connectivity Standards Alliance (Zigbee), Home Assistant, or any device manufacturer.</p>
+  </div>
+</footer>
+
+<script type="module" src="help.js?v=uat26"></script>
+</body>
+</html>

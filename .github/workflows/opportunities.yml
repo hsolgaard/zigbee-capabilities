@@ -1,0 +1,61 @@
+# Community testing opportunities and maker-statement verification (UAT 26).
+# Regenerates data/opportunities.json and data/feeds/*.xml from the evidence
+# already in the database (see .github/scripts/opportunities.mjs). Runs after
+# the model map (which runs after every index rebuild, and carries brands),
+# when a maker statement or reviewed test request changes, and daily.
+name: Update testing opportunities
+
+on:
+  workflow_run:
+    workflows: ["Update Zigbee2MQTT model map"]
+    types: [completed]
+  push:
+    branches: [main]
+    paths:
+      - data/maker-statements.json
+      - data/test-requests.json
+      - .github/scripts/opportunities.mjs
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch: {}
+
+concurrency:
+  group: opportunities
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Test
+        run: node --test .github/scripts/opportunities.test.mjs
+
+      - name: Build data/opportunities.json and the feeds
+        run: node .github/scripts/opportunities.mjs data
+
+      - name: Commit if it changed
+        run: |
+          git add -A data/opportunities.json data/feeds
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update testing opportunities"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && exit 0
+            sleep $((i * 15))
+          done
+          echo "::warning::Couldn't push opportunities after 5 tries; the next run will."

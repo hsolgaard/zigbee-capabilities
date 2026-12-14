@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>SONOFF: Zigbee Capabilities Database</title>
+  <id>https://zigbee.solgaard.uk/feeds/sonoff</id>
+  <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF"/>
+  <updated>2026-12-14T18:40:00.644Z</updated>
+  <entry>
+    <title>Help wanted: Why does SNZB-01M → GL-C-008P (direct binding) only partly work?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-snzb-01m--gledopto-gl-c-008p</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-snzb-01m--gledopto-gl-c-008p"/>
+    <updated>2026-12-14T18:40:00.644Z</updated>
+    <summary>Partly working usually means some presses or functions get through and others don't. Knowing which, and on what firmware, tells buyers what to expect.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-2C-80/86 → RS-R03AZG (group binding) fail in another home too?</title>
+    <id>https://zigbee.solgaard.uk/#pair-group-sonoff-zbm5-2c-80-86--repenic-ltd-rs-r03azg</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-group-sonoff-zbm5-2c-80-86--repenic-ltd-rs-r03azg"/>
+    <updated>2026-12-14T18:40:00.644Z</updated>
+    <summary>A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-3C-80/86 → ZBMINIR2 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminir2</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminir2"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does SNZB-01M → ZBMINIR2 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-snzb-01m--sonoff-zbminir2</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-snzb-01m--sonoff-zbminir2"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does RODRET wireless dimmer → ZBMINIR2 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-rodret-wireless-dimmer--sonoff-zbminir2</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-rodret-wireless-dimmer--sonoff-zbminir2"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-2C-80/86 → ZBM5-2C-80/86 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-2c-80-86--sonoff-zbm5-2c-80-86</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-2c-80-86--sonoff-zbm5-2c-80-86"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does SNZB-01M → MINI-ZB2GS (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-snzb-01m--sonoff-mini-zb2gs</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-snzb-01m--sonoff-mini-zb2gs"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does SNZB-01M → MINI-ZBDIM (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-snzb-01m--sonoff-mini-zbdim</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-snzb-01m--sonoff-mini-zbdim"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-2C-80/86 → MINI-ZBDIM (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-2c-80-86--sonoff-mini-zbdim</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-2c-80-86--sonoff-mini-zbdim"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-3C-80/86 → MINI-ZB2GS-L (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-3c-80-86--sonoff-mini-zb2gs-l</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-3c-80-86--sonoff-mini-zb2gs-l"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-1C-80/86 → ZBMINIR2 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbminir2</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbminir2"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-1C-80/86 → MINI-ZB2GS (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-1c-80-86--sonoff-mini-zb2gs</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-1c-80-86--sonoff-mini-zb2gs"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-1C-80/86 → ZBMINIL2 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbminil2</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbminil2"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-3C-80/86 → ZBM5-2C-80/86 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbm5-2c-80-86</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbm5-2c-80-86"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-3C-80/86 → ZBMINIL2 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminil2</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminil2"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-1C-80/86 → S60ZBTPG (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-1c-80-86--sonoff-s60zbtpg</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-1c-80-86--sonoff-s60zbtpg"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-1C-80/86 → ZBM5-2C-80/86 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbm5-2c-80-86</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbm5-2c-80-86"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-2C-80/86 → RS-R03AZG (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-2c-80-86--repenic-ltd-rs-r03azg</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-2c-80-86--repenic-ltd-rs-r03azg"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBM5-3C-80/86 → ZBM5-3C-80/86 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbm5-3c-80-86</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbm5-3c-80-86"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does ZBMINIR2 → Surface Light W �C LIGHTIFY (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbminir2--osram-surface-light-w-c-lightify</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbminir2--osram-surface-light-w-c-lightify"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does binding from ZBMINIR2 still work on firmware 1.1.1?</title>
+    <id>https://zigbee.solgaard.uk/#firmware-sonoff-zbminir2-1-1-1</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=firmware-sonoff-zbminir2-1-1-1"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>Owners are on newer firmware than any binding test covers. A change in firmware can quietly change binding behaviour.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Do presses from ZBM5-3C-80/86 actually reach ZBMINIR2 (group binding)?</title>
+    <id>https://zigbee.solgaard.uk/#pair-group-sonoff-zbm5-3c-80-86--sonoff-zbminir2</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-group-sonoff-zbm5-3c-80-86--sonoff-zbminir2"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A device can accept a binding and then ignore it. Only a press shows whether it really works.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does binding from ZBM5-1C-80/86 still work on firmware 1.0.6?</title>
+    <id>https://zigbee.solgaard.uk/#firmware-sonoff-zbm5-1c-80-86-1-0-6</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=firmware-sonoff-zbm5-1c-80-86-1-0-6"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>This firmware is in use but its binding behaviour hasn't been tested.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: SNZB-01M: On the new firmware, can a button be set to send Toggle instead of alternating On and Off?</title>
+    <id>https://zigbee.solgaard.uk/#verify-sonoff-snzb-01m-toggle-toggle</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=verify-sonoff-snzb-01m-toggle-toggle"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: SNZB-01P: Does a long press dim a bound light?</title>
+    <id>https://zigbee.solgaard.uk/#verify-sonoff-snzb-01p-binding-level</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=verify-sonoff-snzb-01p-binding-level"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: SNZB-01P: On the new firmware, does a press switch a bound light or group?</title>
+    <id>https://zigbee.solgaard.uk/#verify-sonoff-snzb-01p-binding-switching</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=verify-sonoff-snzb-01p-binding-switching"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: SNZB-01P: Does a single press toggle the bound light, even after it was switched another way?</title>
+    <id>https://zigbee.solgaard.uk/#verify-sonoff-snzb-01p-binding-toggle</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=verify-sonoff-snzb-01p-binding-toggle"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.</summary>
+  </entry>
+  <entry>
+    <title>SONOFF update: sonoff/snzb-01m</title>
+    <id>https://zigbee.solgaard.uk/#sonoff-snzb-01m-toggle-2026-12-10</id>
+    <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF#improving"/>
+    <updated>2026-12-10T00:00:00.000Z</updated>
+    <summary>SONOFF expects to finish testing and release the firmware by the end of December, then submit it to ZHA and Zigbee2MQTT as an OTA update.</summary>
+  </entry>
+  <entry>
+    <title>SONOFF update: ewelink/snzb-01p</title>
+    <id>https://zigbee.solgaard.uk/#sonoff-snzb-01p-binding-2026-12-10</id>
+    <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF#improving"/>
+    <updated>2026-12-10T00:00:00.000Z</updated>
+    <summary>SONOFF expects to finish testing and release the firmware by the end of December, then submit it to ZHA and Zigbee2MQTT as an OTA update.</summary>
+  </entry>
+</feed>

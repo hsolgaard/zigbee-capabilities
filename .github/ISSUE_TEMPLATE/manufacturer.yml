@@ -1,0 +1,53 @@
+name: Manufacturer participation
+description: For manufacturers. Provide technical information, respond to a finding, clarify intended behaviour or announce an improvement.
+title: "[Manufacturer] "
+labels: ["manufacturer"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking part. What you say here is shown on the site attributed to you, with a link to this issue. It sits alongside owners' evidence and never replaces it: a finding stays until owners confirm a change. If there's already an issue or discussion about this, please link it instead of repeating it. See [How this page works for manufacturers](https://zigbee.solgaard.uk/manufacturers.html#independence).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What would you like to do?
+      options:
+        - Provide technical information
+        - Respond to a finding
+        - Clarify intended behaviour
+        - Announce a product improvement
+        - Request independent verification
+    validations:
+      required: true
+  - type: input
+    id: maker
+    attributes:
+      label: Company
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Your role
+      description: So statements can be attributed. You may be asked to confirm it from a company address or account.
+    validations:
+      required: true
+  - type: input
+    id: devices
+    attributes:
+      label: Devices
+      description: Models, or device keys (sonoff/snzb-01m).
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: For an improvement, please include the firmware version that will carry it, if known.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Public link
+      description: An existing announcement, discussion or support page, if any.

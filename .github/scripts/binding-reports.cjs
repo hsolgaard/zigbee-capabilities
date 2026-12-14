@@ -130,9 +130,13 @@ function validate(input) {
  *  behaviour report (source side only, no target). */
 function eventsFromReport(r) {
   const at = (r.provenance && r.provenance.submitted_at) || null;
+  // A maker's own lab tests (UAT 26): welcome, but never an independent home.
+  // Marked by ingest when the issue carries the manufacturer-test label.
+  const maker = ((r.provenance && r.provenance.origin) || "") === "manufacturer";
   return (r.bindings || []).map((b) => ({
     report_id: b.report_id,
-    home: r.installation_id || null,
+    home: maker ? null : r.installation_id || null,
+    maker_tested: maker,
     system: (r.environment && r.environment.system) || null,
     at,
     mode: b.mode,
@@ -245,8 +249,11 @@ function addTo(block, e, fw, other, end) {
   addLayers(block, e);
   block.reports += 1;
   if (e.home) block._homes.add(e.home);
-  const f = (block.by_firmware[fw] = block.by_firmware[fw] || emptyLayers());
+  const f = (block.by_firmware[fw] = block.by_firmware[fw] || { ...emptyLayers(), homes: 0, _homes: new Set() });
   addLayers(f, e);
+  // Homes per firmware (UAT 26), so "confirmed on the new firmware" can say
+  // in how many homes, not just how many reports.
+  if (e.home) f._homes.add(e.home);
   const ck = [...new Set(e.clusters)].sort().join(",") || "unknown";
   const c = (block.by_clusters[ck] = block.by_clusters[ck] || emptyLayers());
   addLayers(c, e);
@@ -268,6 +275,7 @@ function finish(block) {
   finishCounted(block);
   for (const q of Object.values(block.by_quirk || {})) finishCounted(q);
   for (const st of Object.values(block.by_setting || {})) for (const v of Object.values(st.values)) finishCounted(v);
+  for (const f of Object.values(block.by_firmware || {})) if (f._homes) finishCounted(f);
   return block;
 }
 
@@ -345,6 +353,7 @@ function pairs(events, { pairsByKey = {} } = {}) {
           setup: { source: { by_quirk: {}, by_setting: {} }, target: { by_quirk: {}, by_setting: {} } },
           endpoints: {},
           systems: {},
+          maker_tested: 0,
           last_reported: null,
           _homes: new Set(),
           _cl: new Set(),
@@ -357,8 +366,10 @@ function pairs(events, { pairsByKey = {} } = {}) {
       (e.clusters || []).forEach((c) => p._cl.add(c));
       const sf = fwName(e.source.firmware, src.key);
       const tf = fwName(t.firmware, tgt.key);
-      const f = (p.by_firmware[`${sf}|${tf}`] = p.by_firmware[`${sf}|${tf}`] || { source: sf, target: tf, ...emptyLayers() });
+      const f = (p.by_firmware[`${sf}|${tf}`] = p.by_firmware[`${sf}|${tf}`] || { source: sf, target: tf, ...emptyLayers(), homes: 0, _homes: new Set() });
       addLayers(f, e);
+      if (e.home) f._homes.add(e.home);
+      if (e.maker_tested) p.maker_tested += 1;
       addSetup(p.setup.source, e, e.source);
       addSetup(p.setup.target, e, t);
       if (e.source.endpoint != null && t.endpoint != null) {
@@ -374,6 +385,7 @@ function pairs(events, { pairsByKey = {} } = {}) {
       for (const q of Object.values(end.by_quirk)) finishCounted(q);
       for (const st of Object.values(end.by_setting)) for (const v of Object.values(st.values)) finishCounted(v);
     }
+    for (const f of Object.values(p.by_firmware)) finishCounted(f);
     p.homes = p._homes.size;
     p.clusters = [...p._cl].sort();
     delete p._homes;

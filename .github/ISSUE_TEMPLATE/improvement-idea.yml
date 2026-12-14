@@ -1,0 +1,56 @@
+name: Suggest a product improvement
+description: A capability you'd like a device to have, even if it works as designed. Collected for manufacturers as roadmap evidence, not a vote.
+title: "[Improvement] "
+labels: ["improvement-idea"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      description: Manufacturer and model.
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of improvement?
+      options:
+        - A capability the device lacks
+        - Works with other devices better (interoperability)
+        - Clearer documentation
+        - Something that used to work and stopped (possible regression)
+        - I think it's a defect
+    validations:
+      required: true
+  - type: textarea
+    id: now
+    attributes:
+      label: What it does now
+    validations:
+      required: true
+  - type: textarea
+    id: wanted
+    attributes:
+      label: What you'd like instead
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Your use case
+      description: The practical situation where this matters.
+    validations:
+      required: true
+  - type: dropdown
+    id: owner
+    attributes:
+      label: Do you own it?
+      options:
+        - I own it and would use this
+        - I'd consider buying it if it did this
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Evidence or existing discussion

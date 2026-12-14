@@ -2,9 +2,9 @@
 // every way they were bound, the result, firmware, and how owners had them
 // set up (quirk and settings at both ends), from data/pairs.json.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat25";
-import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat25";
-import { deviceUrl } from "./evidence.js?v=uat25";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat26";
+import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat26";
+import { deviceUrl } from "./evidence.js?v=uat26";
 import {
   pairKind,
   KIND_TEXT,
@@ -18,9 +18,10 @@ import {
   humanValue,
   firmwareReader,
   firmwareRows,
-} from "./works-together-data.js?v=uat25";
-import { formatName } from "./firmware-updates.js?v=uat25";
-import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=uat25";
+} from "./works-together-data.js?v=uat26";
+import { formatName } from "./firmware-updates.js?v=uat26";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=uat26";
+import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=uat26";
 
 let READ_FW = null;
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
@@ -181,6 +182,19 @@ async function main() {
     ? `One of ${link(src)}'s own buttons or relays bound to another of its own.`
     : `${link(src)} doing the switching, ${link(tgt)} being switched. ${modes.length > 1 ? "They were bound in more than one way, and each is shown on its own." : ""}`;
   body.innerHTML = modes.map((m) => modeHtml(m, src, tgt)).join("");
+  // Requests about this very pair (UAT 26): the same records as on Help the
+  // community and the device pages.
+  const opp = await fetchOpportunities();
+  if (!opp.failed) {
+    const mine = (o) => o.source && o.target && o.source.key === src.key && o.target.key === tgt.key;
+    const open = opp.opportunities.filter(mine);
+    const done = opp.completed.filter(mine);
+    if (open.length || done.length)
+      body.insertAdjacentHTML(
+        "beforeend",
+        `<section class="help-wanted"><h3>${open.length ? "Help wanted" : "Answered with owners' help"}</h3><ul class="opp-list">${[...open, ...done].map(oppCardHtml).join("")}</ul></section>`
+      );
+  }
   // Discussions about these two (UAT 20): from the forums, plus Ask about this.
   const z2m = modes.reduce((n, m) => n + ((m.systems || {}).zigbee2mqtt || (m.systems || {}).z2m || 0), 0);
   const zha = modes.reduce((n, m) => n + ((m.systems || {}).zha || 0), 0);

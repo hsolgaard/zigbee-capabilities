@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Third Reality: Zigbee Capabilities Database</title>
+  <id>https://zigbee.solgaard.uk/feeds/third-reality</id>
+  <link href="https://zigbee.solgaard.uk/manufacturers.html?m=Third%20Reality"/>
+  <updated>2026-12-14T18:30:41.823Z</updated>
+  <entry>
+    <title>Help wanted: Does 3RSB22BZ → 3RSS009Z (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-third-reality-inc-3rsb22bz--third-reality-inc-3rss009z</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-third-reality-inc-3rsb22bz--third-reality-inc-3rss009z"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does 3RSB22BZ → 3RSP019BZ (group binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp019bz</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp019bz"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does 3RSB22BZ → 3RSP02028BZ (group binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp02028bz</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp02028bz"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does 3RSB22BZ → 3RSP02064Z (group binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp02064z</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp02064z"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+</feed>

@@ -1,0 +1,91 @@
+name: Request community testing
+description: Ask owners to help answer a specific question about a device, as a manufacturer or a community member. Reviewed before it's listed.
+title: "[Test request] "
+labels: ["test-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A request is listed on [Help the Zigbee community](https://zigbee.solgaard.uk/help.html) once it's reviewed. Owners then test and share results the usual way, and progress is worked out from those results. Before asking, please check the device's page: the answer may already be there.
+  - type: dropdown
+    id: who
+    attributes:
+      label: Who is asking?
+      options:
+        - A manufacturer (I work for the company that makes the device)
+        - A community member
+    validations:
+      required: true
+  - type: dropdown
+    id: journey
+    attributes:
+      label: What kind of help?
+      options:
+        - Investigate unexpected behaviour
+        - Understand interoperability with other devices
+        - Verify a firmware improvement
+        - Collect additional technical evidence
+        - Explore a potential product capability
+        - Clarify documentation
+    validations:
+      required: true
+  - type: input
+    id: maker
+    attributes:
+      label: Manufacturer
+    validations:
+      required: true
+  - type: input
+    id: devices
+    attributes:
+      label: Device keys
+      description: The part of the device page address after /d/, e.g. sonoff/snzb-01m. Several separated by commas.
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: Question to answer
+      description: One specific question owners can answer by testing.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware versions
+      description: Which firmware the test needs, if any (e.g. 1.2.0 or later).
+  - type: input
+    id: targets
+    attributes:
+      label: Other devices needed
+      description: Target devices or capabilities, e.g. "a dimmable light".
+  - type: textarea
+    id: test
+    attributes:
+      label: What to test
+      description: Practical steps, and what should happen.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Existing discussion or issue
+      description: If there's already a conversation, link it and it stays the main place to talk.
+  - type: input
+    id: coverage
+    attributes:
+      label: How many homes would answer it?
+      description: For example "2 homes" or "one on ZHA and one on Zigbee2MQTT".
+  - type: checkboxes
+    id: terms
+    attributes:
+      label: Please confirm
+      options:
+        - label: Owners' results are published whether they're good or bad, and I can't change or remove them.
+          required: true
+        - label: The test doesn't need unsafe changes to anyone's devices.
+          required: true

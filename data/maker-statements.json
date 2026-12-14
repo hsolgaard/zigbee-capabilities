@@ -1,5 +1,5 @@
 {
- "about": "Public statements by manufacturers about changes to their devices, each linked to where it was said. The site shows them on the maker and device pages, works out from the data when new firmware has been seen, and when owners have confirmed the change. A statement is never treated as a fix until owners confirm it. Add one only with a public, attributable source. Later progress from the maker goes in updates[], newest last.",
+ "about": "Public statements by manufacturers about changes to their devices, each linked to where it was said. Each statement lists its promises separately (switching, Toggle, level control...), each with what confirms it: an owner answer, a binding test on a named cluster, or a cluster seen in a scan. Status is worked out by .github/scripts/opportunities.mjs from evidence on firmware newer than firmware_then (or at least firmware_target), into data/opportunities.json. A statement is never treated as a fix until owners confirm it. Add one only with a public, attributable source. Later progress from the maker goes in updates[], newest last.",
  "statements": [
   {
    "id": "sonoff-snzb-01m-toggle",
@@ -15,16 +15,23 @@
    "firmware_then": [
     "0x00001100"
    ],
-   "verify": "Can a button be set to send Toggle, instead of alternating On and Off?",
-   "confirmed_by": {
-    "answer": "press_sends",
-    "value": "toggle"
-   },
    "updates": [
     {
      "date": "2026-12-10",
      "text": "SONOFF expects to finish testing and release the firmware by the end of December, then submit it to ZHA and Zigbee2MQTT as an OTA update.",
      "url": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20278771"
+    }
+   ],
+   "promises": [
+    {
+     "id": "toggle",
+     "label": "Single press can be set to send Toggle",
+     "verify": "On the new firmware, can a button be set to send Toggle instead of alternating On and Off?",
+     "test": "Update to the new firmware, set a button to Toggle if the option appears, bind it to a light, switch the light another way, then press once. Answer 'What does a single press send?' for your Orb.",
+     "confirmed_by": {
+      "answer": "press_sends",
+      "value": "toggle"
+     }
     }
    ]
   },
@@ -42,16 +49,43 @@
    "firmware_then": [
     "0x00002200"
    ],
-   "verify": "Bound to a light or a group, does a press switch it?",
-   "confirmed_by": {
-    "binding": "any",
-    "result": "works"
-   },
    "updates": [
     {
      "date": "2026-12-10",
      "text": "SONOFF expects to finish testing and release the firmware by the end of December, then submit it to ZHA and Zigbee2MQTT as an OTA update.",
      "url": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20278771"
+    }
+   ],
+   "promises": [
+    {
+     "id": "switching",
+     "label": "Binding switches lights",
+     "verify": "On the new firmware, does a press switch a bound light or group?",
+     "test": "Update to the new firmware, bind the button to a light or group (On/Off), press it, and share the binding result.",
+     "confirmed_by": {
+      "binding": "any",
+      "cluster": "0x0006"
+     }
+    },
+    {
+     "id": "toggle",
+     "label": "Single press sends Toggle",
+     "verify": "Does a single press toggle the bound light, even after it was switched another way?",
+     "test": "With the button bound, switch the light another way, press once, and answer 'What does a single press send?'.",
+     "confirmed_by": {
+      "answer": "press_sends",
+      "value": "toggle"
+     }
+    },
+    {
+     "id": "level",
+     "label": "Binding controls brightness",
+     "verify": "Does a long press dim a bound light?",
+     "test": "Bind the button to a dimmable light for Level Control, hold the button, and share the binding result.",
+     "confirmed_by": {
+      "binding": "any",
+      "cluster": "0x0008"
+     }
     }
    ]
   }

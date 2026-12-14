@@ -3,9 +3,11 @@
 // ?pair=a~b), with that filter shown and removable, plus category, source
 // and "answered" filters. See discussions-data.js.
 
-import { escapeHtml as esc } from "./issues-data.js?v=uat25";
-import { deviceUrl } from "./evidence.js?v=uat25";
-import { fetchDiscussions, threadHtml, aboutPair, aboutDevice, askHtml, kindOf, isOld, checkedLine, whereToAskHtml, aboutDiscussionsHtml, externalSearchHtml, trackDiscussions, countEvent } from "./discussions-data.js?v=uat25";
+import { escapeHtml as esc } from "./issues-data.js?v=uat26";
+import { deviceUrl } from "./evidence.js?v=uat26";
+import { brandOf } from "./opportunities-data.js?v=uat26";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat26";
+import { fetchDiscussions, threadHtml, aboutPair, aboutDevice, askHtml, kindOf, isOld, checkedLine, whereToAskHtml, aboutDiscussionsHtml, externalSearchHtml, trackDiscussions, countEvent } from "./discussions-data.js?v=uat26";
 
 const PAGE = 40;
 const qs = new URLSearchParams(location.search);
@@ -22,11 +24,15 @@ const state = {
   sort: ["relevant", "active", "replies", "created"].includes(qs.get("sort")) ? qs.get("sort") : null,
   kind: ["question", "request", "change"].includes(qs.get("kind")) ? qs.get("kind") : "question",
   older: qs.get("older") === "1",
+  // A manufacturer's devices (UAT 26), from its page's "see all".
+  maker: qs.get("m") || "",
   shown: PAGE,
 };
 if (state.pair.length !== 2) state.pair = [];
 
 let DOC = null;
+let BRANDS = {};
+const makerOfKey = (k) => brandOf(k, ((DOC.models || {})[k] || [])[0], BRANDS);
 const $ = (id) => document.getElementById(id);
 const label = (k) => (DOC.labels || {})[k] || k;
 const deviceLink = (k) => {
@@ -50,6 +56,7 @@ function writeUrl() {
   if (state.sort) p.set("sort", state.sort);
   if (state.kind !== "question") p.set("kind", state.kind);
   if (state.older) p.set("older", "1");
+  if (state.maker && !state.device && !state.pair.length) p.set("m", state.maker);
   history.replaceState(null, "", `${location.pathname}${p.toString() ? `?${p}` : ""}`);
 }
 
@@ -61,6 +68,7 @@ function inContext() {
     return state.together ? asked.concat(both) : asked.concat(both, either);
   }
   if (state.device) return aboutDevice(DOC, state.device, kind);
+  if (state.maker) return DOC.threads.filter((t) => kindOf(t) === state.kind && t.devices.some((k) => makerOfKey(k) === state.maker));
   return DOC.threads.filter((t) => kindOf(t) === state.kind);
 }
 
@@ -95,6 +103,13 @@ function contextHtml() {
       <span class="disc-filter-chip">About <strong>${esc(label(state.device))}</strong>
         <button type="button" class="disc-x" data-clear="context" aria-label="Show discussions about every device">✕</button></span>
       <a class="small" href="${esc(deviceLink(state.device))}">Back to the device</a>
+    </div>`;
+  }
+  if (state.maker) {
+    return `<div class="disc-context">
+      <span class="disc-filter-chip">About <strong>${esc(state.maker)}</strong> devices
+        <button type="button" class="disc-x" data-clear="context" aria-label="Show discussions about every device">✕</button></span>
+      <a class="small" href="manufacturers.html?m=${esc(encodeURIComponent(state.maker))}#discussions">Back to ${esc(state.maker)}</a>
     </div>`;
   }
   return "";
@@ -263,6 +278,7 @@ function bind() {
       if (clear.dataset.clear === "context") {
         state.device = "";
         state.pair = [];
+        state.maker = "";
       } else {
         state.cats.clear();
         state.source = "";
@@ -303,7 +319,14 @@ function bind() {
 }
 
 (async () => {
-  DOC = await fetchDiscussions();
+  const [doc, names] = await Promise.all([
+    fetchDiscussions(),
+    fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/device-names.json`, { cache: "no-store" })
+      .then((r) => (r.ok ? r.json() : null))
+      .catch(() => null),
+  ]);
+  DOC = doc;
+  BRANDS = (names && names.brands) || {};
   $("disc-filters").insertAdjacentHTML("beforebegin", aboutDiscussionsHtml(DOC));
   // A failed load is said as such, never as "no discussions" (UAT 22).
   if (DOC.failed) {

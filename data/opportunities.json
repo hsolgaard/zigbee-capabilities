@@ -1,0 +1,4493 @@
+{
+ "version": 1,
+ "generated_at": "2026-12-14T18:40:00.644Z",
+ "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
+ "statements": [
+  {
+   "id": "sonoff-snzb-01m-toggle",
+   "maker": "SONOFF",
+   "devices": [
+    "sonoff/snzb-01m"
+   ],
+   "finding": "A single press alternates On and Off instead of sending Toggle, so the first press after the light was switched elsewhere does nothing.",
+   "said": "SONOFF says its binding improvements for the SNZB-01M will let users switch between On/Off and Toggle modes, with firmware submitted to Zigbee2MQTT and ZHA.",
+   "by": "PeterDrinksCoffee (SONOFF), 3 Dec 2026",
+   "where": "Zigbee2MQTT discussion #33739",
+   "url": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820",
+   "firmware_then": [
+    "0x00001100"
+   ],
+   "updates": [
+    {
+     "date": "2026-12-10",
+     "text": "SONOFF expects to finish testing and release the firmware by the end of December, then submit it to ZHA and Zigbee2MQTT as an OTA update.",
+     "url": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20278771"
+    }
+   ],
+   "promises": [
+    {
+     "id": "toggle",
+     "label": "Single press can be set to send Toggle",
+     "verify": "On the new firmware, can a button be set to send Toggle instead of alternating On and Off?",
+     "test": "Update to the new firmware, set a button to Toggle if the option appears, bind it to a light, switch the light another way, then press once. Answer 'What does a single press send?' for your Orb.",
+     "confirmed_by": {
+      "answer": "press_sends",
+      "value": "toggle"
+     },
+     "status": "awaiting",
+     "status_text": "Awaiting firmware",
+     "evidence": null
+    }
+   ],
+   "candidate_firmware": [],
+   "unordered_firmware": [],
+   "status": "awaiting",
+   "status_text": "Awaiting firmware",
+   "brand": "SONOFF"
+  },
+  {
+   "id": "sonoff-snzb-01p-binding",
+   "maker": "SONOFF",
+   "devices": [
+    "ewelink/snzb-01p"
+   ],
+   "finding": "The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored).",
+   "said": "SONOFF says the SNZB-01P will get a firmware update adding binding support, for on/off, toggle and level control.",
+   "by": "PeterDrinksCoffee (SONOFF), 3 Dec 2026",
+   "where": "Zigbee2MQTT discussion #33739",
+   "url": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820",
+   "firmware_then": [
+    "0x00002200"
+   ],
+   "updates": [
+    {
+     "date": "2026-12-10",
+     "text": "SONOFF expects to finish testing and release the firmware by the end of December, then submit it to ZHA and Zigbee2MQTT as an OTA update.",
+     "url": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20278771"
+    }
+   ],
+   "promises": [
+    {
+     "id": "switching",
+     "label": "Binding switches lights",
+     "verify": "On the new firmware, does a press switch a bound light or group?",
+     "test": "Update to the new firmware, bind the button to a light or group (On/Off), press it, and share the binding result.",
+     "confirmed_by": {
+      "binding": "any",
+      "cluster": "0x0006"
+     },
+     "status": "awaiting",
+     "status_text": "Awaiting firmware",
+     "evidence": null
+    },
+    {
+     "id": "toggle",
+     "label": "Single press sends Toggle",
+     "verify": "Does a single press toggle the bound light, even after it was switched another way?",
+     "test": "With the button bound, switch the light another way, press once, and answer 'What does a single press send?'.",
+     "confirmed_by": {
+      "answer": "press_sends",
+      "value": "toggle"
+     },
+     "status": "awaiting",
+     "status_text": "Awaiting firmware",
+     "evidence": null
+    },
+    {
+     "id": "level",
+     "label": "Binding controls brightness",
+     "verify": "Does a long press dim a bound light?",
+     "test": "Bind the button to a dimmable light for Level Control, hold the button, and share the binding result.",
+     "confirmed_by": {
+      "binding": "any",
+      "cluster": "0x0008"
+     },
+     "status": "awaiting",
+     "status_text": "Awaiting firmware",
+     "evidence": null
+    }
+   ],
+   "candidate_firmware": [],
+   "unordered_firmware": [],
+   "status": "awaiting",
+   "status_text": "Awaiting firmware",
+   "brand": "SONOFF"
+  }
+ ],
+ "opportunities": [
+  {
+   "id": "pair-direct-sonoff-snzb-01m--gledopto-gl-c-008p",
+   "source": {
+    "key": "sonoff/snzb-01m",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01M"
+   },
+   "target": {
+    "key": "gledopto/gl-c-008p",
+    "manufacturer": "GLEDOPTO",
+    "model": "GL-C-008P"
+   },
+   "devices": [
+    "sonoff/snzb-01m",
+    "gledopto/gl-c-008p"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 0,
+     "some": 1,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-13T02:24:25Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/snzb-01m",
+     "gledopto/gl-c-008p"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fsnzb-01m&target=gledopto%2Fgl-c-008p"
+   },
+   "category": "mixed",
+   "priority": 75,
+   "question": "Why does SNZB-01M → GL-C-008P (direct binding) only partly work?",
+   "why": "Partly working usually means some presses or functions get through and others don't. Knowing which, and on what firmware, tells buyers what to expect.",
+   "known": "Partly worked 1 time, in 1 home.",
+   "test": "Bind SNZB-01M to GL-C-008P with direct binding, try each button or function, and share which work. Note your firmware for both.",
+   "objective": {
+    "homes": 2,
+    "kind": "explain"
+   },
+   "status": "mixed",
+   "category_text": "Investigate conflicting results",
+   "status_text": "Mixed results",
+   "brands": [
+    "SONOFF",
+    "Gledopto"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 0,
+    "negative": 1
+   },
+   "first_seen": "2026-12-14T18:40:00.644Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminir2",
+   "source": {
+    "key": "sonoff/zbm5-3c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-3C-80/86"
+   },
+   "target": {
+    "key": "sonoff/zbminir2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIR2"
+   },
+   "devices": [
+    "sonoff/zbm5-3c-80-86",
+    "sonoff/zbminir2"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 14,
+    "homes": 1,
+    "accepted": 14,
+    "refused": 0,
+    "works": {
+     "yes": 14,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 32,
+     "followed": 30,
+     "missed": 2
+    },
+    "last_reported": "2026-12-10T08:47:40Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-3c-80-86",
+     "sonoff/zbminir2"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-3c-80-86&target=sonoff%2Fzbminir2"
+   },
+   "category": "confirm",
+   "priority": 64,
+   "question": "Does ZBM5-3C-80/86 → ZBMINIR2 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 14 times, all in one home.",
+   "test": "Bind ZBM5-3C-80/86 to ZBMINIR2 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 14,
+    "positive": 14,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-snzb-01m--sonoff-zbminir2",
+   "source": {
+    "key": "sonoff/snzb-01m",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01M"
+   },
+   "target": {
+    "key": "sonoff/zbminir2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIR2"
+   },
+   "devices": [
+    "sonoff/snzb-01m",
+    "sonoff/zbminir2"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 12,
+    "homes": 1,
+    "accepted": 12,
+    "refused": 0,
+    "works": {
+     "yes": 12,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T09:56:55Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/snzb-01m",
+     "sonoff/zbminir2"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fsnzb-01m&target=sonoff%2Fzbminir2"
+   },
+   "category": "confirm",
+   "priority": 62,
+   "question": "Does SNZB-01M → ZBMINIR2 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 12 times, all in one home.",
+   "test": "Bind SNZB-01M to ZBMINIR2 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 12,
+    "positive": 12,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-rodret-wireless-dimmer--sonoff-zbminir2",
+   "source": {
+    "key": "ikea-of-sweden/rodret-wireless-dimmer",
+    "manufacturer": "IKEA of Sweden",
+    "model": "RODRET wireless dimmer"
+   },
+   "target": {
+    "key": "sonoff/zbminir2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIR2"
+   },
+   "devices": [
+    "ikea-of-sweden/rodret-wireless-dimmer",
+    "sonoff/zbminir2"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 6,
+    "homes": 1,
+    "accepted": 6,
+    "refused": 0,
+    "works": {
+     "yes": 6,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 21,
+     "followed": 9,
+     "missed": 1
+    },
+    "last_reported": "2026-12-10T23:14:27Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/rodret-wireless-dimmer",
+     "sonoff/zbminir2"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Frodret-wireless-dimmer&target=sonoff%2Fzbminir2"
+   },
+   "category": "confirm",
+   "priority": 56,
+   "question": "Does RODRET wireless dimmer → ZBMINIR2 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 6 times, all in one home.",
+   "test": "Bind RODRET wireless dimmer to ZBMINIR2 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA",
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 6,
+    "positive": 6,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-inovelli-vzm31-sn--inovelli-vzm31-sn",
+   "source": {
+    "key": "inovelli/vzm31-sn",
+    "manufacturer": "Inovelli",
+    "model": "VZM31-SN"
+   },
+   "target": {
+    "key": "inovelli/vzm31-sn",
+    "manufacturer": "Inovelli",
+    "model": "VZM31-SN"
+   },
+   "devices": [
+    "inovelli/vzm31-sn",
+    "inovelli/vzm31-sn"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 6,
+    "homes": 1,
+    "accepted": 6,
+    "refused": 0,
+    "works": {
+     "yes": 6,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-12T17:53:12Z"
+   },
+   "needs": {
+    "devices": [
+     "inovelli/vzm31-sn",
+     "inovelli/vzm31-sn"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=inovelli%2Fvzm31-sn&target=inovelli%2Fvzm31-sn"
+   },
+   "category": "confirm",
+   "priority": 56,
+   "question": "Does VZM31-SN → VZM31-SN (group binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 6 times, all in one home.",
+   "test": "Bind VZM31-SN to VZM31-SN with group binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Inovelli"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 6,
+    "positive": 6,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-control-outlet",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-on-off-switch",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI on/off switch"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-control-outlet",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI control outlet"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-on-off-switch",
+    "ikea-of-sweden/tradfri-control-outlet"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 5,
+    "homes": 1,
+    "accepted": 5,
+    "refused": 0,
+    "works": {
+     "yes": 5,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T19:51:14Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-on-off-switch",
+     "ikea-of-sweden/tradfri-control-outlet"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-on-off-switch&target=ikea-of-sweden%2Ftradfri-control-outlet"
+   },
+   "category": "confirm",
+   "priority": 55,
+   "question": "Does TRADFRI on/off switch → TRADFRI control outlet (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 5 times, all in one home.",
+   "test": "Bind TRADFRI on/off switch to TRADFRI control outlet with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 5,
+    "positive": 5,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-2c-80-86--sonoff-zbm5-2c-80-86",
+   "source": {
+    "key": "sonoff/zbm5-2c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-2C-80/86"
+   },
+   "target": {
+    "key": "sonoff/zbm5-2c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-2C-80/86"
+   },
+   "devices": [
+    "sonoff/zbm5-2c-80-86",
+    "sonoff/zbm5-2c-80-86"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 5,
+    "homes": 1,
+    "accepted": 5,
+    "refused": 0,
+    "works": {
+     "yes": 5,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 255,
+     "followed": 255,
+     "missed": 0
+    },
+    "last_reported": "2026-12-09T20:07:06Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-2c-80-86",
+     "sonoff/zbm5-2c-80-86"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-2c-80-86&target=sonoff%2Fzbm5-2c-80-86"
+   },
+   "category": "confirm",
+   "priority": 55,
+   "question": "Does ZBM5-2C-80/86 → ZBM5-2C-80/86 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 5 times, all in one home.",
+   "test": "Bind ZBM5-2C-80/86 to ZBM5-2C-80/86 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 5,
+    "positive": 5,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-inovelli-vzm32-sn--inovelli-vzm32-sn",
+   "source": {
+    "key": "inovelli/vzm32-sn",
+    "manufacturer": "Inovelli",
+    "model": "VZM32-SN"
+   },
+   "target": {
+    "key": "inovelli/vzm32-sn",
+    "manufacturer": "Inovelli",
+    "model": "VZM32-SN"
+   },
+   "devices": [
+    "inovelli/vzm32-sn",
+    "inovelli/vzm32-sn"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 5,
+    "homes": 1,
+    "accepted": 5,
+    "refused": 0,
+    "works": {
+     "yes": 5,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-12T17:53:12Z"
+   },
+   "needs": {
+    "devices": [
+     "inovelli/vzm32-sn",
+     "inovelli/vzm32-sn"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=inovelli%2Fvzm32-sn&target=inovelli%2Fvzm32-sn"
+   },
+   "category": "confirm",
+   "priority": 55,
+   "question": "Does VZM32-SN → VZM32-SN (group binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 5 times, all in one home.",
+   "test": "Bind VZM32-SN to VZM32-SN with group binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Inovelli"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 5,
+    "positive": 5,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-sonoff-zbm5-2c-80-86--repenic-ltd-rs-r03azg",
+   "source": {
+    "key": "sonoff/zbm5-2c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-2C-80/86"
+   },
+   "target": {
+    "key": "repenic-ltd/rs-r03azg",
+    "manufacturer": "Repenic Ltd.",
+    "model": "RS-R03AZG"
+   },
+   "devices": [
+    "sonoff/zbm5-2c-80-86",
+    "repenic-ltd/rs-r03azg"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 0,
+     "some": 0,
+     "no": 1,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-07T22:48:58Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-2c-80-86",
+     "repenic-ltd/rs-r03azg"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-2c-80-86&target=repenic-ltd%2Frs-r03azg"
+   },
+   "category": "confirm",
+   "priority": 55,
+   "question": "Does ZBM5-2C-80/86 → RS-R03AZG (group binding) fail in another home too?",
+   "why": "A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.",
+   "known": "Didn't work 1 time, in 1 home.",
+   "test": "Bind ZBM5-2C-80/86 to RS-R03AZG with group binding, press it, and share whether it worked. Either answer helps.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF",
+    "Repenic Ltd."
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 0,
+    "negative": 1
+   },
+   "first_seen": "2026-12-14T18:40:00.644Z"
+  },
+  {
+   "id": "pair-direct-sonoff-snzb-01m--sonoff-mini-zb2gs",
+   "source": {
+    "key": "sonoff/snzb-01m",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01M"
+   },
+   "target": {
+    "key": "sonoff/mini-zb2gs",
+    "manufacturer": "SONOFF",
+    "model": "MINI-ZB2GS"
+   },
+   "devices": [
+    "sonoff/snzb-01m",
+    "sonoff/mini-zb2gs"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 4,
+    "homes": 1,
+    "accepted": 4,
+    "refused": 0,
+    "works": {
+     "yes": 4,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-13T00:17:26Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/snzb-01m",
+     "sonoff/mini-zb2gs"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fsnzb-01m&target=sonoff%2Fmini-zb2gs"
+   },
+   "category": "confirm",
+   "priority": 54,
+   "question": "Does SNZB-01M → MINI-ZB2GS (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 4 times, all in one home.",
+   "test": "Bind SNZB-01M to MINI-ZB2GS with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 4,
+    "positive": 4,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-snzb-01m--sonoff-mini-zbdim",
+   "source": {
+    "key": "sonoff/snzb-01m",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01M"
+   },
+   "target": {
+    "key": "sonoff/mini-zbdim",
+    "manufacturer": "SONOFF",
+    "model": "MINI-ZBDIM"
+   },
+   "devices": [
+    "sonoff/snzb-01m",
+    "sonoff/mini-zbdim"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 4,
+    "homes": 1,
+    "accepted": 4,
+    "refused": 0,
+    "works": {
+     "yes": 4,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-09T20:07:06Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/snzb-01m",
+     "sonoff/mini-zbdim"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fsnzb-01m&target=sonoff%2Fmini-zbdim"
+   },
+   "category": "confirm",
+   "priority": 54,
+   "question": "Does SNZB-01M → MINI-ZBDIM (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 4 times, all in one home.",
+   "test": "Bind SNZB-01M to MINI-ZBDIM with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 4,
+    "positive": 4,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-2c-80-86--sonoff-mini-zbdim",
+   "source": {
+    "key": "sonoff/zbm5-2c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-2C-80/86"
+   },
+   "target": {
+    "key": "sonoff/mini-zbdim",
+    "manufacturer": "SONOFF",
+    "model": "MINI-ZBDIM"
+   },
+   "devices": [
+    "sonoff/zbm5-2c-80-86",
+    "sonoff/mini-zbdim"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 4,
+    "homes": 1,
+    "accepted": 4,
+    "refused": 0,
+    "works": {
+     "yes": 4,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 441,
+     "followed": 439,
+     "missed": 2
+    },
+    "last_reported": "2026-12-09T20:07:06Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-2c-80-86",
+     "sonoff/mini-zbdim"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-2c-80-86&target=sonoff%2Fmini-zbdim"
+   },
+   "category": "confirm",
+   "priority": 54,
+   "question": "Does ZBM5-2C-80/86 → MINI-ZBDIM (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 4 times, all in one home.",
+   "test": "Bind ZBM5-2C-80/86 to MINI-ZBDIM with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 4,
+    "positive": 4,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-3c-80-86--sonoff-mini-zb2gs-l",
+   "source": {
+    "key": "sonoff/zbm5-3c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-3C-80/86"
+   },
+   "target": {
+    "key": "sonoff/mini-zb2gs-l",
+    "manufacturer": "SONOFF",
+    "model": "MINI-ZB2GS-L"
+   },
+   "devices": [
+    "sonoff/zbm5-3c-80-86",
+    "sonoff/mini-zb2gs-l"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 4,
+    "homes": 1,
+    "accepted": 4,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 2
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-12T20:19:19Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-3c-80-86",
+     "sonoff/mini-zb2gs-l"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-3c-80-86&target=sonoff%2Fmini-zb2gs-l"
+   },
+   "category": "confirm",
+   "priority": 54,
+   "question": "Does ZBM5-3C-80/86 → MINI-ZB2GS-L (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind ZBM5-3C-80/86 to MINI-ZB2GS-L with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 4,
+    "positive": 2,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbminir2",
+   "source": {
+    "key": "sonoff/zbm5-1c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-1C-80/86"
+   },
+   "target": {
+    "key": "sonoff/zbminir2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIR2"
+   },
+   "devices": [
+    "sonoff/zbm5-1c-80-86",
+    "sonoff/zbminir2"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 3,
+    "homes": 1,
+    "accepted": 3,
+    "refused": 0,
+    "works": {
+     "yes": 3,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 15,
+     "followed": 14,
+     "missed": 1
+    },
+    "last_reported": "2026-12-10T23:14:27Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-1c-80-86",
+     "sonoff/zbminir2"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-1c-80-86&target=sonoff%2Fzbminir2"
+   },
+   "category": "confirm",
+   "priority": 53,
+   "question": "Does ZBM5-1C-80/86 → ZBMINIR2 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 3 times, all in one home.",
+   "test": "Bind ZBM5-1C-80/86 to ZBMINIR2 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 3,
+    "positive": 3,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-bulb-e14-ws-globe-470lm",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-on-off-switch",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI on/off switch"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-bulb-e14-ws-globe-470lm",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb E14 WS globe 470lm"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-on-off-switch",
+    "ikea-of-sweden/tradfri-bulb-e14-ws-globe-470lm"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T19:51:14Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-on-off-switch",
+     "ikea-of-sweden/tradfri-bulb-e14-ws-globe-470lm"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-on-off-switch&target=ikea-of-sweden%2Ftradfri-bulb-e14-ws-globe-470lm"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does TRADFRI on/off switch → TRADFRI bulb E14 WS globe 470lm (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind TRADFRI on/off switch to TRADFRI bulb E14 WS globe 470lm with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tretakt-smart-plug",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-on-off-switch",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI on/off switch"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tretakt-smart-plug",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRETAKT Smart plug"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-on-off-switch",
+    "ikea-of-sweden/tretakt-smart-plug"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T19:51:14Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-on-off-switch",
+     "ikea-of-sweden/tretakt-smart-plug"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-on-off-switch&target=ikea-of-sweden%2Ftretakt-smart-plug"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does TRADFRI on/off switch → TRETAKT Smart plug (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind TRADFRI on/off switch to TRETAKT Smart plug with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-remote-control--ikea-of-sweden-tradfri-bulb-e27-ws-opal-1000lm",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-remote-control",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI remote control"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-bulb-e27-ws-opal-1000lm",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb E27 WS opal 1000lm"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-remote-control",
+    "ikea-of-sweden/tradfri-bulb-e27-ws-opal-1000lm"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 9,
+     "followed": 9,
+     "missed": 0
+    },
+    "last_reported": "2026-12-14T10:46:16Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-remote-control",
+     "ikea-of-sweden/tradfri-bulb-e27-ws-opal-1000lm"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-remote-control&target=ikea-of-sweden%2Ftradfri-bulb-e27-ws-opal-1000lm"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does TRADFRI remote control → TRADFRI bulb E27 WS opal 1000lm (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind TRADFRI remote control to TRADFRI bulb E27 WS opal 1000lm with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-remote-control--ikea-of-sweden-tradfri-bulb-e27-ws-opal-980lm",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-remote-control",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI remote control"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-bulb-e27-ws-opal-980lm",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb E27 WS�opal 980lm"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-remote-control",
+    "ikea-of-sweden/tradfri-bulb-e27-ws-opal-980lm"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 8,
+     "followed": 7,
+     "missed": 1
+    },
+    "last_reported": "2026-12-14T10:46:16Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-remote-control",
+     "ikea-of-sweden/tradfri-bulb-e27-ws-opal-980lm"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-remote-control&target=ikea-of-sweden%2Ftradfri-bulb-e27-ws-opal-980lm"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does TRADFRI remote control → TRADFRI bulb E27 WS�opal 980lm (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind TRADFRI remote control to TRADFRI bulb E27 WS�opal 980lm with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-jasco-products-45857--jasco-products-45857",
+   "source": {
+    "key": "jasco-products/45857",
+    "manufacturer": "Jasco Products",
+    "model": "45857"
+   },
+   "target": {
+    "key": "jasco-products/45857",
+    "manufacturer": "Jasco Products",
+    "model": "45857"
+   },
+   "devices": [
+    "jasco-products/45857",
+    "jasco-products/45857"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 13,
+     "followed": 13,
+     "missed": 0
+    },
+    "last_reported": "2026-12-09T08:38:12Z"
+   },
+   "needs": {
+    "devices": [
+     "jasco-products/45857",
+     "jasco-products/45857"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=jasco-products%2F45857&target=jasco-products%2F45857"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does 45857 → 45857 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind 45857 to 45857 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "GE"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-mini-zb2gs",
+   "source": {
+    "key": "sonoff/zbm5-1c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-1C-80/86"
+   },
+   "target": {
+    "key": "sonoff/mini-zb2gs",
+    "manufacturer": "SONOFF",
+    "model": "MINI-ZB2GS"
+   },
+   "devices": [
+    "sonoff/zbm5-1c-80-86",
+    "sonoff/mini-zb2gs"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-13T00:17:26Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-1c-80-86",
+     "sonoff/mini-zb2gs"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-1c-80-86&target=sonoff%2Fmini-zb2gs"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does ZBM5-1C-80/86 → MINI-ZB2GS (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind ZBM5-1C-80/86 to MINI-ZB2GS with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbminil2",
+   "source": {
+    "key": "sonoff/zbm5-1c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-1C-80/86"
+   },
+   "target": {
+    "key": "sonoff/zbminil2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIL2"
+   },
+   "devices": [
+    "sonoff/zbm5-1c-80-86",
+    "sonoff/zbminil2"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-09T23:15:38Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-1c-80-86",
+     "sonoff/zbminil2"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-1c-80-86&target=sonoff%2Fzbminil2"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does ZBM5-1C-80/86 → ZBMINIL2 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind ZBM5-1C-80/86 to ZBMINIL2 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbm5-2c-80-86",
+   "source": {
+    "key": "sonoff/zbm5-3c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-3C-80/86"
+   },
+   "target": {
+    "key": "sonoff/zbm5-2c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-2C-80/86"
+   },
+   "devices": [
+    "sonoff/zbm5-3c-80-86",
+    "sonoff/zbm5-2c-80-86"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 83,
+     "followed": 83,
+     "missed": 0
+    },
+    "last_reported": "2026-12-09T20:07:06Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-3c-80-86",
+     "sonoff/zbm5-2c-80-86"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-3c-80-86&target=sonoff%2Fzbm5-2c-80-86"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does ZBM5-3C-80/86 → ZBM5-2C-80/86 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind ZBM5-3C-80/86 to ZBM5-2C-80/86 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminil2",
+   "source": {
+    "key": "sonoff/zbm5-3c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-3C-80/86"
+   },
+   "target": {
+    "key": "sonoff/zbminil2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIL2"
+   },
+   "devices": [
+    "sonoff/zbm5-3c-80-86",
+    "sonoff/zbminil2"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 1,
+     "followed": 1,
+     "missed": 0
+    },
+    "last_reported": "2026-12-09T23:15:38Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-3c-80-86",
+     "sonoff/zbminil2"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-3c-80-86&target=sonoff%2Fzbminil2"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does ZBM5-3C-80/86 → ZBMINIL2 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind ZBM5-3C-80/86 to ZBMINIL2 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-inovelli-vzm31-sn--inovelli-vzm32-sn",
+   "source": {
+    "key": "inovelli/vzm31-sn",
+    "manufacturer": "Inovelli",
+    "model": "VZM31-SN"
+   },
+   "target": {
+    "key": "inovelli/vzm32-sn",
+    "manufacturer": "Inovelli",
+    "model": "VZM32-SN"
+   },
+   "devices": [
+    "inovelli/vzm31-sn",
+    "inovelli/vzm32-sn"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-12T17:53:12Z"
+   },
+   "needs": {
+    "devices": [
+     "inovelli/vzm31-sn",
+     "inovelli/vzm32-sn"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=inovelli%2Fvzm31-sn&target=inovelli%2Fvzm32-sn"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does VZM31-SN → VZM32-SN (group binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind VZM31-SN to VZM32-SN with group binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Inovelli"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-inovelli-vzm32-sn--inovelli-vzm31-sn",
+   "source": {
+    "key": "inovelli/vzm32-sn",
+    "manufacturer": "Inovelli",
+    "model": "VZM32-SN"
+   },
+   "target": {
+    "key": "inovelli/vzm31-sn",
+    "manufacturer": "Inovelli",
+    "model": "VZM31-SN"
+   },
+   "devices": [
+    "inovelli/vzm32-sn",
+    "inovelli/vzm31-sn"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-12T17:53:12Z"
+   },
+   "needs": {
+    "devices": [
+     "inovelli/vzm32-sn",
+     "inovelli/vzm31-sn"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=inovelli%2Fvzm32-sn&target=inovelli%2Fvzm31-sn"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does VZM32-SN → VZM31-SN (group binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind VZM32-SN to VZM31-SN with group binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Inovelli"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-10w",
+   "source": {
+    "key": "ikea-of-sweden/remote-control-n2",
+    "manufacturer": "IKEA of Sweden",
+    "model": "Remote Control N2"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-driver-10w",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI Driver 10W"
+   },
+   "devices": [
+    "ikea-of-sweden/remote-control-n2",
+    "ikea-of-sweden/tradfri-driver-10w"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T19:51:14Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/remote-control-n2",
+     "ikea-of-sweden/tradfri-driver-10w"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Fremote-control-n2&target=ikea-of-sweden%2Ftradfri-driver-10w"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does Remote Control N2 → TRADFRI Driver 10W (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind Remote Control N2 to TRADFRI Driver 10W with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-30w",
+   "source": {
+    "key": "ikea-of-sweden/remote-control-n2",
+    "manufacturer": "IKEA of Sweden",
+    "model": "Remote Control N2"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-driver-30w",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI Driver 30W"
+   },
+   "devices": [
+    "ikea-of-sweden/remote-control-n2",
+    "ikea-of-sweden/tradfri-driver-30w"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T19:51:14Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/remote-control-n2",
+     "ikea-of-sweden/tradfri-driver-30w"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Fremote-control-n2&target=ikea-of-sweden%2Ftradfri-driver-30w"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does Remote Control N2 → TRADFRI Driver 30W (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind Remote Control N2 to TRADFRI Driver 30W with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-rodret-wireless-dimmer--ikea-of-sweden-tretakt-smart-plug",
+   "source": {
+    "key": "ikea-of-sweden/rodret-wireless-dimmer",
+    "manufacturer": "IKEA of Sweden",
+    "model": "RODRET wireless dimmer"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tretakt-smart-plug",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRETAKT Smart plug"
+   },
+   "devices": [
+    "ikea-of-sweden/rodret-wireless-dimmer",
+    "ikea-of-sweden/tretakt-smart-plug"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 3,
+     "followed": 3,
+     "missed": 0
+    },
+    "last_reported": "2026-12-12T13:35:52Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/rodret-wireless-dimmer",
+     "ikea-of-sweden/tretakt-smart-plug"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Frodret-wireless-dimmer&target=ikea-of-sweden%2Ftretakt-smart-plug"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does RODRET wireless dimmer → TRETAKT Smart plug (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind RODRET wireless dimmer to TRETAKT Smart plug with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-driver-10w",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-on-off-switch",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI on/off switch"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-driver-10w",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI Driver 10W"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-on-off-switch",
+    "ikea-of-sweden/tradfri-driver-10w"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T19:51:14Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-on-off-switch",
+     "ikea-of-sweden/tradfri-driver-10w"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-on-off-switch&target=ikea-of-sweden%2Ftradfri-driver-10w"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does TRADFRI on/off switch → TRADFRI Driver 10W (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind TRADFRI on/off switch to TRADFRI Driver 10W with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-remote-control--ikea-of-sweden-tradfri-bulb-e14-ws-opal-400lm",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-remote-control",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI remote control"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-bulb-e14-ws-opal-400lm",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb E14 WS opal 400lm"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-remote-control",
+    "ikea-of-sweden/tradfri-bulb-e14-ws-opal-400lm"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 6,
+     "followed": 6,
+     "missed": 0
+    },
+    "last_reported": "2026-12-14T10:46:16Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-remote-control",
+     "ikea-of-sweden/tradfri-bulb-e14-ws-opal-400lm"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-remote-control&target=ikea-of-sweden%2Ftradfri-bulb-e14-ws-opal-400lm"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does TRADFRI remote control → TRADFRI bulb E14 WS opal 400lm (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind TRADFRI remote control to TRADFRI bulb E14 WS opal 400lm with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-remote-control--ikea-of-sweden-tradfri-bulb-gu10-ws-400lm",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-remote-control",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI remote control"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-bulb-gu10-ws-400lm",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb GU10 WS 400lm"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-remote-control",
+    "ikea-of-sweden/tradfri-bulb-gu10-ws-400lm"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 6,
+     "followed": 6,
+     "missed": 0
+    },
+    "last_reported": "2026-12-14T10:46:16Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-remote-control",
+     "ikea-of-sweden/tradfri-bulb-gu10-ws-400lm"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-remote-control&target=ikea-of-sweden%2Ftradfri-bulb-gu10-ws-400lm"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does TRADFRI remote control → TRADFRI bulb GU10 WS 400lm (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind TRADFRI remote control to TRADFRI bulb GU10 WS 400lm with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-remote-control--ledvance-p40-tw-value",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-remote-control",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI remote control"
+   },
+   "target": {
+    "key": "ledvance/p40-tw-value",
+    "manufacturer": "LEDVANCE",
+    "model": "P40 TW Value"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-remote-control",
+    "ledvance/p40-tw-value"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 6,
+     "followed": 6,
+     "missed": 0
+    },
+    "last_reported": "2026-12-14T10:46:16Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-remote-control",
+     "ledvance/p40-tw-value"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-remote-control&target=ledvance%2Fp40-tw-value"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does TRADFRI remote control → P40 TW Value (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind TRADFRI remote control to P40 TW Value with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA",
+    "LEDVANCE"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-remote-control--nordtronic-a-s-boxdimz-98425031",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-remote-control",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI remote control"
+   },
+   "target": {
+    "key": "nordtronic-a-s/boxdimz-98425031",
+    "manufacturer": "Nordtronic A/S",
+    "model": "BoxDIMZ 98425031"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-remote-control",
+    "nordtronic-a-s/boxdimz-98425031"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 6,
+     "followed": 6,
+     "missed": 0
+    },
+    "last_reported": "2026-12-14T10:46:16Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-remote-control",
+     "nordtronic-a-s/boxdimz-98425031"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-remote-control&target=nordtronic-a-s%2Fboxdimz-98425031"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does TRADFRI remote control → BoxDIMZ 98425031 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind TRADFRI remote control to BoxDIMZ 98425031 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA",
+    "Nordtronic"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-vallhorn-wireless-motion-sensor--ikea-of-sweden-jetstrom-40100",
+   "source": {
+    "key": "ikea-of-sweden/vallhorn-wireless-motion-sensor",
+    "manufacturer": "IKEA of Sweden",
+    "model": "VALLHORN Wireless Motion Sensor"
+   },
+   "target": {
+    "key": "ikea-of-sweden/jetstrom-40100",
+    "manufacturer": "IKEA of Sweden",
+    "model": "JETSTROM 40100"
+   },
+   "devices": [
+    "ikea-of-sweden/vallhorn-wireless-motion-sensor",
+    "ikea-of-sweden/jetstrom-40100"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-12T13:35:52Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/vallhorn-wireless-motion-sensor",
+     "ikea-of-sweden/jetstrom-40100"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Fvallhorn-wireless-motion-sensor&target=ikea-of-sweden%2Fjetstrom-40100"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does VALLHORN Wireless Motion Sensor → JETSTROM 40100 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind VALLHORN Wireless Motion Sensor to JETSTROM 40100 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-s60zbtpg",
+   "source": {
+    "key": "sonoff/zbm5-1c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-1C-80/86"
+   },
+   "target": {
+    "key": "sonoff/s60zbtpg",
+    "manufacturer": "SONOFF",
+    "model": "S60ZBTPG"
+   },
+   "devices": [
+    "sonoff/zbm5-1c-80-86",
+    "sonoff/s60zbtpg"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-07T22:48:58Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-1c-80-86",
+     "sonoff/s60zbtpg"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-1c-80-86&target=sonoff%2Fs60zbtpg"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does ZBM5-1C-80/86 → S60ZBTPG (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind ZBM5-1C-80/86 to S60ZBTPG with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbm5-2c-80-86",
+   "source": {
+    "key": "sonoff/zbm5-1c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-1C-80/86"
+   },
+   "target": {
+    "key": "sonoff/zbm5-2c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-2C-80/86"
+   },
+   "devices": [
+    "sonoff/zbm5-1c-80-86",
+    "sonoff/zbm5-2c-80-86"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-09T20:07:06Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-1c-80-86",
+     "sonoff/zbm5-2c-80-86"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-1c-80-86&target=sonoff%2Fzbm5-2c-80-86"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does ZBM5-1C-80/86 → ZBM5-2C-80/86 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind ZBM5-1C-80/86 to ZBM5-2C-80/86 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-2c-80-86--repenic-ltd-rs-r03azg",
+   "source": {
+    "key": "sonoff/zbm5-2c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-2C-80/86"
+   },
+   "target": {
+    "key": "repenic-ltd/rs-r03azg",
+    "manufacturer": "Repenic Ltd.",
+    "model": "RS-R03AZG"
+   },
+   "devices": [
+    "sonoff/zbm5-2c-80-86",
+    "repenic-ltd/rs-r03azg"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-09T20:07:06Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-2c-80-86",
+     "repenic-ltd/rs-r03azg"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-2c-80-86&target=repenic-ltd%2Frs-r03azg"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does ZBM5-2C-80/86 → RS-R03AZG (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind ZBM5-2C-80/86 to RS-R03AZG with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF",
+    "Repenic Ltd."
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbm5-3c-80-86",
+   "source": {
+    "key": "sonoff/zbm5-3c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-3C-80/86"
+   },
+   "target": {
+    "key": "sonoff/zbm5-3c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-3C-80/86"
+   },
+   "devices": [
+    "sonoff/zbm5-3c-80-86",
+    "sonoff/zbm5-3c-80-86"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-09T20:07:06Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-3c-80-86",
+     "sonoff/zbm5-3c-80-86"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-3c-80-86&target=sonoff%2Fzbm5-3c-80-86"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does ZBM5-3C-80/86 → ZBM5-3C-80/86 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind ZBM5-3C-80/86 to ZBM5-3C-80/86 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-sonoff-zbminir2--osram-surface-light-w-c-lightify",
+   "source": {
+    "key": "sonoff/zbminir2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIR2"
+   },
+   "target": {
+    "key": "osram/surface-light-w-c-lightify",
+    "manufacturer": "OSRAM",
+    "model": "Surface Light W �C LIGHTIFY"
+   },
+   "devices": [
+    "sonoff/zbminir2",
+    "osram/surface-light-w-c-lightify"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 8,
+     "followed": 8,
+     "missed": 0
+    },
+    "last_reported": "2026-12-12T10:50:47Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbminir2",
+     "osram/surface-light-w-c-lightify"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbminir2&target=osram%2Fsurface-light-w-c-lightify"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does ZBMINIR2 → Surface Light W �C LIGHTIFY (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind ZBMINIR2 to Surface Light W �C LIGHTIFY with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF",
+    "OSRAM"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-direct-third-reality-inc-3rsb22bz--third-reality-inc-3rss009z",
+   "source": {
+    "key": "third-reality-inc/3rsb22bz",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSB22BZ"
+   },
+   "target": {
+    "key": "third-reality-inc/3rss009z",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSS009Z"
+   },
+   "devices": [
+    "third-reality-inc/3rsb22bz",
+    "third-reality-inc/3rss009z"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-11T21:37:16Z"
+   },
+   "needs": {
+    "devices": [
+     "third-reality-inc/3rsb22bz",
+     "third-reality-inc/3rss009z"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=third-reality-inc%2F3rsb22bz&target=third-reality-inc%2F3rss009z"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does 3RSB22BZ → 3RSS009Z (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind 3RSB22BZ to 3RSS009Z with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Third Reality"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-bulb-e26-cws-800lm",
+   "source": {
+    "key": "ikea-of-sweden/remote-control-n2",
+    "manufacturer": "IKEA of Sweden",
+    "model": "Remote Control N2"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-bulb-e26-cws-800lm",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb E26 CWS 800lm"
+   },
+   "devices": [
+    "ikea-of-sweden/remote-control-n2",
+    "ikea-of-sweden/tradfri-bulb-e26-cws-800lm"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-08T16:38:24Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/remote-control-n2",
+     "ikea-of-sweden/tradfri-bulb-e26-cws-800lm"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Fremote-control-n2&target=ikea-of-sweden%2Ftradfri-bulb-e26-cws-800lm"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does Remote Control N2 → TRADFRI bulb E26 CWS 800lm (group binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind Remote Control N2 to TRADFRI bulb E26 CWS 800lm with group binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-bulb-e26-cws-globe-800lm",
+   "source": {
+    "key": "ikea-of-sweden/remote-control-n2",
+    "manufacturer": "IKEA of Sweden",
+    "model": "Remote Control N2"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-bulb-e26-cws-globe-800lm",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb E26 CWS globe 800lm"
+   },
+   "devices": [
+    "ikea-of-sweden/remote-control-n2",
+    "ikea-of-sweden/tradfri-bulb-e26-cws-globe-800lm"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-08T16:38:24Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/remote-control-n2",
+     "ikea-of-sweden/tradfri-bulb-e26-cws-globe-800lm"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Fremote-control-n2&target=ikea-of-sweden%2Ftradfri-bulb-e26-cws-globe-800lm"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does Remote Control N2 → TRADFRI bulb E26 CWS globe 800lm (group binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind Remote Control N2 to TRADFRI bulb E26 CWS globe 800lm with group binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-philips-rwl021--philips-lct024",
+   "source": {
+    "key": "philips/rwl021",
+    "manufacturer": "Philips",
+    "model": "RWL020"
+   },
+   "target": {
+    "key": "philips/lct024",
+    "manufacturer": "Philips",
+    "model": "LCT024"
+   },
+   "devices": [
+    "philips/rwl021",
+    "philips/lct024"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-13T20:05:28Z"
+   },
+   "needs": {
+    "devices": [
+     "philips/rwl021",
+     "philips/lct024"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Flct024"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does RWL020 → LCT024 (group binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind RWL020 to LCT024 with group binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Philips"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-philips-rwl021--signify-netherlands-b-v-lca003",
+   "source": {
+    "key": "philips/rwl021",
+    "manufacturer": "Philips",
+    "model": "RWL020"
+   },
+   "target": {
+    "key": "signify-netherlands-b-v/lca003",
+    "manufacturer": "Signify Netherlands B.V.",
+    "model": "LCA003"
+   },
+   "devices": [
+    "philips/rwl021",
+    "signify-netherlands-b-v/lca003"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-13T20:05:28Z"
+   },
+   "needs": {
+    "devices": [
+     "philips/rwl021",
+     "signify-netherlands-b-v/lca003"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=philips%2Frwl021&target=signify-netherlands-b-v%2Flca003"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does RWL020 → LCA003 (group binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind RWL020 to LCA003 with group binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Philips"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp019bz",
+   "source": {
+    "key": "third-reality-inc/3rsb22bz",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSB22BZ"
+   },
+   "target": {
+    "key": "third-reality-inc/3rsp019bz",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSP019BZ"
+   },
+   "devices": [
+    "third-reality-inc/3rsb22bz",
+    "third-reality-inc/3rsp019bz"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-11T21:39:52Z"
+   },
+   "needs": {
+    "devices": [
+     "third-reality-inc/3rsb22bz",
+     "third-reality-inc/3rsp019bz"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=third-reality-inc%2F3rsb22bz&target=third-reality-inc%2F3rsp019bz"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does 3RSB22BZ → 3RSP019BZ (group binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind 3RSB22BZ to 3RSP019BZ with group binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Third Reality"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp02028bz",
+   "source": {
+    "key": "third-reality-inc/3rsb22bz",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSB22BZ"
+   },
+   "target": {
+    "key": "third-reality-inc/3rsp02028bz",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSP02028BZ"
+   },
+   "devices": [
+    "third-reality-inc/3rsb22bz",
+    "third-reality-inc/3rsp02028bz"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-11T21:39:52Z"
+   },
+   "needs": {
+    "devices": [
+     "third-reality-inc/3rsb22bz",
+     "third-reality-inc/3rsp02028bz"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=third-reality-inc%2F3rsb22bz&target=third-reality-inc%2F3rsp02028bz"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does 3RSB22BZ → 3RSP02028BZ (group binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind 3RSB22BZ to 3RSP02028BZ with group binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Third Reality"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-third-reality-inc-3rsb22bz--third-reality-inc-3rsp02064z",
+   "source": {
+    "key": "third-reality-inc/3rsb22bz",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSB22BZ"
+   },
+   "target": {
+    "key": "third-reality-inc/3rsp02064z",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSP02064Z"
+   },
+   "devices": [
+    "third-reality-inc/3rsb22bz",
+    "third-reality-inc/3rsp02064z"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-11T21:39:52Z"
+   },
+   "needs": {
+    "devices": [
+     "third-reality-inc/3rsb22bz",
+     "third-reality-inc/3rsp02064z"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=third-reality-inc%2F3rsb22bz&target=third-reality-inc%2F3rsp02064z"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does 3RSB22BZ → 3RSP02064Z (group binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind 3RSB22BZ to 3RSP02064Z with group binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Third Reality"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "firmware-sonoff-zbminir2-1-1-1",
+   "category": "firmware",
+   "priority": 45,
+   "source": {
+    "key": "sonoff/zbminir2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIR2"
+   },
+   "devices": [
+    "sonoff/zbminir2"
+   ],
+   "origin": "automatic",
+   "question": "Does binding from ZBMINIR2 still work on firmware 1.1.1?",
+   "why": "Owners are on newer firmware than any binding test covers. A change in firmware can quietly change binding behaviour.",
+   "known": "Binding tested on 1.0.8; owners also have 1.1.1, 1.1.0, 1.0.1.",
+   "test": "If your ZBMINIR2 is on 1.1.1, bind it to a light or group, press it, and share the result.",
+   "needs": {
+    "devices": [
+     "sonoff/zbminir2"
+    ],
+    "firmware": "1.1.1"
+   },
+   "evidence": {
+    "tested": [
+     "1.0.8"
+    ],
+    "untested": [
+     "1.1.1",
+     "1.1.0",
+     "1.0.1"
+    ]
+   },
+   "objective": {
+    "homes": 1,
+    "kind": "try"
+   },
+   "status": "gap",
+   "links": {},
+   "category_text": "Help investigate firmware behaviour",
+   "status_text": "Evidence gap identified",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 1,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "pair-group-sonoff-zbm5-3c-80-86--sonoff-zbminir2",
+   "source": {
+    "key": "sonoff/zbm5-3c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-3C-80/86"
+   },
+   "target": {
+    "key": "sonoff/zbminir2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIR2"
+   },
+   "devices": [
+    "sonoff/zbm5-3c-80-86",
+    "sonoff/zbminir2"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 0,
+     "some": 0,
+     "no": 0,
+     "not_sure": 1
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-09T20:07:06Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-3c-80-86",
+     "sonoff/zbminir2"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fzbm5-3c-80-86&target=sonoff%2Fzbminir2"
+   },
+   "category": "untried",
+   "priority": 40,
+   "question": "Do presses from ZBM5-3C-80/86 actually reach ZBMINIR2 (group binding)?",
+   "why": "A device can accept a binding and then ignore it. Only a press shows whether it really works.",
+   "known": "The binding was accepted 1 time, but nobody has said yet whether presses arrive.",
+   "test": "Bind ZBM5-3C-80/86 to ZBMINIR2 with group binding, press it, and say whether ZBMINIR2 responded.",
+   "objective": {
+    "homes": 1,
+    "kind": "try"
+   },
+   "status": "gap",
+   "category_text": "Verify an untested binding",
+   "status_text": "Evidence gap identified",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 1,
+    "reports": 1,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "firmware-ikea-of-sweden-remote-control-n2-2-4-16",
+   "category": "firmware",
+   "priority": 25,
+   "source": {
+    "key": "ikea-of-sweden/remote-control-n2",
+    "manufacturer": "IKEA of Sweden",
+    "model": "Remote Control N2"
+   },
+   "devices": [
+    "ikea-of-sweden/remote-control-n2"
+   ],
+   "origin": "automatic",
+   "question": "Does binding from Remote Control N2 still work on firmware 2.4.16?",
+   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
+   "known": "Binding tested on 0x00010024, 0x02040016; owners also have 2.4.16.",
+   "test": "If your Remote Control N2 is on 2.4.16, bind it to a light or group, press it, and share the result.",
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/remote-control-n2"
+    ],
+    "firmware": "2.4.16"
+   },
+   "evidence": {
+    "tested": [
+     "0x00010024",
+     "0x02040016"
+    ],
+    "untested": [
+     "2.4.16"
+    ]
+   },
+   "objective": {
+    "homes": 1,
+    "kind": "try"
+   },
+   "status": "gap",
+   "links": {},
+   "category_text": "Help investigate firmware behaviour",
+   "status_text": "Evidence gap identified",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 1,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "firmware-ikea-of-sweden-rodret-wireless-dimmer-1-0-57",
+   "category": "firmware",
+   "priority": 25,
+   "source": {
+    "key": "ikea-of-sweden/rodret-wireless-dimmer",
+    "manufacturer": "IKEA of Sweden",
+    "model": "RODRET wireless dimmer"
+   },
+   "devices": [
+    "ikea-of-sweden/rodret-wireless-dimmer"
+   ],
+   "origin": "automatic",
+   "question": "Does binding from RODRET wireless dimmer still work on firmware 1.0.57?",
+   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
+   "known": "Binding tested on 0x01000057; owners also have 1.0.57.",
+   "test": "If your RODRET wireless dimmer is on 1.0.57, bind it to a light or group, press it, and share the result.",
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/rodret-wireless-dimmer"
+    ],
+    "firmware": "1.0.57"
+   },
+   "evidence": {
+    "tested": [
+     "0x01000057"
+    ],
+    "untested": [
+     "1.0.57"
+    ]
+   },
+   "objective": {
+    "homes": 1,
+    "kind": "try"
+   },
+   "status": "gap",
+   "links": {},
+   "category_text": "Help investigate firmware behaviour",
+   "status_text": "Evidence gap identified",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 1,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "firmware-ikea-of-sweden-tradfri-remote-control-24-4-5",
+   "category": "firmware",
+   "priority": 25,
+   "source": {
+    "key": "ikea-of-sweden/tradfri-remote-control",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI remote control"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-remote-control"
+   ],
+   "origin": "automatic",
+   "question": "Does binding from TRADFRI remote control still work on firmware 24.4.5?",
+   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
+   "known": "Binding tested on 0x24040005; owners also have 24.4.5.",
+   "test": "If your TRADFRI remote control is on 24.4.5, bind it to a light or group, press it, and share the result.",
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-remote-control"
+    ],
+    "firmware": "24.4.5"
+   },
+   "evidence": {
+    "tested": [
+     "0x24040005"
+    ],
+    "untested": [
+     "24.4.5"
+    ]
+   },
+   "objective": {
+    "homes": 1,
+    "kind": "try"
+   },
+   "status": "gap",
+   "links": {},
+   "category_text": "Help investigate firmware behaviour",
+   "status_text": "Evidence gap identified",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 1,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "firmware-ikea-of-sweden-vallhorn-wireless-motion-sensor-1-0-64",
+   "category": "firmware",
+   "priority": 25,
+   "source": {
+    "key": "ikea-of-sweden/vallhorn-wireless-motion-sensor",
+    "manufacturer": "IKEA of Sweden",
+    "model": "VALLHORN Wireless Motion Sensor"
+   },
+   "devices": [
+    "ikea-of-sweden/vallhorn-wireless-motion-sensor"
+   ],
+   "origin": "automatic",
+   "question": "Does binding from VALLHORN Wireless Motion Sensor still work on firmware 1.0.64?",
+   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
+   "known": "Binding tested on 0x01000064; owners also have 1.0.64.",
+   "test": "If your VALLHORN Wireless Motion Sensor is on 1.0.64, bind it to a light or group, press it, and share the result.",
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/vallhorn-wireless-motion-sensor"
+    ],
+    "firmware": "1.0.64"
+   },
+   "evidence": {
+    "tested": [
+     "0x01000064"
+    ],
+    "untested": [
+     "1.0.64"
+    ]
+   },
+   "objective": {
+    "homes": 1,
+    "kind": "try"
+   },
+   "status": "gap",
+   "links": {},
+   "category_text": "Help investigate firmware behaviour",
+   "status_text": "Evidence gap identified",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 1,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "firmware-inovelli-vzm31-sn-3-07",
+   "category": "firmware",
+   "priority": 25,
+   "source": {
+    "key": "inovelli/vzm31-sn",
+    "manufacturer": "Inovelli",
+    "model": "VZM31-SN"
+   },
+   "devices": [
+    "inovelli/vzm31-sn"
+   ],
+   "origin": "automatic",
+   "question": "Does binding from VZM31-SN still work on firmware 3.07?",
+   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
+   "known": "Binding tested on 0x01020304; owners also have 3.07, 3.04.",
+   "test": "If your VZM31-SN is on 3.07, bind it to a light or group, press it, and share the result.",
+   "needs": {
+    "devices": [
+     "inovelli/vzm31-sn"
+    ],
+    "firmware": "3.07"
+   },
+   "evidence": {
+    "tested": [
+     "0x01020304"
+    ],
+    "untested": [
+     "3.07",
+     "3.04"
+    ]
+   },
+   "objective": {
+    "homes": 1,
+    "kind": "try"
+   },
+   "status": "gap",
+   "links": {},
+   "category_text": "Help investigate firmware behaviour",
+   "status_text": "Evidence gap identified",
+   "brands": [
+    "Inovelli"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 1,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "firmware-inovelli-vzm32-sn-1-02",
+   "category": "firmware",
+   "priority": 25,
+   "source": {
+    "key": "inovelli/vzm32-sn",
+    "manufacturer": "Inovelli",
+    "model": "VZM32-SN"
+   },
+   "devices": [
+    "inovelli/vzm32-sn"
+   ],
+   "origin": "automatic",
+   "question": "Does binding from VZM32-SN still work on firmware 1.02?",
+   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
+   "known": "Binding tested on 0x01030102; owners also have 1.02.",
+   "test": "If your VZM32-SN is on 1.02, bind it to a light or group, press it, and share the result.",
+   "needs": {
+    "devices": [
+     "inovelli/vzm32-sn"
+    ],
+    "firmware": "1.02"
+   },
+   "evidence": {
+    "tested": [
+     "0x01030102"
+    ],
+    "untested": [
+     "1.02"
+    ]
+   },
+   "objective": {
+    "homes": 1,
+    "kind": "try"
+   },
+   "status": "gap",
+   "links": {},
+   "category_text": "Help investigate firmware behaviour",
+   "status_text": "Evidence gap identified",
+   "brands": [
+    "Inovelli"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 1,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "firmware-sonoff-zbm5-1c-80-86-1-0-6",
+   "category": "firmware",
+   "priority": 25,
+   "source": {
+    "key": "sonoff/zbm5-1c-80-86",
+    "manufacturer": "SONOFF",
+    "model": "ZBM5-1C-80/86"
+   },
+   "devices": [
+    "sonoff/zbm5-1c-80-86"
+   ],
+   "origin": "automatic",
+   "question": "Does binding from ZBM5-1C-80/86 still work on firmware 1.0.6?",
+   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
+   "known": "Binding tested on 1.1.0; owners also have 1.0.6.",
+   "test": "If your ZBM5-1C-80/86 is on 1.0.6, bind it to a light or group, press it, and share the result.",
+   "needs": {
+    "devices": [
+     "sonoff/zbm5-1c-80-86"
+    ],
+    "firmware": "1.0.6"
+   },
+   "evidence": {
+    "tested": [
+     "1.1.0"
+    ],
+    "untested": [
+     "1.0.6"
+    ]
+   },
+   "objective": {
+    "homes": 1,
+    "kind": "try"
+   },
+   "status": "gap",
+   "links": {},
+   "category_text": "Help investigate firmware behaviour",
+   "status_text": "Evidence gap identified",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 1,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "verify-sonoff-snzb-01m-toggle-toggle",
+   "category": "verify",
+   "priority": 20,
+   "devices": [
+    "sonoff/snzb-01m"
+   ],
+   "source": {
+    "key": "sonoff/snzb-01m",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01M"
+   },
+   "origin": "manufacturer_statement",
+   "statement": "sonoff-snzb-01m-toggle",
+   "promise": "toggle",
+   "question": "SNZB-01M: On the new firmware, can a button be set to send Toggle instead of alternating On and Off?",
+   "why": "SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.",
+   "known": "Finding: A single press alternates On and Off instead of sending Toggle, so the first press after the light was switched elsewhere does nothing. SONOFF said: SONOFF says its binding improvements for the SNZB-01M will let users switch between On/Off and Toggle modes, with firmware submitted to Zigbee2MQTT and ZHA. No newer firmware seen yet.",
+   "test": "Update to the new firmware, set a button to Toggle if the option appears, bind it to a light, switch the light another way, then press once. Answer 'What does a single press send?' for your Orb.",
+   "needs": {
+    "devices": [
+     "sonoff/snzb-01m"
+    ],
+    "firmware_after": [
+     "0x00001100"
+    ],
+    "firmware": null,
+    "mode": null,
+    "clusters": []
+   },
+   "evidence": null,
+   "objective": {
+    "homes": 2,
+    "kind": "verify"
+   },
+   "status": "awaiting_firmware",
+   "links": {
+    "statement": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820"
+   },
+   "category_text": "Verify a manufacturer improvement",
+   "status_text": "Awaiting relevant firmware",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 2,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "verify-sonoff-snzb-01p-binding-level",
+   "category": "verify",
+   "priority": 20,
+   "devices": [
+    "ewelink/snzb-01p"
+   ],
+   "source": {
+    "key": "ewelink/snzb-01p",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01P"
+   },
+   "origin": "manufacturer_statement",
+   "statement": "sonoff-snzb-01p-binding",
+   "promise": "level",
+   "question": "SNZB-01P: Does a long press dim a bound light?",
+   "why": "SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.",
+   "known": "Finding: The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored). SONOFF said: SONOFF says the SNZB-01P will get a firmware update adding binding support, for on/off, toggle and level control. No newer firmware seen yet.",
+   "test": "Bind the button to a dimmable light for Level Control, hold the button, and share the binding result.",
+   "needs": {
+    "devices": [
+     "ewelink/snzb-01p"
+    ],
+    "firmware_after": [
+     "0x00002200"
+    ],
+    "firmware": null,
+    "mode": "any",
+    "clusters": [
+     "0x0008"
+    ]
+   },
+   "evidence": null,
+   "objective": {
+    "homes": 2,
+    "kind": "verify"
+   },
+   "status": "awaiting_firmware",
+   "links": {
+    "statement": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820"
+   },
+   "category_text": "Verify a manufacturer improvement",
+   "status_text": "Awaiting relevant firmware",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 2,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "verify-sonoff-snzb-01p-binding-switching",
+   "category": "verify",
+   "priority": 20,
+   "devices": [
+    "ewelink/snzb-01p"
+   ],
+   "source": {
+    "key": "ewelink/snzb-01p",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01P"
+   },
+   "origin": "manufacturer_statement",
+   "statement": "sonoff-snzb-01p-binding",
+   "promise": "switching",
+   "question": "SNZB-01P: On the new firmware, does a press switch a bound light or group?",
+   "why": "SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.",
+   "known": "Finding: The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored). SONOFF said: SONOFF says the SNZB-01P will get a firmware update adding binding support, for on/off, toggle and level control. No newer firmware seen yet.",
+   "test": "Update to the new firmware, bind the button to a light or group (On/Off), press it, and share the binding result.",
+   "needs": {
+    "devices": [
+     "ewelink/snzb-01p"
+    ],
+    "firmware_after": [
+     "0x00002200"
+    ],
+    "firmware": null,
+    "mode": "any",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "evidence": null,
+   "objective": {
+    "homes": 2,
+    "kind": "verify"
+   },
+   "status": "awaiting_firmware",
+   "links": {
+    "statement": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820"
+   },
+   "category_text": "Verify a manufacturer improvement",
+   "status_text": "Awaiting relevant firmware",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 2,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  },
+  {
+   "id": "verify-sonoff-snzb-01p-binding-toggle",
+   "category": "verify",
+   "priority": 20,
+   "devices": [
+    "ewelink/snzb-01p"
+   ],
+   "source": {
+    "key": "ewelink/snzb-01p",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01P"
+   },
+   "origin": "manufacturer_statement",
+   "statement": "sonoff-snzb-01p-binding",
+   "promise": "toggle",
+   "question": "SNZB-01P: Does a single press toggle the bound light, even after it was switched another way?",
+   "why": "SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.",
+   "known": "Finding: The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored). SONOFF said: SONOFF says the SNZB-01P will get a firmware update adding binding support, for on/off, toggle and level control. No newer firmware seen yet.",
+   "test": "With the button bound, switch the light another way, press once, and answer 'What does a single press send?'.",
+   "needs": {
+    "devices": [
+     "ewelink/snzb-01p"
+    ],
+    "firmware_after": [
+     "0x00002200"
+    ],
+    "firmware": null,
+    "mode": null,
+    "clusters": []
+   },
+   "evidence": null,
+   "objective": {
+    "homes": 2,
+    "kind": "verify"
+   },
+   "status": "awaiting_firmware",
+   "links": {
+    "statement": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820"
+   },
+   "category_text": "Verify a manufacturer improvement",
+   "status_text": "Awaiting relevant firmware",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 2,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-14T18:30:41.823Z"
+  }
+ ],
+ "completed": []
+}

@@ -1,15 +1,15 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=uat25";
-import { statementsFor, STATEMENT_TEXT, latestUpdateHtml } from "./maker-extras.js?v=uat25";
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat25";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat25";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat25";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat25";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat25";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat25";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=uat25";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=uat26";
+import { fetchOpportunities, promiseChip, helpWantedHtml } from "./opportunities-data.js?v=uat26";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat26";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat26";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat26";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat26";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat26";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat26";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=uat26";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -20,7 +20,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=uat25";
+} from "./evidence.js?v=uat26";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -494,12 +494,12 @@ async function init() {
   ctx.sameAs = canon ? { key: canon, label: label(canon), url: linkTo(canon) } : null;
   ctx.aliases = aliases.map((a) => ({ key: a, label: label(a), url: linkTo(a) }));
   render(ctx);
-  // UAT 25: what the maker said in public about a finding on this device,
-  // and, once new firmware is seen, a prompt to help check it.
-  const statements = await fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/maker-statements.json`, { cache: "no-store" })
-    .then((r) => (r.ok ? r.json() : null))
-    .catch(() => null);
-  const said = statementsFor(statements, new Set([key]), { index, answers: answersAll, behaviour: behaviourAll, readFw: (m, f) => readFw(f) });
+  // What the maker said in public about a finding on this device, each
+  // promised change with its own status, and requests owners could help with
+  // (UAT 26, from data/opportunities.json).
+  const opp = await fetchOpportunities();
+  const keysHere = new Set([key, ...(canon ? [canon] : []), ...aliases]);
+  const said = opp.failed ? [] : opp.statements.filter((st) => (st.devices || []).some((k) => keysHere.has(k)));
   const problems = document.getElementById("problems");
   if (said.length && problems && !ctx.issues.length) {
     const empty = problems.querySelector("p.muted");
@@ -509,17 +509,21 @@ async function init() {
     problems.insertAdjacentHTML(
       "beforeend",
       `<h3 id="improving">What the maker has said</h3><ul class="statement-list">${said
-        .map(
-          (st) => `<li class="statement st-${esc(st.status)}">
-            <div><span class="chip ${st.status === "confirmed" ? "chip-good" : st.status === "new" ? "chip-warn" : "chip-part"}">${esc(STATEMENT_TEXT[st.status])}</span></div>
+        .map((st) => {
+          const u = (st.updates || []).slice(-1)[0];
+          return `<li class="statement st-${esc(st.status)}">
             <p><span class="muted">Finding:</span> ${esc(st.finding)}</p>
             <p><span class="muted">What the maker said:</span> ${esc(st.said)} <a href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.where)} ↗</a></p>
-            ${latestUpdateHtml(st, esc)}
-            ${st.status === "new" ? `<p class="st-prompt"><strong>New firmware seen (${esc(st.firmware.map(readFw).join(", "))}).</strong> ${esc(st.verify)} <a href="contribute.html#experience">Help check it</a>.</p>` : st.status === "confirmed" ? `<p class="st-prompt">Owners on firmware ${esc(st.firmware.map(readFw).join(", "))} report the change.</p>` : `<p class="small muted">Not treated as a fix until owners on new firmware confirm it.</p>`}
-          </li>`
-        )
+            ${u ? `<p><span class="muted">Latest from the maker, ${esc(new Date(u.date).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }))}:</span> ${esc(u.text)}${u.url ? ` <a href="${esc(u.url)}" target="_blank" rel="noopener">Source ↗</a>` : ""}</p>` : ""}
+            ${st.candidate_firmware.length ? `<p class="st-prompt"><strong>New firmware seen (${esc(st.candidate_firmware.join(", "))}).</strong> Owners on it can help check each change.</p>` : ""}
+            <ul class="promise-list">${(st.promises || []).map((p) => `<li>${esc(p.label)} ${promiseChip(p)} <a class="small" href="opportunity.html?id=${encodeURIComponent(`verify-${st.id}-${p.id}`)}">How to check</a></li>`).join("")}</ul>
+            <p class="small muted">Each change is checked on its own, on newer firmware. Nothing is treated as fixed until owners confirm it.</p>
+          </li>`;
+        })
         .join("")}</ul>`
     );
+  const wanted = helpWantedHtml(opp, keysHere, { title: "Help wanted: owners of this device could answer" });
+  if (wanted) body.insertAdjacentHTML("beforeend", wanted);
   // Discussions about this device (UAT 20): from the forums, plus Ask about this.
   trackDiscussions("device");
   body.insertAdjacentHTML("beforeend", await discussionsSectionHtml({ device: key, names: [`${ctx.manufacturer} ${ctx.model}`], models: [[ctx.manufacturer, ctx.model]] }));

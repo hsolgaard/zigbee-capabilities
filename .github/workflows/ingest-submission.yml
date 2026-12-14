@@ -220,7 +220,11 @@ jobs:
                 });
                 return;
               }
-              const report = { ...checked.record, provenance: { source_issue: issue.number, submitted_at: issue.created_at || null } };
+              // A maker's own lab test (UAT 26): the manufacturer-test label,
+              // added by the maintainer once the submitter is confirmed to
+              // represent the maker. Counted, but never as an independent home.
+              const makerTest = (issue.labels || []).some((l) => (l.name || l) === "manufacturer-test");
+              const report = { ...checked.record, provenance: { source_issue: issue.number, submitted_at: issue.created_at || null, ...(makerTest ? { origin: "manufacturer" } : {}) } };
               const reportPath = `data/binding-reports/issue-${issue.number}.json`;
               fs.mkdirSync(path.dirname(reportPath), { recursive: true });
               fs.writeFileSync(reportPath, JSON.stringify(report, null, 2) + "\n");

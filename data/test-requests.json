@@ -1,0 +1,4 @@
+{
+ "about": "Requests for community testing, each reviewed in a public GitHub issue (template: Request community testing). Added by the test-requests workflow when the maintainer labels the issue approved-test-request. A request is never evidence; it only asks for it.",
+ "requests": []
+}

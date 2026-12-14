@@ -28,6 +28,11 @@ const fingerprints = {};
 // switch", "RODRET wireless dimmer"), by product code, so the site's search
 // finds it by name as well as by model code. See device-names.json below.
 const names = {};
+// Brands (UAT 26): the company that sells each product, by product code, as
+// Zigbee2MQTT's definitions name it ("SONOFF" for the SNZB-01P, which reports
+// itself as "eWeLink"). The manufacturer pages group by brand where it's
+// known, and show the reported Zigbee name alongside.
+const vendors = {};
 let definitions = 0;
 for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".js")).sort()) {
   let mod;
@@ -41,6 +46,7 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".js")).sort()) 
     if (!d || !d.model) continue;
     definitions++;
     if (typeof d.description === "string" && !(d.model in names)) names[d.model] = d.description;
+    if (typeof d.vendor === "string" && d.vendor.trim() && !(d.model in vendors)) vendors[d.model] = d.vendor.trim();
     for (const z of d.zigbeeModel || []) {
       if (typeof z === "string" && !(z in models)) models[z] = d.model;
     }
@@ -64,6 +70,7 @@ for (const file of fs.readdirSync(dir).filter((f) => f.endsWith(".js")).sort()) 
     for (const w of d.whiteLabel || []) {
       if (!w || !w.model) continue;
       if (typeof w.description === "string" && !(w.model in names)) names[w.model] = w.description;
+      if (typeof w.vendor === "string" && w.vendor.trim() && !(w.model in vendors)) vendors[w.model] = w.vendor.trim();
       if (zigbeeModels.has(w.model)) models[w.model] = w.model;
       for (const f of w.fingerprint || []) {
         if (!f || typeof f.modelID !== "string") continue;
@@ -109,6 +116,7 @@ for (const f of ["behaviour.json", "answers.json"]) {
   for (const [key, v] of Object.entries(devs)) if (v && typeof v === "object") keep(key, v.manufacturer, v.model);
 }
 const deviceNames = {};
+const deviceBrands = {};
 // Which names came from Blakadder's list rather than Zigbee2MQTT, so pages
 // can credit it. Its repository is cloned to $BLAKADDER_DIR by the workflow.
 const namedBy = {};
@@ -138,6 +146,7 @@ for (const [key, { manufacturer, model }] of known) {
   // Repeater" reported, "TRADFRI signal repeater" in Zigbee2MQTT).
   const code = fingerprints[`${manufacturer}|${model}`] || (generic ? null : models[model] || modelsLower.get(String(model).toLowerCase()));
   const name = code && names[code];
+  if (code && vendors[code]) deviceBrands[key] = vendors[code];
   if (name) deviceNames[key] = name;
   else {
     // Zigbee2MQTT has no name for it: Blakadder's list (blakadder-names.cjs).
@@ -170,6 +179,7 @@ fs.writeFileSync(
       names: sortKeys(deviceNames),
       named_by: sortKeys(namedBy),
       same_as: sortKeys(sameAs),
+      brands: sortKeys(deviceBrands),
     },
     null,
     1

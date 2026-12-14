@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Nordtronic: Zigbee Capabilities Database</title>
+  <id>https://zigbee.solgaard.uk/feeds/nordtronic</id>
+  <link href="https://zigbee.solgaard.uk/manufacturers.html?m=Nordtronic"/>
+  <updated>2026-12-14T18:30:41.823Z</updated>
+  <entry>
+    <title>Help wanted: Does TRADFRI remote control → BoxDIMZ 98425031 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-tradfri-remote-control--nordtronic-a-s-boxdimz-98425031</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-tradfri-remote-control--nordtronic-a-s-boxdimz-98425031"/>
+    <updated>2026-12-14T18:30:41.823Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+</feed>
