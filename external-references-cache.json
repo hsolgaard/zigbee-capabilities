@@ -1242,6 +1242,17 @@
       },
       "buy_candidate": null
     },
+    "SONOFF|MINI-ZBD": {
+      "searched_at": "2026-12-14",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-mini-dry-zigbee-dry-contact-smart-switch-mini-zbd",
+        "title": "SONOFF MINI Dry Zigbee Dry Contact Smart Switch - MINI-ZBD",
+        "shop": true,
+        "evidence": "page mentions \"minizbd\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "SONOFF|MINI-ZBDIM": {
       "searched_at": "2026-10-25",
       "manufacturer_candidate": {
@@ -1895,5 +1906,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-14T08:59:44.190Z"
+  "generated_at": "2026-12-14T09:01:19.582Z"
 }
