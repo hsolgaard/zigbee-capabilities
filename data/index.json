@@ -107779,7 +107779,11 @@
   {
     "manufacturer_slug": "signify-netherlands-b-v",
     "model_slug": "lcb003",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Signify Netherlands B.V.",
+      "checked_model": "LCB003"
+    },
     "endpoint": 11,
     "firmware": "0x01000d08",
     "scan_count": 1,
@@ -107878,7 +107882,11 @@
   {
     "manufacturer_slug": "signify-netherlands-b-v",
     "model_slug": "lcb003",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Signify Netherlands B.V.",
+      "checked_model": "LCB003"
+    },
     "endpoint": 242,
     "firmware": "0x01000d08",
     "scan_count": 1,
