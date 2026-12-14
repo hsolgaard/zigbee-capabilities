@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:50:42.948Z",
+  "generated_at": "2026-12-14T06:56:44.139Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -512,6 +512,16 @@
         {
           "manufacturer": "Third Reality, Inc",
           "model": "3RWS18BZ",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xfe11",
+      "seen_on": [
+        {
+          "manufacturer": "Zen Within",
+          "model": "Zen-01",
           "count": 1
         }
       ]
