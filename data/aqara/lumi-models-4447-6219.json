@@ -2253,5 +2253,10 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "Aqara",
+    "checked_model": "lumi.models.4447_6219"
   }
 }

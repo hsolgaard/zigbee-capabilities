@@ -409,6 +409,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Aqara|lumi.models.4447_6219": {
+      "searched_at": "2026-12-14",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "aqara|lumi.motion.ac01": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1938,5 +1943,5 @@
     "https://expo.tuya.com/product/943029": null,
     "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
   },
-  "generated_at": "2026-12-14T22:42:06.659Z"
+  "generated_at": "2026-12-14T22:42:44.385Z"
 }
