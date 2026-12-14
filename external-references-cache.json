@@ -294,6 +294,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE200_dwcarsat|TS0601": {
+      "searched_at": "2026-12-14",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE200_hvaxb2tc|TS0601": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1906,5 +1911,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-14T09:01:19.582Z"
+  "generated_at": "2026-12-14T09:40:06.255Z"
 }

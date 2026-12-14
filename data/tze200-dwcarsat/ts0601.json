@@ -114,5 +114,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Tuya_DCR-KQG.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZE200_dwcarsat",
+    "checked_model": "TS0601",
+    "manufacturer": {
+      "url": "https://expo.tuya.com/product/943029",
+      "confidence": "high"
+    }
   }
 }
