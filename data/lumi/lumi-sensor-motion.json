@@ -92,6 +92,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-26T12:18:26.553Z",
+      "first_seen": "2026-08-26T12:18:26.553Z",
       "manufacturer": "LUMI",
       "model": "lumi.sensor_motion",
       "in_clusters": [

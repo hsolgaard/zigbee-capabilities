@@ -381,6 +381,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-10T18:20:45.607Z",
+      "first_seen": "2026-12-10T18:20:45.607Z",
       "manufacturer": "_TZ3000_j1v25l17",
       "model": "TS011F",
       "in_clusters": [
@@ -682,6 +683,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-10T18:20:45.607Z",
+      "first_seen": "2026-12-10T18:20:45.607Z",
       "manufacturer": "_TZ3000_j1v25l17",
       "model": "TS011F",
       "in_clusters": [],

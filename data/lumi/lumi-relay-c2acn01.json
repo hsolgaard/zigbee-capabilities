@@ -182,6 +182,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-24T02:09:26.182Z",
+      "first_seen": "2026-08-24T02:09:26.182Z",
       "manufacturer": "LUMI",
       "model": "lumi.relay.c2acn01",
       "in_clusters": [
@@ -284,6 +285,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-24T02:09:26.182Z",
+      "first_seen": "2026-08-24T02:09:26.182Z",
       "manufacturer": "LUMI",
       "model": "lumi.relay.c2acn01",
       "in_clusters": [

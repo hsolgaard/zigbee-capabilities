@@ -4536,6 +4536,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-04T23:23:35.608Z",
+      "first_seen": "2026-07-21T22:31:41.940Z",
       "manufacturer": "SONOFF",
       "model": "ZBM5-3C-80/86",
       "in_clusters": [
@@ -4996,6 +4997,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-04T23:23:35.608Z",
+      "first_seen": "2026-07-26T14:39:30.759Z",
       "manufacturer": "SONOFF",
       "model": "ZBM5-3C-80/86",
       "in_clusters": [
@@ -5362,6 +5364,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-04T23:23:35.608Z",
+      "first_seen": "2026-07-26T14:39:30.759Z",
       "manufacturer": "SONOFF",
       "model": "ZBM5-3C-80/86",
       "in_clusters": [
@@ -5741,6 +5744,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-04T23:23:35.608Z",
+      "first_seen": "2026-07-26T14:39:30.759Z",
       "manufacturer": "SONOFF",
       "model": "ZBM5-3C-80/86",
       "in_clusters": [],
@@ -5756,6 +5760,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-06T16:49:38.421Z",
+      "first_seen": "2026-12-06T16:49:38.421Z",
       "manufacturer": "SONOFF",
       "model": "ZBM5-3C-80/86",
       "in_clusters": [
@@ -6234,6 +6239,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-06T16:49:38.421Z",
+      "first_seen": "2026-12-06T16:49:38.421Z",
       "manufacturer": "SONOFF",
       "model": "ZBM5-3C-80/86",
       "in_clusters": [
@@ -6682,6 +6688,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-06T16:49:38.421Z",
+      "first_seen": "2026-12-06T16:49:38.421Z",
       "manufacturer": "SONOFF",
       "model": "ZBM5-3C-80/86",
       "in_clusters": [
@@ -7130,6 +7137,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-06T16:49:38.421Z",
+      "first_seen": "2026-12-06T16:49:38.421Z",
       "manufacturer": "SONOFF",
       "model": "ZBM5-3C-80/86",
       "in_clusters": [],

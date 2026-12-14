@@ -356,6 +356,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-07-22T15:45:04.039Z",
+      "first_seen": "2026-07-22T15:45:04.039Z",
       "manufacturer": "_TZ3000_92chsky7",
       "model": "TS110F",
       "in_clusters": [
@@ -559,6 +560,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-07-22T15:46:50.734Z",
+      "first_seen": "2026-07-22T15:46:50.734Z",
       "manufacturer": "_TZ3000_92chsky7",
       "model": "TS110F",
       "in_clusters": [

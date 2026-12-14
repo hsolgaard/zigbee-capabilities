@@ -484,6 +484,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-24T01:02:21.329Z",
+      "first_seen": "2026-10-24T01:02:21.329Z",
       "manufacturer": "SmartThings",
       "model": "outletv4",
       "in_clusters": [

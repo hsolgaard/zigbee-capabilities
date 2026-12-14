@@ -536,6 +536,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-30T14:38:16.183Z",
+      "first_seen": "2026-10-30T14:38:16.183Z",
       "manufacturer": "LEDVANCE",
       "model": "LEDVANCE DIM",
       "in_clusters": [
@@ -1053,6 +1054,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-30T14:38:16.183Z",
+      "first_seen": "2026-10-30T14:38:16.183Z",
       "manufacturer": "LEDVANCE",
       "model": "LEDVANCE DIM",
       "in_clusters": [],

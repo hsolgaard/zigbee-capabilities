@@ -114,6 +114,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-24T00:03:09.276Z",
+      "first_seen": "2026-08-24T00:03:09.276Z",
       "manufacturer": "Philips",
       "model": "LWV001",
       "in_clusters": [
@@ -187,6 +188,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-24T00:03:09.276Z",
+      "first_seen": "2026-08-24T00:03:09.276Z",
       "manufacturer": "Philips",
       "model": "LWV001",
       "in_clusters": [],

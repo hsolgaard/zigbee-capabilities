@@ -764,6 +764,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-07T21:49:19.337Z",
+      "first_seen": "2026-11-07T21:49:19.337Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRIbulbT120E27WSopal470lm",
       "in_clusters": [
@@ -1515,6 +1516,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-07T21:49:19.337Z",
+      "first_seen": "2026-11-07T21:49:19.337Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRIbulbT120E27WSopal470lm",
       "in_clusters": [],

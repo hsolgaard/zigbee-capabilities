@@ -253,6 +253,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-20T14:13:20.883Z",
+      "first_seen": "2026-10-20T14:13:20.883Z",
       "manufacturer": "tqlv4ug4",
       "model": "TS0001-custom",
       "in_clusters": [
@@ -426,6 +427,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-20T14:13:20.883Z",
+      "first_seen": "2026-10-20T14:13:20.883Z",
       "manufacturer": "tqlv4ug4",
       "model": "TS0001-custom",
       "in_clusters": [

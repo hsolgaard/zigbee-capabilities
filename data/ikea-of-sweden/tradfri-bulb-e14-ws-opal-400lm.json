@@ -775,6 +775,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-04T22:58:41.497Z",
+      "first_seen": "2026-11-04T22:58:41.497Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E14 WS opal 400lm",
       "in_clusters": [
@@ -1537,6 +1538,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-04T22:58:41.497Z",
+      "first_seen": "2026-11-04T22:58:41.497Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E14 WS opal 400lm",
       "in_clusters": [],

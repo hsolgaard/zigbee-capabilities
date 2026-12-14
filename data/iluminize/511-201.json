@@ -685,6 +685,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-12T20:06:10.814Z",
+      "first_seen": "2026-11-12T20:06:10.814Z",
       "manufacturer": "iluminize",
       "model": "511.201",
       "in_clusters": [
@@ -1320,6 +1321,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-12T20:06:10.814Z",
+      "first_seen": "2026-11-12T20:06:10.814Z",
       "manufacturer": "iluminize",
       "model": "511.201",
       "in_clusters": [],

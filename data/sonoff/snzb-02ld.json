@@ -188,6 +188,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-10T23:25:32.481Z",
+      "first_seen": "2026-12-10T23:25:32.481Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-02LD",
       "in_clusters": [
@@ -211,6 +212,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-13T12:32:13.605Z",
+      "first_seen": "2026-12-13T12:32:13.605Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-02LD",
       "in_clusters": [

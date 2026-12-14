@@ -250,6 +250,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-12-02T09:11:27.760Z",
+      "first_seen": "2026-12-02T09:11:27.760Z",
       "manufacturer": "qa8s8vca",
       "model": "TS130F-LT",
       "in_clusters": [
@@ -412,6 +413,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-12-02T09:11:27.760Z",
+      "first_seen": "2026-12-02T09:11:27.760Z",
       "manufacturer": "qa8s8vca",
       "model": "TS130F-LT",
       "in_clusters": [

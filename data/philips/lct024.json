@@ -175,6 +175,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-13T19:44:42.577Z",
+      "first_seen": "2026-12-13T19:44:42.577Z",
       "manufacturer": "Philips",
       "model": "LCT024",
       "in_clusters": [
@@ -269,6 +270,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-13T19:44:42.577Z",
+      "first_seen": "2026-12-13T19:44:42.577Z",
       "manufacturer": "Philips",
       "model": "LCT024",
       "in_clusters": [],

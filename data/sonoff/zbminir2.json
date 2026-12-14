@@ -2229,6 +2229,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-07-21T22:33:17.039Z",
+      "first_seen": "2026-07-21T22:33:17.039Z",
       "manufacturer": "SONOFF",
       "model": "ZBMINIR2",
       "in_clusters": [
@@ -2562,6 +2563,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-12T18:31:39.585Z",
+      "first_seen": "2026-09-12T18:31:39.585Z",
       "manufacturer": "SONOFF",
       "model": "ZBMINIR2",
       "in_clusters": [
@@ -2878,6 +2880,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-12T18:31:39.585Z",
+      "first_seen": "2026-09-12T18:31:39.585Z",
       "manufacturer": "SONOFF",
       "model": "ZBMINIR2",
       "in_clusters": [],
@@ -2893,6 +2896,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-06T19:01:25.046Z",
+      "first_seen": "2026-11-25T20:36:21.491Z",
       "manufacturer": "SONOFF",
       "model": "ZBMINIR2",
       "in_clusters": [
@@ -3355,6 +3359,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-06T19:01:25.046Z",
+      "first_seen": "2026-11-25T20:36:21.491Z",
       "manufacturer": "SONOFF",
       "model": "ZBMINIR2",
       "in_clusters": [],
@@ -3368,6 +3373,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-10T07:34:44.530Z",
+      "first_seen": "2026-12-10T07:34:44.530Z",
       "manufacturer": "SONOFF",
       "model": "ZBMINIR2",
       "in_clusters": [
@@ -3830,6 +3836,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-10T07:34:44.530Z",
+      "first_seen": "2026-12-10T07:34:44.530Z",
       "manufacturer": "SONOFF",
       "model": "ZBMINIR2",
       "in_clusters": [],

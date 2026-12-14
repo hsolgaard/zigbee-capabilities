@@ -274,6 +274,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-10T23:13:50.773Z",
+      "first_seen": "2026-12-10T23:13:50.773Z",
       "manufacturer": "Third Reality, Inc",
       "model": "3RSP019BZ",
       "in_clusters": [
@@ -471,6 +472,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-10T23:13:50.773Z",
+      "first_seen": "2026-12-10T23:13:50.773Z",
       "manufacturer": "Third Reality, Inc",
       "model": "3RSP019BZ",
       "in_clusters": [],

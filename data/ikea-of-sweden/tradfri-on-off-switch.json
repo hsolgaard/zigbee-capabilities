@@ -49,6 +49,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-25T12:21:08.143Z",
+      "first_seen": "2026-11-25T12:21:08.143Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI on/off switch",
       "in_clusters": [

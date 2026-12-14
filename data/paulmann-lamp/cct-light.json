@@ -133,6 +133,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-31T18:43:09.115Z",
+      "first_seen": "2026-10-31T18:43:09.115Z",
       "manufacturer": "Paulmann lamp",
       "model": "CCT Light",
       "in_clusters": [
@@ -221,6 +222,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-31T18:43:09.115Z",
+      "first_seen": "2026-10-31T18:43:09.115Z",
       "manufacturer": "Paulmann lamp",
       "model": "CCT Light",
       "in_clusters": [

@@ -387,6 +387,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-16T15:50:49.867Z",
+      "first_seen": "2026-11-16T15:50:49.867Z",
       "manufacturer": "Heiman",
       "model": "DOOR_TPV13",
       "in_clusters": [

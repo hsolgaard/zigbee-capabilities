@@ -96,6 +96,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-24T01:54:03.685Z",
+      "first_seen": "2026-08-24T01:54:03.685Z",
       "manufacturer": "LUMI",
       "model": "lumi.sensor_smoke",
       "in_clusters": [

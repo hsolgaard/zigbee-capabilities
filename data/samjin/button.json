@@ -44,6 +44,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-09T16:42:16.420Z",
+      "first_seen": "2026-11-09T16:42:16.420Z",
       "manufacturer": "Samjin",
       "model": "button",
       "in_clusters": [

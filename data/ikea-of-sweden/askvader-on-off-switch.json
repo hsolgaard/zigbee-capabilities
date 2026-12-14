@@ -568,6 +568,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-07-22T15:02:38.502Z",
+      "first_seen": "2026-07-22T15:02:38.502Z",
       "manufacturer": "IKEA of Sweden",
       "model": "ASKVADER on/off switch",
       "in_clusters": [

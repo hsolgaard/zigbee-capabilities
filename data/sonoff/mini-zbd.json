@@ -78,6 +78,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-14T07:48:37.638Z",
+      "first_seen": "2026-12-14T07:48:37.638Z",
       "manufacturer": "SONOFF",
       "model": "MINI-ZBD",
       "in_clusters": [
@@ -104,6 +105,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-14T07:48:37.638Z",
+      "first_seen": "2026-12-14T07:48:37.638Z",
       "manufacturer": "SONOFF",
       "model": "MINI-ZBD",
       "in_clusters": [],

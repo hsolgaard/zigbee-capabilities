@@ -442,6 +442,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-12-03T22:21:58.578Z",
+      "first_seen": "2026-12-03T22:21:58.578Z",
       "manufacturer": "innr",
       "model": "SP 242",
       "in_clusters": [
@@ -841,6 +842,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-12-03T22:21:58.578Z",
+      "first_seen": "2026-12-03T22:21:58.578Z",
       "manufacturer": "innr",
       "model": "SP 242",
       "in_clusters": [],

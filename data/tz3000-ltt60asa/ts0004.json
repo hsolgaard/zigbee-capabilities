@@ -653,6 +653,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-07-22T16:11:41.234Z",
+      "first_seen": "2026-07-22T16:11:41.234Z",
       "manufacturer": "_TZ3000_ltt60asa",
       "model": "TS0004",
       "in_clusters": [
@@ -906,6 +907,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-07-22T16:13:22.004Z",
+      "first_seen": "2026-07-22T16:13:22.004Z",
       "manufacturer": "_TZ3000_ltt60asa",
       "model": "TS0004",
       "in_clusters": [
@@ -1018,6 +1020,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-07-22T16:14:14.159Z",
+      "first_seen": "2026-07-22T16:14:14.159Z",
       "manufacturer": "_TZ3000_ltt60asa",
       "model": "TS0004",
       "in_clusters": [
@@ -1130,6 +1133,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-07-22T16:15:18.073Z",
+      "first_seen": "2026-07-22T16:15:18.073Z",
       "manufacturer": "_TZ3000_ltt60asa",
       "model": "TS0004",
       "in_clusters": [

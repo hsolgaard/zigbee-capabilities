@@ -555,6 +555,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-04T13:53:57.195Z",
+      "first_seen": "2026-11-04T13:53:57.195Z",
       "manufacturer": "Shyugj",
       "model": "Dimmer-Switch-ZB3.0",
       "in_clusters": [
@@ -1064,6 +1065,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-04T13:53:57.195Z",
+      "first_seen": "2026-11-04T13:53:57.195Z",
       "manufacturer": "Shyugj",
       "model": "Dimmer-Switch-ZB3.0",
       "in_clusters": [],

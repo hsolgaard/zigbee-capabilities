@@ -2079,6 +2079,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-04T23:00:47.041Z",
+      "first_seen": "2026-07-21T21:45:21.008Z",
       "manufacturer": "SONOFF",
       "model": "MINI-ZBDIM",
       "in_clusters": [
@@ -2739,6 +2740,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-04T23:00:47.041Z",
+      "first_seen": "2026-12-04T23:00:47.041Z",
       "manufacturer": "SONOFF",
       "model": "MINI-ZBDIM",
       "in_clusters": [],
@@ -2752,6 +2754,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-07T20:50:36.908Z",
+      "first_seen": "2026-12-07T20:50:36.908Z",
       "manufacturer": "SONOFF",
       "model": "MINI-ZBDIM",
       "in_clusters": [
@@ -3410,6 +3413,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-07T20:50:36.908Z",
+      "first_seen": "2026-12-07T20:50:36.908Z",
       "manufacturer": "SONOFF",
       "model": "MINI-ZBDIM",
       "in_clusters": [],

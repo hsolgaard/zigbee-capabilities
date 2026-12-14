@@ -2030,6 +2030,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-04T23:20:57.861Z",
+      "first_seen": "2026-07-21T22:28:24.652Z",
       "manufacturer": "SONOFF",
       "model": "ZBM5-1C-80/86",
       "in_clusters": [
@@ -2490,6 +2491,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-04T23:20:57.861Z",
+      "first_seen": "2026-08-26T22:47:37.198Z",
       "manufacturer": "SONOFF",
       "model": "ZBM5-1C-80/86",
       "in_clusters": [],
@@ -2505,6 +2507,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-06T20:46:27.010Z",
+      "first_seen": "2026-12-06T20:46:27.010Z",
       "manufacturer": "SONOFF",
       "model": "ZBM5-1C-80/86",
       "in_clusters": [
@@ -2983,6 +2986,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-06T20:46:27.010Z",
+      "first_seen": "2026-12-06T20:46:27.010Z",
       "manufacturer": "SONOFF",
       "model": "ZBM5-1C-80/86",
       "in_clusters": [],

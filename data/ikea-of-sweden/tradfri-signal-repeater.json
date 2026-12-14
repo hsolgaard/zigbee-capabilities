@@ -319,6 +319,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-07-22T15:00:54.348Z",
+      "first_seen": "2026-07-22T15:00:54.348Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI Signal Repeater",
       "in_clusters": [

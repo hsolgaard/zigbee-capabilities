@@ -945,6 +945,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-31T21:18:41.833Z",
+      "first_seen": "2026-08-31T21:18:41.833Z",
       "manufacturer": "sengled",
       "model": "E1F-N5E",
       "in_clusters": [

@@ -805,6 +805,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T02:04:31.085Z",
+      "first_seen": "2026-08-23T02:04:31.085Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E14 WS globe 470lm",
       "in_clusters": [
@@ -1612,6 +1613,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T02:04:31.085Z",
+      "first_seen": "2026-08-23T02:04:31.085Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E14 WS globe 470lm",
       "in_clusters": [

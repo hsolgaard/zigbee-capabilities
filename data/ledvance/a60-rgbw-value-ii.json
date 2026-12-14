@@ -763,6 +763,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-30T14:31:26.450Z",
+      "first_seen": "2026-10-30T14:31:26.450Z",
       "manufacturer": "LEDVANCE",
       "model": "A60 RGBW Value II",
       "in_clusters": [
@@ -1532,6 +1533,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-30T14:31:26.450Z",
+      "first_seen": "2026-10-30T14:31:26.450Z",
       "manufacturer": "LEDVANCE",
       "model": "A60 RGBW Value II",
       "in_clusters": [],

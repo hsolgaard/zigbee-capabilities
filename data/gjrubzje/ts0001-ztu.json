@@ -253,6 +253,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-20T14:15:42.980Z",
+      "first_seen": "2026-10-20T14:15:42.980Z",
       "manufacturer": "gjrubzje",
       "model": "TS0001-ZTU",
       "in_clusters": [
@@ -426,6 +427,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-20T14:15:42.980Z",
+      "first_seen": "2026-10-20T14:15:42.980Z",
       "manufacturer": "gjrubzje",
       "model": "TS0001-ZTU",
       "in_clusters": [

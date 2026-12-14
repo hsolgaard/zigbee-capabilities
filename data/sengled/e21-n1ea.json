@@ -465,6 +465,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-10T23:17:31.548Z",
+      "first_seen": "2026-12-10T23:17:31.548Z",
       "manufacturer": "sengled",
       "model": "E21-N1EA",
       "in_clusters": [

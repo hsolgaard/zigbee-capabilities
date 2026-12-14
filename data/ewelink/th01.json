@@ -61,6 +61,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-10T23:22:34.145Z",
+      "first_seen": "2026-12-10T23:22:34.145Z",
       "manufacturer": "eWeLink",
       "model": "TH01",
       "in_clusters": [

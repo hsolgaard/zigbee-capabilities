@@ -606,6 +606,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-26T11:13:19.026Z",
+      "first_seen": "2026-11-26T11:13:19.026Z",
       "manufacturer": "SONOFF",
       "model": "Dongle-PMG24_ZBRouter",
       "in_clusters": [

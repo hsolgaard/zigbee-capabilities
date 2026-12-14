@@ -458,6 +458,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-25T12:14:29.870Z",
+      "first_seen": "2026-11-25T12:14:29.870Z",
       "manufacturer": "LEDVANCE",
       "model": "PLUG EU EM T",
       "in_clusters": [
@@ -872,6 +873,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-25T12:14:29.870Z",
+      "first_seen": "2026-11-25T12:14:29.870Z",
       "manufacturer": "LEDVANCE",
       "model": "PLUG EU EM T",
       "in_clusters": [],

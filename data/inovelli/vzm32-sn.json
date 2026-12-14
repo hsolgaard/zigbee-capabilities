@@ -3817,6 +3817,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-21T15:33:17.693Z",
+      "first_seen": "2026-07-29T05:11:29.656Z",
       "manufacturer": "Inovelli",
       "model": "VZM32-SN",
       "in_clusters": [
@@ -5055,6 +5056,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-21T15:33:17.693Z",
+      "first_seen": "2026-07-29T05:11:29.656Z",
       "manufacturer": "Inovelli",
       "model": "VZM32-SN",
       "in_clusters": [
@@ -5371,6 +5373,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-21T15:33:17.693Z",
+      "first_seen": "2026-07-29T05:11:29.656Z",
       "manufacturer": "Inovelli",
       "model": "VZM32-SN",
       "in_clusters": [
@@ -5686,6 +5689,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-21T15:33:17.693Z",
+      "first_seen": "2026-07-29T05:11:29.656Z",
       "manufacturer": "Inovelli",
       "model": "VZM32-SN",
       "in_clusters": [],

@@ -496,6 +496,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-21T12:07:20.701Z",
+      "first_seen": "2026-09-21T12:07:20.701Z",
       "manufacturer": "AL001",
       "model": "WG001-Z01",
       "in_clusters": [
@@ -660,6 +661,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-21T12:07:20.701Z",
+      "first_seen": "2026-09-21T12:07:20.701Z",
       "manufacturer": "AL001",
       "model": "WG001-Z01",
       "in_clusters": [
@@ -854,6 +856,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-21T12:07:20.701Z",
+      "first_seen": "2026-09-21T12:07:20.701Z",
       "manufacturer": "AL001",
       "model": "WG001-Z01",
       "in_clusters": [],
@@ -869,6 +872,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-14T07:48:37.452Z",
+      "first_seen": "2026-12-14T07:48:37.452Z",
       "manufacturer": "AL001",
       "model": "WG001-Z01",
       "in_clusters": [
@@ -888,6 +892,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-14T07:48:37.452Z",
+      "first_seen": "2026-12-14T07:48:37.452Z",
       "manufacturer": "AL001",
       "model": "WG001-Z01",
       "in_clusters": [
@@ -910,6 +915,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-14T07:48:37.452Z",
+      "first_seen": "2026-12-14T07:48:37.452Z",
       "manufacturer": "AL001",
       "model": "WG001-Z01",
       "in_clusters": [],

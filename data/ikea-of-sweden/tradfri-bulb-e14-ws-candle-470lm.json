@@ -819,6 +819,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T23:15:01.122Z",
+      "first_seen": "2026-08-23T23:15:01.122Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E14 WS candle 470lm",
       "in_clusters": [
@@ -1641,6 +1642,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T23:15:01.122Z",
+      "first_seen": "2026-08-23T23:15:01.122Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E14 WS candle 470lm",
       "in_clusters": [],

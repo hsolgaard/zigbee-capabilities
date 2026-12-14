@@ -360,6 +360,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T14:17:20.932Z",
+      "first_seen": "2026-12-11T14:17:20.932Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-05P",
       "in_clusters": [

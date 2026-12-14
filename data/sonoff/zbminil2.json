@@ -548,6 +548,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-07-21T22:26:27.019Z",
+      "first_seen": "2026-07-21T22:26:27.019Z",
       "manufacturer": "SONOFF",
       "model": "ZBMINIL2",
       "in_clusters": [
@@ -773,6 +774,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-09T23:10:24.054Z",
+      "first_seen": "2026-12-09T23:10:24.054Z",
       "manufacturer": "SONOFF",
       "model": "ZBMINIL2",
       "in_clusters": [

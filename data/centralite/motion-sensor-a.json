@@ -531,6 +531,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-06T15:57:03.037Z",
+      "first_seen": "2026-11-06T15:57:03.037Z",
       "manufacturer": "CentraLite",
       "model": "Motion Sensor-A",
       "in_clusters": [
@@ -1020,6 +1021,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-06T15:57:03.037Z",
+      "first_seen": "2026-11-06T15:57:03.037Z",
       "manufacturer": "CentraLite",
       "model": "Motion Sensor-A",
       "in_clusters": [

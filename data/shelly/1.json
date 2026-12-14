@@ -937,6 +937,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-16T17:53:20.840Z",
+      "first_seen": "2026-11-16T17:53:20.840Z",
       "manufacturer": "Shelly",
       "model": "1",
       "in_clusters": [
@@ -1281,6 +1282,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-16T17:53:20.840Z",
+      "first_seen": "2026-11-16T17:53:20.840Z",
       "manufacturer": "Shelly",
       "model": "1",
       "in_clusters": [
@@ -1301,6 +1303,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-16T17:53:20.840Z",
+      "first_seen": "2026-11-16T17:53:20.840Z",
       "manufacturer": "Shelly",
       "model": "1",
       "in_clusters": [
@@ -1317,6 +1320,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-16T17:53:20.840Z",
+      "first_seen": "2026-11-16T17:53:20.840Z",
       "manufacturer": "Shelly",
       "model": "1",
       "in_clusters": [],
@@ -1332,6 +1336,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T14:34:09.654Z",
+      "first_seen": "2026-12-11T14:34:09.654Z",
       "manufacturer": "Shelly",
       "model": "1",
       "in_clusters": [
@@ -1676,6 +1681,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T14:34:09.654Z",
+      "first_seen": "2026-12-11T14:34:09.654Z",
       "manufacturer": "Shelly",
       "model": "1",
       "in_clusters": [
@@ -1714,6 +1720,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T14:34:09.654Z",
+      "first_seen": "2026-12-11T14:34:09.654Z",
       "manufacturer": "Shelly",
       "model": "1",
       "in_clusters": [
@@ -1805,6 +1812,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T14:34:09.654Z",
+      "first_seen": "2026-12-11T14:34:09.654Z",
       "manufacturer": "Shelly",
       "model": "1",
       "in_clusters": [],

@@ -110,6 +110,7 @@
       "installations": 0,
       "schema": 2,
       "last_seen": null,
+      "first_seen": null,
       "manufacturer": "_TZE200_cwnjrr72",
       "model": "TS0601",
       "in_clusters": [

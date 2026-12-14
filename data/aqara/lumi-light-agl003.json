@@ -1037,6 +1037,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-06T12:33:49.136Z",
+      "first_seen": "2026-11-06T12:33:49.136Z",
       "manufacturer": "Aqara",
       "model": "lumi.light.agl003",
       "in_clusters": [
@@ -2045,6 +2046,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-06T12:33:49.136Z",
+      "first_seen": "2026-11-06T12:33:49.136Z",
       "manufacturer": "Aqara",
       "model": "lumi.light.agl003",
       "in_clusters": [
@@ -2060,6 +2062,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T12:59:43.865Z",
+      "first_seen": "2026-12-11T12:59:43.865Z",
       "manufacturer": "Aqara",
       "model": "lumi.light.agl003",
       "in_clusters": [
@@ -2087,6 +2090,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T12:59:43.865Z",
+      "first_seen": "2026-12-11T12:59:43.865Z",
       "manufacturer": "Aqara",
       "model": "lumi.light.agl003",
       "in_clusters": [

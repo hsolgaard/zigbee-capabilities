@@ -798,6 +798,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-15T07:23:29.857Z",
+      "first_seen": "2026-08-15T07:23:29.857Z",
       "manufacturer": "_TZ3210_fgwhjm9j",
       "model": "TS011F",
       "in_clusters": [
@@ -1152,6 +1153,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-13T16:29:49.405Z",
+      "first_seen": "2026-12-13T16:29:49.405Z",
       "manufacturer": "_TZ3210_fgwhjm9j",
       "model": "TS011F",
       "in_clusters": [

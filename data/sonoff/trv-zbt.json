@@ -448,6 +448,7 @@
       "installations": 0,
       "schema": 2,
       "last_seen": null,
+      "first_seen": null,
       "manufacturer": "SONOFF",
       "model": "TRV-ZBT",
       "in_clusters": [

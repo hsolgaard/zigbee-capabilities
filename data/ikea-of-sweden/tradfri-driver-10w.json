@@ -1280,6 +1280,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T12:35:49.299Z",
+      "first_seen": "2026-08-23T12:35:49.299Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI Driver 10W",
       "in_clusters": [
@@ -1905,6 +1906,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-22T18:33:20.577Z",
+      "first_seen": "2026-09-22T18:33:20.577Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI Driver 10W",
       "in_clusters": [
@@ -2455,6 +2457,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-22T18:33:20.577Z",
+      "first_seen": "2026-09-22T18:33:20.577Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI Driver 10W",
       "in_clusters": [],
@@ -2470,6 +2473,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-25T12:59:27.376Z",
+      "first_seen": "2026-11-25T12:59:27.376Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI Driver 10W",
       "in_clusters": [

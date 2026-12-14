@@ -123,6 +123,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-30T13:07:13.509Z",
+      "first_seen": "2026-10-30T13:07:13.509Z",
       "manufacturer": "Paulmann lamp",
       "model": "Dimmable Light",
       "in_clusters": [
@@ -204,6 +205,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-30T13:07:13.509Z",
+      "first_seen": "2026-10-30T13:07:13.509Z",
       "manufacturer": "Paulmann lamp",
       "model": "Dimmable Light",
       "in_clusters": [],

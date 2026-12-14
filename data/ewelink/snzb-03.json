@@ -102,6 +102,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-13T12:28:13.741Z",
+      "first_seen": "2026-12-13T12:28:13.741Z",
       "manufacturer": "eWeLink",
       "model": "SNZB-03",
       "in_clusters": [

@@ -804,6 +804,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-09T05:22:42.194Z",
+      "first_seen": "2026-11-09T05:22:42.194Z",
       "manufacturer": "Adeo",
       "model": "ZBEK-5",
       "in_clusters": [
@@ -1586,6 +1587,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-09T05:22:42.194Z",
+      "first_seen": "2026-11-09T05:22:42.194Z",
       "manufacturer": "Adeo",
       "model": "ZBEK-5",
       "in_clusters": [],

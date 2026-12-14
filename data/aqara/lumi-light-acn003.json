@@ -799,6 +799,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-07T20:49:34.241Z",
+      "first_seen": "2026-11-07T20:49:34.241Z",
       "manufacturer": "Aqara",
       "model": "lumi.light.acn003",
       "in_clusters": [

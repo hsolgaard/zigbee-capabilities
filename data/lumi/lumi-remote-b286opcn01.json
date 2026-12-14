@@ -125,6 +125,7 @@
       "installations": 0,
       "schema": 2,
       "last_seen": null,
+      "first_seen": null,
       "manufacturer": "LUMI",
       "model": "lumi.remote.b286opcn01",
       "in_clusters": [
@@ -147,6 +148,7 @@
       "installations": 0,
       "schema": 2,
       "last_seen": null,
+      "first_seen": null,
       "manufacturer": "LUMI",
       "model": "lumi.remote.b286opcn01",
       "in_clusters": [
@@ -165,6 +167,7 @@
       "installations": 0,
       "schema": 2,
       "last_seen": null,
+      "first_seen": null,
       "manufacturer": "LUMI",
       "model": "lumi.remote.b286opcn01",
       "in_clusters": [
@@ -183,6 +186,7 @@
       "installations": 0,
       "schema": 2,
       "last_seen": null,
+      "first_seen": null,
       "manufacturer": "LUMI",
       "model": "lumi.remote.b286opcn01",
       "in_clusters": [
@@ -201,6 +205,7 @@
       "installations": 0,
       "schema": 2,
       "last_seen": null,
+      "first_seen": null,
       "manufacturer": "LUMI",
       "model": "lumi.remote.b286opcn01",
       "in_clusters": [
@@ -219,6 +224,7 @@
       "installations": 0,
       "schema": 2,
       "last_seen": null,
+      "first_seen": null,
       "manufacturer": "LUMI",
       "model": "lumi.remote.b286opcn01",
       "in_clusters": [

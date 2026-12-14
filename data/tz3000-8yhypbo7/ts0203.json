@@ -49,6 +49,7 @@
       "installations": 0,
       "schema": 2,
       "last_seen": null,
+      "first_seen": null,
       "manufacturer": "_TZ3000_8yhypbo7",
       "model": "TS0203",
       "in_clusters": [

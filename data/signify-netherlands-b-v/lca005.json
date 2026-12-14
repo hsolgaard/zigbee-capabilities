@@ -177,6 +177,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T15:52:31.745Z",
+      "first_seen": "2026-12-11T15:52:31.745Z",
       "manufacturer": "Signify Netherlands B.V.",
       "model": "LCA005",
       "in_clusters": [
@@ -271,6 +272,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T15:52:31.745Z",
+      "first_seen": "2026-12-11T15:52:31.745Z",
       "manufacturer": "Signify Netherlands B.V.",
       "model": "LCA005",
       "in_clusters": [],

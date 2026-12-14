@@ -60,6 +60,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-10T23:15:14.759Z",
+      "first_seen": "2026-12-10T23:15:14.759Z",
       "manufacturer": "LUMI",
       "model": "lumi.sensor_magnet.aq2",
       "in_clusters": [

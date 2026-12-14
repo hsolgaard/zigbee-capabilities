@@ -265,6 +265,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-08T10:49:25.510Z",
+      "first_seen": "2026-10-08T10:49:25.510Z",
       "manufacturer": "_TZ3000_e3vhyirx",
       "model": "TS130F",
       "in_clusters": [
@@ -491,6 +492,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-08T10:49:25.510Z",
+      "first_seen": "2026-10-08T10:49:25.510Z",
       "manufacturer": "_TZ3000_e3vhyirx",
       "model": "TS130F",
       "in_clusters": [],

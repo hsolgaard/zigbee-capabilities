@@ -153,6 +153,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T12:23:49.896Z",
+      "first_seen": "2026-12-11T12:23:49.896Z",
       "manufacturer": "Paulmann Licht",
       "model": "371232040",
       "in_clusters": [
@@ -226,6 +227,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T12:23:49.896Z",
+      "first_seen": "2026-12-11T12:23:49.896Z",
       "manufacturer": "Paulmann Licht",
       "model": "371232040",
       "in_clusters": [],

@@ -413,6 +413,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-04T22:37:13.693Z",
+      "first_seen": "2026-11-04T22:37:13.693Z",
       "manufacturer": "SONOFF",
       "model": "SWV",
       "in_clusters": [

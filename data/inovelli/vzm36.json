@@ -1575,6 +1575,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-10T02:37:50.871Z",
+      "first_seen": "2026-09-10T02:37:50.871Z",
       "manufacturer": "Inovelli",
       "model": "VZM36",
       "in_clusters": [
@@ -2335,6 +2336,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-10T02:37:50.871Z",
+      "first_seen": "2026-09-10T02:37:50.871Z",
       "manufacturer": "Inovelli",
       "model": "VZM36",
       "in_clusters": [
@@ -3115,6 +3117,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-10T02:37:50.871Z",
+      "first_seen": "2026-09-10T02:37:50.871Z",
       "manufacturer": "Inovelli",
       "model": "VZM36",
       "in_clusters": [],

@@ -129,6 +129,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-12T13:04:05.871Z",
+      "first_seen": "2026-12-12T13:04:05.871Z",
       "manufacturer": "_TZE204_mhxn2jso",
       "model": "TS0601",
       "in_clusters": [
@@ -186,6 +187,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-12T13:04:05.871Z",
+      "first_seen": "2026-12-12T13:04:05.871Z",
       "manufacturer": "_TZE204_mhxn2jso",
       "model": "TS0601",
       "in_clusters": [],

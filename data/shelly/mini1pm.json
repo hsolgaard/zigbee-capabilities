@@ -349,6 +349,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-12T09:29:12.689Z",
+      "first_seen": "2026-12-12T09:29:12.689Z",
       "manufacturer": "Shelly",
       "model": "Mini1PM",
       "in_clusters": [
@@ -590,6 +591,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-12T09:29:12.689Z",
+      "first_seen": "2026-12-12T09:29:12.689Z",
       "manufacturer": "Shelly",
       "model": "Mini1PM",
       "in_clusters": [
@@ -619,6 +621,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-12T09:29:12.689Z",
+      "first_seen": "2026-12-12T09:29:12.689Z",
       "manufacturer": "Shelly",
       "model": "Mini1PM",
       "in_clusters": [],

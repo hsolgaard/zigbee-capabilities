@@ -377,6 +377,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-12-03T22:29:12.788Z",
+      "first_seen": "2026-12-03T22:29:12.788Z",
       "manufacturer": "_TZ3210_rcggc0ys",
       "model": "TS0505B",
       "in_clusters": [
@@ -711,6 +712,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-12-03T22:29:12.788Z",
+      "first_seen": "2026-12-03T22:29:12.788Z",
       "manufacturer": "_TZ3210_rcggc0ys",
       "model": "TS0505B",
       "in_clusters": [],

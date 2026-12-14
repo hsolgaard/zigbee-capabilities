@@ -787,6 +787,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-07-22T14:57:30.739Z",
+      "first_seen": "2026-07-22T14:57:30.739Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E27 CWS opal 600lm",
       "in_clusters": [

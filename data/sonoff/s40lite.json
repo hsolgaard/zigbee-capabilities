@@ -265,6 +265,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-06T23:00:57.955Z",
+      "first_seen": "2026-11-06T23:00:57.955Z",
       "manufacturer": "SONOFF",
       "model": "S40LITE",
       "in_clusters": [
@@ -492,6 +493,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-06T23:00:57.955Z",
+      "first_seen": "2026-11-06T23:00:57.955Z",
       "manufacturer": "SONOFF",
       "model": "S40LITE",
       "in_clusters": [
@@ -509,6 +511,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-06T23:00:57.955Z",
+      "first_seen": "2026-11-06T23:00:57.955Z",
       "manufacturer": "SONOFF",
       "model": "S40LITE",
       "in_clusters": [],

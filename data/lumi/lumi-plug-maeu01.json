@@ -774,6 +774,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-25T01:48:37.745Z",
+      "first_seen": "2026-08-25T01:48:37.745Z",
       "manufacturer": "LUMI",
       "model": "lumi.plug.maeu01",
       "in_clusters": [
@@ -1482,6 +1483,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-25T01:48:37.745Z",
+      "first_seen": "2026-08-25T01:48:37.745Z",
       "manufacturer": "LUMI",
       "model": "lumi.plug.maeu01",
       "in_clusters": [
@@ -1497,6 +1499,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-25T01:48:37.745Z",
+      "first_seen": "2026-08-25T01:48:37.745Z",
       "manufacturer": "LUMI",
       "model": "lumi.plug.maeu01",
       "in_clusters": [],

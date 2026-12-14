@@ -99,6 +99,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-12-02T09:07:22.044Z",
+      "first_seen": "2026-12-02T09:07:22.044Z",
       "manufacturer": "_TZ3000_xr3htd96",
       "model": "TS0201",
       "in_clusters": [
@@ -122,6 +123,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-13T13:57:28.861Z",
+      "first_seen": "2026-12-13T13:57:28.861Z",
       "manufacturer": "_TZ3000_xr3htd96",
       "model": "TS0201",
       "in_clusters": [

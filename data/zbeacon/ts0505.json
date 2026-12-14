@@ -185,6 +185,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-12T12:58:00.365Z",
+      "first_seen": "2026-12-12T12:58:00.365Z",
       "manufacturer": "zbeacon",
       "model": "TS0505",
       "in_clusters": [

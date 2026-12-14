@@ -259,6 +259,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-15T07:21:14.644Z",
+      "first_seen": "2026-08-15T07:21:14.644Z",
       "manufacturer": "_TZ3290_gnl5a6a5xvql7c2a",
       "model": "TS1201",
       "in_clusters": [
@@ -478,6 +479,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-15T07:21:14.644Z",
+      "first_seen": "2026-08-15T07:21:14.644Z",
       "manufacturer": "_TZ3290_gnl5a6a5xvql7c2a",
       "model": "TS1201",
       "in_clusters": [],

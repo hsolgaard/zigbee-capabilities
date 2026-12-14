@@ -14,6 +14,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:33:36.607Z",
+    "first_seen": "2026-07-22T15:33:36.607Z",
     "manufacturer": "_TYZB01_wqcac7lo",
     "model": "TS0205",
     "in_clusters": [
@@ -256,6 +257,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-27T21:03:29.557Z",
+    "first_seen": "2026-11-27T21:03:29.557Z",
     "manufacturer": "_TZ2000_a476raq2",
     "model": "TS0201",
     "in_clusters": [
@@ -289,6 +291,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:07:54.725Z",
+    "first_seen": "2026-12-12T13:07:54.725Z",
     "manufacturer": "_TZ3000_0zfrhq4i",
     "model": "TS011F",
     "in_clusters": [
@@ -406,6 +409,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:07:54.725Z",
+    "first_seen": "2026-12-12T13:07:54.725Z",
     "manufacturer": "_TZ3000_0zfrhq4i",
     "model": "TS011F",
     "in_clusters": [],
@@ -425,6 +429,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-08T02:01:17.396Z",
+    "first_seen": "2026-12-08T02:01:17.396Z",
     "manufacturer": "_TZ3000_1h2x4akh",
     "model": "TS011F",
     "in_clusters": [
@@ -512,6 +517,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:24:36.815Z",
+    "first_seen": "2026-07-22T15:24:36.815Z",
     "manufacturer": "_TZ3000_1obwwnmq",
     "model": "TS011F",
     "in_clusters": [
@@ -655,6 +661,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:26:03.980Z",
+    "first_seen": "2026-07-22T15:26:03.980Z",
     "manufacturer": "_TZ3000_1obwwnmq",
     "model": "TS011F",
     "in_clusters": [
@@ -798,6 +805,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T21:26:18.083Z",
+    "first_seen": "2026-12-11T21:26:18.083Z",
     "manufacturer": "_TZ3000_2putqrmw",
     "model": "TS011F",
     "in_clusters": [
@@ -1168,6 +1176,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T12:25:19.419Z",
+    "first_seen": "2026-12-13T12:25:19.419Z",
     "manufacturer": "_TZ3000_2putqrmw",
     "model": "TS011F",
     "in_clusters": [
@@ -1265,6 +1274,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:31:42.487Z",
+    "first_seen": "2026-12-10T18:31:42.487Z",
     "manufacturer": "_TZ3000_2putqrmw",
     "model": "TS011F",
     "in_clusters": [
@@ -1582,6 +1592,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:31:42.487Z",
+    "first_seen": "2026-12-10T18:31:42.487Z",
     "manufacturer": "_TZ3000_2putqrmw",
     "model": "TS011F",
     "in_clusters": [],
@@ -1606,6 +1617,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:16:49.506Z",
+    "first_seen": "2026-07-22T16:16:49.506Z",
     "manufacturer": "_TZ3000_3n2minvf",
     "model": "TS0004",
     "in_clusters": [
@@ -1944,6 +1956,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:17:40.378Z",
+    "first_seen": "2026-07-22T16:17:40.378Z",
     "manufacturer": "_TZ3000_3n2minvf",
     "model": "TS0004",
     "in_clusters": [
@@ -2052,6 +2065,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:18:53.391Z",
+    "first_seen": "2026-07-22T16:18:53.391Z",
     "manufacturer": "_TZ3000_3n2minvf",
     "model": "TS0004",
     "in_clusters": [
@@ -2160,6 +2174,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:19:56.099Z",
+    "first_seen": "2026-07-22T16:19:56.099Z",
     "manufacturer": "_TZ3000_3n2minvf",
     "model": "TS0004",
     "in_clusters": [
@@ -2268,6 +2283,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:25:59.228Z",
+    "first_seen": "2026-07-22T16:25:59.228Z",
     "manufacturer": "_TZ3000_46t1rvdu",
     "model": "TS0001",
     "in_clusters": [
@@ -2613,6 +2629,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "_TZ3000_8yhypbo7",
     "model": "TS0203",
     "in_clusters": [
@@ -2652,6 +2669,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:45:04.039Z",
+    "first_seen": "2026-07-22T15:45:04.039Z",
     "manufacturer": "_TZ3000_92chsky7",
     "model": "TS110F",
     "in_clusters": [
@@ -2867,6 +2885,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:46:50.734Z",
+    "first_seen": "2026-07-22T15:46:50.734Z",
     "manufacturer": "_TZ3000_92chsky7",
     "model": "TS110F",
     "in_clusters": [
@@ -2988,6 +3007,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "_TZ3000_abrsvsou",
     "model": "TS004F",
     "in_clusters": [
@@ -3029,6 +3049,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:33:32.699Z",
+    "first_seen": "2026-12-10T18:33:32.699Z",
     "manufacturer": "_TZ3000_dowj6gyi",
     "model": "TS0201",
     "in_clusters": [
@@ -3068,6 +3089,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T10:49:25.510Z",
+    "first_seen": "2026-10-08T10:49:25.510Z",
     "manufacturer": "_TZ3000_e3vhyirx",
     "model": "TS130F",
     "in_clusters": [
@@ -3310,6 +3332,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T10:49:25.510Z",
+    "first_seen": "2026-10-08T10:49:25.510Z",
     "manufacturer": "_TZ3000_e3vhyirx",
     "model": "TS130F",
     "in_clusters": [],
@@ -3341,6 +3364,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:22:14.440Z",
+    "first_seen": "2026-12-10T23:22:14.440Z",
     "manufacturer": "_TZ3000_ee8nrt2l",
     "model": "TS0044",
     "in_clusters": [
@@ -3377,6 +3401,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:22:14.440Z",
+    "first_seen": "2026-12-10T23:22:14.440Z",
     "manufacturer": "_TZ3000_ee8nrt2l",
     "model": "TS0044",
     "in_clusters": [
@@ -3409,6 +3434,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:22:14.440Z",
+    "first_seen": "2026-12-10T23:22:14.440Z",
     "manufacturer": "_TZ3000_ee8nrt2l",
     "model": "TS0044",
     "in_clusters": [
@@ -3441,6 +3467,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:22:14.440Z",
+    "first_seen": "2026-12-10T23:22:14.440Z",
     "manufacturer": "_TZ3000_ee8nrt2l",
     "model": "TS0044",
     "in_clusters": [
@@ -3473,6 +3500,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-19T20:53:10.070Z",
+    "first_seen": "2026-08-19T20:53:10.070Z",
     "manufacturer": "_TZ3000_famkxci2",
     "model": "TS0043",
     "in_clusters": [
@@ -3639,6 +3667,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-19T20:53:10.070Z",
+    "first_seen": "2026-08-19T20:53:10.070Z",
     "manufacturer": "_TZ3000_famkxci2",
     "model": "TS0043",
     "in_clusters": [
@@ -3711,6 +3740,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-19T20:53:10.070Z",
+    "first_seen": "2026-08-19T20:53:10.070Z",
     "manufacturer": "_TZ3000_famkxci2",
     "model": "TS0043",
     "in_clusters": [
@@ -3779,6 +3809,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T14:07:45.952Z",
+    "first_seen": "2026-12-13T14:07:45.952Z",
     "manufacturer": "_TZ3000_fllyghyj",
     "model": "TS0201",
     "in_clusters": [
@@ -3806,6 +3837,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:44:05.929Z",
+    "first_seen": "2026-12-13T13:44:05.929Z",
     "manufacturer": "_TZ3000_fukaa7nc",
     "model": "TS011F",
     "in_clusters": [
@@ -4164,6 +4196,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T10:43:34.179Z",
+    "first_seen": "2026-10-08T10:43:34.179Z",
     "manufacturer": "_TZ3000_fukaa7nc",
     "model": "TS011F",
     "in_clusters": [
@@ -4522,6 +4555,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:58:50.862Z",
+    "first_seen": "2026-12-13T13:58:50.862Z",
     "manufacturer": "_TZ3000_gjrubzje",
     "model": "TS0001",
     "in_clusters": [
@@ -4552,6 +4586,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:12:57.159Z",
+    "first_seen": "2026-12-12T13:12:57.159Z",
     "manufacturer": "_TZ3000_isw9u95y",
     "model": "TS0201",
     "in_clusters": [
@@ -4649,6 +4684,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:20:45.607Z",
+    "first_seen": "2026-12-10T18:20:45.607Z",
     "manufacturer": "_TZ3000_j1v25l17",
     "model": "TS011F",
     "in_clusters": [
@@ -4962,6 +4998,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:20:45.607Z",
+    "first_seen": "2026-12-10T18:20:45.607Z",
     "manufacturer": "_TZ3000_j1v25l17",
     "model": "TS011F",
     "in_clusters": [],
@@ -4981,6 +5018,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-14T07:48:37.559Z",
+    "first_seen": "2026-12-14T07:48:37.559Z",
     "manufacturer": "_TZ3000_kstbkt6a",
     "model": "TS0207",
     "in_clusters": [
@@ -5014,6 +5052,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "_TZ3000_kyb656no",
     "model": "TS0207",
     "in_clusters": [
@@ -5047,6 +5086,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:11:41.234Z",
+    "first_seen": "2026-07-22T16:11:41.234Z",
     "manufacturer": "_TZ3000_ltt60asa",
     "model": "TS0004",
     "in_clusters": [
@@ -5312,6 +5352,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:13:22.004Z",
+    "first_seen": "2026-07-22T16:13:22.004Z",
     "manufacturer": "_TZ3000_ltt60asa",
     "model": "TS0004",
     "in_clusters": [
@@ -5436,6 +5477,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:14:14.159Z",
+    "first_seen": "2026-07-22T16:14:14.159Z",
     "manufacturer": "_TZ3000_ltt60asa",
     "model": "TS0004",
     "in_clusters": [
@@ -5560,6 +5602,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:15:18.073Z",
+    "first_seen": "2026-07-22T16:15:18.073Z",
     "manufacturer": "_TZ3000_ltt60asa",
     "model": "TS0004",
     "in_clusters": [
@@ -5676,6 +5719,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:27:43.246Z",
+    "first_seen": "2026-12-12T13:27:43.246Z",
     "manufacturer": "_TZ3000_mw1pqqqt",
     "model": "TS0003",
     "in_clusters": [
@@ -5772,6 +5816,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:27:43.246Z",
+    "first_seen": "2026-12-12T13:27:43.246Z",
     "manufacturer": "_TZ3000_mw1pqqqt",
     "model": "TS0003",
     "in_clusters": [
@@ -5812,6 +5857,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:27:43.246Z",
+    "first_seen": "2026-12-12T13:27:43.246Z",
     "manufacturer": "_TZ3000_mw1pqqqt",
     "model": "TS0003",
     "in_clusters": [
@@ -5852,6 +5898,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:27:43.246Z",
+    "first_seen": "2026-12-12T13:27:43.246Z",
     "manufacturer": "_TZ3000_mw1pqqqt",
     "model": "TS0003",
     "in_clusters": [],
@@ -5871,6 +5918,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-14T12:59:20.433Z",
+    "first_seen": "2026-12-14T12:59:20.433Z",
     "manufacturer": "_TZ3000_nkcobies",
     "model": "TS011F",
     "in_clusters": [
@@ -6237,6 +6285,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T10:29:35.001Z",
+    "first_seen": "2026-10-08T10:29:35.001Z",
     "manufacturer": "_TZ3000_okaz9tjs",
     "model": "TS011F",
     "in_clusters": [
@@ -6312,6 +6361,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:17:27.136Z",
+    "first_seen": "2026-12-10T23:17:27.136Z",
     "manufacturer": "_TZ3000_oxslv1c9",
     "model": "TS0203",
     "in_clusters": [
@@ -6348,6 +6398,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T22:45:29.068Z",
+    "first_seen": "2026-08-23T22:45:29.068Z",
     "manufacturer": "_TZ3000_pf7swkqp",
     "model": "TS0003",
     "in_clusters": [
@@ -6686,6 +6737,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T22:45:29.068Z",
+    "first_seen": "2026-08-23T22:45:29.068Z",
     "manufacturer": "_TZ3000_pf7swkqp",
     "model": "TS0003",
     "in_clusters": [
@@ -6794,6 +6846,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T22:45:29.068Z",
+    "first_seen": "2026-08-23T22:45:29.068Z",
     "manufacturer": "_TZ3000_pf7swkqp",
     "model": "TS0003",
     "in_clusters": [
@@ -6902,6 +6955,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T22:45:29.068Z",
+    "first_seen": "2026-08-23T22:45:29.068Z",
     "manufacturer": "_TZ3000_pf7swkqp",
     "model": "TS0003",
     "in_clusters": [],
@@ -6929,6 +6983,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-26T22:13:48.777Z",
+    "first_seen": "2026-10-26T22:13:48.777Z",
     "manufacturer": "_TZ3000_prits6g4",
     "model": "TS0001",
     "in_clusters": [
@@ -7004,6 +7059,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T10:34:03.788Z",
+    "first_seen": "2026-10-08T10:34:03.788Z",
     "manufacturer": "_TZ3000_qa8s8vca",
     "model": "TS130F",
     "in_clusters": [
@@ -7234,6 +7290,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T10:34:03.788Z",
+    "first_seen": "2026-10-08T10:34:03.788Z",
     "manufacturer": "_TZ3000_qa8s8vca",
     "model": "TS130F",
     "in_clusters": [],
@@ -7253,6 +7310,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T12:30:13.921Z",
+    "first_seen": "2026-12-13T12:30:13.921Z",
     "manufacturer": "_TZ3000_qeuvnohg",
     "model": "TS011F",
     "in_clusters": [
@@ -7345,6 +7403,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T12:30:13.921Z",
+    "first_seen": "2026-12-13T12:30:13.921Z",
     "manufacturer": "_TZ3000_qeuvnohg",
     "model": "TS011F",
     "in_clusters": [],
@@ -7370,6 +7429,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:16:15.606Z",
+    "first_seen": "2026-12-10T23:16:15.606Z",
     "manufacturer": "_TZ3000_qja6nq5z",
     "model": "TS004F",
     "in_clusters": [
@@ -7411,6 +7471,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T10:46:10.375Z",
+    "first_seen": "2026-10-08T10:46:10.375Z",
     "manufacturer": "_TZ3000_w0qqde0g",
     "model": "TS011F",
     "in_clusters": [
@@ -7769,6 +7830,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-06T15:50:27.623Z",
+    "first_seen": "2026-12-06T15:50:27.623Z",
     "manufacturer": "_TZ3000_wkai4ga5",
     "model": "TS0044",
     "in_clusters": [
@@ -7793,6 +7855,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-06T15:50:27.623Z",
+    "first_seen": "2026-12-06T15:50:27.623Z",
     "manufacturer": "_TZ3000_wkai4ga5",
     "model": "TS0044",
     "in_clusters": [
@@ -7813,6 +7876,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-06T15:50:27.623Z",
+    "first_seen": "2026-12-06T15:50:27.623Z",
     "manufacturer": "_TZ3000_wkai4ga5",
     "model": "TS0044",
     "in_clusters": [
@@ -7833,6 +7897,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-06T15:50:27.623Z",
+    "first_seen": "2026-12-06T15:50:27.623Z",
     "manufacturer": "_TZ3000_wkai4ga5",
     "model": "TS0044",
     "in_clusters": [
@@ -7853,6 +7918,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:18:12.849Z",
+    "first_seen": "2026-12-12T13:18:12.849Z",
     "manufacturer": "_TZ3000_wzmuk9ai",
     "model": "TS011F",
     "in_clusters": [
@@ -7956,6 +8022,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:57:28.861Z",
+    "first_seen": "2026-12-13T13:57:28.861Z",
     "manufacturer": "_TZ3000_xr3htd96",
     "model": "TS0201",
     "in_clusters": [
@@ -7995,6 +8062,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-12-02T09:07:22.044Z",
+    "first_seen": "2026-12-02T09:07:22.044Z",
     "manufacturer": "_TZ3000_xr3htd96",
     "model": "TS0201",
     "in_clusters": [
@@ -8022,6 +8090,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "_TZ3000_xwh1e22x",
     "model": "TS1002",
     "in_clusters": [
@@ -8058,6 +8127,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:24:31.643Z",
+    "first_seen": "2026-12-10T23:24:31.643Z",
     "manufacturer": "_TZ3000_yupc0pb7",
     "model": "TS0201",
     "in_clusters": [
@@ -8164,6 +8234,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:33:13.288Z",
+    "first_seen": "2026-12-10T18:33:13.288Z",
     "manufacturer": "_TZ3040_bb6xaihh",
     "model": "TS0202",
     "in_clusters": [
@@ -8193,6 +8264,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T12:48:01.739Z",
+    "first_seen": "2026-12-12T12:48:01.739Z",
     "manufacturer": "_TZ3210_0zabbfax",
     "model": "TS0503B",
     "in_clusters": [
@@ -8278,6 +8350,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T12:48:01.739Z",
+    "first_seen": "2026-12-12T12:48:01.739Z",
     "manufacturer": "_TZ3210_0zabbfax",
     "model": "TS0503B",
     "in_clusters": [],
@@ -8297,6 +8370,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:42:04.396Z",
+    "first_seen": "2026-12-10T18:42:04.396Z",
     "manufacturer": "_TZ3210_2putqrmw",
     "model": "TS011F",
     "in_clusters": [
@@ -8602,6 +8676,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:42:04.396Z",
+    "first_seen": "2026-12-10T18:42:04.396Z",
     "manufacturer": "_TZ3210_2putqrmw",
     "model": "TS011F",
     "in_clusters": [],
@@ -8621,6 +8696,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:23:53.151Z",
+    "first_seen": "2026-12-12T13:23:53.151Z",
     "manufacturer": "_TZ3210_f0byevky",
     "model": "TS0503B",
     "in_clusters": [
@@ -8710,6 +8786,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T16:29:49.405Z",
+    "first_seen": "2026-12-13T16:29:49.405Z",
     "manufacturer": "_TZ3210_fgwhjm9j",
     "model": "TS011F",
     "in_clusters": [
@@ -9073,6 +9150,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-15T07:23:29.857Z",
+    "first_seen": "2026-08-15T07:23:29.857Z",
     "manufacturer": "_TZ3210_fgwhjm9j",
     "model": "TS011F",
     "in_clusters": [
@@ -9439,6 +9517,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-26T22:00:07.703Z",
+    "first_seen": "2026-10-26T22:00:07.703Z",
     "manufacturer": "_TZ3210_g0qr1fqo",
     "model": "TS0503B",
     "in_clusters": [
@@ -9769,6 +9848,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-26T22:00:07.703Z",
+    "first_seen": "2026-10-26T22:00:07.703Z",
     "manufacturer": "_TZ3210_g0qr1fqo",
     "model": "TS0503B",
     "in_clusters": [],
@@ -9796,6 +9876,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-20T14:08:06.492Z",
+    "first_seen": "2026-10-20T14:08:06.492Z",
     "manufacturer": "_TZ3210_g0qr1fqo",
     "model": "unk_model",
     "in_clusters": [
@@ -10132,6 +10213,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-20T14:08:06.492Z",
+    "first_seen": "2026-10-20T14:08:06.492Z",
     "manufacturer": "_TZ3210_g0qr1fqo",
     "model": "unk_model",
     "in_clusters": [],
@@ -10162,6 +10244,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-25T21:12:24.796Z",
+    "first_seen": "2026-10-25T21:12:24.796Z",
     "manufacturer": "_TZ3210_ho44khu8",
     "model": "TS011F",
     "in_clusters": [
@@ -10528,6 +10611,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "_TZ3210_j4pdtz9v",
     "model": "TS0001",
     "in_clusters": [
@@ -10638,6 +10722,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T10:39:23.443Z",
+    "first_seen": "2026-10-08T10:39:23.443Z",
     "manufacturer": "_TZ3210_mja6r5ix",
     "model": "TS0505B",
     "in_clusters": [
@@ -10983,6 +11068,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T16:29:08.281Z",
+    "first_seen": "2026-12-13T16:29:08.281Z",
     "manufacturer": "_TZ3210_n0wbkysi",
     "model": "TS0003",
     "in_clusters": [
@@ -11221,6 +11307,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T16:29:08.281Z",
+    "first_seen": "2026-12-13T16:29:08.281Z",
     "manufacturer": "_TZ3210_n0wbkysi",
     "model": "TS0003",
     "in_clusters": [
@@ -11354,6 +11441,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T16:29:08.281Z",
+    "first_seen": "2026-12-13T16:29:08.281Z",
     "manufacturer": "_TZ3210_n0wbkysi",
     "model": "TS0003",
     "in_clusters": [
@@ -11487,6 +11575,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T16:29:08.281Z",
+    "first_seen": "2026-12-13T16:29:08.281Z",
     "manufacturer": "_TZ3210_n0wbkysi",
     "model": "TS0003",
     "in_clusters": [],
@@ -11504,6 +11593,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-30T20:05:29.857Z",
+    "first_seen": "2026-11-30T20:05:29.857Z",
     "manufacturer": "_TZ3210_n0wbkysi",
     "model": "TS0003",
     "in_clusters": [
@@ -11742,6 +11832,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-30T20:05:29.857Z",
+    "first_seen": "2026-11-30T20:05:29.857Z",
     "manufacturer": "_TZ3210_n0wbkysi",
     "model": "TS0003",
     "in_clusters": [
@@ -11875,6 +11966,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-30T20:05:29.857Z",
+    "first_seen": "2026-11-30T20:05:29.857Z",
     "manufacturer": "_TZ3210_n0wbkysi",
     "model": "TS0003",
     "in_clusters": [
@@ -12008,6 +12100,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-30T20:05:29.857Z",
+    "first_seen": "2026-11-30T20:05:29.857Z",
     "manufacturer": "_TZ3210_n0wbkysi",
     "model": "TS0003",
     "in_clusters": [],
@@ -12025,6 +12118,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:58:50.856Z",
+    "first_seen": "2026-12-13T13:58:50.856Z",
     "manufacturer": "_TZ3210_ol1uhvza",
     "model": "TS130F",
     "in_clusters": [
@@ -12050,6 +12144,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:58:50.856Z",
+    "first_seen": "2026-12-13T13:58:50.856Z",
     "manufacturer": "_TZ3210_ol1uhvza",
     "model": "TS130F",
     "in_clusters": [],
@@ -12069,6 +12164,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "_TZ3210_r5afgmkl",
     "model": "TS0505B",
     "in_clusters": [
@@ -12392,6 +12488,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-12-03T22:29:12.788Z",
+    "first_seen": "2026-12-03T22:29:12.788Z",
     "manufacturer": "_TZ3210_rcggc0ys",
     "model": "TS0505B",
     "in_clusters": [
@@ -12730,6 +12827,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-12-03T22:29:12.788Z",
+    "first_seen": "2026-12-03T22:29:12.788Z",
     "manufacturer": "_TZ3210_rcggc0ys",
     "model": "TS0505B",
     "in_clusters": [],
@@ -12752,6 +12850,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-15T07:21:14.644Z",
+    "first_seen": "2026-08-15T07:21:14.644Z",
     "manufacturer": "_TZ3290_gnl5a6a5xvql7c2a",
     "model": "TS1201",
     "in_clusters": [
@@ -12980,6 +13079,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-15T07:21:14.644Z",
+    "first_seen": "2026-08-15T07:21:14.644Z",
     "manufacturer": "_TZ3290_gnl5a6a5xvql7c2a",
     "model": "TS1201",
     "in_clusters": [],
@@ -13011,6 +13111,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:18:13.923Z",
+    "first_seen": "2026-12-10T23:18:13.923Z",
     "manufacturer": "_TZ3290_ot6ewjvmejq5ekhl",
     "model": "TS1201",
     "in_clusters": [
@@ -13229,6 +13330,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T21:51:31.411Z",
+    "first_seen": "2026-12-11T21:51:31.411Z",
     "manufacturer": "_TZE200_2aaelwxk",
     "model": "TS0225",
     "in_clusters": [
@@ -13475,6 +13577,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T21:51:31.411Z",
+    "first_seen": "2026-12-11T21:51:31.411Z",
     "manufacturer": "_TZE200_2aaelwxk",
     "model": "TS0225",
     "in_clusters": [],
@@ -13497,6 +13600,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-26T00:56:37.765Z",
+    "first_seen": "2026-08-26T00:56:37.765Z",
     "manufacturer": "_TZE200_4utwozi2",
     "model": "TS0601",
     "in_clusters": [
@@ -13668,6 +13772,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:36:06.221Z",
+    "first_seen": "2026-12-10T18:36:06.221Z",
     "manufacturer": "_TZE200_9xfjixap",
     "model": "TS0601",
     "in_clusters": [
@@ -13788,6 +13893,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:01:48.303Z",
+    "first_seen": "2026-12-12T13:01:48.303Z",
     "manufacturer": "_TZE200_a8sdabtg",
     "model": "TS0601",
     "in_clusters": [
@@ -13852,6 +13958,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "_TZE200_cwnjrr72",
     "model": "TS0601",
     "in_clusters": [
@@ -13957,6 +14064,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-14T07:48:37.525Z",
+    "first_seen": "2026-12-14T07:48:37.525Z",
     "manufacturer": "_TZE200_dwcarsat",
     "model": "TS0601",
     "in_clusters": [
@@ -14000,6 +14108,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-14T07:48:37.525Z",
+    "first_seen": "2026-12-14T07:48:37.525Z",
     "manufacturer": "_TZE200_dwcarsat",
     "model": "TS0601",
     "in_clusters": [],
@@ -14027,6 +14136,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:37:54.101Z",
+    "first_seen": "2026-12-10T18:37:54.101Z",
     "manufacturer": "_TZE200_hvaxb2tc",
     "model": "TS0601",
     "in_clusters": [
@@ -14126,6 +14236,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:35:04.061Z",
+    "first_seen": "2026-12-10T18:35:04.061Z",
     "manufacturer": "_TZE200_pay2byax",
     "model": "TS0601",
     "in_clusters": [
@@ -14158,6 +14269,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T12:52:36.330Z",
+    "first_seen": "2026-12-12T12:52:36.330Z",
     "manufacturer": "_TZE204_c2fmom5z",
     "model": "TS0601",
     "in_clusters": [
@@ -14227,6 +14339,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T12:52:36.330Z",
+    "first_seen": "2026-12-12T12:52:36.330Z",
     "manufacturer": "_TZE204_c2fmom5z",
     "model": "TS0601",
     "in_clusters": [],
@@ -14246,6 +14359,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:04:05.871Z",
+    "first_seen": "2026-12-12T13:04:05.871Z",
     "manufacturer": "_TZE204_mhxn2jso",
     "model": "TS0601",
     "in_clusters": [
@@ -14307,6 +14421,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:04:05.871Z",
+    "first_seen": "2026-12-12T13:04:05.871Z",
     "manufacturer": "_TZE204_mhxn2jso",
     "model": "TS0601",
     "in_clusters": [],
@@ -14338,6 +14453,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "_TZE204_ogkdpgy2",
     "model": "TS0601",
     "in_clusters": [
@@ -14492,6 +14608,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "_TZE204_ogkdpgy2",
     "model": "TS0601",
     "in_clusters": [],
@@ -14519,6 +14636,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T14:15:19.324Z",
+    "first_seen": "2026-12-13T14:15:19.324Z",
     "manufacturer": "_TZE204_t1blo2bj",
     "model": "TS0601",
     "in_clusters": [
@@ -14553,6 +14671,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T14:15:19.324Z",
+    "first_seen": "2026-12-13T14:15:19.324Z",
     "manufacturer": "_TZE204_t1blo2bj",
     "model": "TS0601",
     "in_clusters": [],
@@ -14578,6 +14697,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:13:52.050Z",
+    "first_seen": "2026-12-10T23:13:52.050Z",
     "manufacturer": "_TZE204_ztc6ggyl",
     "model": "TS0601",
     "in_clusters": [
@@ -14728,6 +14848,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:35:37.650Z",
+    "first_seen": "2026-12-10T18:35:37.650Z",
     "manufacturer": "_TZE284_aao3yzhs",
     "model": "TS0601",
     "in_clusters": [
@@ -14847,6 +14968,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:58:50.642Z",
+    "first_seen": "2026-12-13T13:58:50.642Z",
     "manufacturer": "_TZE284_eekpf0ft",
     "model": "TS0601",
     "in_clusters": [
@@ -14880,6 +15002,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-26T22:12:00.689Z",
+    "first_seen": "2026-10-26T22:12:00.689Z",
     "manufacturer": "18ejxno0",
     "model": "Moes-2-gang",
     "in_clusters": [
@@ -15056,6 +15179,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-26T22:12:00.689Z",
+    "first_seen": "2026-10-26T22:12:00.689Z",
     "manufacturer": "18ejxno0",
     "model": "Moes-2-gang",
     "in_clusters": [
@@ -15083,6 +15207,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-26T22:12:00.689Z",
+    "first_seen": "2026-10-26T22:12:00.689Z",
     "manufacturer": "18ejxno0",
     "model": "Moes-2-gang",
     "in_clusters": [
@@ -15154,6 +15279,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-26T22:12:00.689Z",
+    "first_seen": "2026-10-26T22:12:00.689Z",
     "manufacturer": "18ejxno0",
     "model": "Moes-2-gang",
     "in_clusters": [
@@ -15225,6 +15351,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T11:10:28.916Z",
+    "first_seen": "2026-10-08T11:10:28.916Z",
     "manufacturer": "46t1rvdu",
     "model": "WHD02-Aubess",
     "in_clusters": [
@@ -15406,6 +15533,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T11:10:28.916Z",
+    "first_seen": "2026-10-08T11:10:28.916Z",
     "manufacturer": "46t1rvdu",
     "model": "WHD02-Aubess",
     "in_clusters": [
@@ -15467,6 +15595,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T11:12:24.173Z",
+    "first_seen": "2026-10-08T11:12:24.173Z",
     "manufacturer": "4rbqgcuv",
     "model": "TS0001-AVB",
     "in_clusters": [
@@ -15648,6 +15777,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T11:12:24.173Z",
+    "first_seen": "2026-10-08T11:12:24.173Z",
     "manufacturer": "4rbqgcuv",
     "model": "TS0001-AVB",
     "in_clusters": [
@@ -15717,6 +15847,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T12:24:19.848Z",
+    "first_seen": "2026-12-13T12:24:19.848Z",
     "manufacturer": "ADEO",
     "model": "LDSENK02F",
     "in_clusters": [
@@ -15808,6 +15939,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T12:24:19.848Z",
+    "first_seen": "2026-12-13T12:24:19.848Z",
     "manufacturer": "ADEO",
     "model": "LDSENK02F",
     "in_clusters": [],
@@ -15829,6 +15961,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-09T05:22:42.194Z",
+    "first_seen": "2026-11-09T05:22:42.194Z",
     "manufacturer": "Adeo",
     "model": "ZBEK-5",
     "in_clusters": [
@@ -16619,6 +16752,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-09T05:22:42.194Z",
+    "first_seen": "2026-11-09T05:22:42.194Z",
     "manufacturer": "Adeo",
     "model": "ZBEK-5",
     "in_clusters": [],
@@ -16638,6 +16772,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-14T07:48:37.452Z",
+    "first_seen": "2026-12-14T07:48:37.452Z",
     "manufacturer": "AL001",
     "model": "WG001-Z01",
     "in_clusters": [
@@ -16663,6 +16798,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-14T07:48:37.452Z",
+    "first_seen": "2026-12-14T07:48:37.452Z",
     "manufacturer": "AL001",
     "model": "WG001-Z01",
     "in_clusters": [
@@ -16691,6 +16827,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-14T07:48:37.452Z",
+    "first_seen": "2026-12-14T07:48:37.452Z",
     "manufacturer": "AL001",
     "model": "WG001-Z01",
     "in_clusters": [],
@@ -16712,6 +16849,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T12:07:20.701Z",
+    "first_seen": "2026-09-21T12:07:20.701Z",
     "manufacturer": "AL001",
     "model": "WG001-Z01",
     "in_clusters": [
@@ -16882,6 +17020,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T12:07:20.701Z",
+    "first_seen": "2026-09-21T12:07:20.701Z",
     "manufacturer": "AL001",
     "model": "WG001-Z01",
     "in_clusters": [
@@ -17082,6 +17221,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T12:07:20.701Z",
+    "first_seen": "2026-09-21T12:07:20.701Z",
     "manufacturer": "AL001",
     "model": "WG001-Z01",
     "in_clusters": [],
@@ -17105,6 +17245,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:25:52.043Z",
+    "first_seen": "2026-12-10T23:25:52.043Z",
     "manufacturer": "AOYAN  ",
     "model": "AY-303Z",
     "in_clusters": [
@@ -17135,6 +17276,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T12:15:25.038Z",
+    "first_seen": "2026-09-21T12:15:25.038Z",
     "manufacturer": "Aqara",
     "model": "Ceiling Light T1M",
     "in_clusters": [
@@ -18065,6 +18207,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T12:15:25.038Z",
+    "first_seen": "2026-09-21T12:15:25.038Z",
     "manufacturer": "Aqara",
     "model": "Ceiling Light T1M",
     "in_clusters": [
@@ -18832,6 +18975,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T20:49:34.241Z",
+    "first_seen": "2026-11-07T20:49:34.241Z",
     "manufacturer": "Aqara",
     "model": "lumi.light.acn003",
     "in_clusters": [
@@ -19712,6 +19856,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-26T03:54:13.405Z",
+    "first_seen": "2026-10-26T03:54:13.405Z",
     "manufacturer": "Aqara",
     "model": "lumi.light.agl001",
     "in_clusters": [
@@ -20734,6 +20879,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-26T03:54:13.405Z",
+    "first_seen": "2026-10-26T03:54:13.405Z",
     "manufacturer": "Aqara",
     "model": "lumi.light.agl001",
     "in_clusters": [
@@ -20757,6 +20903,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T12:59:43.865Z",
+    "first_seen": "2026-12-11T12:59:43.865Z",
     "manufacturer": "Aqara",
     "model": "lumi.light.agl003",
     "in_clusters": [
@@ -20792,6 +20939,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T12:59:43.865Z",
+    "first_seen": "2026-12-11T12:59:43.865Z",
     "manufacturer": "Aqara",
     "model": "lumi.light.agl003",
     "in_clusters": [
@@ -20815,6 +20963,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-06T12:33:49.136Z",
+    "first_seen": "2026-11-06T12:33:49.136Z",
     "manufacturer": "Aqara",
     "model": "lumi.light.agl003",
     "in_clusters": [
@@ -21831,6 +21980,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-06T12:33:49.136Z",
+    "first_seen": "2026-11-06T12:33:49.136Z",
     "manufacturer": "Aqara",
     "model": "lumi.light.agl003",
     "in_clusters": [
@@ -21862,6 +22012,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "aqara",
     "model": "lumi.motion.ac01",
     "in_clusters": [
@@ -22106,6 +22257,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:53.642Z",
+    "first_seen": "2026-12-10T18:41:53.642Z",
     "manufacturer": "Aqara",
     "model": "lumi.switch.agl010",
     "in_clusters": [
@@ -22371,6 +22523,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:53.642Z",
+    "first_seen": "2026-12-10T18:41:53.642Z",
     "manufacturer": "Aqara",
     "model": "lumi.switch.agl010",
     "in_clusters": [
@@ -22493,6 +22646,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:53.642Z",
+    "first_seen": "2026-12-10T18:41:53.642Z",
     "manufacturer": "Aqara",
     "model": "lumi.switch.agl010",
     "in_clusters": [
@@ -22523,6 +22677,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:53.642Z",
+    "first_seen": "2026-12-10T18:41:53.642Z",
     "manufacturer": "Aqara",
     "model": "lumi.switch.agl010",
     "in_clusters": [
@@ -22577,6 +22732,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:53.642Z",
+    "first_seen": "2026-12-10T18:41:53.642Z",
     "manufacturer": "Aqara",
     "model": "lumi.switch.agl010",
     "in_clusters": [
@@ -22631,6 +22787,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:53.642Z",
+    "first_seen": "2026-12-10T18:41:53.642Z",
     "manufacturer": "Aqara",
     "model": "lumi.switch.agl010",
     "in_clusters": [
@@ -22674,6 +22831,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-16T17:50:54.066Z",
+    "first_seen": "2026-11-16T17:50:54.066Z",
     "manufacturer": "Aurora",
     "model": "TWMPROZXBulb50AU",
     "in_clusters": [
@@ -23328,6 +23486,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-16T17:50:54.066Z",
+    "first_seen": "2026-11-16T17:50:54.066Z",
     "manufacturer": "Aurora",
     "model": "TWMPROZXBulb50AU",
     "in_clusters": [],
@@ -23352,6 +23511,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:22:07.065Z",
+    "first_seen": "2026-07-22T16:22:07.065Z",
     "manufacturer": "AwoX",
     "model": "TLSR82xx",
     "in_clusters": [
@@ -23771,6 +23931,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-08T19:44:40.937Z",
+    "first_seen": "2026-11-08T19:44:40.937Z",
     "manufacturer": "BSEED",
     "model": "EC-GL86ZPCS21",
     "in_clusters": [
@@ -24012,6 +24173,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-08T19:44:40.937Z",
+    "first_seen": "2026-11-08T19:44:40.937Z",
     "manufacturer": "BSEED",
     "model": "EC-GL86ZPCS21",
     "in_clusters": [
@@ -24038,6 +24200,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-08T19:44:40.937Z",
+    "first_seen": "2026-11-08T19:44:40.937Z",
     "manufacturer": "BSEED",
     "model": "EC-GL86ZPCS21",
     "in_clusters": [],
@@ -24061,6 +24224,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-09T16:43:28.391Z",
+    "first_seen": "2026-11-09T16:43:28.391Z",
     "manufacturer": "CentraLite",
     "model": "4257050-RZHAC",
     "in_clusters": [
@@ -24600,6 +24764,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-06T15:57:03.037Z",
+    "first_seen": "2026-11-06T15:57:03.037Z",
     "manufacturer": "CentraLite",
     "model": "Motion Sensor-A",
     "in_clusters": [
@@ -25093,6 +25258,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-06T15:57:03.037Z",
+    "first_seen": "2026-11-06T15:57:03.037Z",
     "manufacturer": "CentraLite",
     "model": "Motion Sensor-A",
     "in_clusters": [
@@ -25125,6 +25291,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T12:21:55.290Z",
+    "first_seen": "2026-12-13T12:21:55.290Z",
     "manufacturer": "eWeLink",
     "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
     "in_clusters": [
@@ -25231,6 +25398,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T16:32:27.849Z",
+    "first_seen": "2026-12-13T16:32:27.849Z",
     "manufacturer": "eWeLink",
     "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
     "in_clusters": [
@@ -25270,6 +25438,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T16:32:27.849Z",
+    "first_seen": "2026-12-13T16:32:27.849Z",
     "manufacturer": "eWeLink",
     "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
     "in_clusters": [],
@@ -25295,6 +25464,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T10:35:44.825Z",
+    "first_seen": "2026-10-08T10:35:44.825Z",
     "manufacturer": "eWeLink",
     "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
     "in_clusters": [
@@ -25401,6 +25571,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-31T21:26:52.211Z",
+    "first_seen": "2026-08-31T21:26:52.211Z",
     "manufacturer": "eWeLink",
     "model": "SA-003-Zigbee",
     "in_clusters": [
@@ -25469,6 +25640,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T12:59:43.806Z",
+    "first_seen": "2026-12-11T12:59:43.806Z",
     "manufacturer": "eWeLink",
     "model": "SNZB-01P",
     "in_clusters": [
@@ -25508,6 +25680,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T13:03:50.050Z",
+    "first_seen": "2026-10-08T13:03:50.050Z",
     "manufacturer": "eWeLink",
     "model": "SNZB-02P",
     "in_clusters": [
@@ -25830,6 +26003,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T12:28:13.741Z",
+    "first_seen": "2026-12-13T12:28:13.741Z",
     "manufacturer": "eWeLink",
     "model": "SNZB-03",
     "in_clusters": [
@@ -25898,6 +26072,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:17:51.228Z",
+    "first_seen": "2026-12-10T23:17:51.228Z",
     "manufacturer": "eWeLink",
     "model": "SNZB-03P",
     "in_clusters": [
@@ -25938,6 +26113,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T12:41:31.127Z",
+    "first_seen": "2026-12-12T12:41:31.127Z",
     "manufacturer": "eWeLink",
     "model": "SNZB-04",
     "in_clusters": [
@@ -25975,6 +26151,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-03T18:56:41.574Z",
+    "first_seen": "2026-08-03T18:56:41.574Z",
     "manufacturer": "eWeLink",
     "model": "SNZB-04P",
     "in_clusters": [
@@ -26297,6 +26474,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T11:19:50.247Z",
+    "first_seen": "2026-10-08T11:19:50.247Z",
     "manufacturer": "eWeLink",
     "model": "SWITCH-ZR03-1",
     "in_clusters": [
@@ -26382,6 +26560,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T11:19:50.247Z",
+    "first_seen": "2026-10-08T11:19:50.247Z",
     "manufacturer": "eWeLink",
     "model": "SWITCH-ZR03-1",
     "in_clusters": [],
@@ -26401,6 +26580,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:22:34.145Z",
+    "first_seen": "2026-12-10T23:22:34.145Z",
     "manufacturer": "eWeLink",
     "model": "TH01",
     "in_clusters": [
@@ -26438,6 +26618,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-24T00:56:43.444Z",
+    "first_seen": "2026-08-24T00:56:43.444Z",
     "manufacturer": "frient A/S",
     "model": "SMSZB-120",
     "in_clusters": [
@@ -26490,6 +26671,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-24T00:56:43.444Z",
+    "first_seen": "2026-08-24T00:56:43.444Z",
     "manufacturer": "frient A/S",
     "model": "SMSZB-120",
     "in_clusters": [
@@ -26868,6 +27050,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-24T00:56:43.444Z",
+    "first_seen": "2026-08-24T00:56:43.444Z",
     "manufacturer": "frient A/S",
     "model": "SMSZB-120",
     "in_clusters": [
@@ -27024,6 +27207,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-20T14:15:42.980Z",
+    "first_seen": "2026-10-20T14:15:42.980Z",
     "manufacturer": "gjrubzje",
     "model": "TS0001-ZTU",
     "in_clusters": [
@@ -27205,6 +27389,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-20T14:15:42.980Z",
+    "first_seen": "2026-10-20T14:15:42.980Z",
     "manufacturer": "gjrubzje",
     "model": "TS0001-ZTU",
     "in_clusters": [
@@ -27274,6 +27459,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-08T02:03:40.362Z",
+    "first_seen": "2026-12-08T02:03:40.362Z",
     "manufacturer": "GLEDOPTO",
     "model": "GL-C-008P",
     "in_clusters": [
@@ -27621,6 +27807,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T01:57:07.803Z",
+    "first_seen": "2026-12-13T01:57:07.803Z",
     "manufacturer": "GLEDOPTO",
     "model": "GL-C-009P",
     "in_clusters": [
@@ -27660,6 +27847,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "GLEDOPTO",
     "model": "GL-LB-001P",
     "in_clusters": [
@@ -27960,6 +28148,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "GLEDOPTO",
     "model": "GL-LB-001P",
     "in_clusters": [],
@@ -27991,6 +28180,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-16T15:50:49.867Z",
+    "first_seen": "2026-11-16T15:50:49.867Z",
     "manufacturer": "Heiman",
     "model": "DOOR_TPV13",
     "in_clusters": [
@@ -28357,6 +28547,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-20T14:12:07.427Z",
+    "first_seen": "2026-10-20T14:12:07.427Z",
     "manufacturer": "hhiodade",
     "model": "Moes-1-gang",
     "in_clusters": [
@@ -28533,6 +28724,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-20T14:12:07.427Z",
+    "first_seen": "2026-10-20T14:12:07.427Z",
     "manufacturer": "hhiodade",
     "model": "Moes-1-gang",
     "in_clusters": [
@@ -28604,6 +28796,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-31T21:24:44.951Z",
+    "first_seen": "2026-08-31T21:24:44.951Z",
     "manufacturer": "HOBEIAN",
     "model": "CK-BL702-ROUTER-01(7018)",
     "in_clusters": [
@@ -28761,6 +28954,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T21:50:46.086Z",
+    "first_seen": "2026-12-11T21:50:46.086Z",
     "manufacturer": "HOBEIAN",
     "model": "ZG-101ZL",
     "in_clusters": [
@@ -28798,6 +28992,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T13:20:41.143Z",
+    "first_seen": "2026-12-12T13:20:41.143Z",
     "manufacturer": "HOBEIAN",
     "model": "ZG-102ZM",
     "in_clusters": [
@@ -28872,6 +29067,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T14:33:08.582Z",
+    "first_seen": "2026-12-11T14:33:08.582Z",
     "manufacturer": "HOBEIAN",
     "model": "ZG-106Z",
     "in_clusters": [
@@ -28899,6 +29095,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-26T04:56:55.879Z",
+    "first_seen": "2026-10-26T04:56:55.879Z",
     "manufacturer": "HOBEIAN",
     "model": "ZG-204ZX",
     "in_clusters": [
@@ -29177,6 +29374,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-25T23:08:35.563Z",
+    "first_seen": "2026-11-25T23:08:35.563Z",
     "manufacturer": "HOBEIAN",
     "model": "ZG-301Z",
     "in_clusters": [
@@ -29500,6 +29698,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:39:51.442Z",
+    "first_seen": "2026-12-10T18:39:51.442Z",
     "manufacturer": "HORNBACH Baumarkt AG",
     "model": "VIYU_GU10_350_CCT_10454470",
     "in_clusters": [
@@ -29837,6 +30036,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:39:51.442Z",
+    "first_seen": "2026-12-10T18:39:51.442Z",
     "manufacturer": "HORNBACH Baumarkt AG",
     "model": "VIYU_GU10_350_CCT_10454470",
     "in_clusters": [],
@@ -29860,6 +30060,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-25T12:24:46.730Z",
+    "first_seen": "2026-11-25T12:24:46.730Z",
     "manufacturer": "IKEA of Sweden",
     "model": "09BA",
     "in_clusters": [
@@ -29922,6 +30123,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:02:38.502Z",
+    "first_seen": "2026-07-22T15:02:38.502Z",
     "manufacturer": "IKEA of Sweden",
     "model": "ASKVADER on/off switch",
     "in_clusters": [
@@ -30472,6 +30674,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T14:43:17.828Z",
+    "first_seen": "2026-07-22T14:43:17.828Z",
     "manufacturer": "IKEA of Sweden",
     "model": "BADRING Water Leakage Sensor",
     "in_clusters": [
@@ -30833,6 +31036,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T14:46:06.622Z",
+    "first_seen": "2026-07-22T14:46:06.622Z",
     "manufacturer": "IKEA of Sweden",
     "model": "INSPELNING Smart plug",
     "in_clusters": [
@@ -31482,6 +31686,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:54:02.683Z",
+    "first_seen": "2026-07-22T15:54:02.683Z",
     "manufacturer": "IKEA of Sweden",
     "model": "JETSTROM 3030 wall",
     "in_clusters": [
@@ -32404,6 +32609,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:10:05.256Z",
+    "first_seen": "2026-07-22T16:10:05.256Z",
     "manufacturer": "IKEA of Sweden",
     "model": "LEPTITER Recessed spot light",
     "in_clusters": [
@@ -33180,6 +33386,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T14:39:36.460Z",
+    "first_seen": "2026-07-22T14:39:36.460Z",
     "manufacturer": "IKEA of Sweden",
     "model": "ORMANAS LED Strip",
     "in_clusters": [
@@ -34042,6 +34249,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T14:48:06.967Z",
+    "first_seen": "2026-07-22T14:48:06.967Z",
     "manufacturer": "IKEA of Sweden",
     "model": "PARASOLL Door/Window Sensor",
     "in_clusters": [
@@ -34257,6 +34465,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T23:57:12.419Z",
+    "first_seen": "2026-08-23T23:57:12.419Z",
     "manufacturer": "IKEA of Sweden",
     "model": "Remote Control N2",
     "in_clusters": [
@@ -34537,6 +34746,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-30T20:18:46.676Z",
+    "first_seen": "2026-11-30T20:18:46.676Z",
     "manufacturer": "IKEA of Sweden",
     "model": "RODRET Dimmer",
     "in_clusters": [
@@ -34885,6 +35095,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-15T20:57:57.899Z",
+    "first_seen": "2026-08-15T20:57:57.899Z",
     "manufacturer": "IKEA of Sweden",
     "model": "RODRET wireless dimmer",
     "in_clusters": [
@@ -35233,6 +35444,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:07:15.746Z",
+    "first_seen": "2026-07-22T15:07:15.746Z",
     "manufacturer": "IKEA of Sweden",
     "model": "SILVERGLANS IP44 LED driver",
     "in_clusters": [
@@ -35790,6 +36002,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:16:44.546Z",
+    "first_seen": "2026-07-22T15:16:44.546Z",
     "manufacturer": "IKEA of Sweden",
     "model": "STARKVIND Air purifier",
     "in_clusters": [
@@ -36217,6 +36430,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:04:00.311Z",
+    "first_seen": "2026-07-22T15:04:00.311Z",
     "manufacturer": "IKEA of Sweden",
     "model": "STOFTMOLN ceiling/wall lamp WW24",
     "in_clusters": [
@@ -36819,6 +37033,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-09T16:39:28.472Z",
+    "first_seen": "2026-11-09T16:39:28.472Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E12 CWS 450lm",
     "in_clusters": [
@@ -37944,6 +38159,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-09T16:39:28.472Z",
+    "first_seen": "2026-11-09T16:39:28.472Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E12 CWS 450lm",
     "in_clusters": [],
@@ -37971,6 +38187,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:14:58.467Z",
+    "first_seen": "2026-07-22T15:14:58.467Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 CWS 470lm",
     "in_clusters": [
@@ -39089,6 +39306,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-26T21:12:53.472Z",
+    "first_seen": "2026-10-26T21:12:53.472Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 CWS opal 600lm",
     "in_clusters": [
@@ -39870,6 +40088,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T01:37:32.368Z",
+    "first_seen": "2026-08-23T01:37:32.368Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 W op/ch 400lm",
     "in_clusters": [
@@ -40424,6 +40643,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:03:20.780Z",
+    "first_seen": "2026-07-22T16:03:20.780Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS 470lm",
     "in_clusters": [
@@ -41183,6 +41403,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T23:15:01.122Z",
+    "first_seen": "2026-08-23T23:15:01.122Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS candle 470lm",
     "in_clusters": [
@@ -42017,6 +42238,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T23:15:01.122Z",
+    "first_seen": "2026-08-23T23:15:01.122Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS candle 470lm",
     "in_clusters": [],
@@ -42048,6 +42270,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T02:04:31.085Z",
+    "first_seen": "2026-08-23T02:04:31.085Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS globe 470lm",
     "in_clusters": [
@@ -42871,6 +43094,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T02:04:31.085Z",
+    "first_seen": "2026-08-23T02:04:31.085Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS globe 470lm",
     "in_clusters": [
@@ -42900,6 +43124,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T22:58:41.497Z",
+    "first_seen": "2026-11-04T22:58:41.497Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS opal 400lm",
     "in_clusters": [
@@ -43674,6 +43899,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T22:58:41.497Z",
+    "first_seen": "2026-11-04T22:58:41.497Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS opal 400lm",
     "in_clusters": [],
@@ -43699,6 +43925,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T02:02:02.301Z",
+    "first_seen": "2026-08-23T02:02:02.301Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS opal 600lm",
     "in_clusters": [
@@ -44473,6 +44700,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T02:02:02.301Z",
+    "first_seen": "2026-08-23T02:02:02.301Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E14 WS opal 600lm",
     "in_clusters": [
@@ -44506,6 +44734,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-06T18:59:47.290Z",
+    "first_seen": "2026-11-06T18:59:47.290Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E26 CWS 800lm",
     "in_clusters": [
@@ -45635,6 +45864,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-06T18:59:47.290Z",
+    "first_seen": "2026-11-06T18:59:47.290Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E26 CWS 800lm",
     "in_clusters": [],
@@ -45658,6 +45888,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-06T18:56:24.837Z",
+    "first_seen": "2026-11-06T18:56:24.837Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E26 CWS globe 800lm",
     "in_clusters": [
@@ -46576,6 +46807,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-06T18:56:24.837Z",
+    "first_seen": "2026-11-06T18:56:24.837Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E26 CWS globe 800lm",
     "in_clusters": [
@@ -46599,6 +46831,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:18:41.795Z",
+    "first_seen": "2026-07-22T15:18:41.795Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 CWS 806lm",
     "in_clusters": [
@@ -47713,6 +47946,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-31T17:18:45.632Z",
+    "first_seen": "2026-08-31T17:18:45.632Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 CWS globe 806lm",
     "in_clusters": [
@@ -48631,6 +48865,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-31T17:18:45.632Z",
+    "first_seen": "2026-08-31T17:18:45.632Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 CWS globe 806lm",
     "in_clusters": [
@@ -48660,6 +48895,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T14:57:30.739Z",
+    "first_seen": "2026-07-22T14:57:30.739Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 CWS opal 600lm",
     "in_clusters": [
@@ -49462,6 +49698,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-08T14:59:12.795Z",
+    "first_seen": "2026-12-08T14:59:12.795Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS globe 1055lm",
     "in_clusters": [
@@ -50284,6 +50521,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-08T14:59:12.795Z",
+    "first_seen": "2026-12-08T14:59:12.795Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS globe 1055lm",
     "in_clusters": [],
@@ -50309,6 +50547,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T02:11:04.032Z",
+    "first_seen": "2026-08-23T02:11:04.032Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS globe 1055lm",
     "in_clusters": [
@@ -51138,6 +51377,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T02:11:04.032Z",
+    "first_seen": "2026-08-23T02:11:04.032Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS globe 1055lm",
     "in_clusters": [],
@@ -51165,6 +51405,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T01:34:27.835Z",
+    "first_seen": "2026-08-23T01:34:27.835Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS opal 1000lm",
     "in_clusters": [
@@ -51939,6 +52180,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T01:34:27.835Z",
+    "first_seen": "2026-08-23T01:34:27.835Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS opal 1000lm",
     "in_clusters": [
@@ -51968,6 +52210,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T23:03:15.517Z",
+    "first_seen": "2026-11-04T23:03:15.517Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS�opal 980lm",
     "in_clusters": [
@@ -52742,6 +52985,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T23:03:15.517Z",
+    "first_seen": "2026-11-04T23:03:15.517Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WS�opal 980lm",
     "in_clusters": [],
@@ -52767,6 +53011,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T01:26:51.166Z",
+    "first_seen": "2026-08-23T01:26:51.166Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW 806lm",
     "in_clusters": [
@@ -53334,6 +53579,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T01:26:51.166Z",
+    "first_seen": "2026-08-23T01:26:51.166Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW 806lm",
     "in_clusters": [
@@ -53363,6 +53609,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T02:13:27.144Z",
+    "first_seen": "2026-08-23T02:13:27.144Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW clear 250lm",
     "in_clusters": [
@@ -53930,6 +54177,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T02:13:27.144Z",
+    "first_seen": "2026-08-23T02:13:27.144Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW clear 250lm",
     "in_clusters": [],
@@ -53957,6 +54205,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T02:16:16.255Z",
+    "first_seen": "2026-08-23T02:16:16.255Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW G95 CL 470lm",
     "in_clusters": [
@@ -54572,6 +54821,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T02:16:16.255Z",
+    "first_seen": "2026-08-23T02:16:16.255Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW G95 CL 470lm",
     "in_clusters": [
@@ -54605,6 +54855,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T23:12:31.067Z",
+    "first_seen": "2026-08-23T23:12:31.067Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW globe 806lm",
     "in_clusters": [
@@ -55224,6 +55475,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T23:12:31.067Z",
+    "first_seen": "2026-08-23T23:12:31.067Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb E27 WW globe 806lm",
     "in_clusters": [
@@ -55253,6 +55505,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:12:25.609Z",
+    "first_seen": "2026-07-22T15:12:25.609Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb GU10 CWS 345lm",
     "in_clusters": [
@@ -56371,6 +56624,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T14:59:23.493Z",
+    "first_seen": "2026-07-22T14:59:23.493Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb GU10 WS 400lm",
     "in_clusters": [
@@ -57147,6 +57401,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:33:44.410Z",
+    "first_seen": "2026-12-10T18:33:44.410Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb GU10 WW 345lm",
     "in_clusters": [
@@ -57395,6 +57650,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:33:44.410Z",
+    "first_seen": "2026-12-10T18:33:44.410Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb GU10 WW 345lm",
     "in_clusters": [
@@ -57433,6 +57689,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:01:35.014Z",
+    "first_seen": "2026-07-22T16:01:35.014Z",
     "manufacturer": "IKEA of Sweden",
     "model": "\u001aTRADFRI bulb GU10 WW 345lm8",
     "in_clusters": [
@@ -58041,6 +58298,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:09:29.283Z",
+    "first_seen": "2026-07-22T15:09:29.283Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI control outlet",
     "in_clusters": [
@@ -58483,6 +58741,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T12:35:49.299Z",
+    "first_seen": "2026-08-23T12:35:49.299Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Driver 10W",
     "in_clusters": [
@@ -59120,6 +59379,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-22T18:33:20.577Z",
+    "first_seen": "2026-09-22T18:33:20.577Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Driver 10W",
     "in_clusters": [
@@ -59682,6 +59942,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-22T18:33:20.577Z",
+    "first_seen": "2026-09-22T18:33:20.577Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Driver 10W",
     "in_clusters": [],
@@ -59709,6 +59970,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-25T12:59:27.376Z",
+    "first_seen": "2026-11-25T12:59:27.376Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Driver 10W",
     "in_clusters": [
@@ -59748,6 +60010,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T02:07:41.094Z",
+    "first_seen": "2026-08-23T02:07:41.094Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Driver 30W",
     "in_clusters": [
@@ -60294,6 +60557,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:32:53.897Z",
+    "first_seen": "2026-12-10T18:32:53.897Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI motion sensor",
     "in_clusters": [
@@ -60334,6 +60598,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-25T12:21:08.143Z",
+    "first_seen": "2026-11-25T12:21:08.143Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI on/off switch",
     "in_clusters": [
@@ -60379,6 +60644,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:34:03.814Z",
+    "first_seen": "2026-12-10T18:34:03.814Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI remote control",
     "in_clusters": [
@@ -60420,6 +60686,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:00:54.348Z",
+    "first_seen": "2026-07-22T15:00:54.348Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Signal Repeater",
     "in_clusters": [
@@ -60696,6 +60963,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T21:51:33.191Z",
+    "first_seen": "2026-11-07T21:51:33.191Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbE14WScandleopal470lm",
     "in_clusters": [
@@ -61515,6 +61783,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T21:51:33.191Z",
+    "first_seen": "2026-11-07T21:51:33.191Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbE14WScandleopal470lm",
     "in_clusters": [],
@@ -61540,6 +61809,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T14:34:50.720Z",
+    "first_seen": "2026-07-22T14:34:50.720Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbE27WSglobeopal1055lm",
     "in_clusters": [
@@ -62301,6 +62571,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T21:20:29.821Z",
+    "first_seen": "2026-11-07T21:20:29.821Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbGU10WS345lm",
     "in_clusters": [
@@ -63060,6 +63331,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T21:20:29.821Z",
+    "first_seen": "2026-11-07T21:20:29.821Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbGU10WS345lm",
     "in_clusters": [],
@@ -63085,6 +63357,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T21:49:19.337Z",
+    "first_seen": "2026-11-07T21:49:19.337Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbT120E27WSopal470lm",
     "in_clusters": [
@@ -63848,6 +64121,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T21:49:19.337Z",
+    "first_seen": "2026-11-07T21:49:19.337Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRIbulbT120E27WSopal470lm",
     "in_clusters": [],
@@ -63873,6 +64147,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T15:57:49.812Z",
+    "first_seen": "2026-07-22T15:57:49.812Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TREDANSEN block-out cellul blind",
     "in_clusters": [
@@ -64447,6 +64722,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-22T16:04:53.339Z",
+    "first_seen": "2026-07-22T16:04:53.339Z",
     "manufacturer": "IKEA of Sweden",
     "model": "TRETAKT Smart plug",
     "in_clusters": [
@@ -64990,6 +65266,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-31T21:04:03.465Z",
+    "first_seen": "2026-08-31T21:04:03.465Z",
     "manufacturer": "IKEA of Sweden",
     "model": "VALLHORN Wireless Motion Sensor",
     "in_clusters": [
@@ -65402,6 +65679,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-31T21:04:03.465Z",
+    "first_seen": "2026-08-31T21:04:03.465Z",
     "manufacturer": "IKEA of Sweden",
     "model": "VALLHORN Wireless Motion Sensor",
     "in_clusters": [
@@ -65601,6 +65879,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-31T21:04:03.465Z",
+    "first_seen": "2026-08-31T21:04:03.465Z",
     "manufacturer": "IKEA of Sweden",
     "model": "VALLHORN Wireless Motion Sensor",
     "in_clusters": [
@@ -65789,6 +66068,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T14:02:17.631Z",
+    "first_seen": "2026-08-23T14:02:17.631Z",
     "manufacturer": "IKEA of Sweden",
     "model": "VINDSTYRKA",
     "in_clusters": [
@@ -66132,6 +66412,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T14:02:17.631Z",
+    "first_seen": "2026-08-23T14:02:17.631Z",
     "manufacturer": "IKEA of Sweden",
     "model": "VINDSTYRKA",
     "in_clusters": [],
@@ -66163,6 +66444,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-12T20:06:10.814Z",
+    "first_seen": "2026-11-12T20:06:10.814Z",
     "manufacturer": "iluminize",
     "model": "511.201",
     "in_clusters": [
@@ -66814,6 +67096,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-12T20:06:10.814Z",
+    "first_seen": "2026-11-12T20:06:10.814Z",
     "manufacturer": "iluminize",
     "model": "511.201",
     "in_clusters": [],
@@ -66833,6 +67116,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-31T21:27:58.990Z",
+    "first_seen": "2026-08-31T21:27:58.990Z",
     "manufacturer": "iMagic by GreatStar",
     "model": "1117-S",
     "in_clusters": [
@@ -67238,6 +67522,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T10:40:45.459Z",
+    "first_seen": "2026-11-07T10:40:45.459Z",
     "manufacturer": "innr",
     "model": "BB 282 C",
     "in_clusters": [
@@ -67712,6 +67997,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T10:40:45.459Z",
+    "first_seen": "2026-11-07T10:40:45.459Z",
     "manufacturer": "innr",
     "model": "BB 282 C",
     "in_clusters": [],
@@ -67733,6 +68019,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-28T08:48:22.344Z",
+    "first_seen": "2026-08-28T08:48:22.344Z",
     "manufacturer": "innr",
     "model": "BB 287 C",
     "in_clusters": [
@@ -68207,6 +68494,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-28T08:48:22.344Z",
+    "first_seen": "2026-08-28T08:48:22.344Z",
     "manufacturer": "innr",
     "model": "BB 287 C",
     "in_clusters": [],
@@ -68226,6 +68514,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-08T02:02:19.304Z",
+    "first_seen": "2026-12-08T02:02:19.304Z",
     "manufacturer": "innr",
     "model": "FL 142 C",
     "in_clusters": [
@@ -68296,6 +68585,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-08T02:02:19.304Z",
+    "first_seen": "2026-12-08T02:02:19.304Z",
     "manufacturer": "innr",
     "model": "FL 142 C",
     "in_clusters": [
@@ -68326,6 +68616,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T10:43:42.243Z",
+    "first_seen": "2026-11-07T10:43:42.243Z",
     "manufacturer": "innr",
     "model": "FL 230 C",
     "in_clusters": [
@@ -68800,6 +69091,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T10:43:42.243Z",
+    "first_seen": "2026-11-07T10:43:42.243Z",
     "manufacturer": "innr",
     "model": "FL 230 C",
     "in_clusters": [],
@@ -68821,6 +69113,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-28T08:42:57.874Z",
+    "first_seen": "2026-08-28T08:42:57.874Z",
     "manufacturer": "innr",
     "model": "RB 287 C",
     "in_clusters": [
@@ -69295,6 +69588,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-28T08:42:57.874Z",
+    "first_seen": "2026-08-28T08:42:57.874Z",
     "manufacturer": "innr",
     "model": "RB 287 C",
     "in_clusters": [],
@@ -69322,6 +69616,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-28T02:26:23.105Z",
+    "first_seen": "2026-11-28T02:26:23.105Z",
     "manufacturer": "innr",
     "model": "RS 232 C",
     "in_clusters": [
@@ -69421,6 +69716,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-28T02:26:23.105Z",
+    "first_seen": "2026-11-28T02:26:23.105Z",
     "manufacturer": "innr",
     "model": "RS 232 C",
     "in_clusters": [],
@@ -69450,6 +69746,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-29T14:42:56.549Z",
+    "first_seen": "2026-07-29T14:42:56.549Z",
     "manufacturer": "innr",
     "model": "SP 224",
     "in_clusters": [
@@ -70122,6 +70419,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-29T14:42:56.549Z",
+    "first_seen": "2026-07-29T14:42:56.549Z",
     "manufacturer": "innr",
     "model": "SP 224",
     "in_clusters": [],
@@ -70145,6 +70443,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-11T20:19:20.229Z",
+    "first_seen": "2026-11-11T20:19:20.229Z",
     "manufacturer": "innr",
     "model": "SP 240",
     "in_clusters": [
@@ -70552,6 +70851,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-11T20:19:20.229Z",
+    "first_seen": "2026-11-11T20:19:20.229Z",
     "manufacturer": "innr",
     "model": "SP 240",
     "in_clusters": [],
@@ -70573,6 +70873,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-12-03T22:21:58.578Z",
+    "first_seen": "2026-12-03T22:21:58.578Z",
     "manufacturer": "innr",
     "model": "SP 242",
     "in_clusters": [
@@ -70980,6 +71281,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-12-03T22:21:58.578Z",
+    "first_seen": "2026-12-03T22:21:58.578Z",
     "manufacturer": "innr",
     "model": "SP 242",
     "in_clusters": [],
@@ -71006,6 +71308,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-10T02:32:56.314Z",
+    "first_seen": "2026-09-10T02:32:56.314Z",
     "manufacturer": "Inovelli",
     "model": "VZM30-SN",
     "in_clusters": [
@@ -72071,6 +72374,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-10T02:32:56.314Z",
+    "first_seen": "2026-09-10T02:32:56.314Z",
     "manufacturer": "Inovelli",
     "model": "VZM30-SN",
     "in_clusters": [
@@ -72380,6 +72684,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-10T02:32:56.314Z",
+    "first_seen": "2026-09-10T02:32:56.314Z",
     "manufacturer": "Inovelli",
     "model": "VZM30-SN",
     "in_clusters": [
@@ -72689,6 +72994,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-10T02:32:56.314Z",
+    "first_seen": "2026-09-10T02:32:56.314Z",
     "manufacturer": "Inovelli",
     "model": "VZM30-SN",
     "in_clusters": [
@@ -72881,6 +73187,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-10T02:32:56.314Z",
+    "first_seen": "2026-09-10T02:32:56.314Z",
     "manufacturer": "Inovelli",
     "model": "VZM30-SN",
     "in_clusters": [],
@@ -72912,6 +73219,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-29T04:59:52.598Z",
+    "first_seen": "2026-07-29T04:59:52.598Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
     "in_clusters": [
@@ -73990,6 +74298,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-29T04:59:52.598Z",
+    "first_seen": "2026-07-29T04:59:52.598Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
     "in_clusters": [
@@ -74132,6 +74441,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-29T04:59:52.598Z",
+    "first_seen": "2026-07-29T04:59:52.598Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
     "in_clusters": [],
@@ -74163,6 +74473,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T15:36:29.486Z",
+    "first_seen": "2026-09-21T15:36:29.486Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
     "in_clusters": [
@@ -75249,6 +75560,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T15:36:29.486Z",
+    "first_seen": "2026-09-21T15:36:29.486Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
     "in_clusters": [
@@ -75561,6 +75873,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T15:36:29.486Z",
+    "first_seen": "2026-09-21T15:36:29.486Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
     "in_clusters": [
@@ -75873,6 +76186,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T15:36:29.486Z",
+    "first_seen": "2026-09-21T15:36:29.486Z",
     "manufacturer": "Inovelli",
     "model": "VZM31-SN",
     "in_clusters": [],
@@ -75901,6 +76215,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T15:33:17.693Z",
+    "first_seen": "2026-07-29T05:11:29.656Z",
     "manufacturer": "Inovelli",
     "model": "VZM32-SN",
     "in_clusters": [
@@ -77152,6 +77467,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T15:33:17.693Z",
+    "first_seen": "2026-07-29T05:11:29.656Z",
     "manufacturer": "Inovelli",
     "model": "VZM32-SN",
     "in_clusters": [
@@ -77481,6 +77797,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T15:33:17.693Z",
+    "first_seen": "2026-07-29T05:11:29.656Z",
     "manufacturer": "Inovelli",
     "model": "VZM32-SN",
     "in_clusters": [
@@ -77809,6 +78126,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T15:33:17.693Z",
+    "first_seen": "2026-07-29T05:11:29.656Z",
     "manufacturer": "Inovelli",
     "model": "VZM32-SN",
     "in_clusters": [],
@@ -77840,6 +78158,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T12:25:57.248Z",
+    "first_seen": "2026-09-21T12:25:57.248Z",
     "manufacturer": "Inovelli",
     "model": "VZM35-SN",
     "in_clusters": [
@@ -78843,6 +79162,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T12:25:57.248Z",
+    "first_seen": "2026-09-21T12:25:57.248Z",
     "manufacturer": "Inovelli",
     "model": "VZM35-SN",
     "in_clusters": [
@@ -79167,6 +79487,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T12:25:57.248Z",
+    "first_seen": "2026-09-21T12:25:57.248Z",
     "manufacturer": "Inovelli",
     "model": "VZM35-SN",
     "in_clusters": [
@@ -79491,6 +79812,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-21T12:25:57.248Z",
+    "first_seen": "2026-09-21T12:25:57.248Z",
     "manufacturer": "Inovelli",
     "model": "VZM35-SN",
     "in_clusters": [],
@@ -79519,6 +79841,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-10T02:37:50.871Z",
+    "first_seen": "2026-09-10T02:37:50.871Z",
     "manufacturer": "Inovelli",
     "model": "VZM36",
     "in_clusters": [
@@ -80292,6 +80615,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-10T02:37:50.871Z",
+    "first_seen": "2026-09-10T02:37:50.871Z",
     "manufacturer": "Inovelli",
     "model": "VZM36",
     "in_clusters": [
@@ -81085,6 +81409,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-10T02:37:50.871Z",
+    "first_seen": "2026-09-10T02:37:50.871Z",
     "manufacturer": "Inovelli",
     "model": "VZM36",
     "in_clusters": [],
@@ -81108,6 +81433,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-31T21:20:43.512Z",
+    "first_seen": "2026-08-31T21:20:43.512Z",
     "manufacturer": "Jasco Products",
     "model": "35938",
     "in_clusters": [
@@ -81607,6 +81933,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-31T21:20:43.512Z",
+    "first_seen": "2026-08-31T21:20:43.512Z",
     "manufacturer": "Jasco Products",
     "model": "35938",
     "in_clusters": [
@@ -81739,6 +82066,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-15T12:12:18.705Z",
+    "first_seen": "2026-11-15T12:12:18.705Z",
     "manufacturer": "Jasco Products",
     "model": "45857",
     "in_clusters": [
@@ -82234,6 +82562,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-15T12:12:18.705Z",
+    "first_seen": "2026-11-15T12:12:18.705Z",
     "manufacturer": "Jasco Products",
     "model": "45857",
     "in_clusters": [
@@ -82366,6 +82695,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-09T16:29:36.735Z",
+    "first_seen": "2026-11-09T16:29:36.735Z",
     "manufacturer": "Keen Home Inc",
     "model": "SV01-410-MP-1.0",
     "in_clusters": [
@@ -82959,6 +83289,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-09T16:16:39.931Z",
+    "first_seen": "2026-11-09T16:16:39.931Z",
     "manufacturer": "Keen Home Inc",
     "model": "SV01-410-MP-1.1",
     "in_clusters": [
@@ -83552,6 +83883,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-09T16:26:47.467Z",
+    "first_seen": "2026-11-09T16:26:47.467Z",
     "manufacturer": "Keen Home Inc",
     "model": "SV02-410-MP-1.3",
     "in_clusters": [
@@ -84210,6 +84542,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-15T12:04:36.596Z",
+    "first_seen": "2026-11-15T12:04:36.596Z",
     "manufacturer": "LEDVANCE",
     "model": "A19 W 10 year",
     "in_clusters": [
@@ -84753,6 +85086,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-30T14:31:26.450Z",
+    "first_seen": "2026-10-30T14:31:26.450Z",
     "manufacturer": "LEDVANCE",
     "model": "A60 RGBW Value II",
     "in_clusters": [
@@ -85538,6 +85872,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-30T14:31:26.450Z",
+    "first_seen": "2026-10-30T14:31:26.450Z",
     "manufacturer": "LEDVANCE",
     "model": "A60 RGBW Value II",
     "in_clusters": [],
@@ -85565,6 +85900,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-30T14:38:16.183Z",
+    "first_seen": "2026-10-30T14:38:16.183Z",
     "manufacturer": "LEDVANCE",
     "model": "LEDVANCE DIM",
     "in_clusters": [
@@ -86094,6 +86430,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-30T14:38:16.183Z",
+    "first_seen": "2026-10-30T14:38:16.183Z",
     "manufacturer": "LEDVANCE",
     "model": "LEDVANCE DIM",
     "in_clusters": [],
@@ -86121,6 +86458,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T22:53:26.005Z",
+    "first_seen": "2026-11-04T22:53:26.005Z",
     "manufacturer": "LEDVANCE",
     "model": "P40 TW Value",
     "in_clusters": [
@@ -86852,6 +87190,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T22:53:26.005Z",
+    "first_seen": "2026-11-04T22:53:26.005Z",
     "manufacturer": "LEDVANCE",
     "model": "P40 TW Value",
     "in_clusters": [],
@@ -86871,6 +87210,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-20T09:08:04.378Z",
+    "first_seen": "2026-08-20T09:08:04.378Z",
     "manufacturer": "LEDVANCE",
     "model": "PAR16 TW Z3",
     "in_clusters": [
@@ -87723,6 +88063,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-20T09:08:04.378Z",
+    "first_seen": "2026-08-20T09:08:04.378Z",
     "manufacturer": "LEDVANCE",
     "model": "PAR16 TW Z3",
     "in_clusters": [],
@@ -87746,6 +88087,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-25T12:14:29.870Z",
+    "first_seen": "2026-11-25T12:14:29.870Z",
     "manufacturer": "LEDVANCE",
     "model": "PLUG EU EM T",
     "in_clusters": [
@@ -88168,6 +88510,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-25T12:14:29.870Z",
+    "first_seen": "2026-11-25T12:14:29.870Z",
     "manufacturer": "LEDVANCE",
     "model": "PLUG EU EM T",
     "in_clusters": [],
@@ -88185,6 +88528,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T16:33:17.710Z",
+    "first_seen": "2026-12-13T16:33:17.710Z",
     "manufacturer": "LEDVANCE",
     "model": "PLUG",
     "in_clusters": [
@@ -88571,6 +88915,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-30T20:15:26.520Z",
+    "first_seen": "2026-11-30T20:15:26.520Z",
     "manufacturer": "LEDVANCE",
     "model": "PLUG",
     "in_clusters": [
@@ -88969,6 +89314,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-27T10:10:47.259Z",
+    "first_seen": "2026-11-27T10:10:47.259Z",
     "manufacturer": "LUMI",
     "model": "lumi.magnet.agl02",
     "in_clusters": [
@@ -89006,6 +89352,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-25T01:48:37.745Z",
+    "first_seen": "2026-08-25T01:48:37.745Z",
     "manufacturer": "LUMI",
     "model": "lumi.plug.maeu01",
     "in_clusters": [
@@ -89730,6 +90077,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-25T01:48:37.745Z",
+    "first_seen": "2026-08-25T01:48:37.745Z",
     "manufacturer": "LUMI",
     "model": "lumi.plug.maeu01",
     "in_clusters": [
@@ -89761,6 +90109,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-25T01:48:37.745Z",
+    "first_seen": "2026-08-25T01:48:37.745Z",
     "manufacturer": "LUMI",
     "model": "lumi.plug.maeu01",
     "in_clusters": [],
@@ -89788,6 +90137,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "LUMI",
     "model": "lumi.plug.mmeu01",
     "in_clusters": [
@@ -90399,6 +90749,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "LUMI",
     "model": "lumi.plug.mmeu01",
     "in_clusters": [],
@@ -90426,6 +90777,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-24T02:09:26.182Z",
+    "first_seen": "2026-08-24T02:09:26.182Z",
     "manufacturer": "LUMI",
     "model": "lumi.relay.c2acn01",
     "in_clusters": [
@@ -90540,6 +90892,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-24T02:09:26.182Z",
+    "first_seen": "2026-08-24T02:09:26.182Z",
     "manufacturer": "LUMI",
     "model": "lumi.relay.c2acn01",
     "in_clusters": [
@@ -90599,6 +90952,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "LUMI",
     "model": "lumi.remote.b1acn01",
     "in_clusters": [
@@ -90634,6 +90988,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "LUMI",
     "model": "lumi.remote.b286opcn01",
     "in_clusters": [
@@ -90672,6 +91027,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "LUMI",
     "model": "lumi.remote.b286opcn01",
     "in_clusters": [
@@ -90706,6 +91062,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "LUMI",
     "model": "lumi.remote.b286opcn01",
     "in_clusters": [
@@ -90740,6 +91097,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "LUMI",
     "model": "lumi.remote.b286opcn01",
     "in_clusters": [
@@ -90774,6 +91132,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "LUMI",
     "model": "lumi.remote.b286opcn01",
     "in_clusters": [
@@ -90808,6 +91167,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "LUMI",
     "model": "lumi.remote.b286opcn01",
     "in_clusters": [
@@ -90842,6 +91202,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "LUMI",
     "model": "lumi.sen_ill.mgl01",
     "in_clusters": [
@@ -90878,6 +91239,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:15:14.759Z",
+    "first_seen": "2026-12-10T23:15:14.759Z",
     "manufacturer": "LUMI",
     "model": "lumi.sensor_magnet.aq2",
     "in_clusters": [
@@ -90910,6 +91272,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-26T03:00:38.633Z",
+    "first_seen": "2026-08-26T03:00:38.633Z",
     "manufacturer": "LUMI",
     "model": "lumi.sensor_magnet",
     "in_clusters": [
@@ -90993,6 +91356,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-26T10:59:08.851Z",
+    "first_seen": "2026-08-26T10:59:08.851Z",
     "manufacturer": "LUMI",
     "model": "lumi.sensor_motion.aq2",
     "in_clusters": [
@@ -91085,6 +91449,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-26T12:18:26.553Z",
+    "first_seen": "2026-08-26T12:18:26.553Z",
     "manufacturer": "LUMI",
     "model": "lumi.sensor_motion",
     "in_clusters": [
@@ -91162,6 +91527,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-24T01:54:03.685Z",
+    "first_seen": "2026-08-24T01:54:03.685Z",
     "manufacturer": "LUMI",
     "model": "lumi.sensor_smoke",
     "in_clusters": [
@@ -91244,6 +91610,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T20:47:54.146Z",
+    "first_seen": "2026-11-07T20:47:54.146Z",
     "manufacturer": "LUMI",
     "model": "lumi.switch.n1aeu1",
     "in_clusters": [
@@ -92096,6 +92463,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T20:47:54.146Z",
+    "first_seen": "2026-11-07T20:47:54.146Z",
     "manufacturer": "LUMI",
     "model": "lumi.switch.n1aeu1",
     "in_clusters": [
@@ -92127,6 +92495,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T20:47:54.146Z",
+    "first_seen": "2026-11-07T20:47:54.146Z",
     "manufacturer": "LUMI",
     "model": "lumi.switch.n1aeu1",
     "in_clusters": [
@@ -92158,6 +92527,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T20:47:54.146Z",
+    "first_seen": "2026-11-07T20:47:54.146Z",
     "manufacturer": "LUMI",
     "model": "lumi.switch.n1aeu1",
     "in_clusters": [
@@ -92189,6 +92559,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-07T20:47:54.146Z",
+    "first_seen": "2026-11-07T20:47:54.146Z",
     "manufacturer": "LUMI",
     "model": "lumi.switch.n1aeu1",
     "in_clusters": [],
@@ -92220,6 +92591,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-25T03:26:35.464Z",
+    "first_seen": "2026-08-25T03:26:35.464Z",
     "manufacturer": "LUMI",
     "model": "lumi.weather",
     "in_clusters": [
@@ -92298,6 +92670,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-25T12:33:23.316Z",
+    "first_seen": "2026-11-25T12:33:23.316Z",
     "manufacturer": "Nabu Casa",
     "model": "Home Assistant Connect ZBT-1",
     "in_clusters": [
@@ -92331,6 +92704,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-25T12:33:23.316Z",
+    "first_seen": "2026-11-25T12:33:23.316Z",
     "manufacturer": "Nabu Casa",
     "model": "Home Assistant Connect ZBT-1",
     "in_clusters": [
@@ -92354,6 +92728,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-25T12:33:23.316Z",
+    "first_seen": "2026-11-25T12:33:23.316Z",
     "manufacturer": "Nabu Casa",
     "model": "Home Assistant Connect ZBT-1",
     "in_clusters": [
@@ -92375,6 +92750,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T22:55:42.463Z",
+    "first_seen": "2026-11-04T22:55:42.463Z",
     "manufacturer": "Nordtronic A/S",
     "model": "BoxDIMZ 98425031",
     "in_clusters": [
@@ -93019,6 +93395,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T22:55:42.463Z",
+    "first_seen": "2026-11-04T22:55:42.463Z",
     "manufacturer": "Nordtronic A/S",
     "model": "BoxDIMZ 98425031",
     "in_clusters": [],
@@ -93036,6 +93413,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-24T17:15:16.796Z",
+    "first_seen": "2026-07-24T17:15:16.796Z",
     "manufacturer": null,
     "model": null,
     "in_clusters": [
@@ -93807,6 +94185,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-30T15:29:35.364Z",
+    "first_seen": "2026-10-30T15:29:35.364Z",
     "manufacturer": "OSRAM",
     "model": "CLA60 RGBW OSRAM",
     "in_clusters": [
@@ -94266,6 +94645,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-31T18:43:09.115Z",
+    "first_seen": "2026-10-31T18:43:09.115Z",
     "manufacturer": "Paulmann lamp",
     "model": "CCT Light",
     "in_clusters": [
@@ -94358,6 +94738,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-31T18:43:09.115Z",
+    "first_seen": "2026-10-31T18:43:09.115Z",
     "manufacturer": "Paulmann lamp",
     "model": "CCT Light",
     "in_clusters": [
@@ -94383,6 +94764,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-30T13:07:13.509Z",
+    "first_seen": "2026-10-30T13:07:13.509Z",
     "manufacturer": "Paulmann lamp",
     "model": "Dimmable Light",
     "in_clusters": [
@@ -94472,6 +94854,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-30T13:07:13.509Z",
+    "first_seen": "2026-10-30T13:07:13.509Z",
     "manufacturer": "Paulmann lamp",
     "model": "Dimmable Light",
     "in_clusters": [],
@@ -94495,6 +94878,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T12:23:49.896Z",
+    "first_seen": "2026-12-11T12:23:49.896Z",
     "manufacturer": "Paulmann Licht",
     "model": "371232040",
     "in_clusters": [
@@ -94576,6 +94960,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T12:23:49.896Z",
+    "first_seen": "2026-12-11T12:23:49.896Z",
     "manufacturer": "Paulmann Licht",
     "model": "371232040",
     "in_clusters": [],
@@ -94597,6 +94982,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-25T01:46:27.914Z",
+    "first_seen": "2026-08-25T01:46:27.914Z",
     "manufacturer": "pf7swkqp",
     "model": "TS0003-SB",
     "in_clusters": [
@@ -94778,6 +95164,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-25T01:46:27.914Z",
+    "first_seen": "2026-08-25T01:46:27.914Z",
     "manufacturer": "pf7swkqp",
     "model": "TS0003-SB",
     "in_clusters": [
@@ -94805,6 +95192,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-25T01:46:27.914Z",
+    "first_seen": "2026-08-25T01:46:27.914Z",
     "manufacturer": "pf7swkqp",
     "model": "TS0003-SB",
     "in_clusters": [
@@ -94832,6 +95220,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-25T01:46:27.914Z",
+    "first_seen": "2026-08-25T01:46:27.914Z",
     "manufacturer": "pf7swkqp",
     "model": "TS0003-SB",
     "in_clusters": [
@@ -94893,6 +95282,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-25T01:46:27.914Z",
+    "first_seen": "2026-08-25T01:46:27.914Z",
     "manufacturer": "pf7swkqp",
     "model": "TS0003-SB",
     "in_clusters": [
@@ -94954,6 +95344,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-25T01:46:27.914Z",
+    "first_seen": "2026-08-25T01:46:27.914Z",
     "manufacturer": "pf7swkqp",
     "model": "TS0003-SB",
     "in_clusters": [
@@ -95023,6 +95414,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T19:44:42.577Z",
+    "first_seen": "2026-12-13T19:44:42.577Z",
     "manufacturer": "Philips",
     "model": "LCT024",
     "in_clusters": [
@@ -95133,6 +95525,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T19:44:42.577Z",
+    "first_seen": "2026-12-13T19:44:42.577Z",
     "manufacturer": "Philips",
     "model": "LCT024",
     "in_clusters": [],
@@ -95158,6 +95551,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-24T00:03:09.276Z",
+    "first_seen": "2026-08-24T00:03:09.276Z",
     "manufacturer": "Philips",
     "model": "LWV001",
     "in_clusters": [
@@ -95243,6 +95637,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-24T00:03:09.276Z",
+    "first_seen": "2026-08-24T00:03:09.276Z",
     "manufacturer": "Philips",
     "model": "LWV001",
     "in_clusters": [],
@@ -95274,6 +95669,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T13:41:43.266Z",
+    "first_seen": "2026-11-04T13:41:43.266Z",
     "manufacturer": "Phoscon",
     "model": "Hive",
     "in_clusters": [
@@ -96136,6 +96532,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T13:41:43.266Z",
+    "first_seen": "2026-11-04T13:41:43.266Z",
     "manufacturer": "Phoscon",
     "model": "Hive",
     "in_clusters": [],
@@ -96157,6 +96554,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-12-02T09:11:27.760Z",
+    "first_seen": "2026-12-02T09:11:27.760Z",
     "manufacturer": "qa8s8vca",
     "model": "TS130F-LT",
     "in_clusters": [
@@ -96327,6 +96725,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-12-02T09:11:27.760Z",
+    "first_seen": "2026-12-02T09:11:27.760Z",
     "manufacturer": "qa8s8vca",
     "model": "TS130F-LT",
     "in_clusters": [
@@ -96403,6 +96802,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-26T11:13:49.314Z",
+    "first_seen": "2026-08-26T11:13:49.314Z",
     "manufacturer": "Repenic Ltd.",
     "model": "RD-250ZG",
     "in_clusters": [
@@ -97224,6 +97624,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-26T11:13:49.314Z",
+    "first_seen": "2026-08-26T11:13:49.314Z",
     "manufacturer": "Repenic Ltd.",
     "model": "RD-250ZG",
     "in_clusters": [],
@@ -97247,6 +97648,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-04T23:11:54.086Z",
+    "first_seen": "2026-11-07T19:02:39.063Z",
     "manufacturer": "Repenic Ltd.",
     "model": "RS-R03AZG",
     "in_clusters": [
@@ -97863,6 +98265,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-04T23:11:54.086Z",
+    "first_seen": "2026-11-07T19:02:39.063Z",
     "manufacturer": "Repenic Ltd.",
     "model": "RS-R03AZG",
     "in_clusters": [
@@ -98004,6 +98407,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-09T16:42:16.420Z",
+    "first_seen": "2026-11-09T16:42:16.420Z",
     "manufacturer": "Samjin",
     "model": "button",
     "in_clusters": [
@@ -98034,6 +98438,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-09T16:46:06.882Z",
+    "first_seen": "2026-11-09T16:46:06.882Z",
     "manufacturer": "Samjin",
     "model": "multi",
     "in_clusters": [
@@ -98065,6 +98470,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-09T16:33:05.069Z",
+    "first_seen": "2026-11-09T16:33:05.069Z",
     "manufacturer": "Samjin",
     "model": "water",
     "in_clusters": [
@@ -98101,6 +98507,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-01T11:40:48.896Z",
+    "first_seen": "2026-11-01T11:40:48.896Z",
     "manufacturer": "Schneider Electric",
     "model": "CH2AX/SWITCH/1",
     "in_clusters": [
@@ -98515,6 +98922,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-01T11:40:48.896Z",
+    "first_seen": "2026-11-01T11:40:48.896Z",
     "manufacturer": "Schneider Electric",
     "model": "CH2AX/SWITCH/1",
     "in_clusters": [
@@ -98759,6 +99167,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-01T11:40:48.896Z",
+    "first_seen": "2026-11-01T11:40:48.896Z",
     "manufacturer": "Schneider Electric",
     "model": "CH2AX/SWITCH/1",
     "in_clusters": [],
@@ -98782,6 +99191,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T13:46:53.700Z",
+    "first_seen": "2026-11-04T13:46:53.700Z",
     "manufacturer": "Schneider Electric",
     "model": "W599501",
     "in_clusters": [
@@ -99297,6 +99707,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-15T12:01:09.900Z",
+    "first_seen": "2026-11-15T12:01:09.900Z",
     "manufacturer": "sengled",
     "model": "E11-G13",
     "in_clusters": [
@@ -99804,6 +100215,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-31T21:18:41.833Z",
+    "first_seen": "2026-08-31T21:18:41.833Z",
     "manufacturer": "sengled",
     "model": "E1F-N5E",
     "in_clusters": [
@@ -100808,6 +101220,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:17:31.548Z",
+    "first_seen": "2026-12-10T23:17:31.548Z",
     "manufacturer": "sengled",
     "model": "E21-N1EA",
     "in_clusters": [
@@ -101205,6 +101618,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T14:34:09.654Z",
+    "first_seen": "2026-12-11T14:34:09.654Z",
     "manufacturer": "Shelly",
     "model": "1",
     "in_clusters": [
@@ -101557,6 +101971,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T14:34:09.654Z",
+    "first_seen": "2026-12-11T14:34:09.654Z",
     "manufacturer": "Shelly",
     "model": "1",
     "in_clusters": [
@@ -101603,6 +102018,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T14:34:09.654Z",
+    "first_seen": "2026-12-11T14:34:09.654Z",
     "manufacturer": "Shelly",
     "model": "1",
     "in_clusters": [
@@ -101702,6 +102118,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T14:34:09.654Z",
+    "first_seen": "2026-12-11T14:34:09.654Z",
     "manufacturer": "Shelly",
     "model": "1",
     "in_clusters": [],
@@ -101723,6 +102140,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-16T17:53:20.840Z",
+    "first_seen": "2026-11-16T17:53:20.840Z",
     "manufacturer": "Shelly",
     "model": "1",
     "in_clusters": [
@@ -102075,6 +102493,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-16T17:53:20.840Z",
+    "first_seen": "2026-11-16T17:53:20.840Z",
     "manufacturer": "Shelly",
     "model": "1",
     "in_clusters": [
@@ -102103,6 +102522,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-16T17:53:20.840Z",
+    "first_seen": "2026-11-16T17:53:20.840Z",
     "manufacturer": "Shelly",
     "model": "1",
     "in_clusters": [
@@ -102127,6 +102547,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-16T17:53:20.840Z",
+    "first_seen": "2026-11-16T17:53:20.840Z",
     "manufacturer": "Shelly",
     "model": "1",
     "in_clusters": [],
@@ -102150,6 +102571,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:39:46.184Z",
+    "first_seen": "2026-12-10T18:39:46.184Z",
     "manufacturer": "Shelly",
     "model": "1PM",
     "in_clusters": [
@@ -102399,6 +102821,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:39:46.184Z",
+    "first_seen": "2026-12-10T18:39:46.184Z",
     "manufacturer": "Shelly",
     "model": "1PM",
     "in_clusters": [
@@ -102436,6 +102859,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:39:46.184Z",
+    "first_seen": "2026-12-10T18:39:46.184Z",
     "manufacturer": "Shelly",
     "model": "1PM",
     "in_clusters": [],
@@ -102459,6 +102883,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:50.472Z",
+    "first_seen": "2026-12-10T18:41:50.472Z",
     "manufacturer": "Shelly",
     "model": "BLU Wall Switch 4 ZB",
     "in_clusters": [
@@ -102583,6 +103008,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:50.472Z",
+    "first_seen": "2026-12-10T18:41:50.472Z",
     "manufacturer": "Shelly",
     "model": "BLU Wall Switch 4 ZB",
     "in_clusters": [
@@ -102647,6 +103073,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:50.472Z",
+    "first_seen": "2026-12-10T18:41:50.472Z",
     "manufacturer": "Shelly",
     "model": "BLU Wall Switch 4 ZB",
     "in_clusters": [
@@ -102711,6 +103138,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:50.472Z",
+    "first_seen": "2026-12-10T18:41:50.472Z",
     "manufacturer": "Shelly",
     "model": "BLU Wall Switch 4 ZB",
     "in_clusters": [
@@ -102775,6 +103203,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:23.041Z",
+    "first_seen": "2026-12-10T18:41:23.041Z",
     "manufacturer": "Shelly",
     "model": "Dimmer",
     "in_clusters": [
@@ -102807,6 +103236,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:23.041Z",
+    "first_seen": "2026-12-10T18:41:23.041Z",
     "manufacturer": "Shelly",
     "model": "Dimmer",
     "in_clusters": [
@@ -102835,6 +103265,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:23.041Z",
+    "first_seen": "2026-12-10T18:41:23.041Z",
     "manufacturer": "Shelly",
     "model": "Dimmer",
     "in_clusters": [
@@ -102863,6 +103294,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:23.041Z",
+    "first_seen": "2026-12-10T18:41:23.041Z",
     "manufacturer": "Shelly",
     "model": "Dimmer",
     "in_clusters": [],
@@ -102890,6 +103322,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:23.041Z",
+    "first_seen": "2026-12-10T18:41:23.041Z",
     "manufacturer": "Shelly",
     "model": "Dimmer",
     "in_clusters": [
@@ -102914,6 +103347,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:41:23.041Z",
+    "first_seen": "2026-12-10T18:41:23.041Z",
     "manufacturer": "Shelly",
     "model": "Dimmer",
     "in_clusters": [],
@@ -102937,6 +103371,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:09:21.693Z",
+    "first_seen": "2026-12-13T13:09:21.693Z",
     "manufacturer": "Shelly",
     "model": "I4",
     "in_clusters": [
@@ -103054,6 +103489,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:09:21.693Z",
+    "first_seen": "2026-12-13T13:09:21.693Z",
     "manufacturer": "Shelly",
     "model": "I4",
     "in_clusters": [
@@ -103098,6 +103534,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:09:21.693Z",
+    "first_seen": "2026-12-13T13:09:21.693Z",
     "manufacturer": "Shelly",
     "model": "I4",
     "in_clusters": [
@@ -103142,6 +103579,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:09:21.693Z",
+    "first_seen": "2026-12-13T13:09:21.693Z",
     "manufacturer": "Shelly",
     "model": "I4",
     "in_clusters": [
@@ -103186,6 +103624,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:09:21.693Z",
+    "first_seen": "2026-12-13T13:09:21.693Z",
     "manufacturer": "Shelly",
     "model": "I4",
     "in_clusters": [],
@@ -103213,6 +103652,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:09:21.693Z",
+    "first_seen": "2026-12-13T13:09:21.693Z",
     "manufacturer": "Shelly",
     "model": "I4",
     "in_clusters": [],
@@ -103240,6 +103680,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:09:21.693Z",
+    "first_seen": "2026-12-13T13:09:21.693Z",
     "manufacturer": "Shelly",
     "model": "I4",
     "in_clusters": [
@@ -103277,6 +103718,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:09:21.693Z",
+    "first_seen": "2026-12-13T13:09:21.693Z",
     "manufacturer": "Shelly",
     "model": "I4",
     "in_clusters": [],
@@ -103300,6 +103742,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T09:29:12.689Z",
+    "first_seen": "2026-12-12T09:29:12.689Z",
     "manufacturer": "Shelly",
     "model": "Mini1PM",
     "in_clusters": [
@@ -103549,6 +103992,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T09:29:12.689Z",
+    "first_seen": "2026-12-12T09:29:12.689Z",
     "manufacturer": "Shelly",
     "model": "Mini1PM",
     "in_clusters": [
@@ -103586,6 +104030,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T09:29:12.689Z",
+    "first_seen": "2026-12-12T09:29:12.689Z",
     "manufacturer": "Shelly",
     "model": "Mini1PM",
     "in_clusters": [],
@@ -103605,6 +104050,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T13:53:57.195Z",
+    "first_seen": "2026-11-04T13:53:57.195Z",
     "manufacturer": "Shyugj",
     "model": "Dimmer-Switch-ZB3.0",
     "in_clusters": [
@@ -104118,6 +104564,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T13:53:57.195Z",
+    "first_seen": "2026-11-04T13:53:57.195Z",
     "manufacturer": "Shyugj",
     "model": "Dimmer-Switch-ZB3.0",
     "in_clusters": [],
@@ -104135,6 +104582,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T15:53:49.980Z",
+    "first_seen": "2026-12-11T15:53:49.980Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCA003",
     "in_clusters": [
@@ -104233,6 +104681,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T15:53:49.980Z",
+    "first_seen": "2026-12-11T15:53:49.980Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCA003",
     "in_clusters": [],
@@ -104250,6 +104699,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T19:45:30.535Z",
+    "first_seen": "2026-12-13T19:45:30.535Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCA003",
     "in_clusters": [
@@ -104348,6 +104798,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T19:45:30.535Z",
+    "first_seen": "2026-12-13T19:45:30.535Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCA003",
     "in_clusters": [],
@@ -104365,6 +104816,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T15:52:31.745Z",
+    "first_seen": "2026-12-11T15:52:31.745Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCA005",
     "in_clusters": [
@@ -104463,6 +104915,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T15:52:31.745Z",
+    "first_seen": "2026-12-11T15:52:31.745Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCA005",
     "in_clusters": [],
@@ -104480,6 +104933,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T19:45:08.533Z",
+    "first_seen": "2026-12-13T19:45:08.533Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCB001",
     "in_clusters": [
@@ -104578,6 +105032,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T19:45:08.533Z",
+    "first_seen": "2026-12-13T19:45:08.533Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCB001",
     "in_clusters": [],
@@ -104595,6 +105050,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T15:51:58.528Z",
+    "first_seen": "2026-12-11T15:51:58.528Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCB002",
     "in_clusters": [
@@ -104693,6 +105149,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T15:51:58.528Z",
+    "first_seen": "2026-12-11T15:51:58.528Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCB002",
     "in_clusters": [],
@@ -104714,6 +105171,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T15:52:58.328Z",
+    "first_seen": "2026-12-11T15:52:58.328Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCD006",
     "in_clusters": [
@@ -104816,6 +105274,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T15:52:58.328Z",
+    "first_seen": "2026-12-11T15:52:58.328Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCD006",
     "in_clusters": [],
@@ -104837,6 +105296,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:39:47.798Z",
+    "first_seen": "2026-12-10T18:39:47.798Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCG008",
     "in_clusters": [
@@ -105259,6 +105719,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T18:39:47.798Z",
+    "first_seen": "2026-12-10T18:39:47.798Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCG008",
     "in_clusters": [],
@@ -105278,6 +105739,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T15:53:21.088Z",
+    "first_seen": "2026-12-11T15:53:21.088Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LTA002",
     "in_clusters": [
@@ -105369,6 +105831,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T15:53:21.088Z",
+    "first_seen": "2026-12-11T15:53:21.088Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LTA002",
     "in_clusters": [],
@@ -105386,6 +105849,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T15:54:12.274Z",
+    "first_seen": "2026-12-11T15:54:12.274Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LWV006",
     "in_clusters": [
@@ -105470,6 +105934,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T15:54:12.274Z",
+    "first_seen": "2026-12-11T15:54:12.274Z",
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LWV006",
     "in_clusters": [],
@@ -105487,6 +105952,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-06T16:06:18.078Z",
+    "first_seen": "2026-11-06T16:06:18.078Z",
     "manufacturer": "Sinope Technologies",
     "model": "SP2600ZB",
     "in_clusters": [
@@ -105896,6 +106362,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-24T01:02:21.329Z",
+    "first_seen": "2026-10-24T01:02:21.329Z",
     "manufacturer": "SmartThings",
     "model": "outletv4",
     "in_clusters": [
@@ -106373,6 +106840,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-29T05:05:11.365Z",
+    "first_seen": "2026-07-29T05:05:11.365Z",
     "manufacturer": "Smartwings",
     "model": "WM25/L-Z",
     "in_clusters": [
@@ -106628,6 +107096,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-12T15:06:00.403Z",
+    "first_seen": "2026-10-12T15:06:00.403Z",
     "manufacturer": "SONOFF",
     "model": "DONGLE-E_R",
     "in_clusters": [
@@ -107111,6 +107580,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-12T15:06:00.403Z",
+    "first_seen": "2026-10-12T15:06:00.403Z",
     "manufacturer": "SONOFF",
     "model": "DONGLE-E_R",
     "in_clusters": [],
@@ -107139,6 +107609,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-26T11:30:20.127Z",
+    "first_seen": "2026-11-26T11:30:20.127Z",
     "manufacturer": "SONOFF",
     "model": "Dongle-M",
     "in_clusters": [
@@ -107177,6 +107648,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-26T11:30:20.127Z",
+    "first_seen": "2026-11-26T11:30:20.127Z",
     "manufacturer": "SONOFF",
     "model": "Dongle-M",
     "in_clusters": [
@@ -107205,6 +107677,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-26T11:30:20.127Z",
+    "first_seen": "2026-11-26T11:30:20.127Z",
     "manufacturer": "SONOFF",
     "model": "Dongle-M",
     "in_clusters": [
@@ -107230,6 +107703,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-26T11:13:19.026Z",
+    "first_seen": "2026-11-26T11:13:19.026Z",
     "manufacturer": "SONOFF",
     "model": "Dongle-PMG24_ZBRouter",
     "in_clusters": [
@@ -107828,6 +108302,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-04T22:56:52.290Z",
+    "first_seen": "2026-07-21T22:37:03.821Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZB2GS-L",
     "in_clusters": [
@@ -108321,6 +108796,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-04T22:56:52.290Z",
+    "first_seen": "2026-12-04T22:56:52.290Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZB2GS-L",
     "in_clusters": [
@@ -108632,6 +109108,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T23:10:57.956Z",
+    "first_seen": "2026-12-12T23:10:57.956Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZB2GS-L",
     "in_clusters": [
@@ -109131,6 +109608,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T23:10:57.956Z",
+    "first_seen": "2026-12-12T23:10:57.956Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZB2GS-L",
     "in_clusters": [
@@ -109452,6 +109930,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T00:08:16.934Z",
+    "first_seen": "2026-07-21T22:35:00.986Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZB2GS",
     "in_clusters": [
@@ -109843,6 +110322,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T00:08:16.934Z",
+    "first_seen": "2026-10-18T10:08:59.656Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZB2GS",
     "in_clusters": [
@@ -110110,6 +110590,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T00:21:02.230Z",
+    "first_seen": "2026-12-13T00:21:02.230Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZB2GS",
     "in_clusters": [
@@ -110590,6 +111071,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T00:21:02.230Z",
+    "first_seen": "2026-12-13T00:21:02.230Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZB2GS",
     "in_clusters": [
@@ -111043,6 +111525,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-14T07:48:37.638Z",
+    "first_seen": "2026-12-14T07:48:37.638Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZBD",
     "in_clusters": [
@@ -111077,6 +111560,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-14T07:48:37.638Z",
+    "first_seen": "2026-12-14T07:48:37.638Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZBD",
     "in_clusters": [],
@@ -111106,6 +111590,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-04T23:00:47.041Z",
+    "first_seen": "2026-07-21T21:45:21.008Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZBDIM",
     "in_clusters": [
@@ -111780,6 +112265,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-04T23:00:47.041Z",
+    "first_seen": "2026-12-04T23:00:47.041Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZBDIM",
     "in_clusters": [],
@@ -111807,6 +112293,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-07T20:50:36.908Z",
+    "first_seen": "2026-12-07T20:50:36.908Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZBDIM",
     "in_clusters": [
@@ -112479,6 +112966,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-07T20:50:36.908Z",
+    "first_seen": "2026-12-07T20:50:36.908Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZBDIM",
     "in_clusters": [],
@@ -112506,6 +112994,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-14T16:21:38.311Z",
+    "first_seen": "2026-10-14T16:21:38.311Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZBRBS",
     "in_clusters": [
@@ -113013,6 +113502,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-14T16:21:38.311Z",
+    "first_seen": "2026-10-14T16:21:38.311Z",
     "manufacturer": "SONOFF",
     "model": "MINI-ZBRBS",
     "in_clusters": [],
@@ -113040,6 +113530,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-08T19:41:01.440Z",
+    "first_seen": "2026-11-08T19:41:01.440Z",
     "manufacturer": "SONOFF",
     "model": "S26R2ZB",
     "in_clusters": [
@@ -113272,6 +113763,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-08T19:41:01.440Z",
+    "first_seen": "2026-11-08T19:41:01.440Z",
     "manufacturer": "SONOFF",
     "model": "S26R2ZB",
     "in_clusters": [
@@ -113301,6 +113793,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-08T19:41:01.440Z",
+    "first_seen": "2026-11-08T19:41:01.440Z",
     "manufacturer": "SONOFF",
     "model": "S26R2ZB",
     "in_clusters": [],
@@ -113332,6 +113825,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-06T23:00:57.955Z",
+    "first_seen": "2026-11-06T23:00:57.955Z",
     "manufacturer": "SONOFF",
     "model": "S40LITE",
     "in_clusters": [
@@ -113575,6 +114069,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-06T23:00:57.955Z",
+    "first_seen": "2026-11-06T23:00:57.955Z",
     "manufacturer": "SONOFF",
     "model": "S40LITE",
     "in_clusters": [
@@ -113608,6 +114103,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-06T23:00:57.955Z",
+    "first_seen": "2026-11-06T23:00:57.955Z",
     "manufacturer": "SONOFF",
     "model": "S40LITE",
     "in_clusters": [],
@@ -113637,6 +114133,7 @@
     "installations": 2,
     "schema": 2,
     "last_seen": "2026-12-07T16:56:44.066Z",
+    "first_seen": "2026-12-06T18:48:10.524Z",
     "manufacturer": "SONOFF",
     "model": "S60ZBTPG",
     "in_clusters": [
@@ -114168,6 +114665,7 @@
     "installations": 2,
     "schema": 2,
     "last_seen": "2026-12-07T16:56:44.066Z",
+    "first_seen": "2026-12-06T18:48:10.524Z",
     "manufacturer": "SONOFF",
     "model": "S60ZBTPG",
     "in_clusters": [],
@@ -114195,6 +114693,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-13T08:43:04.070Z",
+    "first_seen": "2026-09-12T18:00:57.223Z",
     "manufacturer": "SONOFF",
     "model": "S60ZBTPG",
     "in_clusters": [
@@ -114728,6 +115227,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-13T08:43:04.070Z",
+    "first_seen": "2026-09-12T18:00:57.223Z",
     "manufacturer": "SONOFF",
     "model": "S60ZBTPG",
     "in_clusters": [],
@@ -114757,6 +115257,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-08T08:34:04.285Z",
+    "first_seen": "2026-12-08T08:34:04.285Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
     "in_clusters": [
@@ -114798,6 +115299,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-08T08:34:04.285Z",
+    "first_seen": "2026-12-08T08:34:04.285Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
     "in_clusters": [
@@ -114901,6 +115403,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-08T08:34:04.285Z",
+    "first_seen": "2026-12-08T08:34:04.285Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
     "in_clusters": [
@@ -115004,6 +115507,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-08T08:34:04.285Z",
+    "first_seen": "2026-12-08T08:34:04.285Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
     "in_clusters": [
@@ -115107,6 +115611,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-13T17:31:14.654Z",
+    "first_seen": "2026-08-22T18:42:45.414Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
     "in_clusters": [
@@ -115289,6 +115794,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-13T17:31:14.654Z",
+    "first_seen": "2026-08-22T18:42:45.414Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
     "in_clusters": [
@@ -115392,6 +115898,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-13T17:31:14.654Z",
+    "first_seen": "2026-08-22T18:42:45.414Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
     "in_clusters": [
@@ -115495,6 +116002,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-13T17:31:14.654Z",
+    "first_seen": "2026-08-22T18:42:45.414Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
     "in_clusters": [
@@ -115588,6 +116096,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T14:38:55.852Z",
+    "first_seen": "2026-12-11T14:38:55.852Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-02B",
     "in_clusters": [
@@ -115629,6 +116138,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T12:50:57.207Z",
+    "first_seen": "2026-12-12T12:50:57.207Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-02D",
     "in_clusters": [
@@ -115718,6 +116228,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T12:32:13.605Z",
+    "first_seen": "2026-12-13T12:32:13.605Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-02LD",
     "in_clusters": [
@@ -115800,6 +116311,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:25:32.481Z",
+    "first_seen": "2026-12-10T23:25:32.481Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-02LD",
     "in_clusters": [
@@ -115839,6 +116351,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T14:40:44.613Z",
+    "first_seen": "2026-12-11T14:40:44.613Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-02WD",
     "in_clusters": [
@@ -115867,6 +116380,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-05T16:33:34.841Z",
+    "first_seen": "2026-11-05T16:33:34.841Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-03PR2",
     "in_clusters": [
@@ -116190,6 +116704,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T14:32:07.744Z",
+    "first_seen": "2026-12-11T14:32:07.744Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-04PR2",
     "in_clusters": [
@@ -116230,6 +116745,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-11T14:17:20.932Z",
+    "first_seen": "2026-12-11T14:17:20.932Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-05P",
     "in_clusters": [
@@ -116542,6 +117058,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-29T05:09:58.754Z",
+    "first_seen": "2026-07-29T05:09:58.754Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-06P",
     "in_clusters": [
@@ -116729,6 +117246,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-08T11:05:18.479Z",
+    "first_seen": "2026-10-08T11:05:18.479Z",
     "manufacturer": "SONOFF",
     "model": "SNZB-06P24",
     "in_clusters": [
@@ -117046,6 +117564,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-04T22:37:13.693Z",
+    "first_seen": "2026-11-04T22:37:13.693Z",
     "manufacturer": "SONOFF",
     "model": "SWV",
     "in_clusters": [
@@ -117451,6 +117970,7 @@
     "installations": 0,
     "schema": 2,
     "last_seen": null,
+    "first_seen": null,
     "manufacturer": "SONOFF",
     "model": "TRV-ZBT",
     "in_clusters": [
@@ -117909,6 +118429,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T13:58:50.879Z",
+    "first_seen": "2026-12-13T13:58:50.879Z",
     "manufacturer": "SONOFF",
     "model": "TRVZB",
     "in_clusters": [
@@ -117950,6 +118471,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-23T12:18:04.006Z",
+    "first_seen": "2026-08-23T12:18:04.006Z",
     "manufacturer": "SONOFF",
     "model": "TRVZB",
     "in_clusters": [
@@ -118525,6 +119047,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-04T23:20:57.861Z",
+    "first_seen": "2026-07-21T22:28:24.652Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-1C-80/86",
     "in_clusters": [
@@ -119001,6 +119524,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-04T23:20:57.861Z",
+    "first_seen": "2026-08-26T22:47:37.198Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-1C-80/86",
     "in_clusters": [],
@@ -119032,6 +119556,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-06T20:46:27.010Z",
+    "first_seen": "2026-12-06T20:46:27.010Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-1C-80/86",
     "in_clusters": [
@@ -119526,6 +120051,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-06T20:46:27.010Z",
+    "first_seen": "2026-12-06T20:46:27.010Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-1C-80/86",
     "in_clusters": [],
@@ -119555,6 +120081,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-17T20:33:37.574Z",
+    "first_seen": "2026-10-18T10:48:12.623Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
     "in_clusters": [
@@ -120027,6 +120554,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-17T20:33:37.574Z",
+    "first_seen": "2026-10-18T10:48:12.623Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
     "in_clusters": [
@@ -120409,6 +120937,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-17T20:33:37.574Z",
+    "first_seen": "2026-10-18T10:48:12.623Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
     "in_clusters": [],
@@ -120440,6 +120969,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-22T18:36:39.199Z",
+    "first_seen": "2026-07-21T22:29:56.889Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
     "in_clusters": [
@@ -120916,6 +121446,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-22T18:36:39.199Z",
+    "first_seen": "2026-08-22T18:36:39.199Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
     "in_clusters": [
@@ -121298,6 +121829,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-22T18:36:39.199Z",
+    "first_seen": "2026-08-22T18:36:39.199Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
     "in_clusters": [],
@@ -121329,6 +121861,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T00:04:15.954Z",
+    "first_seen": "2026-12-10T00:04:15.954Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
     "in_clusters": [
@@ -121823,6 +122356,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T00:04:15.954Z",
+    "first_seen": "2026-12-10T00:04:15.954Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
     "in_clusters": [
@@ -122287,6 +122821,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T00:04:15.954Z",
+    "first_seen": "2026-12-10T00:04:15.954Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-2C-80/86",
     "in_clusters": [],
@@ -122316,6 +122851,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-04T23:23:35.608Z",
+    "first_seen": "2026-07-21T22:31:41.940Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
     "in_clusters": [
@@ -122792,6 +123328,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-04T23:23:35.608Z",
+    "first_seen": "2026-07-26T14:39:30.759Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
     "in_clusters": [
@@ -123174,6 +123711,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-04T23:23:35.608Z",
+    "first_seen": "2026-07-26T14:39:30.759Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
     "in_clusters": [
@@ -123569,6 +124107,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-04T23:23:35.608Z",
+    "first_seen": "2026-07-26T14:39:30.759Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
     "in_clusters": [],
@@ -123600,6 +124139,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-06T16:49:38.421Z",
+    "first_seen": "2026-12-06T16:49:38.421Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
     "in_clusters": [
@@ -124094,6 +124634,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-06T16:49:38.421Z",
+    "first_seen": "2026-12-06T16:49:38.421Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
     "in_clusters": [
@@ -124558,6 +125099,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-06T16:49:38.421Z",
+    "first_seen": "2026-12-06T16:49:38.421Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
     "in_clusters": [
@@ -125022,6 +125564,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-06T16:49:38.421Z",
+    "first_seen": "2026-12-06T16:49:38.421Z",
     "manufacturer": "SONOFF",
     "model": "ZBM5-3C-80/86",
     "in_clusters": [],
@@ -125051,6 +125594,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-21T22:26:27.019Z",
+    "first_seen": "2026-07-21T22:26:27.019Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIL2",
     "in_clusters": [
@@ -125292,6 +125836,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-09T23:10:24.054Z",
+    "first_seen": "2026-12-09T23:10:24.054Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIL2",
     "in_clusters": [
@@ -125578,6 +126123,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-12T18:31:39.585Z",
+    "first_seen": "2026-09-12T18:31:39.585Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIR2",
     "in_clusters": [
@@ -125910,6 +126456,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-09-12T18:31:39.585Z",
+    "first_seen": "2026-09-12T18:31:39.585Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIR2",
     "in_clusters": [],
@@ -125941,6 +126488,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-07-21T22:33:17.039Z",
+    "first_seen": "2026-07-21T22:33:17.039Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIR2",
     "in_clusters": [
@@ -126290,6 +126838,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-06T19:01:25.046Z",
+    "first_seen": "2026-11-25T20:36:21.491Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIR2",
     "in_clusters": [
@@ -126768,6 +127317,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-06T19:01:25.046Z",
+    "first_seen": "2026-11-25T20:36:21.491Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIR2",
     "in_clusters": [],
@@ -126797,6 +127347,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T07:34:44.530Z",
+    "first_seen": "2026-12-10T07:34:44.530Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIR2",
     "in_clusters": [
@@ -127275,6 +127826,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T07:34:44.530Z",
+    "first_seen": "2026-12-10T07:34:44.530Z",
     "manufacturer": "SONOFF",
     "model": "ZBMINIR2",
     "in_clusters": [],
@@ -127296,6 +127848,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-28T08:55:12.865Z",
+    "first_seen": "2026-08-28T08:55:12.865Z",
     "manufacturer": "Texas Instruments",
     "model": "CC2652",
     "in_clusters": [
@@ -127329,6 +127882,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-28T08:55:12.865Z",
+    "first_seen": "2026-08-28T08:55:12.865Z",
     "manufacturer": "Texas Instruments",
     "model": "CC2652",
     "in_clusters": [
@@ -127359,6 +127913,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-10T11:25:57.409Z",
+    "first_seen": "2026-11-10T11:25:57.409Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RCB01057Z",
     "in_clusters": [
@@ -127391,6 +127946,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:27:28.562Z",
+    "first_seen": "2026-12-10T23:27:28.562Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RDP01072Z",
     "in_clusters": [
@@ -127700,6 +128256,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:27:28.562Z",
+    "first_seen": "2026-12-10T23:27:28.562Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RDP01072Z",
     "in_clusters": [
@@ -127931,6 +128488,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:16:26.489Z",
+    "first_seen": "2026-12-10T23:16:26.489Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RDS17BZ",
     "in_clusters": [
@@ -128122,6 +128680,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-08-31T21:32:41.684Z",
+    "first_seen": "2026-08-31T21:32:41.684Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RDTS01056Z",
     "in_clusters": [
@@ -128280,6 +128839,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:22:58.222Z",
+    "first_seen": "2026-12-10T23:22:58.222Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RMS16BZ",
     "in_clusters": [
@@ -128304,6 +128864,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-30T20:08:08.515Z",
+    "first_seen": "2026-11-30T20:08:08.515Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSB22BZ",
     "in_clusters": [
@@ -128449,6 +129010,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-13T12:31:29.117Z",
+    "first_seen": "2026-12-13T12:31:29.117Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSNL02043Z",
     "in_clusters": [
@@ -128554,6 +129116,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:13:50.773Z",
+    "first_seen": "2026-12-10T23:13:50.773Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSP019BZ",
     "in_clusters": [
@@ -128755,6 +129318,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:13:50.773Z",
+    "first_seen": "2026-12-10T23:13:50.773Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSP019BZ",
     "in_clusters": [],
@@ -128774,6 +129338,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-24T09:42:44.444Z",
+    "first_seen": "2026-11-24T09:42:44.444Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSP02028BZ",
     "in_clusters": [
@@ -129138,6 +129703,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:27:25.015Z",
+    "first_seen": "2026-12-10T23:27:25.015Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSP02064Z",
     "in_clusters": [
@@ -129435,6 +130001,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:13:59.647Z",
+    "first_seen": "2026-12-10T23:13:59.647Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RSS009Z",
     "in_clusters": [
@@ -129632,6 +130199,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-11-09T16:37:11.763Z",
+    "first_seen": "2026-11-09T16:37:11.763Z",
     "manufacturer": "Third Reality, Inc",
     "model": "3RWS18BZ",
     "in_clusters": [
@@ -129859,6 +130427,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-20T14:13:20.883Z",
+    "first_seen": "2026-10-20T14:13:20.883Z",
     "manufacturer": "tqlv4ug4",
     "model": "TS0001-custom",
     "in_clusters": [
@@ -130040,6 +130609,7 @@
     "installations": 0,
     "schema": 1,
     "last_seen": "2026-10-20T14:13:20.883Z",
+    "first_seen": "2026-10-20T14:13:20.883Z",
     "manufacturer": "tqlv4ug4",
     "model": "TS0001-custom",
     "in_clusters": [
@@ -130101,6 +130671,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-12T12:58:00.365Z",
+    "first_seen": "2026-12-12T12:58:00.365Z",
     "manufacturer": "zbeacon",
     "model": "TS0505",
     "in_clusters": [
@@ -130222,6 +130793,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-14T02:22:24.146Z",
+    "first_seen": "2026-12-14T02:22:24.146Z",
     "manufacturer": "Zen Within",
     "model": "Zen-01",
     "in_clusters": [
@@ -130824,6 +131396,7 @@
     "installations": 1,
     "schema": 2,
     "last_seen": "2026-12-10T23:23:25.230Z",
+    "first_seen": "2026-12-10T23:23:25.230Z",
     "manufacturer": "zunzunbee",
     "model": "SSWZ8T",
     "in_clusters": [

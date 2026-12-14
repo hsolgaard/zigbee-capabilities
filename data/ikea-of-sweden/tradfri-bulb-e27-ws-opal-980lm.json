@@ -775,6 +775,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-04T23:03:15.517Z",
+      "first_seen": "2026-11-04T23:03:15.517Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E27 WS�opal 980lm",
       "in_clusters": [
@@ -1537,6 +1538,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-04T23:03:15.517Z",
+      "first_seen": "2026-11-04T23:03:15.517Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E27 WS�opal 980lm",
       "in_clusters": [],

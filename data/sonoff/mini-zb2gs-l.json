@@ -2126,6 +2126,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-04T22:56:52.290Z",
+      "first_seen": "2026-07-21T22:37:03.821Z",
       "manufacturer": "SONOFF",
       "model": "MINI-ZB2GS-L",
       "in_clusters": [
@@ -2605,6 +2606,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-04T22:56:52.290Z",
+      "first_seen": "2026-12-04T22:56:52.290Z",
       "manufacturer": "SONOFF",
       "model": "MINI-ZB2GS-L",
       "in_clusters": [
@@ -2902,6 +2904,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-12T23:10:57.956Z",
+      "first_seen": "2026-12-12T23:10:57.956Z",
       "manufacturer": "SONOFF",
       "model": "MINI-ZB2GS-L",
       "in_clusters": [
@@ -3387,6 +3390,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-12T23:10:57.956Z",
+      "first_seen": "2026-12-12T23:10:57.956Z",
       "manufacturer": "SONOFF",
       "model": "MINI-ZB2GS-L",
       "in_clusters": [

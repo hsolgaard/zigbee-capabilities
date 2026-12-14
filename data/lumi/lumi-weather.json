@@ -98,6 +98,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-25T03:26:35.464Z",
+      "first_seen": "2026-08-25T03:26:35.464Z",
       "manufacturer": "LUMI",
       "model": "lumi.weather",
       "in_clusters": [

@@ -318,6 +318,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T21:51:31.411Z",
+      "first_seen": "2026-12-11T21:51:31.411Z",
       "manufacturer": "_TZE200_2aaelwxk",
       "model": "TS0225",
       "in_clusters": [
@@ -560,6 +561,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T21:51:31.411Z",
+      "first_seen": "2026-12-11T21:51:31.411Z",
       "manufacturer": "_TZE200_2aaelwxk",
       "model": "TS0225",
       "in_clusters": [],

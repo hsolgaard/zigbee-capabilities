@@ -604,6 +604,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T02:13:27.144Z",
+      "first_seen": "2026-08-23T02:13:27.144Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E27 WW clear 250lm",
       "in_clusters": [
@@ -1159,6 +1160,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T02:13:27.144Z",
+      "first_seen": "2026-08-23T02:13:27.144Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E27 WW clear 250lm",
       "in_clusters": [],

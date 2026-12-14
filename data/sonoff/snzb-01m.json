@@ -1118,6 +1118,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-13T17:31:14.654Z",
+      "first_seen": "2026-08-22T18:42:45.414Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-01M",
       "in_clusters": [
@@ -1286,6 +1287,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-13T17:31:14.654Z",
+      "first_seen": "2026-08-22T18:42:45.414Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-01M",
       "in_clusters": [
@@ -1375,6 +1377,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-13T17:31:14.654Z",
+      "first_seen": "2026-08-22T18:42:45.414Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-01M",
       "in_clusters": [
@@ -1464,6 +1467,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-13T17:31:14.654Z",
+      "first_seen": "2026-08-22T18:42:45.414Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-01M",
       "in_clusters": [
@@ -1553,6 +1557,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-08T08:34:04.285Z",
+      "first_seen": "2026-12-08T08:34:04.285Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-01M",
       "in_clusters": [
@@ -1580,6 +1585,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-08T08:34:04.285Z",
+      "first_seen": "2026-12-08T08:34:04.285Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-01M",
       "in_clusters": [
@@ -1669,6 +1675,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-08T08:34:04.285Z",
+      "first_seen": "2026-12-08T08:34:04.285Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-01M",
       "in_clusters": [
@@ -1758,6 +1765,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-08T08:34:04.285Z",
+      "first_seen": "2026-12-08T08:34:04.285Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-01M",
       "in_clusters": [

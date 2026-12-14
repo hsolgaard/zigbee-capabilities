@@ -94,6 +94,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-26T03:00:38.633Z",
+      "first_seen": "2026-08-26T03:00:38.633Z",
       "manufacturer": "LUMI",
       "model": "lumi.sensor_magnet",
       "in_clusters": [

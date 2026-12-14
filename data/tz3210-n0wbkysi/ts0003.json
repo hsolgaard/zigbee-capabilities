@@ -1104,6 +1104,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-30T20:05:29.857Z",
+      "first_seen": "2026-11-30T20:05:29.857Z",
       "manufacturer": "_TZ3210_n0wbkysi",
       "model": "TS0003",
       "in_clusters": [
@@ -1338,6 +1339,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-30T20:05:29.857Z",
+      "first_seen": "2026-11-30T20:05:29.857Z",
       "manufacturer": "_TZ3210_n0wbkysi",
       "model": "TS0003",
       "in_clusters": [
@@ -1467,6 +1469,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-30T20:05:29.857Z",
+      "first_seen": "2026-11-30T20:05:29.857Z",
       "manufacturer": "_TZ3210_n0wbkysi",
       "model": "TS0003",
       "in_clusters": [
@@ -1596,6 +1599,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-30T20:05:29.857Z",
+      "first_seen": "2026-11-30T20:05:29.857Z",
       "manufacturer": "_TZ3210_n0wbkysi",
       "model": "TS0003",
       "in_clusters": [],
@@ -1609,6 +1613,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-13T16:29:08.281Z",
+      "first_seen": "2026-12-13T16:29:08.281Z",
       "manufacturer": "_TZ3210_n0wbkysi",
       "model": "TS0003",
       "in_clusters": [
@@ -1843,6 +1848,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-13T16:29:08.281Z",
+      "first_seen": "2026-12-13T16:29:08.281Z",
       "manufacturer": "_TZ3210_n0wbkysi",
       "model": "TS0003",
       "in_clusters": [
@@ -1972,6 +1978,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-13T16:29:08.281Z",
+      "first_seen": "2026-12-13T16:29:08.281Z",
       "manufacturer": "_TZ3210_n0wbkysi",
       "model": "TS0003",
       "in_clusters": [
@@ -2101,6 +2108,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-13T16:29:08.281Z",
+      "first_seen": "2026-12-13T16:29:08.281Z",
       "manufacturer": "_TZ3210_n0wbkysi",
       "model": "TS0003",
       "in_clusters": [],

@@ -507,6 +507,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-28T08:48:22.344Z",
+      "first_seen": "2026-08-28T08:48:22.344Z",
       "manufacturer": "innr",
       "model": "BB 287 C",
       "in_clusters": [
@@ -973,6 +974,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-28T08:48:22.344Z",
+      "first_seen": "2026-08-28T08:48:22.344Z",
       "manufacturer": "innr",
       "model": "BB 287 C",
       "in_clusters": [],

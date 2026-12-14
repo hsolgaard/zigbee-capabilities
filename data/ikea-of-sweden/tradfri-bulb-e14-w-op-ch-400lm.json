@@ -581,6 +581,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T01:37:32.368Z",
+      "first_seen": "2026-08-23T01:37:32.368Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E14 W op/ch 400lm",
       "in_clusters": [

@@ -131,6 +131,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-28T02:26:23.105Z",
+      "first_seen": "2026-11-28T02:26:23.105Z",
       "manufacturer": "innr",
       "model": "RS 232 C",
       "in_clusters": [
@@ -218,6 +219,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-28T02:26:23.105Z",
+      "first_seen": "2026-11-28T02:26:23.105Z",
       "manufacturer": "innr",
       "model": "RS 232 C",
       "in_clusters": [],

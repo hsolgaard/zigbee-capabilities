@@ -114,6 +114,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-08T11:19:50.247Z",
+      "first_seen": "2026-10-08T11:19:50.247Z",
       "manufacturer": "eWeLink",
       "model": "SWITCH-ZR03-1",
       "in_clusters": [
@@ -187,6 +188,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-08T11:19:50.247Z",
+      "first_seen": "2026-10-08T11:19:50.247Z",
       "manufacturer": "eWeLink",
       "model": "SWITCH-ZR03-1",
       "in_clusters": [],

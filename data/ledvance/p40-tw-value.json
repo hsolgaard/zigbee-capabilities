@@ -702,6 +702,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-04T22:53:26.005Z",
+      "first_seen": "2026-11-04T22:53:26.005Z",
       "manufacturer": "LEDVANCE",
       "model": "P40 TW Value",
       "in_clusters": [
@@ -1421,6 +1422,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-04T22:53:26.005Z",
+      "first_seen": "2026-11-04T22:53:26.005Z",
       "manufacturer": "LEDVANCE",
       "model": "P40 TW Value",
       "in_clusters": [],

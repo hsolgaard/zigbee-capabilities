@@ -51,6 +51,7 @@
       "installations": 0,
       "schema": 2,
       "last_seen": null,
+      "first_seen": null,
       "manufacturer": "_TZ3000_abrsvsou",
       "model": "TS004F",
       "in_clusters": [

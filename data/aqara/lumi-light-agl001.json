@@ -951,6 +951,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-26T03:54:13.405Z",
+      "first_seen": "2026-10-26T03:54:13.405Z",
       "manufacturer": "Aqara",
       "model": "lumi.light.agl001",
       "in_clusters": [
@@ -1965,6 +1966,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-26T03:54:13.405Z",
+      "first_seen": "2026-10-26T03:54:13.405Z",
       "manufacturer": "Aqara",
       "model": "lumi.light.agl001",
       "in_clusters": [

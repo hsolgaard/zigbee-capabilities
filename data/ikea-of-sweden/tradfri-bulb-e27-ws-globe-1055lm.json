@@ -1650,6 +1650,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T02:11:04.032Z",
+      "first_seen": "2026-08-23T02:11:04.032Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E27 WS globe 1055lm",
       "in_clusters": [
@@ -2467,6 +2468,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T02:11:04.032Z",
+      "first_seen": "2026-08-23T02:11:04.032Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E27 WS globe 1055lm",
       "in_clusters": [],
@@ -2482,6 +2484,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-08T14:59:12.795Z",
+      "first_seen": "2026-12-08T14:59:12.795Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E27 WS globe 1055lm",
       "in_clusters": [
@@ -3292,6 +3295,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-08T14:59:12.795Z",
+      "first_seen": "2026-12-08T14:59:12.795Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E27 WS globe 1055lm",
       "in_clusters": [],

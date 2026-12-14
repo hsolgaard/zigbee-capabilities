@@ -581,6 +581,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T02:07:41.094Z",
+      "first_seen": "2026-08-23T02:07:41.094Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI Driver 30W",
       "in_clusters": [

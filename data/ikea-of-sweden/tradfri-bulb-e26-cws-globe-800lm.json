@@ -908,6 +908,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-06T18:56:24.837Z",
+      "first_seen": "2026-11-06T18:56:24.837Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E26 CWS globe 800lm",
       "in_clusters": [
@@ -1818,6 +1819,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-06T18:56:24.837Z",
+      "first_seen": "2026-11-06T18:56:24.837Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb E26 CWS globe 800lm",
       "in_clusters": [

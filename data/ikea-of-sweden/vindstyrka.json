@@ -375,6 +375,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T14:02:17.631Z",
+      "first_seen": "2026-08-23T14:02:17.631Z",
       "manufacturer": "IKEA of Sweden",
       "model": "VINDSTYRKA",
       "in_clusters": [
@@ -706,6 +707,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-23T14:02:17.631Z",
+      "first_seen": "2026-08-23T14:02:17.631Z",
       "manufacturer": "IKEA of Sweden",
       "model": "VINDSTYRKA",
       "in_clusters": [],

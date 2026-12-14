@@ -360,6 +360,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-26T22:00:07.703Z",
+      "first_seen": "2026-10-26T22:00:07.703Z",
       "manufacturer": "_TZ3210_g0qr1fqo",
       "model": "TS0503B",
       "in_clusters": [
@@ -678,6 +679,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-26T22:00:07.703Z",
+      "first_seen": "2026-10-26T22:00:07.703Z",
       "manufacturer": "_TZ3210_g0qr1fqo",
       "model": "TS0503B",
       "in_clusters": [],

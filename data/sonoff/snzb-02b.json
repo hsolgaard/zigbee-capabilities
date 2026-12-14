@@ -85,6 +85,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T14:38:55.852Z",
+      "first_seen": "2026-12-11T14:38:55.852Z",
       "manufacturer": "SONOFF",
       "model": "SNZB-02B",
       "in_clusters": [

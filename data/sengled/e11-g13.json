@@ -501,6 +501,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-15T12:01:09.900Z",
+      "first_seen": "2026-11-15T12:01:09.900Z",
       "manufacturer": "sengled",
       "model": "E11-G13",
       "in_clusters": [

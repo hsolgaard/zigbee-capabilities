@@ -321,6 +321,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-10T18:33:44.410Z",
+      "first_seen": "2026-12-10T18:33:44.410Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb GU10 WW 345lm",
       "in_clusters": [
@@ -553,6 +554,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-10T18:33:44.410Z",
+      "first_seen": "2026-12-10T18:33:44.410Z",
       "manufacturer": "IKEA of Sweden",
       "model": "TRADFRI bulb GU10 WW 345lm",
       "in_clusters": [

@@ -627,6 +627,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-16T17:50:54.066Z",
+      "first_seen": "2026-11-16T17:50:54.066Z",
       "manufacturer": "Aurora",
       "model": "TWMPROZXBulb50AU",
       "in_clusters": [
@@ -1273,6 +1274,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-11-16T17:50:54.066Z",
+      "first_seen": "2026-11-16T17:50:54.066Z",
       "manufacturer": "Aurora",
       "model": "TWMPROZXBulb50AU",
       "in_clusters": [],

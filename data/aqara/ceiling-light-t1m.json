@@ -1501,6 +1501,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-21T12:15:25.038Z",
+      "first_seen": "2026-09-21T12:15:25.038Z",
       "manufacturer": "Aqara",
       "model": "Ceiling Light T1M",
       "in_clusters": [
@@ -2423,6 +2424,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-09-21T12:15:25.038Z",
+      "first_seen": "2026-09-21T12:15:25.038Z",
       "manufacturer": "Aqara",
       "model": "Ceiling Light T1M",
       "in_clusters": [

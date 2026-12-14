@@ -160,6 +160,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T15:54:12.274Z",
+      "first_seen": "2026-12-11T15:54:12.274Z",
       "manufacturer": "Signify Netherlands B.V.",
       "model": "LWV006",
       "in_clusters": [
@@ -240,6 +241,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T15:54:12.274Z",
+      "first_seen": "2026-12-11T15:54:12.274Z",
       "manufacturer": "Signify Netherlands B.V.",
       "model": "LWV006",
       "in_clusters": [],

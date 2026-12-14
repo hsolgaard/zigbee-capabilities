@@ -345,6 +345,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T15:53:49.980Z",
+      "first_seen": "2026-12-11T15:53:49.980Z",
       "manufacturer": "Signify Netherlands B.V.",
       "model": "LCA003",
       "in_clusters": [
@@ -439,6 +440,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-11T15:53:49.980Z",
+      "first_seen": "2026-12-11T15:53:49.980Z",
       "manufacturer": "Signify Netherlands B.V.",
       "model": "LCA003",
       "in_clusters": [],
@@ -452,6 +454,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-13T19:45:30.535Z",
+      "first_seen": "2026-12-13T19:45:30.535Z",
       "manufacturer": "Signify Netherlands B.V.",
       "model": "LCA003",
       "in_clusters": [
@@ -546,6 +549,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-13T19:45:30.535Z",
+      "first_seen": "2026-12-13T19:45:30.535Z",
       "manufacturer": "Signify Netherlands B.V.",
       "model": "LCA003",
       "in_clusters": [],

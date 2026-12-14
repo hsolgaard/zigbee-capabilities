@@ -253,6 +253,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-08T11:12:24.173Z",
+      "first_seen": "2026-10-08T11:12:24.173Z",
       "manufacturer": "4rbqgcuv",
       "model": "TS0001-AVB",
       "in_clusters": [
@@ -426,6 +427,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-10-08T11:12:24.173Z",
+      "first_seen": "2026-10-08T11:12:24.173Z",
       "manufacturer": "4rbqgcuv",
       "model": "TS0001-AVB",
       "in_clusters": [

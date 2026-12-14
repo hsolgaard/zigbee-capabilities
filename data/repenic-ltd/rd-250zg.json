@@ -832,6 +832,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-26T11:13:49.314Z",
+      "first_seen": "2026-08-26T11:13:49.314Z",
       "manufacturer": "Repenic Ltd.",
       "model": "RD-250ZG",
       "in_clusters": [
@@ -1640,6 +1641,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-26T11:13:49.314Z",
+      "first_seen": "2026-08-26T11:13:49.314Z",
       "manufacturer": "Repenic Ltd.",
       "model": "RD-250ZG",
       "in_clusters": [],

@@ -159,6 +159,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-12T12:48:01.739Z",
+      "first_seen": "2026-12-12T12:48:01.739Z",
       "manufacturer": "_TZ3210_0zabbfax",
       "model": "TS0503B",
       "in_clusters": [
@@ -240,6 +241,7 @@
       "installations": 1,
       "schema": 2,
       "last_seen": "2026-12-12T12:48:01.739Z",
+      "first_seen": "2026-12-12T12:48:01.739Z",
       "manufacturer": "_TZ3210_0zabbfax",
       "model": "TS0503B",
       "in_clusters": [],

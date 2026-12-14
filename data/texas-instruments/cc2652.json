@@ -66,6 +66,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-28T08:55:12.865Z",
+      "first_seen": "2026-08-28T08:55:12.865Z",
       "manufacturer": "Texas Instruments",
       "model": "CC2652",
       "in_clusters": [
@@ -91,6 +92,7 @@
       "installations": 0,
       "schema": 1,
       "last_seen": "2026-08-28T08:55:12.865Z",
+      "first_seen": "2026-08-28T08:55:12.865Z",
       "manufacturer": "Texas Instruments",
       "model": "CC2652",
       "in_clusters": [
