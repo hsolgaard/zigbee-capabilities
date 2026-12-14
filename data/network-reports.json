@@ -1,5 +1,5 @@
 {
-  "reports": 10,
+  "reports": 11,
   "superseded": 0,
   "by_coordinator": {
     "Generic Zigbee Coordinator (EZSP)|unknown": {
@@ -11,6 +11,11 @@
       "reports": 1,
       "devices": 7,
       "address_changes": 1
+    },
+    "Nabu Casa Home Assistant Connect ZBT-2|7.5.1.0 build 0 (20260224005837)": {
+      "reports": 1,
+      "devices": 58,
+      "address_changes": 15
     },
     "Nabu Casa Home Assistant Connect ZBT-2|unknown": {
       "reports": 3,
@@ -47,14 +52,14 @@
       }
     },
     "Aqara|Presence Sensor FP300": {
-      "devices": 1,
-      "devices_with_changes": 0,
-      "address_changes": 0,
+      "devices": 2,
+      "devices_with_changes": 1,
+      "address_changes": 2,
       "by_firmware": {
         "0x0000412a": {
-          "devices": 1,
-          "devices_with_changes": 0,
-          "address_changes": 0
+          "devices": 2,
+          "devices_with_changes": 1,
+          "address_changes": 2
         }
       }
     },
@@ -107,17 +112,17 @@
       }
     },
     "GLEDOPTO|GL-C-008P": {
-      "devices": 13,
+      "devices": 16,
       "devices_with_changes": 1,
       "address_changes": 1,
       "by_firmware": {
         "0x30013001": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         },
         "0x31013001": {
-          "devices": 2,
+          "devices": 4,
           "devices_with_changes": 0,
           "address_changes": 0
         },
@@ -661,12 +666,12 @@
       }
     },
     "LUMI|lumi.curtain.acn002": {
-      "devices": 3,
+      "devices": 6,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x00000f20": {
-          "devices": 3,
+          "devices": 6,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1005,7 +1010,7 @@
       }
     },
     "SONOFF|ZBMINIR2": {
-      "devices": 12,
+      "devices": 15,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
@@ -1020,7 +1025,7 @@
           "address_changes": 0
         },
         "0x00001101": {
-          "devices": 8,
+          "devices": 11,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1073,14 +1078,14 @@
       }
     },
     "Signify Netherlands B.V.|SML003": {
-      "devices": 9,
-      "devices_with_changes": 0,
-      "address_changes": 0,
+      "devices": 12,
+      "devices_with_changes": 2,
+      "address_changes": 6,
       "by_firmware": {
         "0x02005501": {
-          "devices": 3,
-          "devices_with_changes": 0,
-          "address_changes": 0
+          "devices": 6,
+          "devices_with_changes": 2,
+          "address_changes": 6
         },
         "0x02003506": {
           "devices": 6,
@@ -1138,12 +1143,12 @@
       }
     },
     "_TZ3000_1h2x4akh|TS011F": {
-      "devices": 1,
+      "devices": 2,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "unknown": {
-          "devices": 1,
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1395,12 +1400,12 @@
       }
     },
     "_TZ3210_rcggc0ys|TS0505B": {
-      "devices": 15,
+      "devices": 30,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x00000064": {
-          "devices": 15,
+          "devices": 30,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1602,24 +1607,24 @@
       }
     },
     "eWeLink|DS01": {
-      "devices": 3,
+      "devices": 6,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "unknown": {
-          "devices": 3,
+          "devices": 6,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
     "eWeLink|MS01": {
-      "devices": 4,
+      "devices": 5,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "unknown": {
-          "devices": 4,
+          "devices": 5,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1650,14 +1655,14 @@
       }
     },
     "eWeLink|TH01": {
-      "devices": 7,
-      "devices_with_changes": 1,
-      "address_changes": 2,
+      "devices": 14,
+      "devices_with_changes": 4,
+      "address_changes": 6,
       "by_firmware": {
         "unknown": {
-          "devices": 7,
-          "devices_with_changes": 1,
-          "address_changes": 2
+          "devices": 14,
+          "devices_with_changes": 4,
+          "address_changes": 6
         }
       }
     },
@@ -1674,14 +1679,14 @@
       }
     },
     "frient A/S|EMIZB-141": {
-      "devices": 1,
-      "devices_with_changes": 1,
-      "address_changes": 1,
+      "devices": 2,
+      "devices_with_changes": 2,
+      "address_changes": 3,
       "by_firmware": {
         "0x00030102": {
-          "devices": 1,
-          "devices_with_changes": 1,
-          "address_changes": 1
+          "devices": 2,
+          "devices_with_changes": 2,
+          "address_changes": 3
         }
       }
     },
@@ -1698,53 +1703,53 @@
       }
     },
     "innr|FL 142 C": {
-      "devices": 1,
-      "devices_with_changes": 0,
-      "address_changes": 0,
+      "devices": 2,
+      "devices_with_changes": 1,
+      "address_changes": 1,
       "by_firmware": {
         "0x30022162": {
-          "devices": 1,
-          "devices_with_changes": 0,
-          "address_changes": 0
+          "devices": 2,
+          "devices_with_changes": 1,
+          "address_changes": 1
         }
       }
     },
     "innr|RS 232 C": {
-      "devices": 2,
+      "devices": 4,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x22151511": {
-          "devices": 2,
+          "devices": 4,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
     "innr|RS 242 C": {
-      "devices": 4,
+      "devices": 8,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x19363685": {
-          "devices": 4,
+          "devices": 8,
           "devices_with_changes": 0,
           "address_changes": 0
         }
       }
     },
     "innr|SP 242": {
-      "devices": 10,
+      "devices": 20,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x19433685": {
-          "devices": 6,
+          "devices": 12,
           "devices_with_changes": 0,
           "address_changes": 0
         },
         "0x19443685": {
-          "devices": 4,
+          "devices": 8,
           "devices_with_changes": 0,
           "address_changes": 0
         }
