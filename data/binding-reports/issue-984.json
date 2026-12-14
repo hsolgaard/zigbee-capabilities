@@ -1,0 +1,417 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "fa475b9d0f75447d",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "zigpy_version": "2.5.2",
+    "radio_type": "znp",
+    "coordinator": {
+      "manufacturer": "Texas Instruments",
+      "model": "CC2652",
+      "firmware": "Z-Stack 20230507"
+    },
+    "card_version": "1.19.0",
+    "integration_version": "1.19.0"
+  },
+  "card_version": "1.19.0",
+  "bindings": [
+    {
+      "report_id": "cddb37f466ce6d7c",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040005"
+        },
+        "quirk": {
+          "name": "fivebtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E27 WS�opal 980lm",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23095631"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 6,
+        "followed": 5,
+        "missed": 1
+      }
+    },
+    {
+      "report_id": "8338ab9b04bd8561",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040005"
+        },
+        "quirk": {
+          "name": "fivebtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E14 WS opal 400lm",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23087631"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 6,
+        "followed": 6,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "799b492713055b0d",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040005"
+        },
+        "quirk": {
+          "name": "fivebtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "Nordtronic A/S",
+        "model": "BoxDIMZ 98425031",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000031"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 6,
+        "followed": 6,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "d1b38d216a44948f",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040005"
+        },
+        "quirk": {
+          "name": "fivebtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb GU10 WS 400lm",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23087631"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 6,
+        "followed": 6,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "83fafc71750eb648",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040005"
+        },
+        "quirk": {
+          "name": "fivebtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E27 WS opal 1000lm",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23095631"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 6,
+        "followed": 6,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "7d82f1695724ec51",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040005"
+        },
+        "quirk": {
+          "name": "fivebtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "LEDVANCE",
+        "model": "P40 TW Value",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x03177310"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 6,
+        "followed": 6,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "0cad8e5500c21de7",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040005"
+        },
+        "quirk": {
+          "name": "fivebtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E27 WS opal 980lm",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23095631"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 2,
+        "followed": 2,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "4ee363312114d047",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI remote control",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x24040005"
+        },
+        "quirk": {
+          "name": "fivebtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb E27 WS opal 1000lm",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23095631"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Adfærd ved tænding",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 3,
+        "followed": 3,
+        "missed": 0
+      }
+    }
+  ],
+  "provenance": {
+    "source_issue": 984,
+    "submitted_at": "2026-12-14T10:46:16Z"
+  }
+}
