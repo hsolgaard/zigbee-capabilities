@@ -46,7 +46,8 @@
             "presses": 3,
             "followed": 3,
             "missed": 0
-          }
+          },
+          "homes": 1
         },
         "1.1.0|0x00001008": {
           "source": "1.1.0",
@@ -63,7 +64,8 @@
             "presses": 22,
             "followed": 21,
             "missed": 1
-          }
+          },
+          "homes": 1
         },
         "1.1.0|1.1.1": {
           "source": "1.1.0",
@@ -80,7 +82,8 @@
             "presses": 7,
             "followed": 6,
             "missed": 1
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -398,6 +401,7 @@
       "systems": {
         "zha": 14
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-10T08:47:40Z"
     },
     {
@@ -446,7 +450,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         },
         "0x00001100|1.1.0": {
           "source": "0x00001100",
@@ -463,7 +468,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         },
         "0x00001100|1.1.1": {
           "source": "0x00001100",
@@ -480,7 +486,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -726,6 +733,7 @@
       "systems": {
         "zha": 12
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-10T09:56:55Z"
     },
     {
@@ -774,7 +782,8 @@
             "presses": 255,
             "followed": 255,
             "missed": 0
-          }
+          },
+          "homes": 1
         },
         "1.1.0|1.1.0": {
           "source": "1.1.0",
@@ -791,7 +800,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -959,6 +969,7 @@
       "systems": {
         "zha": 5
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -1007,7 +1018,8 @@
             "presses": 441,
             "followed": 439,
             "missed": 2
-          }
+          },
+          "homes": 1
         },
         "1.1.0|1.0.7": {
           "source": "1.1.0",
@@ -1024,7 +1036,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -1165,6 +1178,7 @@
       "systems": {
         "zha": 4
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -1213,7 +1227,8 @@
             "presses": 21,
             "followed": 9,
             "missed": 1
-          }
+          },
+          "homes": 1
         },
         "0x01000057|1.1.0": {
           "source": "0x01000057",
@@ -1230,7 +1245,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         },
         "0x01000057|1.1.1": {
           "source": "0x01000057",
@@ -1247,7 +1263,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -1440,6 +1457,7 @@
       "systems": {
         "zha": 6
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-10T23:14:27Z"
     },
     {
@@ -1489,7 +1507,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -2072,6 +2091,7 @@
       "systems": {
         "zha": 6
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-12T17:53:12Z"
     },
     {
@@ -2120,7 +2140,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -2222,6 +2243,7 @@
       "systems": {
         "zha": 5
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-10T19:51:14Z"
     },
     {
@@ -2271,7 +2293,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -2894,6 +2917,7 @@
       "systems": {
         "zha": 5
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-12T17:53:12Z"
     },
     {
@@ -2942,7 +2966,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         },
         "0x00001100|1.1.2": {
           "source": "0x00001100",
@@ -2959,7 +2984,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -3153,6 +3179,7 @@
       "systems": {
         "zha": 4
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-13T00:17:26Z"
     },
     {
@@ -3202,7 +3229,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -3290,6 +3318,7 @@
       "systems": {
         "zha": 4
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -3338,7 +3367,8 @@
             "presses": 15,
             "followed": 14,
             "missed": 1
-          }
+          },
+          "homes": 1
         },
         "1.1.0|1.1.0": {
           "source": "1.1.0",
@@ -3355,7 +3385,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         },
         "1.1.0|1.1.1": {
           "source": "1.1.0",
@@ -3372,7 +3403,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -3620,6 +3652,7 @@
       "systems": {
         "zha": 3
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-10T23:14:27Z"
     },
     {
@@ -3668,7 +3701,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         },
         "1.0.6|1.0.7": {
           "source": "1.0.6",
@@ -3685,7 +3719,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -3825,6 +3860,7 @@
       "systems": {
         "zha": 4
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-12T20:19:19Z"
     },
     {
@@ -3873,7 +3909,8 @@
             "presses": 83,
             "followed": 83,
             "missed": 0
-          }
+          },
+          "homes": 1
         },
         "1.1.0|1.1.0": {
           "source": "1.1.0",
@@ -3890,7 +3927,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -4003,6 +4041,7 @@
       "systems": {
         "zha": 2
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -4052,7 +4091,8 @@
             "presses": 13,
             "followed": 13,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -4071,6 +4111,7 @@
       "systems": {
         "zha": 2
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-09T08:38:12Z"
     },
     {
@@ -4120,7 +4161,8 @@
             "presses": 9,
             "followed": 9,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -4205,6 +4247,7 @@
       "systems": {
         "zha": 2
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-14T10:46:16Z"
     },
     {
@@ -4254,7 +4297,8 @@
             "presses": 8,
             "followed": 7,
             "missed": 1
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -4356,6 +4400,7 @@
       "systems": {
         "zha": 2
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-14T10:46:16Z"
     },
     {
@@ -4404,7 +4449,8 @@
             "presses": 1,
             "followed": 1,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -4517,6 +4563,7 @@
       "systems": {
         "zha": 2
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-09T23:15:38Z"
     },
     {
@@ -4566,7 +4613,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -4651,6 +4699,7 @@
       "systems": {
         "zha": 2
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-10T19:51:14Z"
     },
     {
@@ -4699,7 +4748,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -4838,6 +4888,7 @@
       "systems": {
         "zha": 2
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-10T19:51:14Z"
     },
     {
@@ -4887,7 +4938,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -5510,6 +5562,7 @@
       "systems": {
         "zha": 2
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-12T17:53:12Z"
     },
     {
@@ -5559,7 +5612,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -6074,6 +6128,7 @@
       "systems": {
         "zha": 2
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-12T17:53:12Z"
     },
     {
@@ -6122,7 +6177,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         },
         "1.1.0|1.1.2": {
           "source": "1.1.0",
@@ -6139,7 +6195,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -6387,6 +6444,7 @@
       "systems": {
         "zha": 2
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-13T00:17:26Z"
     },
     {
@@ -6435,7 +6493,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -6575,6 +6634,7 @@
       "systems": {
         "zha": 2
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-09T23:15:38Z"
     },
     {
@@ -6623,7 +6683,8 @@
             "presses": 8,
             "followed": 8,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -6816,6 +6877,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-12T10:50:47Z"
     },
     {
@@ -6865,7 +6927,8 @@
             "presses": 6,
             "followed": 6,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -6950,6 +7013,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-14T10:46:16Z"
     },
     {
@@ -6999,7 +7063,8 @@
             "presses": 6,
             "followed": 6,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -7084,6 +7149,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-14T10:46:16Z"
     },
     {
@@ -7133,7 +7199,8 @@
             "presses": 6,
             "followed": 6,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -7218,6 +7285,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-14T10:46:16Z"
     },
     {
@@ -7267,7 +7335,8 @@
             "presses": 6,
             "followed": 6,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -7352,6 +7421,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-14T10:46:16Z"
     },
     {
@@ -7400,7 +7470,8 @@
             "presses": 3,
             "followed": 3,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -7539,6 +7610,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-12T13:35:52Z"
     },
     {
@@ -7588,7 +7660,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -7605,6 +7678,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-08T16:38:24Z"
     },
     {
@@ -7654,7 +7728,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -7671,6 +7746,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-08T16:38:24Z"
     },
     {
@@ -7720,7 +7796,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -7805,6 +7882,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-10T19:51:14Z"
     },
     {
@@ -7854,7 +7932,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -7939,6 +8018,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-10T19:51:14Z"
     },
     {
@@ -7988,7 +8068,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -8073,6 +8154,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-10T19:51:14Z"
     },
     {
@@ -8121,7 +8203,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -8234,6 +8317,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-12T13:35:52Z"
     },
     {
@@ -8283,7 +8367,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -8366,6 +8451,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-13T20:05:28Z"
     },
     {
@@ -8415,7 +8501,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -8498,6 +8585,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-13T20:05:28Z"
     },
     {
@@ -8546,7 +8634,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -8565,6 +8654,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-07T22:48:58Z"
     },
     {
@@ -8613,7 +8703,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -8780,6 +8871,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -8828,7 +8920,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -8941,6 +9034,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -8989,7 +9083,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -9156,6 +9251,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -9204,7 +9300,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -9286,6 +9383,7 @@
       "systems": {
         "zigbee2mqtt": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-11T21:39:52Z"
     },
     {
@@ -9334,7 +9432,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -9416,6 +9515,7 @@
       "systems": {
         "zigbee2mqtt": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-11T21:39:52Z"
     },
     {
@@ -9464,7 +9564,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -9546,6 +9647,7 @@
       "systems": {
         "zigbee2mqtt": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-11T21:39:52Z"
     },
     {
@@ -9594,7 +9696,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -9651,6 +9754,7 @@
       "systems": {
         "zigbee2mqtt": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-11T21:37:16Z"
     },
     {
@@ -9700,7 +9804,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -9785,6 +9890,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-13T02:24:25Z"
     },
     {
@@ -9833,7 +9939,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -10024,6 +10131,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-09T20:07:06Z"
     },
     {
@@ -10072,7 +10180,8 @@
             "presses": 0,
             "followed": 0,
             "missed": 0
-          }
+          },
+          "homes": 1
         }
       },
       "setup": {
@@ -10089,6 +10198,7 @@
       "systems": {
         "zha": 1
       },
+      "maker_tested": 0,
       "last_reported": "2026-12-07T22:48:58Z"
     }
   ]

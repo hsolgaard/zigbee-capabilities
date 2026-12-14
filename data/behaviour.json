@@ -63,7 +63,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -154,7 +155,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -215,7 +217,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -342,7 +345,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -538,7 +542,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           },
           "0x02040016": {
             "accepted": 1,
@@ -553,7 +558,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -645,7 +651,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -816,7 +823,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -871,7 +879,8 @@
               "presses": 24,
               "followed": 12,
               "missed": 1
-            }
+            },
+            "homes": 2
           }
         },
         "by_clusters": {
@@ -988,7 +997,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -1115,7 +1125,8 @@
               "presses": 6,
               "followed": 6,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -1242,7 +1253,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -1322,7 +1334,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -1402,7 +1415,8 @@
               "presses": 9,
               "followed": 9,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -1529,7 +1543,8 @@
               "presses": 8,
               "followed": 7,
               "missed": 1
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -1673,7 +1688,8 @@
               "presses": 6,
               "followed": 6,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -1800,7 +1816,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -1944,7 +1961,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -2089,7 +2107,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -2304,7 +2323,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           },
           "0x22010631": {
             "accepted": 1,
@@ -2319,7 +2339,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -2374,7 +2395,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           },
           "0x22010631": {
             "accepted": 1,
@@ -2389,7 +2411,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -2617,7 +2640,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -2672,7 +2696,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -2787,7 +2812,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -2842,7 +2868,8 @@
               "presses": 41,
               "followed": 40,
               "missed": 1
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -3091,7 +3118,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -3146,7 +3174,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -3207,7 +3236,8 @@
               "presses": 3,
               "followed": 3,
               "missed": 0
-            }
+            },
+            "homes": 2
           }
         },
         "by_clusters": {
@@ -3470,7 +3500,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -3627,7 +3658,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -3740,7 +3772,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -4409,7 +4442,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -4522,7 +4556,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -5241,7 +5276,8 @@
               "presses": 13,
               "followed": 13,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -5332,7 +5368,8 @@
               "presses": 13,
               "followed": 13,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -5427,7 +5464,8 @@
               "presses": 6,
               "followed": 6,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -5554,7 +5592,8 @@
               "presses": 6,
               "followed": 6,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -5681,7 +5720,8 @@
               "presses": 8,
               "followed": 8,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -5780,7 +5820,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -5931,7 +5972,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -6119,7 +6161,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           },
           "0x42006f9d": {
             "accepted": 1,
@@ -6134,7 +6177,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -6189,7 +6233,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -6280,7 +6325,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -6337,7 +6383,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -6458,7 +6505,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -6538,7 +6586,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -6725,7 +6774,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -6780,7 +6830,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -6841,7 +6892,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           },
           "1.1.2": {
             "accepted": 3,
@@ -6856,7 +6908,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -7109,7 +7162,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           },
           "1.0.7": {
             "accepted": 2,
@@ -7124,7 +7178,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -7305,7 +7360,8 @@
               "presses": 441,
               "followed": 439,
               "missed": 2
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -7465,7 +7521,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -7613,7 +7670,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           }
         },
         "by_clusters": {
@@ -7668,7 +7726,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 2
           }
         },
         "by_clusters": {
@@ -7860,7 +7919,8 @@
               "presses": 15,
               "followed": 14,
               "missed": 1
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -8152,7 +8212,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           },
           "1.1.0": {
             "accepted": 1,
@@ -8167,7 +8228,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -8241,7 +8303,8 @@
               "presses": 696,
               "followed": 694,
               "missed": 2
-            }
+            },
+            "homes": 1
           },
           "1.1.0": {
             "accepted": 6,
@@ -8256,7 +8319,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -8442,7 +8506,8 @@
               "presses": 338,
               "followed": 338,
               "missed": 0
-            }
+            },
+            "homes": 1
           },
           "1.1.0": {
             "accepted": 5,
@@ -8457,7 +8522,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -8677,7 +8743,8 @@
               "presses": 116,
               "followed": 114,
               "missed": 2
-            }
+            },
+            "homes": 1
           },
           "1.0.6": {
             "accepted": 4,
@@ -8692,7 +8759,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -8929,7 +8997,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -9024,7 +9093,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -9178,7 +9248,8 @@
               "presses": 1,
               "followed": 1,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -9357,7 +9428,8 @@
               "presses": 8,
               "followed": 8,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -9588,7 +9660,8 @@
               "presses": 3,
               "followed": 3,
               "missed": 0
-            }
+            },
+            "homes": 1
           },
           "0x00001008": {
             "accepted": 7,
@@ -9603,7 +9676,8 @@
               "presses": 58,
               "followed": 44,
               "missed": 3
-            }
+            },
+            "homes": 1
           },
           "1.1.1": {
             "accepted": 14,
@@ -9618,7 +9692,8 @@
               "presses": 7,
               "followed": 6,
               "missed": 1
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -9952,7 +10027,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -10247,7 +10323,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 0
           },
           "v1.00.47": {
             "accepted": 1,
@@ -10262,7 +10339,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -10391,7 +10469,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -10490,7 +10569,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -10616,7 +10696,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -10742,7 +10823,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -10868,7 +10950,8 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            }
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
