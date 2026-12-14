@@ -100169,10 +100169,10 @@
     },
     "endpoint": 20,
     "firmware": "2209261",
-    "scan_count": 1,
-    "installations": 0,
-    "schema": 1,
-    "last_seen": "2026-11-04T13:46:53.700Z",
+    "scan_count": 2,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-14T14:53:45.755Z",
     "first_seen": "2026-11-04T13:46:53.700Z",
     "manufacturer": "Schneider Electric",
     "model": "W599501",
@@ -100199,10 +100199,10 @@
             "name": "Reset to factory defaults",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100391,24 +100391,24 @@
             "name": "Identify",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "Identify query",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 64,
             "name": "Trigger identify effect",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100430,31 +100430,31 @@
             "name": "checkin_response",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "fast_poll_stop",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 2,
             "name": "set_long_poll_interval",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 3,
             "name": "set_short_poll_interval",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100533,24 +100533,24 @@
             "name": "Enroll response",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "Initiate normal operation mode",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 2,
             "name": "Initiate test mode",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -100669,7 +100669,7 @@
         ]
       }
     },
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "sengled",
