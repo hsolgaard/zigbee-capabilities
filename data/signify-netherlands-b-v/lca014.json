@@ -279,5 +279,10 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "Signify Netherlands B.V.",
+    "checked_model": "LCA014"
   }
 }

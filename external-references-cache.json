@@ -1178,6 +1178,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Signify Netherlands B.V.|LCA014": {
+      "searched_at": "2026-12-14",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Signify Netherlands B.V.|LCB001": {
       "searched_at": "2026-12-13",
       "manufacturer_candidate": null,
@@ -1933,5 +1938,5 @@
     "https://expo.tuya.com/product/943029": null,
     "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
   },
-  "generated_at": "2026-12-14T17:00:49.228Z"
+  "generated_at": "2026-12-14T22:42:06.659Z"
 }
