@@ -1213,6 +1213,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Signify Netherlands B.V.|LTO004": {
+      "searched_at": "2026-12-14",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Signify Netherlands B.V.|LWV006": {
       "searched_at": "2026-12-11",
       "manufacturer_candidate": null,
@@ -1516,6 +1521,17 @@
     "tqlv4ug4|TS0001-custom": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Zbeacon|TH01": {
+      "searched_at": "2026-12-14",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/snzb-02wd-ip65-zigbee-lcd-smart-temperature-humidity-sensor",
+        "title": "SONOFF SNZB-02WD IP65 Zigbee LCD Smart Temperature Humidity Sensor",
+        "shop": true,
+        "evidence": "page mentions \"snzb02\"",
+        "method": "sitemap of sonoff.tech"
+      },
       "buy_candidate": null
     },
     "zbeacon|TS0505": {
@@ -1943,5 +1959,5 @@
     "https://expo.tuya.com/product/943029": null,
     "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
   },
-  "generated_at": "2026-12-14T22:42:44.385Z"
+  "generated_at": "2026-12-14T22:44:03.745Z"
 }
