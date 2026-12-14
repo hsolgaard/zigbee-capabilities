@@ -232,5 +232,18 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Philips_LTW010.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "Philips",
+    "checked_model": "LTW010",
+    "manufacturer": {
+      "url": "https://www.philips-hue.com/en-gb/p/-/8719514291256",
+      "confidence": "high"
+    }
   }
 }

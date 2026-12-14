@@ -1045,6 +1045,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Philips|LTW010": {
+      "searched_at": "2026-12-14",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Philips|LWV001": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1922,5 +1927,5 @@
     },
     "https://expo.tuya.com/product/943029": null
   },
-  "generated_at": "2026-12-14T13:46:50.071Z"
+  "generated_at": "2026-12-14T14:53:38.678Z"
 }
