@@ -103,6 +103,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_kstbkt6a|TS0207": {
+      "searched_at": "2026-12-14",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_kyb656no|TS0207": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1909,7 +1914,8 @@
     "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-play-light-bar-single-pack/7820130U7": {
       "title": "Hue Single Pack Play Light Bar Black",
       "shop": true
-    }
+    },
+    "https://expo.tuya.com/product/943029": null
   },
-  "generated_at": "2026-12-14T09:40:06.255Z"
+  "generated_at": "2026-12-14T10:55:34.627Z"
 }
