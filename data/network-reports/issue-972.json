@@ -1,0 +1,136 @@
+{
+  "kind": "network_report",
+  "schema": 2,
+  "installation_id": "0db20eef735b4a16",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "",
+      "model": "ZBDongle-E",
+      "firmware": "9.1.1.0 build 0"
+    },
+    "card_version": "1.17.1",
+    "integration_version": "1.17.1"
+  },
+  "card_version": "1.17.1",
+  "period": {
+    "days": 21.9
+  },
+  "system": "zha",
+  "coordinator": {
+    "manufacturer": "",
+    "model": "ZBDongle-E",
+    "firmware": "9.1.1.0 build 0"
+  },
+  "network": {
+    "devices": 8,
+    "routers": 1,
+    "end_devices": 6
+  },
+  "devices": [
+    {
+      "id": "d1",
+      "manufacturer": "",
+      "model": "ZBDongle-E",
+      "firmware": "",
+      "power": "mains",
+      "role": "coordinator",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d2",
+      "manufacturer": "Philips",
+      "model": "RWL021",
+      "firmware": "0x43007401",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d3",
+      "manufacturer": "Philips",
+      "model": "RWL021",
+      "firmware": "0x43007401",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 504.3,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d4",
+      "manufacturer": "Philips",
+      "model": "RWL021",
+      "firmware": "0x43007401",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 504.3,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d5",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "RWL022",
+      "firmware": "0x02005501",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d6",
+      "manufacturer": "Signify Netherlands B.V.",
+      "model": "RWL022",
+      "firmware": "0x02005501",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 504.2,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d7",
+      "manufacturer": "_TZ3000_qgwcxxws",
+      "model": "TS0041",
+      "firmware": "0x00000043",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d8",
+      "manufacturer": "frient A/S",
+      "model": "SIRZB-111",
+      "firmware": "0x00020004",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    }
+  ],
+  "pairs": [],
+  "misses": [],
+  "provenance": {
+    "source_issue": 972,
+    "submitted_at": "2026-12-14T00:46:13Z"
+  }
+}
