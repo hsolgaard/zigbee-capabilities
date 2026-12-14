@@ -700,3 +700,17 @@ table.wt-models td { text-align: center; }
 .disc-external { border: 1px dashed var(--border); border-radius: 10px; padding: 10px 14px; margin: 12px 0; }
 .disc-external h3 { margin: 0 0 4px; font-size: 1em; }
 .disc-external code { font-size: 0.85em; }
+
+/* UAT 25: manufacturer page extras */
+.maker-pairs, .maker-confirm, .maker-recent, .statement-list { padding-left: 1.2em; }
+.maker-pairs li, .maker-confirm li, .maker-recent li { margin: 4px 0; }
+.maker-pairs .chip, .maker-recent .chip, .statement .chip { font-size: 0.8em; white-space: nowrap; }
+.statement-list { list-style: none; padding: 0; }
+.statement { border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 8px; padding: 10px 14px; margin: 8px 0; }
+.statement.st-new { border-left-color: var(--amber-border); }
+.statement.st-confirmed { border-left-color: var(--green); }
+.statement p { margin: 6px 0; }
+.st-prompt { background: var(--accent-bg); padding: 6px 10px; border-radius: 6px; }
+.disc-topics { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+.maker-policy { border-top: 1px solid var(--border); margin-top: 24px; padding-top: 8px; }
+.maker-policy li { margin: 4px 0; }

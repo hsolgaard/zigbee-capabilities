@@ -231,6 +231,12 @@ jobs:
                   .filter(Boolean)
                   .sort()
                   .pop() || null;
+                // And when this firmware was first shared, for "new this month" on
+                // the manufacturer page (UAT 25).
+                const firstSeen = matching
+                  .map((o) => (o.provenance || {}).submitted_at)
+                  .filter(Boolean)
+                  .sort()[0] || null;
 
                 capabilities[key] = {
                   endpoint: (first.endpoint || {}).id,
@@ -239,6 +245,7 @@ jobs:
                   installations: new Set(matching.map((o) => o.installation_id).filter((v) => /^[0-9a-f]{16}$/.test(v || ""))).size,
                   schema: Math.max(1, ...matching.map((o) => Number(o.schema) || 1)),
                   last_seen: lastSeen,
+                  first_seen: firstSeen,
                   manufacturer: first.manufacturer,
                   model: first.model,
                   in_clusters: [

@@ -3,9 +3,9 @@
 // ?pair=a~b), with that filter shown and removable, plus category, source
 // and "answered" filters. See discussions-data.js.
 
-import { escapeHtml as esc } from "./issues-data.js?v=uat24";
-import { deviceUrl } from "./evidence.js?v=uat24";
-import { fetchDiscussions, threadHtml, aboutPair, aboutDevice, askHtml, kindOf, isOld, checkedLine, whereToAskHtml, aboutDiscussionsHtml, externalSearchHtml, trackDiscussions, countEvent } from "./discussions-data.js?v=uat24";
+import { escapeHtml as esc } from "./issues-data.js?v=uat25";
+import { deviceUrl } from "./evidence.js?v=uat25";
+import { fetchDiscussions, threadHtml, aboutPair, aboutDevice, askHtml, kindOf, isOld, checkedLine, whereToAskHtml, aboutDiscussionsHtml, externalSearchHtml, trackDiscussions, countEvent } from "./discussions-data.js?v=uat25";
 
 const PAGE = 40;
 const qs = new URLSearchParams(location.search);

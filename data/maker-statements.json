@@ -1,0 +1,25 @@
+{
+ "about": "Public statements by manufacturers about changes to their devices, each linked to where it was said. The site shows them on the maker and device pages, works out from the data when new firmware has been seen, and when owners have confirmed the change. A statement is never treated as a fix until owners confirm it. Add one only with a public, attributable source.",
+ "statements": [
+  {
+   "id": "sonoff-snzb-01m-toggle",
+   "maker": "SONOFF",
+   "devices": [
+    "sonoff/snzb-01m"
+   ],
+   "finding": "A single press alternates On and Off instead of sending Toggle, so the first press after the light was switched elsewhere does nothing.",
+   "said": "SONOFF has said a firmware update will let single press send Toggle, alongside the current On/Off behaviour.",
+   "by": "SONOFF, in reply to the finding",
+   "where": "Zigbee2MQTT discussion #33739",
+   "url": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097781",
+   "firmware_then": [
+    "0x00001100"
+   ],
+   "verify": "Can a button be set to send Toggle, instead of alternating On and Off?",
+   "confirmed_by": {
+    "answer": "press_sends",
+    "value": "toggle"
+   }
+  }
+ ]
+}
