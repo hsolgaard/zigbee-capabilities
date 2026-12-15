@@ -8663,6 +8663,120 @@
     {
       "mode": "direct",
       "source": {
+        "key": "ikea-of-sweden/rodret-wireless-dimmer",
+        "manufacturer": "IKEA of Sweden",
+        "model": "RODRET wireless dimmer"
+      },
+      "target": {
+        "key": "ikea-of-sweden/silverglans-ip44-led-driver",
+        "manufacturer": "IKEA of Sweden",
+        "model": "SILVERGLANS IP44 LED driver"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x01000057|0x00010021": {
+          "source": "0x01000057",
+          "target": "0x00010021",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "abd09a01f09c"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "twobtnremote": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        }
+      },
+      "endpoints": {
+        "1|1": 1
+      },
+      "systems": {
+        "zha": 1
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-15T08:48:23Z",
+      "home_tags": [
+        "abd09a01f09c"
+      ]
+    },
+    {
+      "mode": "direct",
+      "source": {
         "key": "ikea-of-sweden/tradfri-on-off-switch",
         "manufacturer": "IKEA of Sweden",
         "model": "TRADFRI on/off switch"
@@ -8974,7 +9088,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -9114,7 +9228,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },

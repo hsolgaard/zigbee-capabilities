@@ -770,14 +770,24 @@
     },
     "direct_binding": {
       "counts": {
-        "works": 7
+        "works": 8
       },
       "by_firmware": {
         "0x01000057": {
-          "works": 7
+          "works": 8
         }
       },
       "by_clusters": {
+        "0x0006,0x0008": {
+          "counts": {
+            "works": 1
+          },
+          "by_firmware": {
+            "0x01000057": {
+              "works": 1
+            }
+          }
+        },
         "0x0006": {
           "counts": {
             "works": 7
@@ -789,7 +799,7 @@
           }
         }
       },
-      "last_reported": "2026-12-12T13:35:52Z",
+      "last_reported": "2026-12-15T08:48:23Z",
       "homes": 0
     },
     "binding": {
@@ -850,10 +860,10 @@
         "last_reported": "2026-11-01T20:57:23.510Z"
       },
       "direct": {
-        "accepted": 7,
+        "accepted": 8,
         "refused": 0,
         "works": {
-          "yes": 7,
+          "yes": 8,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -863,14 +873,14 @@
           "followed": 12,
           "missed": 1
         },
-        "reports": 7,
-        "homes": 2,
+        "reports": 8,
+        "homes": 3,
         "by_firmware": {
           "0x01000057": {
-            "accepted": 7,
+            "accepted": 8,
             "refused": 0,
             "works": {
-              "yes": 7,
+              "yes": 8,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -880,10 +890,25 @@
               "followed": 12,
               "missed": 1
             },
-            "homes": 2
+            "homes": 3
           }
         },
         "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
           "0x0006": {
             "accepted": 7,
             "refused": 0,
@@ -904,10 +929,10 @@
         "by_quirk": {
           "twobtnremote": {
             "builtin": true,
-            "accepted": 5,
+            "accepted": 6,
             "refused": 0,
             "works": {
-              "yes": 5,
+              "yes": 6,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -917,11 +942,29 @@
               "followed": 3,
               "missed": 0
             },
-            "reports": 5,
-            "homes": 2
+            "reports": 6,
+            "homes": 3
           }
         },
         "partners": {
+          "ikea-of-sweden/silverglans-ip44-led-driver": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "SILVERGLANS IP44 LED driver",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
           "sonoff/zbminir2": {
             "manufacturer": "SONOFF",
             "model": "ZBMINIR2",
@@ -959,7 +1002,107 @@
             }
           }
         },
-        "last_reported": "2026-12-12T13:35:52Z"
+        "last_reported": "2026-12-15T08:48:23Z"
+      }
+    }
+  },
+  "ikea-of-sweden/silverglans-ip44-led-driver": {
+    "manufacturer": "IKEA of Sweden",
+    "model": "SILVERGLANS IP44 LED driver",
+    "controlled_by": {
+      "direct": {
+        "accepted": 1,
+        "refused": 0,
+        "works": {
+          "yes": 1,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 1,
+        "homes": 1,
+        "by_firmware": {
+          "0x00010021": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "homes": 1
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {},
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 1,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "ikea-of-sweden/rodret-wireless-dimmer": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "RODRET wireless dimmer",
+            "reports": 1,
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-15T08:48:23Z"
       }
     }
   },
@@ -5891,7 +6034,7 @@
           }
         },
         "partners": {
-          "philips/rwl021": {
+          "philips/rwl020": {
             "manufacturer": "Philips",
             "model": "RWL020",
             "reports": 1,
@@ -5914,88 +6057,41 @@
       }
     }
   },
-  "philips/rwl021": {
+  "philips/rwl020": {
     "manufacturer": "Philips",
-    "model": "RWL021",
+    "model": "RWL020",
     "group_binding": {
       "counts": {
-        "stored_ignored": 1,
-        "works": 3
+        "works": 1
       },
       "by_firmware": {
         "0x43007401": {
-          "stored_ignored": 1,
-          "works": 2
-        },
-        "0x42006f9d": {
           "works": 1
         }
       },
       "by_clusters": {
         "0x0006,0x0008": {
           "counts": {
-            "stored_ignored": 1,
-            "works": 3
+            "works": 1
           },
           "by_firmware": {
             "0x43007401": {
-              "stored_ignored": 1,
-              "works": 2
-            },
-            "0x42006f9d": {
               "works": 1
             }
           }
         }
       },
       "last_reported": "2026-12-13T20:05:28Z",
-      "homes": 2,
-      "older": {
-        "counts": {
-          "stored_ignored": 1,
-          "works": 2
-        },
-        "homes": 2
-      }
-    },
-    "direct_binding": {
-      "counts": {
-        "stored_ignored": 1
-      },
-      "by_firmware": {
-        "0x43007401": {
-          "stored_ignored": 1
-        }
-      },
-      "by_clusters": {
-        "0x0006,0x0008": {
-          "counts": {
-            "stored_ignored": 1
-          },
-          "by_firmware": {
-            "0x43007401": {
-              "stored_ignored": 1
-            }
-          }
-        }
-      },
-      "last_reported": "2026-12-01T17:55:17.394Z",
-      "homes": 0,
-      "older": {
-        "counts": {
-          "stored_ignored": 1
-        },
-        "homes": 0
-      }
+      "homes": 0
     },
     "binding": {
       "group": {
-        "accepted": 4,
+        "accepted": 1,
         "refused": 0,
         "works": {
-          "yes": 3,
+          "yes": 1,
           "some": 0,
-          "no": 1,
+          "no": 0,
           "not_sure": 0
         },
         "seen": {
@@ -6003,26 +6099,10 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 4,
-        "homes": 3,
+        "reports": 1,
+        "homes": 1,
         "by_firmware": {
           "0x43007401": {
-            "accepted": 3,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 2
-          },
-          "0x42006f9d": {
             "accepted": 1,
             "refused": 0,
             "works": {
@@ -6041,12 +6121,12 @@
         },
         "by_clusters": {
           "0x0006,0x0008": {
-            "accepted": 4,
+            "accepted": 1,
             "refused": 0,
             "works": {
-              "yes": 3,
+              "yes": 1,
               "some": 0,
-              "no": 1,
+              "no": 0,
               "not_sure": 0
             },
             "seen": {
@@ -6116,6 +6196,155 @@
           }
         },
         "last_reported": "2026-12-13T20:05:28Z"
+      }
+    }
+  },
+  "philips/rwl021": {
+    "manufacturer": "Philips",
+    "model": "RWL021",
+    "group_binding": {
+      "counts": {
+        "stored_ignored": 1,
+        "works": 2
+      },
+      "by_firmware": {
+        "0x43007401": {
+          "stored_ignored": 1,
+          "works": 1
+        },
+        "0x42006f9d": {
+          "works": 1
+        }
+      },
+      "by_clusters": {
+        "0x0006,0x0008": {
+          "counts": {
+            "stored_ignored": 1,
+            "works": 2
+          },
+          "by_firmware": {
+            "0x43007401": {
+              "stored_ignored": 1,
+              "works": 1
+            },
+            "0x42006f9d": {
+              "works": 1
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-07T18:09:57.781Z",
+      "homes": 2,
+      "older": {
+        "counts": {
+          "stored_ignored": 1,
+          "works": 2
+        },
+        "homes": 2
+      }
+    },
+    "direct_binding": {
+      "counts": {
+        "stored_ignored": 1
+      },
+      "by_firmware": {
+        "0x43007401": {
+          "stored_ignored": 1
+        }
+      },
+      "by_clusters": {
+        "0x0006,0x0008": {
+          "counts": {
+            "stored_ignored": 1
+          },
+          "by_firmware": {
+            "0x43007401": {
+              "stored_ignored": 1
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-01T17:55:17.394Z",
+      "homes": 0,
+      "older": {
+        "counts": {
+          "stored_ignored": 1
+        },
+        "homes": 0
+      }
+    },
+    "binding": {
+      "group": {
+        "accepted": 3,
+        "refused": 0,
+        "works": {
+          "yes": 2,
+          "some": 0,
+          "no": 1,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 3,
+        "homes": 2,
+        "by_firmware": {
+          "0x43007401": {
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "homes": 1
+          },
+          "0x42006f9d": {
+            "accepted": 1,
+            "refused": 0,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "homes": 1
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {},
+        "by_quirk": {},
+        "partners": {},
+        "last_reported": "2026-12-07T18:09:57.781Z"
       },
       "direct": {
         "accepted": 1,
@@ -6571,7 +6800,7 @@
           }
         },
         "partners": {
-          "philips/rwl021": {
+          "philips/rwl020": {
             "manufacturer": "Philips",
             "model": "RWL020",
             "reports": 1,
