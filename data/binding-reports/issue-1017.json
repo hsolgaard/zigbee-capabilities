@@ -1,0 +1,61 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "513266d0582cac8a",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "Nabu Casa",
+      "model": "Home Assistant Connect ZBT-2",
+      "firmware": "7.5.1.0 build 0 (20260224005837)"
+    },
+    "card_version": "1.19.0",
+    "integration_version": "1.19.0"
+  },
+  "card_version": "1.19.0",
+  "bindings": [
+    {
+      "report_id": "ef3f51cadf41ba0a",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "RODRET wireless dimmer",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000057"
+        },
+        "quirk": {
+          "name": "twobtnremote",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "SILVERGLANS IP44 LED driver",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00010021"
+        },
+        "quirk": null,
+        "settings": [],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    }
+  ],
+  "provenance": {
+    "source_issue": 1017,
+    "submitted_at": "2026-12-15T08:48:23Z"
+  }
+}
