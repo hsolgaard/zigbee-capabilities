@@ -84,14 +84,6 @@
                   "name": "0xffde"
                 },
                 {
-                  "id": 65533,
-                  "name": "cluster_revision"
-                },
-                {
-                  "id": 65534,
-                  "name": "reporting_status"
-                },
-                {
                   "id": 65504,
                   "name": "0xffe0"
                 },
@@ -106,6 +98,14 @@
                 {
                   "id": 65507,
                   "name": "0xffe3"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                },
+                {
+                  "id": 65534,
+                  "name": "reporting_status"
                 }
               ]
             },
@@ -158,7 +158,16 @@
               "commands_received": [],
               "commands_received_confirmed": false,
               "commands_generated": [],
-              "attributes_confirmed": []
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "name_support"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                }
+              ]
             },
             "0x0005": {
               "name": "Scenes",
@@ -257,9 +266,12 @@
         }
       ],
       "provenance": {
-        "submitted_at": "2026-12-15T20:43:50.981Z",
+        "submitted_at": "2026-12-15T20:40:08.655Z",
         "card_version": "1.20.0b1",
-        "source_issue": 1063
+        "source_issue": 1046,
+        "repeat_issues": [
+          1063
+        ]
       },
       "installation_id": "cf40df39be87e2e5",
       "environment": {
@@ -300,8 +312,8 @@
       "scan_count": 1,
       "installations": 1,
       "schema": 2,
-      "last_seen": "2026-12-15T20:43:50.981Z",
-      "first_seen": "2026-12-15T20:43:50.981Z",
+      "last_seen": "2026-12-15T20:40:08.655Z",
+      "first_seen": "2026-12-15T20:40:08.655Z",
       "manufacturer": "_TZE28C1000000_goecjd1t",
       "model": "TS0601",
       "in_clusters": [
@@ -369,14 +381,6 @@
               "name": "0xffde"
             },
             {
-              "id": 65533,
-              "name": "cluster_revision"
-            },
-            {
-              "id": 65534,
-              "name": "reporting_status"
-            },
-            {
               "id": 65504,
               "name": "0xffe0"
             },
@@ -391,6 +395,14 @@
             {
               "id": 65507,
               "name": "0xffe3"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            },
+            {
+              "id": 65534,
+              "name": "reporting_status"
             }
           ]
         },
@@ -439,7 +451,16 @@
           "name": "Groups",
           "commands_received": [],
           "commands_received_scan_count": 0,
-          "attributes_confirmed": []
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "name_support"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            }
+          ]
         },
         "0x0005": {
           "name": "Scenes",
@@ -526,8 +547,8 @@
       "scan_count": 1,
       "installations": 1,
       "schema": 2,
-      "last_seen": "2026-12-15T20:43:50.981Z",
-      "first_seen": "2026-12-15T20:43:50.981Z",
+      "last_seen": "2026-12-15T20:40:08.655Z",
+      "first_seen": "2026-12-15T20:40:08.655Z",
       "manufacturer": "_TZE28C1000000_goecjd1t",
       "model": "TS0601",
       "in_clusters": [],
