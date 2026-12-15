@@ -107529,6 +107529,58 @@
   },
   {
     "manufacturer_slug": "signify-netherlands-b-v",
+    "model_slug": "lca006",
+    "references": null,
+    "endpoint": 11,
+    "firmware": "0x01002502",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T08:46:05.902Z",
+    "first_seen": "2026-12-15T08:46:05.902Z",
+    "manufacturer": "Signify Netherlands B.V.",
+    "model": "LCA006",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x1000",
+      "0xfc03",
+      "0x0300",
+      "0xfc01",
+      "0xfc04"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "signify-netherlands-b-v",
+    "model_slug": "lca006",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "0x01002502",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T08:46:05.902Z",
+    "first_seen": "2026-12-15T08:46:05.902Z",
+    "manufacturer": "Signify Netherlands B.V.",
+    "model": "LCA006",
+    "in_clusters": [],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "signify-netherlands-b-v",
     "model_slug": "lca014",
     "references": {
       "blakadder": null,
