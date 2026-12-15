@@ -454,6 +454,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "dresden elektronik|FLS-CT": {
+      "searched_at": "2026-12-15",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "eWeLink|CK-BL702-AL-01(7009_Z102LG03-1)": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -1969,5 +1974,5 @@
     "https://expo.tuya.com/product/943029": null,
     "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
   },
-  "generated_at": "2026-12-15T13:19:45.224Z"
+  "generated_at": "2026-12-15T13:22:49.253Z"
 }

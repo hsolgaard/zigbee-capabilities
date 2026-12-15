@@ -86,5 +86,10 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "dresden elektronik",
+    "checked_model": "FLS-CT"
   }
 }
