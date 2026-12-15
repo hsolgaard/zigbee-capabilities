@@ -1295,6 +1295,17 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "SONOFF|MINI-ZB1GP": {
+      "searched_at": "2026-12-15",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-mini-pm-zigbee-power-meter-mini-zb1gp",
+        "title": "SONOFF MINI PM Zigbee Power Meter (Non-Switch) - MINI-ZB1GP",
+        "shop": true,
+        "evidence": "page mentions \"minizb1gp\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "SONOFF|MINI-ZB2GS": {
       "searched_at": "2026-10-25",
       "manufacturer_candidate": {
@@ -1994,5 +2005,5 @@
     "https://expo.tuya.com/product/943029": null,
     "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
   },
-  "generated_at": "2026-12-15T22:23:44.077Z"
+  "generated_at": "2026-12-15T23:11:06.068Z"
 }
