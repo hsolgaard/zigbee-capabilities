@@ -1,8 +1,8 @@
 // One testing opportunity (UAT 26): the question, what's known, who can
 // help, what to test, how to share a result, progress from qualifying
 // evidence, what happens next, and text to post in an existing community.
-import { fetchOpportunities, progressHtml, statusChip, promiseChip, contributeHtml, shareText, ORIGIN_TEXT, EVIDENCE_ORIGIN, REPO_URL } from "./opportunities-data.js?v=2026.12.14";
-import { escapeHtml as esc, deviceUrl } from "./evidence.js?v=2026.12.14";
+import { fetchOpportunities, progressHtml, statusChip, promiseChip, contributeHtml, shareText, ORIGIN_TEXT, EVIDENCE_ORIGIN, REPO_URL } from "./opportunities-data.js?v=2026.12.15";
+import { escapeHtml as esc, deviceUrl } from "./evidence.js?v=2026.12.15";
 
 const $ = (id) => document.getElementById(id);
 const devLink = (d) => (d && d.manufacturer && d.model ? `<a href="${esc(deviceUrl(d.manufacturer, d.model))}">${esc(d.model)}</a>` : d ? esc(d.model || d.key || "") : "");
@@ -43,6 +43,7 @@ function render(o, doc, done) {
         st
           ? `<div class="statement st-${esc(st.status)}">
               <p><span class="muted">What ${esc(st.maker)} said:</span> ${esc(st.said)} <a href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.where)} ↗</a></p>
+              ${st.by ? `<p class="small muted">${st.verified === false ? `<span class="chip chip-part">Not verified</span> ` : ""}${esc(st.by)}</p>` : ""}
               ${(st.updates || []).length ? `<p><span class="muted">Latest, ${esc(st.updates[st.updates.length - 1].date)}:</span> ${esc(st.updates[st.updates.length - 1].text)}</p>` : ""}
               <ul class="promise-list">${(st.promises || []).map((p) => `<li>${esc(p.label)} ${promiseChip(p)}${p.id === o.promise ? ` <span class="muted small">(this request)</span>` : ""}</li>`).join("")}</ul>
               <p class="small muted">Each change is checked on its own: a switching test doesn't confirm Toggle or dimming.</p>

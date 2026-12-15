@@ -2,9 +2,9 @@
 // every way they were bound, the result, firmware, and how owners had them
 // set up (quirk and settings at both ends), from data/pairs.json.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.14";
-import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=2026.12.14";
-import { deviceUrl } from "./evidence.js?v=2026.12.14";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.15";
+import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=2026.12.15";
+import { deviceUrl } from "./evidence.js?v=2026.12.15";
 import {
   pairKind,
   KIND_TEXT,
@@ -18,10 +18,10 @@ import {
   humanValue,
   firmwareReader,
   firmwareRows,
-} from "./works-together-data.js?v=2026.12.14";
-import { formatName } from "./firmware-updates.js?v=2026.12.14";
-import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2026.12.14";
-import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=2026.12.14";
+} from "./works-together-data.js?v=2026.12.15";
+import { formatName } from "./firmware-updates.js?v=2026.12.15";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2026.12.15";
+import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=2026.12.15";
 
 let READ_FW = null;
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;

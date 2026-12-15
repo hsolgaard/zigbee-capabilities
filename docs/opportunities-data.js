@@ -3,8 +3,8 @@
 // works nothing out here: status, progress and outcomes come from the file,
 // so every page shows the same answer.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.14";
-import { escapeHtml as esc } from "./issues-data.js?v=2026.12.14";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.15";
+import { escapeHtml as esc } from "./issues-data.js?v=2026.12.15";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/`;
 export const REPO_URL = `https://github.com/${CAPABILITY_DB_REPO}`;
