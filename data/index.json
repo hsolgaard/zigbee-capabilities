@@ -26864,7 +26864,11 @@
   {
     "manufacturer_slug": "dresden-elektronik",
     "model_slug": "fls-ct",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "dresden elektronik",
+      "checked_model": "FLS-CT"
+    },
     "endpoint": 10,
     "firmware": "0x201000eb",
     "scan_count": 1,
