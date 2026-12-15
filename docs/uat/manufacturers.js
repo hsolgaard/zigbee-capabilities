@@ -1,17 +1,17 @@
 // For manufacturers: one manufacturer's models, the evidence for each, the
 // problems people found and what works. Worked out from the data files;
 // nothing is curated by hand.
-import { fetchCapabilityIndex } from "./capexplorer.js?v=uat27";
-import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=uat27";
-import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=uat27";
-import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat27";
-import { makeCtx } from "./capabilities.js?v=uat27";
-import { buildFindings, isFinding } from "./findings.js?v=uat27";
-import { makerPairs, recentActivity, makerDiscussions, makerTestCount, KIND_TEXT } from "./maker-extras.js?v=uat27";
-import { fetchOpportunities, oppCardHtml, promiseChip, brandOf, brandSlug, feedUrl, TUYA_LABEL, REPO_URL } from "./opportunities-data.js?v=uat27";
-import { KIND_CHIP, pairUrl } from "./works-together-data.js?v=uat27";
-import { fetchDiscussions, threadHtml, cycleText } from "./discussions-data.js?v=uat27";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat27";
+import { fetchCapabilityIndex } from "./capexplorer.js?v=uat28";
+import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=uat28";
+import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=uat28";
+import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat28";
+import { makeCtx } from "./capabilities.js?v=uat28";
+import { buildFindings, isFinding } from "./findings.js?v=uat28";
+import { makerPairs, recentActivity, makerDiscussions, makerTestCount, KIND_TEXT } from "./maker-extras.js?v=uat28";
+import { fetchOpportunities, oppCardHtml, promiseChip, brandOf, brandSlug, feedUrl, TUYA_LABEL, REPO_URL } from "./opportunities-data.js?v=uat28";
+import { KIND_CHIP, pairUrl } from "./works-together-data.js?v=uat28";
+import { fetchDiscussions, threadHtml, cycleText } from "./discussions-data.js?v=uat28";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat28";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;

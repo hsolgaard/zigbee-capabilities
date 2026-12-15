@@ -1,7 +1,7 @@
 // "Works together" (docs/works-together.html): pure helpers over
 // data/pairs.json, kept apart from the page so they can be tested.
 
-import { layerKind, PROVEN_HOMES } from "./issues-data.js?v=uat27";
+import { layerKind, PROVEN_HOMES } from "./issues-data.js?v=uat28";
 
 /** Rows: what does the controlling. Columns: what gets controlled. */
 export const FROM_TYPES = [
@@ -52,19 +52,36 @@ export function filterPairs(pairs, f = {}, typeOf = () => "other") {
   });
 }
 
-/** Counts per grid square: { "from|to": { pairs, proven, kind } }. */
+/**
+ * Counts per grid square, by unique pair of models (UAT 28), the same way the
+ * list below it counts: a pair bound both directly and through a group is
+ * one pair. { "from|to": { pairs, works, proven, direct, group, kind } }:
+ * works and proven count pairs where either way does; direct and group
+ * count pairs that work that way.
+ */
 export function gridCounts(pairs, typeOf) {
   const out = {};
-  for (const p of pairs) {
-    const k = `${typeOf(p.source.key, "from")}|${typeOf(p.target.key, "to")}`;
-    const c = (out[k] = out[k] || { pairs: 0, proven: 0, works: 0, kind: "none" });
+  for (const g of groupPairs(pairs)) {
+    const k = `${typeOf(g.source.key, "from")}|${typeOf(g.target.key, "to")}`;
+    const c = (out[k] = out[k] || { pairs: 0, proven: 0, works: 0, direct: 0, group: 0, kind: "none" });
     c.pairs += 1;
-    const kind = pairKind(p);
-    if (kind === "good") c.works += 1;
-    if (isProven(p)) c.proven += 1;
-    if (KIND_RANK[kind] < KIND_RANK[c.kind]) c.kind = kind;
+    const good = g.modes.filter((m) => pairKind(m) === "good");
+    if (good.length) c.works += 1;
+    if (g.modes.some((m) => isProven(m))) c.proven += 1;
+    if (good.some((m) => m.mode === "direct")) c.direct += 1;
+    if (good.some((m) => m.mode === "group")) c.group += 1;
+    if (KIND_RANK[g.kind] < KIND_RANK[c.kind]) c.kind = g.kind;
   }
   return out;
+}
+
+/** "Works directly and through a group" for a pair of models, from the ways that work. */
+export function waysText(g) {
+  const ways = new Set(g.modes.filter((m) => pairKind(m) === "good").map((m) => m.mode));
+  if (ways.has("direct") && ways.has("group")) return "Works directly and through a group";
+  if (ways.has("direct")) return "Works directly";
+  if (ways.has("group")) return "Works through a group";
+  return "";
 }
 
 /**

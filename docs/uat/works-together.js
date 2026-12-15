@@ -2,13 +2,13 @@
 // have bound and shared, by job (the type grid), by the devices proven with
 // the most partners, or as a filtered list. Data: data/pairs.json, built by
 // the index rebuild from binding reports.
-import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat27";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat27";
-import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat27";
-import { deviceUrl } from "./evidence.js?v=uat27";
-import { formatName } from "./firmware-updates.js?v=uat27";
-import { fetchAnswersDoc } from "./device-answers.js?v=uat27";
-import { deviceType, typeGroup } from "./capabilities.js?v=uat27";
+import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat28";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat28";
+import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat28";
+import { deviceUrl } from "./evidence.js?v=uat28";
+import { formatName } from "./firmware-updates.js?v=uat28";
+import { fetchAnswersDoc } from "./device-answers.js?v=uat28";
+import { deviceType, typeGroup } from "./capabilities.js?v=uat28";
 import {
   FROM_TYPES,
   TO_TYPES,
@@ -24,6 +24,7 @@ import {
   deviceName,
   filterPairs,
   gridCounts,
+  waysText,
   friendliest,
   makerGrid,
   clusterText,
@@ -32,7 +33,7 @@ import {
   matchingDevices,
   setupSummary,
   pairUrl,
-} from "./works-together-data.js?v=uat27";
+} from "./works-together-data.js?v=uat28";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const PAGE = 30;
@@ -96,12 +97,13 @@ function renderGrid() {
     const sel = state.from === f && state.to === t ? " selected" : "";
     const title = `${label(rows, f)} controlling ${label(cols, t).toLowerCase()}`;
     if (!c) return `<td><button type="button" class="wt-cell wt-empty${sel}" data-from="${f}" data-to="${t}" title="${esc(title)}">&ndash;</button></td>`;
-    const proven = c.proven
-      ? `<span class="wt-proven">${c.proven} proven</span>`
-      : c.works
-      ? `<span class="wt-proven">${c.works} work${c.works === 1 ? "s" : ""} in 1 home</span>`
+    // Working pairs: proven ones (2+ homes) and the rest, shown in 1 home.
+    const oneHome = c.works - c.proven;
+    const proven = c.works
+      ? `<span class="wt-proven">${[c.proven ? `${c.proven} proven` : "", oneHome ? `${oneHome} work${oneHome === 1 ? "s" : ""} in 1 home` : ""].filter(Boolean).join(" · ")}</span>`
       : `<span class="wt-proven muted">${esc(KIND_TEXT[c.kind].toLowerCase())}</span>`;
-    return `<td><button type="button" class="wt-cell wt-${c.kind}${sel}" data-from="${f}" data-to="${t}" title="${esc(title)}"><strong>${plural(c.pairs, "pair")}</strong>${proven}</button></td>`;
+    const ways = c.works ? `<span class="wt-ways muted small">${[c.direct ? `${c.direct} direct` : "", c.group ? `${c.group} through a group` : ""].filter(Boolean).join(" · ")}</span>` : "";
+    return `<td><button type="button" class="wt-cell wt-${c.kind}${sel}" data-from="${f}" data-to="${t}" title="${esc(title)}"><strong>${plural(c.pairs, "pair")}</strong>${proven}${ways}</button></td>`;
   };
   document.getElementById("wt-grid").innerHTML = `
     <table class="wt-grid">
@@ -175,7 +177,7 @@ function pairHtml(g, focus = null) {
   const depends = g.modes.length > 1 && kinds.size > 1 ? `<span class="muted small">depends on how they're bound</span>` : "";
   const self = g.source.key === g.target.key;
   return `<div class="device-card wt-pair">
-    <div class="wt-pair-head"><span class="chip-ev ${KIND_CHIP[g.kind]}">${esc(kindText(g.kind, Math.max(...g.modes.filter((m) => pairKind(m) === "good").map((m) => m.homes || 1), 0), KIND_TEXT))}</span> ${depends}</div>
+    <div class="wt-pair-head"><span class="chip-ev ${KIND_CHIP[g.kind]}">${esc(kindText(g.kind, Math.max(...g.modes.filter((m) => pairKind(m) === "good").map((m) => m.homes || 1), 0), KIND_TEXT))}</span> ${waysText(g) ? `<span class="wt-ways small">${esc(waysText(g))}</span>` : ""} ${depends}</div>
     <div class="wt-pair-devices">
       <span><a href="${esc(deviceUrl(g.source.manufacturer, g.source.model))}">${esc(deviceName(g.source))}</a> ${ww(g.source)}</span>
       <span class="wt-arrow" aria-label="controls">&rarr;</span>
@@ -394,9 +396,11 @@ async function main() {
   );
   document.getElementById("wt-maker").insertAdjacentHTML("beforeend", makers.map((m) => `<option>${esc(m)}</option>`).join(""));
   const models = new Set(PAIRS.flatMap((p) => [p.source.key, p.target.key]));
-  const works = PAIRS.filter((p) => pairKind(p) === "good").length;
-  const proven = PAIRS.filter(isProven).length;
-  document.getElementById("stats").textContent = `${plural(PAIRS.length, "pair")} of devices bound together, across ${plural(models.size, "model")}: ${works} work${
+  // Unique pairs of models, as in the grid and the list (UAT 28).
+  const groupsAll = groupPairs(PAIRS);
+  const works = groupsAll.filter((g) => g.modes.some((m) => pairKind(m) === "good")).length;
+  const proven = groupsAll.filter((g) => g.modes.some((m) => isProven(m))).length;
+  document.getElementById("stats").textContent = `${plural(groupsAll.length, "pair")} of devices bound together, across ${plural(models.size, "model")}: ${works} work${
     works === 1 ? "s" : ""
   }, ${proven} of them proven in ${PROVEN_HOMES} or more homes.`;
   renderFriendly();
