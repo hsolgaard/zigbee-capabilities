@@ -87,6 +87,8 @@ test("the statements file is valid: every promise says what confirms it, with a 
     assert.match(s.url, /^https:\/\//);
     for (const p of s.promises) {
       assert.ok(p.id && p.label && p.verify, `${s.id}/${p.id}`);
+      // null: a change with no automatic check ("Something else" in the form).
+      if (p.confirmed_by === null) continue;
       const c = p.confirmed_by || {};
       assert.ok(c.answer || c.binding || c.cluster_observed, `${s.id}/${p.id} needs confirmed_by`);
     }

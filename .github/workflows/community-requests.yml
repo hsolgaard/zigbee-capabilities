@@ -1,0 +1,135 @@
+# Community testing requests and manufacturer statements, with no
+# maintainer step (UAT 27). A "Request community testing" issue is listed as
+# soon as it passes the checks; a "Manufacturer participation" issue that
+# ticks changes becomes an unverified, attributed statement. Editing the
+# issue updates it; closing a request takes it down; the take-down label
+# removes whatever the issue added. See .github/scripts/community-requests.cjs.
+name: Community requests
+
+on:
+  issues:
+    types: [opened, edited, reopened, closed, labeled]
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: community-requests
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    if: >-
+      contains(github.event.issue.labels.*.name, 'test-request') ||
+      contains(github.event.issue.labels.*.name, 'manufacturer')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Apply the issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require("fs");
+            const { execSync } = require("child_process");
+            const lib = require("./.github/scripts/community-requests.cjs");
+            const issue = context.payload.issue;
+            const labels = (issue.labels || []).map((l) => l.name || l);
+            const takenDown = labels.includes("take-down");
+            const closed = issue.state === "closed";
+            const read = (p, d) => { try { return JSON.parse(fs.readFileSync(p, "utf8")); } catch (e) { return d; } };
+            const index = read("data/index.json", []);
+            const pairs = (read("data/pairs.json", {}) || {}).pairs || [];
+            const brands = (read("data/device-names.json", {}) || {}).brands || {};
+            const keyOf = (e) => `${e.manufacturer_slug}/${e.model_slug}`;
+            const knownKeys = new Set([...index.map(keyOf), ...pairs.flatMap((p) => [p.source.key, p.target.key])]);
+            const firmwareOf = (k) => [...new Set(index.filter((e) => keyOf(e) === k && e.firmware).map((e) => e.firmware))];
+            const brandOf = (k) => brands[k] || null;
+            const reqDoc = read("data/test-requests.json", { requests: [] });
+            const stDoc = read("data/maker-statements.json", { statements: [] });
+            const id = `issue-${issue.number}`;
+            let message = null;
+            let state = null;
+
+            if (labels.includes("test-request")) {
+              const was = (reqDoc.requests || []).some((r) => r.id === id);
+              if (takenDown || closed) {
+                reqDoc.requests = lib.remove(reqDoc.requests, id);
+                state = "removed";
+                if (was) message = takenDown ? "This request has been taken down and is no longer listed." : "The issue is closed, so the request is no longer listed. Reopen it to list it again.";
+              } else {
+                const r = lib.checkRequest(issue, { knownKeys, listed: reqDoc.requests || [] });
+                if (r.ok) {
+                  reqDoc.requests = lib.upsert(reqDoc.requests, r.request);
+                  state = "listed";
+                  message = `Thanks, this request is listed: https://zigbee.solgaard.uk/opportunity.html?id=request-${id}\n\nIt can take a few minutes to appear. Owners' results that match the devices are linked to it automatically, and progress is shown there. Edit this issue to change the request, or close it to take it down. Please keep the conversation here.${r.unknown.length ? `\n\nNot in the database yet, so left out: ${r.unknown.map((k) => `\`${k}\``).join(", ")}.` : ""}`;
+                } else {
+                  reqDoc.requests = lib.remove(reqDoc.requests, id);
+                  state = `errors:${r.errors.join("|")}`;
+                  message = `This request can't be listed yet:\n${r.errors.map((e) => `- ${e}`).join("\n")}\n\nEdit the issue to fix it and it's checked again.`;
+                }
+              }
+              fs.writeFileSync("data/test-requests.json", JSON.stringify(reqDoc, null, 1) + "\n");
+            }
+
+            if (labels.includes("manufacturer")) {
+              const was = (stDoc.statements || []).some((s) => s.id === id);
+              if (takenDown) {
+                stDoc.statements = lib.remove(stDoc.statements, id);
+                state = "removed";
+                if (was) message = "This statement has been taken down and is no longer shown.";
+              } else if (!closed) {
+                const s = lib.statementFromIssue(issue, { knownKeys, firmwareOf, brandOf });
+                if (s.skip) {
+                  stDoc.statements = lib.remove(stDoc.statements, id);
+                  state = was ? "removed" : null;
+                  if (was) message = "No changes are ticked any more, so this is no longer shown as a statement.";
+                } else if (s.ok) {
+                  // Keep the firmware it was made on from the first time, so editing doesn't move the line.
+                  const prev = (stDoc.statements || []).find((x) => x.id === id);
+                  if (prev) s.statement.firmware_then = prev.firmware_then;
+                  stDoc.statements = lib.upsert(stDoc.statements, s.statement);
+                  state = "listed";
+                  message = `Thanks, this is shown on the manufacturer and device pages: https://zigbee.solgaard.uk/manufacturers.html?m=${encodeURIComponent(s.statement.brand)}#improving\n\nIt's attributed to @${s.statement.author} for ${s.statement.maker}, marked as not verified. Each change is checked separately by owners on firmware newer than what's in the database today${s.statement.firmware_target ? ` (from ${s.statement.firmware_target})` : ""}, and stays open until they confirm it. Edit this issue to update it.`;
+                } else {
+                  state = `errors:${s.errors.join("|")}`;
+                  message = `This can't be shown yet:\n${s.errors.map((e) => `- ${e}`).join("\n")}\n\nEdit the issue to fix it and it's checked again.`;
+                }
+              }
+              fs.writeFileSync("data/maker-statements.json", JSON.stringify(stDoc, null, 1) + "\n");
+            }
+
+            // Commit and push, retrying if main moved.
+            const sh = (c) => execSync(c, { stdio: "inherit" });
+            const changed = execSync("git status --porcelain data/test-requests.json data/maker-statements.json").toString().trim();
+            if (changed) {
+              sh('git config user.name "github-actions[bot]"');
+              sh('git config user.email "github-actions[bot]@users.noreply.github.com"');
+              sh("git add data/test-requests.json data/maker-statements.json");
+              sh(`git commit -m "Community requests: issue #${issue.number} (${state || "updated"})"`);
+              let pushed = false;
+              for (let i = 0; i < 5 && !pushed; i++) {
+                try { sh("git pull --rebase origin main && git push origin HEAD:main"); pushed = true; } catch (e) { await new Promise((r) => setTimeout(r, (i + 1) * 15000)); }
+              }
+              if (!pushed) { core.setFailed("Couldn't push"); return; }
+              // A push by this workflow's token doesn't start other workflows.
+              await github.rest.actions.createWorkflowDispatch({ ...context.repo, workflow_id: "opportunities.yml", ref: "main" });
+            }
+
+            // Comment only when the outcome changed, so edits don't repeat it.
+            if (message && state) {
+              const mark = `<!-- community-requests:${Buffer.from(state).toString("base64").slice(0, 60)} -->`;
+              const comments = await github.paginate(github.rest.issues.listComments, { ...context.repo, issue_number: issue.number, per_page: 100 });
+              const last = comments.filter((c) => /<!-- community-requests:/.test(c.body || "")).pop();
+              if (!last || !last.body.includes(mark)) {
+                await github.rest.issues.createComment({ ...context.repo, issue_number: issue.number, body: `${message}\n\n${mark}` });
+              }
+            }

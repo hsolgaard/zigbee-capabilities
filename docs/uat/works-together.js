@@ -2,13 +2,13 @@
 // have bound and shared, by job (the type grid), by the devices proven with
 // the most partners, or as a filtered list. Data: data/pairs.json, built by
 // the index rebuild from binding reports.
-import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat26";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat26";
-import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat26";
-import { deviceUrl } from "./evidence.js?v=uat26";
-import { formatName } from "./firmware-updates.js?v=uat26";
-import { fetchAnswersDoc } from "./device-answers.js?v=uat26";
-import { deviceType, typeGroup } from "./capabilities.js?v=uat26";
+import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat27";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat27";
+import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat27";
+import { deviceUrl } from "./evidence.js?v=uat27";
+import { formatName } from "./firmware-updates.js?v=uat27";
+import { fetchAnswersDoc } from "./device-answers.js?v=uat27";
+import { deviceType, typeGroup } from "./capabilities.js?v=uat27";
 import {
   FROM_TYPES,
   TO_TYPES,
@@ -32,7 +32,7 @@ import {
   matchingDevices,
   setupSummary,
   pairUrl,
-} from "./works-together-data.js?v=uat26";
+} from "./works-together-data.js?v=uat27";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const PAGE = 30;

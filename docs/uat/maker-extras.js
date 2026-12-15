@@ -5,7 +5,7 @@
 // curated by hand: maker statements come from data/maker-statements.json,
 // which only records what a maker said in public, with a link.
 
-import { groupPairs, KIND_TEXT } from "./works-together-data.js?v=uat26";
+import { groupPairs, KIND_TEXT } from "./works-together-data.js?v=uat27";
 
 const DAY = 24 * 3600 * 1000;
 const time = (s) => {

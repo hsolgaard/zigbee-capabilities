@@ -1,21 +1,21 @@
 name: Manufacturer participation
-description: For manufacturers. Provide technical information, respond to a finding, clarify intended behaviour or announce an improvement.
+description: For manufacturers. Announce an improvement, respond to a finding, clarify intended behaviour or provide technical information.
 title: "[Manufacturer] "
 labels: ["manufacturer"]
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for taking part. What you say here is shown on the site attributed to you, with a link to this issue. It sits alongside owners' evidence and never replaces it: a finding stays until owners confirm a change. If there's already an issue or discussion about this, please link it instead of repeating it. See [How this page works for manufacturers](https://zigbee.solgaard.uk/manufacturers.html#independence).
+        Thank you for taking part. If you tick a change below, it's shown on the device and manufacturer pages straight away, attributed to your GitHub account and the company you name, marked as not verified, with a link to this issue. Each change is then checked by owners on the new firmware: nothing is treated as fixed until they confirm it. If there's already an issue or discussion about this, link it. See [How this page works for manufacturers](https://zigbee.solgaard.uk/manufacturers.html#independence).
   - type: dropdown
     id: kind
     attributes:
       label: What would you like to do?
       options:
-        - Provide technical information
+        - Announce a product improvement
         - Respond to a finding
         - Clarify intended behaviour
-        - Announce a product improvement
+        - Provide technical information
         - Request independent verification
     validations:
       required: true
@@ -29,25 +29,49 @@ body:
     id: role
     attributes:
       label: Your role
-      description: So statements can be attributed. You may be asked to confirm it from a company address or account.
+      description: Shown with your statement.
     validations:
       required: true
   - type: input
     id: devices
     attributes:
       label: Devices
-      description: Models, or device keys (sonoff/snzb-01m).
+      description: Device keys, the part of a device page's address after /d/ (e.g. sonoff/snzb-01m). Several separated by commas.
     validations:
       required: true
+  - type: checkboxes
+    id: changes
+    attributes:
+      label: What will change?
+      description: Tick what a firmware update will change, if anything. Each is checked separately by owners. Leave all empty for a comment or question.
+      options:
+        - label: Single press sends Toggle
+        - label: Binding switches lights on and off
+        - label: Binding controls brightness (dimming)
+        - label: Binding controls colour or colour temperature
+        - label: Something else
+  - type: input
+    id: other
+    attributes:
+      label: "Something else: what?"
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware version that will have it
+      description: If known, e.g. 1.2.0.
+  - type: textarea
+    id: finding
+    attributes:
+      label: Which finding does this answer?
+      description: A link to the device page's problem, an issue or a discussion, or a short description.
   - type: textarea
     id: details
     attributes:
       label: Details
-      description: For an improvement, please include the firmware version that will carry it, if known.
     validations:
       required: true
   - type: input
     id: link
     attributes:
       label: Public link
-      description: An existing announcement, discussion or support page, if any.
+      description: An announcement, release note or support page, if any.

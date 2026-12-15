@@ -1,12 +1,12 @@
 name: Request community testing
-description: Ask owners to help answer a specific question about a device, as a manufacturer or a community member. Reviewed before it's listed.
+description: Ask owners to help answer a specific question about a device, as a manufacturer or a community member. Listed automatically.
 title: "[Test request] "
 labels: ["test-request"]
 body:
   - type: markdown
     attributes:
       value: |
-        A request is listed on [Help the Zigbee community](https://zigbee.solgaard.uk/help.html) once it's reviewed. Owners then test and share results the usual way, and progress is worked out from those results. Before asking, please check the device's page: the answer may already be there.
+        A request is listed on [Help the Zigbee community](https://zigbee.solgaard.uk/help.html) as soon as it's checked automatically (devices in the database, a question and a test), and a comment here gives you its link. Owners then test and share results the usual way, and progress is worked out from those results. Close this issue to take the request down. Before asking, please check the device's page: the answer may already be there.
   - type: dropdown
     id: who
     attributes:

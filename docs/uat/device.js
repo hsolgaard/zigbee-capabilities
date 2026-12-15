@@ -1,15 +1,15 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=uat26";
-import { fetchOpportunities, promiseChip, helpWantedHtml } from "./opportunities-data.js?v=uat26";
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat26";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat26";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat26";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat26";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat26";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat26";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=uat26";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=uat27";
+import { fetchOpportunities, promiseChip, helpWantedHtml } from "./opportunities-data.js?v=uat27";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=uat27";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=uat27";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=uat27";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=uat27";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=uat27";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=uat27";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=uat27";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -20,7 +20,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=uat26";
+} from "./evidence.js?v=uat27";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -514,6 +514,7 @@ async function init() {
           return `<li class="statement st-${esc(st.status)}">
             <p><span class="muted">Finding:</span> ${esc(st.finding)}</p>
             <p><span class="muted">What the maker said:</span> ${esc(st.said)} <a href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.where)} ↗</a></p>
+            ${st.by ? `<p class="small muted">${st.verified === false ? `<span class="chip chip-part">Not verified</span> ` : ""}${esc(st.by)}</p>` : ""}
             ${u ? `<p><span class="muted">Latest from the maker, ${esc(new Date(u.date).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }))}:</span> ${esc(u.text)}${u.url ? ` <a href="${esc(u.url)}" target="_blank" rel="noopener">Source ↗</a>` : ""}</p>` : ""}
             ${st.candidate_firmware.length ? `<p class="st-prompt"><strong>New firmware seen (${esc(st.candidate_firmware.join(", "))}).</strong> Owners on it can help check each change.</p>` : ""}
             <ul class="promise-list">${(st.promises || []).map((p) => `<li>${esc(p.label)} ${promiseChip(p)} <a class="small" href="opportunity.html?id=${encodeURIComponent(`verify-${st.id}-${p.id}`)}">How to check</a></li>`).join("")}</ul>

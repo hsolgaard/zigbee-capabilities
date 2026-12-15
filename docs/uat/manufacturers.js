@@ -1,17 +1,17 @@
 // For manufacturers: one manufacturer's models, the evidence for each, the
 // problems people found and what works. Worked out from the data files;
 // nothing is curated by hand.
-import { fetchCapabilityIndex } from "./capexplorer.js?v=uat26";
-import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=uat26";
-import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=uat26";
-import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat26";
-import { makeCtx } from "./capabilities.js?v=uat26";
-import { buildFindings, isFinding } from "./findings.js?v=uat26";
-import { makerPairs, recentActivity, makerDiscussions, makerTestCount, KIND_TEXT } from "./maker-extras.js?v=uat26";
-import { fetchOpportunities, oppCardHtml, promiseChip, brandOf, brandSlug, feedUrl, TUYA_LABEL, REPO_URL } from "./opportunities-data.js?v=uat26";
-import { KIND_CHIP, pairUrl } from "./works-together-data.js?v=uat26";
-import { fetchDiscussions, threadHtml, cycleText } from "./discussions-data.js?v=uat26";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat26";
+import { fetchCapabilityIndex } from "./capexplorer.js?v=uat27";
+import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=uat27";
+import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=uat27";
+import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat27";
+import { makeCtx } from "./capabilities.js?v=uat27";
+import { buildFindings, isFinding } from "./findings.js?v=uat27";
+import { makerPairs, recentActivity, makerDiscussions, makerTestCount, KIND_TEXT } from "./maker-extras.js?v=uat27";
+import { fetchOpportunities, oppCardHtml, promiseChip, brandOf, brandSlug, feedUrl, TUYA_LABEL, REPO_URL } from "./opportunities-data.js?v=uat27";
+import { KIND_CHIP, pairUrl } from "./works-together-data.js?v=uat27";
+import { fetchDiscussions, threadHtml, cycleText } from "./discussions-data.js?v=uat27";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat27";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -317,7 +317,7 @@ function getHelpHtml(m, label) {
       <li>If the answer isn't there, choose what kind of help you need:
         <ul class="journeys">${JOURNEYS.map(([t, d]) => `<li><strong>${esc(t)}.</strong> ${esc(d)}</li>`).join("")}</ul>
         <p><a class="btn" id="gh-request" href="${esc(REPO_URL)}/issues/new?template=test-request.yml&amp;maker=${encodeURIComponent(label)}" target="_blank" rel="noopener">Request community testing</a></p>
-        <p class="small">The request is reviewed, then listed on <a href="help.html">Help the Zigbee community</a> with its own page and progress. If there's already a GitHub issue or forum thread, link it: it stays the place to talk.</p></li>
+        <p class="small">It's checked automatically (the devices are in the database, there's a question and a test) and listed straight away on <a href="help.html">Help the Zigbee community</a>, with its own page and progress. If there's already a GitHub issue or forum thread, link it: it stays the place to talk.</p></li>
     </ol>
     <p class="small">Something else? <a href="${esc(REPO_URL)}/issues/new?template=manufacturer.yml&amp;maker=${encodeURIComponent(label)}" target="_blank" rel="noopener">Provide technical information, respond to a finding, clarify intended behaviour or announce an improvement</a>. No account here is needed, only a GitHub account.</p>
   </section>`;
@@ -389,7 +389,8 @@ function statementHtml(st) {
   return `<li class="statement st-${esc(st.status)}">
     <div>${devs}</div>
     <p><span class="muted">Finding:</span> ${esc(st.finding)}</p>
-    <p><span class="muted">What the maker said:</span> ${esc(st.said)} <a href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.where)} ↗</a></p>
+    <p><span class="muted">What the maker said:</span> ${esc(st.said)} <a href="${esc(st.url)}" target="_blank" rel="noopener">${esc(st.where)} ↗</a>${st.public_link ? ` · <a href="${esc(st.public_link)}" target="_blank" rel="noopener">Announcement ↗</a>` : ""}</p>
+    ${st.by ? `<p class="small muted">${st.verified === false ? `<span class="chip chip-part">Not verified</span> ` : ""}${esc(st.by)}</p>` : ""}
     ${u ? `<p><span class="muted">Latest from the maker, ${esc(new Date(u.date).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }))}:</span> ${esc(u.text)}${u.url ? ` <a href="${esc(u.url)}" target="_blank" rel="noopener">Source ↗</a>` : ""}</p>` : ""}
     ${fw}
     <ul class="promise-list">${(st.promises || [])
@@ -514,9 +515,9 @@ export function independenceHtml() {
     <ul>
       <li><strong>Free, and the same for everyone.</strong> There is nothing to buy, no paid listing and no ranking of makers.</li>
       <li><strong>Evidence can't be bought or removed.</strong> Everything here is worked out from what owners share. A maker can't pay for, edit, classify or take down a result, and results that didn't work stay visible.</li>
-      <li><strong>Makers can take part.</strong> Ask for community testing, provide technical information, respond to a finding or announce an improvement, using a GitHub issue. No account here is needed.</li>
-      <li><strong>Lab tests are labelled.</strong> A maker's own tests are welcome and shown as manufacturer tested. They never count as independent homes.</li>
-      <li><strong>Statements are attributed and linked.</strong> What a maker says in public is shown with a link to where they said it. Who represents a maker is confirmed before a statement is attributed.</li>
+      <li><strong>Makers can take part.</strong> Ask for community testing, respond to a finding or announce an improvement, using a GitHub issue. It's shown straight away, with no account here and no approval step.</li>
+      <li><strong>Lab tests can be labelled.</strong> A maker's own tests are welcome. Where they're known to come from the maker's lab, they're shown as manufacturer tested and never count as independent homes.</li>
+      <li><strong>Statements are attributed and linked.</strong> What a maker says is shown with a link to where they said it and the GitHub account that posted it. Statements posted through the form are marked "not verified": nobody checks who works where, so the evidence, not the claim, is what counts.</li>
       <li><strong>Acknowledging isn't fixing.</strong> Each promised change is checked on its own, on newer firmware, and stays open until owners confirm it.</li>
       <li><strong>No access to owners.</strong> Makers never see who owns what. ZHA Bindings Manager matches testing requests against an owner's devices on their own system, and taking part is always optional.</li>
       <li><strong>Not certification.</strong> Proven means it worked in 2 or more homes, not that it's guaranteed to work in every one.</li>

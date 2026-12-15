@@ -18,11 +18,11 @@ import {
   FIND_GOAL_OPTIONS,
   FIND_GOAL_REDIRECTS,
   powerSourceEvidence,
-} from "./capexplorer.js?v=uat26";
-import { fetchBehaviour, fetchKnownIssues, bindingBadgesHtml, deviceKeyOf, escapeHtml as esc } from "./issues-data.js?v=uat26";
-import { evidenceCounts, deviceUrl, countsLinksHtml, problemsHtml, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat26";
-import { fetchAnswersDoc } from "./device-answers.js?v=uat26";
-import { deviceType, typeGroup, TYPE_FILTERS } from "./capabilities.js?v=uat26";
+} from "./capexplorer.js?v=uat27";
+import { fetchBehaviour, fetchKnownIssues, bindingBadgesHtml, deviceKeyOf, escapeHtml as esc } from "./issues-data.js?v=uat27";
+import { evidenceCounts, deviceUrl, countsLinksHtml, problemsHtml, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat27";
+import { fetchAnswersDoc } from "./device-answers.js?v=uat27";
+import { deviceType, typeGroup, TYPE_FILTERS } from "./capabilities.js?v=uat27";
 let ANSWERS = {};
 
 // Binding tests and known issues, shown on each match (loaded after the
