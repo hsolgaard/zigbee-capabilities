@@ -26862,6 +26862,36 @@
     "homes": 1
   },
   {
+    "manufacturer_slug": "dresden-elektronik",
+    "model_slug": "fls-ct",
+    "references": null,
+    "endpoint": 10,
+    "firmware": "0x201000eb",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T08:46:05.904Z",
+    "first_seen": "2026-12-15T08:46:05.904Z",
+    "manufacturer": "dresden elektronik",
+    "model": "FLS-CT",
+    "in_clusters": [
+      "0x0000",
+      "0x1000",
+      "0x0004",
+      "0x0003",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x0300",
+      "0xfcce"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "ewelink",
     "model_slug": "ck-bl702-al-01-7009-z102lg03-1",
     "references": {
