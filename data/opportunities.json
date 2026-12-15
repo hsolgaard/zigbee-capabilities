@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-14T23:47:19.227Z",
+ "generated_at": "2026-12-15T00:06:16.006Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -115,6 +115,52 @@
   }
  ],
  "opportunities": [
+  {
+   "id": "request-issue-1010",
+   "category": "request",
+   "priority": 85,
+   "devices": [
+    "sonoff/mini-zb2gs-l"
+   ],
+   "source": null,
+   "target": null,
+   "origin": "community_request",
+   "question": "test to be deleted",
+   "why": "test to be deleted",
+   "known": "",
+   "test": "test to be deleted",
+   "needs": {
+    "devices": [
+     "sonoff/mini-zb2gs-l"
+    ],
+    "firmware": null,
+    "targets": null
+   },
+   "evidence": null,
+   "objective": {
+    "homes": 2,
+    "kind": "verify"
+   },
+   "status": "requested",
+   "requested_by": "@hsolgaard",
+   "links": {
+    "issue": "https://github.com/hsolgaard/zigbee-capabilities/issues/1010",
+    "discussion": null
+   },
+   "category_text": "Manufacturer request for assistance",
+   "status_text": "Assistance requested",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 2,
+    "reports": 0,
+    "positive": 0,
+    "negative": 0
+   },
+   "first_seen": "2026-12-15T00:06:16.006Z"
+  },
   {
    "id": "pair-direct-sonoff-snzb-01m--gledopto-gl-c-008p",
    "source": {
