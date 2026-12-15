@@ -25010,6 +25010,82 @@
   },
   {
     "manufacturer_slug": "awox",
+    "model_slug": "eglo-zm-rgb-tw",
+    "references": null,
+    "endpoint": 1,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T08:46:05.906Z",
+    "first_seen": "2026-12-15T08:46:05.906Z",
+    "manufacturer": "AwoX",
+    "model": "EGLO_ZM_RGB_TW",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x0300",
+      "0x1000",
+      "0xfc57",
+      "0x000a"
+    ],
+    "out_clusters": [
+      "0x0006"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "awox",
+    "model_slug": "eglo-zm-rgb-tw",
+    "references": null,
+    "endpoint": 3,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T08:46:05.906Z",
+    "first_seen": "2026-12-15T08:46:05.906Z",
+    "manufacturer": "AwoX",
+    "model": "EGLO_ZM_RGB_TW",
+    "in_clusters": [
+      "0xff50",
+      "0xff51",
+      "0x0004"
+    ],
+    "out_clusters": [
+      "0xff50",
+      "0xff51"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "awox",
+    "model_slug": "eglo-zm-rgb-tw",
+    "references": null,
+    "endpoint": 242,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T08:46:05.906Z",
+    "first_seen": "2026-12-15T08:46:05.906Z",
+    "manufacturer": "AwoX",
+    "model": "EGLO_ZM_RGB_TW",
+    "in_clusters": [],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "awox",
     "model_slug": "tlsr82xx",
     "references": {
       "blakadder": null,
