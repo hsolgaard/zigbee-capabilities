@@ -1,4 +1,34 @@
 {
  "about": "Requests for community testing, each reviewed in a public GitHub issue (template: Request community testing). Added by the test-requests workflow when the maintainer labels the issue approved-test-request. A request is never evidence; it only asks for it.",
- "requests": []
+ "requests": [
+  {
+   "id": "issue-1010",
+   "issue": 1010,
+   "author": "hsolgaard",
+   "origin": "community_request",
+   "requested_by": "@hsolgaard",
+   "journey": "Investigate unexpected behaviour",
+   "devices": [
+    "sonoff/mini-zb2gs-l"
+   ],
+   "question": "test to be deleted",
+   "why": "test to be deleted",
+   "known": "",
+   "test": "test to be deleted",
+   "needs": {
+    "devices": [
+     "sonoff/mini-zb2gs-l"
+    ],
+    "firmware": null,
+    "targets": null
+   },
+   "objective": {
+    "homes": 2,
+    "kind": "verify"
+   },
+   "issue_url": "https://github.com/hsolgaard/zigbee-capabilities/issues/1010",
+   "discussion_url": null,
+   "added_at": "2026-12-14T23:05:53Z"
+  }
+ ]
 }
