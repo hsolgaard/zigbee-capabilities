@@ -129,16 +129,12 @@
                   "name": "power_source"
                 },
                 {
+                  "id": 65487,
+                  "name": "0xffcf"
+                },
+                {
                   "id": 65502,
                   "name": "0xffde"
-                },
-                {
-                  "id": 65533,
-                  "name": "cluster_revision"
-                },
-                {
-                  "id": 65534,
-                  "name": "reporting_status"
                 },
                 {
                   "id": 65506,
@@ -149,8 +145,12 @@
                   "name": "0xffe3"
                 },
                 {
-                  "id": 65487,
-                  "name": "0xffcf"
+                  "id": 65533,
+                  "name": "cluster_revision"
+                },
+                {
+                  "id": 65534,
+                  "name": "reporting_status"
                 }
               ]
             },
@@ -183,9 +183,12 @@
         }
       ],
       "provenance": {
-        "submitted_at": "2026-12-15T20:43:37.733Z",
+        "submitted_at": "2026-12-15T20:38:57.891Z",
         "card_version": "1.20.0b1",
-        "source_issue": 1061
+        "source_issue": 1041,
+        "repeat_issues": [
+          1061
+        ]
       },
       "installation_id": "cf40df39be87e2e5",
       "environment": {
@@ -226,8 +229,8 @@
       "scan_count": 1,
       "installations": 1,
       "schema": 2,
-      "last_seen": "2026-12-15T20:43:37.733Z",
-      "first_seen": "2026-12-15T20:43:37.733Z",
+      "last_seen": "2026-12-15T20:38:57.891Z",
+      "first_seen": "2026-12-15T20:38:57.891Z",
       "manufacturer": "_TZE284_tdg4ckyh",
       "model": "TS0601",
       "in_clusters": [
@@ -337,16 +340,12 @@
               "name": "power_source"
             },
             {
+              "id": 65487,
+              "name": "0xffcf"
+            },
+            {
               "id": 65502,
               "name": "0xffde"
-            },
-            {
-              "id": 65533,
-              "name": "cluster_revision"
-            },
-            {
-              "id": 65534,
-              "name": "reporting_status"
             },
             {
               "id": 65506,
@@ -357,8 +356,12 @@
               "name": "0xffe3"
             },
             {
-              "id": 65487,
-              "name": "0xffcf"
+              "id": 65533,
+              "name": "cluster_revision"
+            },
+            {
+              "id": 65534,
+              "name": "reporting_status"
             }
           ]
         },
@@ -381,8 +384,8 @@
       "scan_count": 1,
       "installations": 1,
       "schema": 2,
-      "last_seen": "2026-12-15T20:43:37.733Z",
-      "first_seen": "2026-12-15T20:43:37.733Z",
+      "last_seen": "2026-12-15T20:38:57.891Z",
+      "first_seen": "2026-12-15T20:38:57.891Z",
       "manufacturer": "_TZE284_tdg4ckyh",
       "model": "TS0601",
       "in_clusters": [],
