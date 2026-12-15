@@ -425,7 +425,12 @@
       "buy_candidate": null
     },
     "Aurora|TWMPROZXBulb50AU": {
-      "searched_at": "2026-11-16",
+      "searched_at": "2026-12-15",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "AwoX|EGLO_ZM_RGB_TW": {
+      "searched_at": "2026-12-15",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1139,7 +1144,7 @@
       "buy_candidate": null
     },
     "Shelly|1": {
-      "searched_at": "2026-11-16",
+      "searched_at": "2026-12-15",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1964,5 +1969,5 @@
     "https://expo.tuya.com/product/943029": null,
     "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
   },
-  "generated_at": "2026-12-14T22:47:56.723Z"
+  "generated_at": "2026-12-15T13:19:45.224Z"
 }
