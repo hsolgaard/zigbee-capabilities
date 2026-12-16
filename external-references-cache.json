@@ -11,6 +11,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_00mk2xzy|TS011F": {
+      "searched_at": "2026-12-16",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_0zfrhq4i|TS011F": {
       "searched_at": "2026-12-12",
       "manufacturer_candidate": null,
@@ -2088,5 +2093,5 @@
     "https://expo.tuya.com/product/943029": null,
     "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
   },
-  "generated_at": "2026-12-16T08:57:22.745Z"
+  "generated_at": "2026-12-16T15:26:05.984Z"
 }
