@@ -128,6 +128,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_ogjpfoyn|TS0049": {
+      "searched_at": "2026-12-16",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_okaz9tjs|TS011F": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -160,6 +165,11 @@
     },
     "_TZ3000_qja6nq5z|TS004F": {
       "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "_TZ3000_tzvbimpq|TS0042": {
+      "searched_at": "2026-12-16",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -274,6 +284,11 @@
       },
       "buy_candidate": null
     },
+    "_TZ3210_yrsv2bnf|TS011F": {
+      "searched_at": "2026-12-16",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3290_gnl5a6a5xvql7c2a|TS1201": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -352,6 +367,17 @@
     "_TZE204_ztc6ggyl|TS0601": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "_TZE284_5slehgeo|TS0601": {
+      "searched_at": "2026-12-16",
+      "manufacturer_candidate": {
+        "url": "https://moeshouse.com/products/zigbee-smart-curtain-switch-2-5d-support-rf433-arc-glass-touch-panel",
+        "title": "ZigBee Smart Curtain Switch RF433 Arc Glass Panel",
+        "shop": true,
+        "evidence": "page mentions \"ztseurc\"",
+        "method": "shop search on moeshouse.com"
+      },
       "buy_candidate": null
     },
     "_TZE284_aao3yzhs|TS0601": {
@@ -2010,5 +2036,5 @@
     "https://expo.tuya.com/product/943029": null,
     "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
   },
-  "generated_at": "2026-12-16T02:17:55.859Z"
+  "generated_at": "2026-12-16T02:19:45.133Z"
 }
