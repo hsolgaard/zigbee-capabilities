@@ -143,6 +143,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_nosnx7im|TS0501A": {
+      "searched_at": "2026-12-16",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_oborybow|TS0502A": {
       "searched_at": "2026-12-16",
       "manufacturer_candidate": null,
@@ -686,6 +691,11 @@
     },
     "HOBEIAN|ZG-106Z": {
       "searched_at": "2026-12-11",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "HOBEIAN|ZG-204ZM": {
+      "searched_at": "2026-12-16",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2106,7 +2116,11 @@
       "shop": true
     },
     "https://expo.tuya.com/product/943029": null,
-    "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
+    "https://www.philips-hue.com/en-gb/p/-/8719514291256": null,
+    "https://www.ikea.com/gb/en/p/tradfri-led-bulb-gu10-400-lumen-wireless-dimmable-warm-white-60420041/": {
+      "title": "Products - Discover Our Full Range Of Furniture And Homeware",
+      "shop": true
+    }
   },
-  "generated_at": "2026-12-16T15:27:54.217Z"
+  "generated_at": "2026-12-16T22:20:15.447Z"
 }
