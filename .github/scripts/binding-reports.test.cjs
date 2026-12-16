@@ -242,3 +242,39 @@ test("home tags are a short one-way hash of the installation ID", () => {
   assert.equal(homeTag("0123456789abcdef"), require("crypto").createHash("sha256").update("0123456789abcdef").digest("hex").slice(0, 12));
   assert.match(homeTag("x"), /^[0-9a-f]{12}$/);
 });
+
+test("purpose: control if any control cluster, technical if only Identify and the like (UAT 29)", () => {
+  const { purposeOf } = require("./binding-purpose.cjs");
+  assert.equal(purposeOf(["0x0003"]), "technical");
+  assert.equal(purposeOf(["0x0003", "0x0006"]), "control");
+  assert.equal(purposeOf(["0x0202"]), "control");
+  assert.equal(purposeOf(["0xfc12"]), "unknown");
+  assert.equal(purposeOf(["0x0402"]), "reporting");
+  assert.equal(purposeOf([]), "control");
+});
+
+test("an Identify-only binding answered 'works' is kept as accepted, never as working (UAT 29)", () => {
+  const lib = require("./binding-reports.cjs");
+  const end = (model) => ({ manufacturer: "Acme", model, firmware: {}, endpoint: 1 });
+  const r = (rid, clusters, home) => ({ installation_id: home, provenance: {}, environment: { system: "zha" }, bindings: [{ report_id: rid, mode: "direct", source: end("SENSOR"), target: end("LIGHT"), clusters, accepted: "accepted", works: "yes" }] });
+  const events = [...lib.eventsFromReport(r("aaaaaaaaaaaaaaa1", ["0x0003"], "h1")), ...lib.eventsFromReport(r("aaaaaaaaaaaaaaa2", ["0x0003", "0x0006"], "h1"))];
+  assert.equal(events[0].works, null);
+  assert.equal(events[0].works_reported, "yes");
+  assert.equal(events[1].works, "yes");
+  const P = lib.pairs([events[0]]);
+  assert.equal(P.pairs.length, 0, "not in Works together");
+  assert.equal(P.technical_pairs.length, 1);
+  assert.deepEqual(P.technical_pairs[0].clusters, ["0x0003"]);
+  const S = lib.summarise([events[0]]);
+  assert.equal(S["acme/sensor"].binding, undefined, "no binding result on the device");
+  assert.equal(S["acme/sensor"].technical.accepted, 1);
+  assert.equal(lib.pairs(events).pairs.length, 1, "the mixed binding still counts, as control");
+});
+
+test("a technical binding can be shared without a works answer", () => {
+  const lib = require("./binding-reports.cjs");
+  const end = { manufacturer: "Acme", model: "S", firmware: {}, endpoint: 1 };
+  const v = lib.validate({ kind: "binding_report", schema: 3, installation_id: "0123456789abcdef", bindings: [{ report_id: "0123456789abcdef", mode: "direct", source: end, target: { ...end, model: "T" }, clusters: ["0x0003"], accepted: "accepted", works: null, how: "existing" }] });
+  assert.deepEqual(v.errors || [], []);
+  assert.equal((v.record || v).bindings[0].works, null);
+});

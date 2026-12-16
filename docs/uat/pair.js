@@ -2,9 +2,9 @@
 // every way they were bound, the result, firmware, and how owners had them
 // set up (quirk and settings at both ends), from data/pairs.json.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat28";
-import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat28";
-import { deviceUrl } from "./evidence.js?v=uat28";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat29";
+import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat29";
+import { deviceUrl } from "./evidence.js?v=uat29";
 import {
   pairKind,
   KIND_TEXT,
@@ -18,10 +18,10 @@ import {
   humanValue,
   firmwareReader,
   firmwareRows,
-} from "./works-together-data.js?v=uat28";
-import { formatName } from "./firmware-updates.js?v=uat28";
-import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=uat28";
-import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=uat28";
+} from "./works-together-data.js?v=uat29";
+import { formatName } from "./firmware-updates.js?v=uat29";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=uat29";
+import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=uat29";
 
 let READ_FW = null;
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
@@ -155,10 +155,13 @@ async function main() {
   const tk = qs.get("target");
   const body = document.getElementById("pair-body");
   let pairs = [];
+  let TECH = [];
   try {
     const res = await fetch(PAIRS_URL, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    pairs = (await res.json()).pairs || [];
+    const doc = await res.json();
+    pairs = doc.pairs || [];
+    TECH = doc.technical_pairs || [];
     const formats = await fetch(`https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/firmware-formats.json`, { cache: "no-store" })
       .then((r) => (r.ok ? r.json() : null))
       .catch(() => null);
@@ -169,6 +172,17 @@ async function main() {
   }
   const modes = pairs.filter((p) => p.source.key === sk && p.target.key === tk).sort((a, b) => KIND_RANK[pairKind(a)] - KIND_RANK[pairKind(b)] || (a.mode === "direct" ? -1 : 1));
   if (!modes.length) {
+    // Only a technical binding (UAT 29): accepted, but nothing to control.
+    const tech = TECH.filter((p) => p.source.key === sk && p.target.key === tk);
+    if (tech.length) {
+      const t = tech[0];
+      const accepted = tech.reduce((n, p) => n + (p.accepted || 0), 0);
+      document.getElementById("pair-title").textContent = `${deviceName(t.source)} and ${deviceName(t.target)}`;
+      body.innerHTML = `<div class="notice"><p><strong>Only a technical binding so far.</strong> ${esc(deviceName(t.source))} was bound to ${esc(deviceName(t.target))} for ${esc(t.clusters.map((c) => ({ "0x0003": "Identify", "0x0019": "firmware updates", "0x0020": "poll control", "0x0004": "groups", "0x0000": "basic", "0x0001": "battery" })[c] || c).join(", "))}, and ${accepted === 1 ? "the device accepted it" : `the devices accepted it ${accepted} times`}${t.homes ? `, in ${t.homes} home${t.homes === 1 ? "" : "s"}` : ""}.</p>
+        <p>A binding like this has no control function, so it doesn't show that one can switch, dim or otherwise operate the other. It isn't counted in Works together. <a href="guide.html#what-works">What counts as working</a></p></div>
+        <p><a href="works-together.html">See every pair</a></p>`;
+      return;
+    }
     body.innerHTML = `<p>Nobody has shared this pair yet. <a href="works-together.html">See every pair</a>.</p>`;
     return;
   }

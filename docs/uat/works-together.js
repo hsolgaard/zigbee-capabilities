@@ -2,13 +2,13 @@
 // have bound and shared, by job (the type grid), by the devices proven with
 // the most partners, or as a filtered list. Data: data/pairs.json, built by
 // the index rebuild from binding reports.
-import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat28";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat28";
-import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat28";
-import { deviceUrl } from "./evidence.js?v=uat28";
-import { formatName } from "./firmware-updates.js?v=uat28";
-import { fetchAnswersDoc } from "./device-answers.js?v=uat28";
-import { deviceType, typeGroup } from "./capabilities.js?v=uat28";
+import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat29";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat29";
+import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat29";
+import { deviceUrl } from "./evidence.js?v=uat29";
+import { formatName } from "./firmware-updates.js?v=uat29";
+import { fetchAnswersDoc } from "./device-answers.js?v=uat29";
+import { deviceType, typeGroup } from "./capabilities.js?v=uat29";
 import {
   FROM_TYPES,
   TO_TYPES,
@@ -33,12 +33,14 @@ import {
   matchingDevices,
   setupSummary,
   pairUrl,
-} from "./works-together-data.js?v=uat28";
+} from "./works-together-data.js?v=uat29";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const PAGE = 30;
 
 let PAIRS = [];
+// Technical bindings (Identify and similar): never counted as working (UAT 29).
+let TECH_PAIRS = [];
 // Reads Home Assistant's firmware numbers as names where the maker's
 // numbering is known (UAT 18); null until loaded.
 let READ_FW = null;
@@ -361,7 +363,9 @@ async function main() {
   try {
     const res = await fetch(PAIRS_URL, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    PAIRS = (await res.json()).pairs || [];
+    const doc = await res.json();
+    PAIRS = doc.pairs || [];
+    TECH_PAIRS = doc.technical_pairs || [];
   } catch (e) {
     document.getElementById("stats").textContent = "Couldn't load the pairs just now. Try again in a minute.";
     document.getElementById("wt-grid").textContent = "";
@@ -402,7 +406,9 @@ async function main() {
   const proven = groupsAll.filter((g) => g.modes.some((m) => isProven(m))).length;
   document.getElementById("stats").textContent = `${plural(groupsAll.length, "pair")} of devices bound together, across ${plural(models.size, "model")}: ${works} work${
     works === 1 ? "s" : ""
-  }, ${proven} of them proven in ${PROVEN_HOMES} or more homes.`;
+  }, ${proven} of them proven in ${PROVEN_HOMES} or more homes.${
+    TECH_PAIRS.length ? ` Not counted: ${plural(TECH_PAIRS.length, "technical binding")} (Identify and similar), which don't control anything.` : ""
+  }`;
   renderFriendly();
   render();
 }

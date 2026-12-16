@@ -623,6 +623,8 @@ jobs:
             }
             const OLD_RESULT = (e) => (e.accepted === "refused" ? "rejected" : { yes: "works", some: "partial", no: "stored_ignored" }[e.works] || null);
             bindingLib.latestPerReport(newEvents).forEach((e) => {
+              // Technical bindings (Identify and similar) never count as a binding result (UAT 29).
+              if (e.purpose && e.purpose !== "control") return;
               const result = OLD_RESULT(e);
               if (!result) return;
               const key = bindingLib.canonicalKey(`${bindingLib.slugify(e.source.manufacturer)}/${bindingLib.slugify(e.source.model)}`);
@@ -645,6 +647,8 @@ jobs:
               const dev = (behaviourDoc[key] = behaviourDoc[key] || { manufacturer: v.manufacturer, model: v.model });
               if (v.binding) dev.binding = v.binding;
               if (v.controlled_by) dev.controlled_by = v.controlled_by;
+              if (v.technical) dev.technical = v.technical;
+              else delete dev.technical;
             }
             const sortedBehaviour = Object.fromEntries(Object.keys(behaviourDoc).sort().map((k) => [k, behaviourDoc[k]]));
             const nextBehaviour = JSON.stringify(sortedBehaviour, null, 2) + "\n";

@@ -23,6 +23,7 @@ import { fileURLToPath } from "node:url";
 
 const require = createRequire(import.meta.url);
 const fwNames = require("./firmware-names.cjs");
+const { CONTROL: CONTROL_CLUSTERS } = require("./binding-purpose.cjs");
 
 export const PROVEN_HOMES = 2;
 export const OPP_VERSION = 1;
@@ -391,6 +392,57 @@ export function firmwareOpportunities({ index = [], behaviour = {} }, rules, nam
   return out;
 }
 
+/**
+ * Follow-ups to technical bindings (UAT 29). A device with only technical
+ * bindings (Identify and similar) has shown nothing about controlling
+ * anything. Where it declares a control output (Fan Control, On/Off...) and
+ * another device in the database declares that control as an input, one
+ * request asks whether the control works, for owners of both. Nothing is
+ * suggested where there's no control function to test.
+ */
+export function technicalFollowUps(technicalPairs = [], index = [], pairs = [], nameOf = (d) => d.model, perCluster = 3) {
+  const out = [];
+  const keyOf = (e) => `${e.manufacturer_slug}/${e.model_slug}`;
+  const sources = new Map();
+  for (const p of technicalPairs) sources.set(p.source.key, p.source);
+  const tested = new Set(pairs.map((p) => `${p.source.key}|${p.target.key}`));
+  for (const [key, src] of sources) {
+    const outs = new Set(index.filter((e) => keyOf(e) === key).flatMap((e) => (e.out_clusters || []).map((c) => String(c).toLowerCase())));
+    for (const c of [...outs].filter((x) => CONTROL_CLUSTERS[x] !== undefined).sort()) {
+      const targets = new Map();
+      for (const e of index) {
+        const k = keyOf(e);
+        if (k === key || targets.has(k) || tested.has(`${key}|${k}`)) continue;
+        if ((e.in_clusters || []).map((x) => String(x).toLowerCase()).includes(c)) targets.set(k, { key: k, manufacturer: e.manufacturer, model: e.model });
+      }
+      for (const t of [...targets.values()].sort((a, b) => a.key.localeCompare(b.key)).slice(0, perCluster)) {
+        const what = CONTROL_CLUSTERS[c];
+        out.push({
+          id: `follow-${slug(key)}--${slug(t.key)}-${c}`,
+          category: "untried",
+          priority: 30,
+          source: { key, manufacturer: src.manufacturer, model: src.model },
+          target: t,
+          devices: [key, t.key],
+          mode: "direct",
+          clusters: [c],
+          origin: "automatic",
+          question: `Can ${nameOf(src)} control ${nameOf(t)}'s ${what} when bound?`,
+          why: `${nameOf(src)} has only been bound for technical things like Identify so far, which shows nothing about controlling another device. It declares ${what} as something it can control, and ${nameOf(t)} declares it can be controlled that way.`,
+          known: `No binding of ${nameOf(src)} for ${what} has been tested yet.`,
+          test: `Bind ${nameOf(src)} to ${nameOf(t)} for ${what} (cluster ${c}), let it act as it normally would, and share whether ${nameOf(t)} responded.`,
+          needs: { devices: [key, t.key], mode: "direct", clusters: [c] },
+          evidence: { reports: 0, homes: 0, home_tags: [], works: { yes: 0, some: 0, no: 0, not_sure: 0 } },
+          objective: { homes: 1, kind: "try" },
+          status: "gap",
+          links: {},
+        });
+      }
+    }
+  }
+  return out;
+}
+
 /** One opportunity per statement promise. */
 export function statementOpportunities(statements, nameOf = (k) => k) {
   const out = [];
@@ -495,6 +547,7 @@ export function buildAll(data, rules, { previous = null, now = new Date().toISOS
     ...requestOpportunities((data.requests && data.requests.requests) || []),
     ...pairOpportunities(data.pairs, nameOf),
     ...firmwareOpportunities(data, rules, nameOf),
+    ...technicalFollowUps(data.technicalPairs || [], data.index, data.pairs, nameOf),
   ].map((o) => ({
     ...o,
     category_text: CATEGORY[o.category],
@@ -570,6 +623,7 @@ if (isMain) {
     behaviour: read("behaviour.json", {}),
     answers: read("answers.json", {}),
     pairs: (read("pairs.json", {}) || {}).pairs || [],
+    technicalPairs: (read("pairs.json", {}) || {}).technical_pairs || [],
     statements: read("maker-statements.json", { statements: [] }),
     requests: read("test-requests.json", { requests: [] }),
     names: read("device-names.json", {}),

@@ -1,11 +1,11 @@
 // Real-world insights: worked out in the browser from the same data files as
 // the rest of the site (known-issues, behaviour, answers, index). Nothing is
 // curated by hand.
-import { fetchCapabilityIndex } from "./capexplorer.js?v=uat28";
-import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=uat28";
-import { fetchBehaviour, fetchKnownIssues, issueHtml, RESULT_LABEL } from "./issues-data.js?v=uat28";
-import { escapeHtml as esc, deviceUrl } from "./evidence.js?v=uat28";
-import { buildFindings } from "./findings.js?v=uat28";
+import { fetchCapabilityIndex } from "./capexplorer.js?v=uat29";
+import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=uat29";
+import { fetchBehaviour, fetchKnownIssues, issueHtml, RESULT_LABEL } from "./issues-data.js?v=uat29";
+import { escapeHtml as esc, deviceUrl } from "./evidence.js?v=uat29";
+import { buildFindings } from "./findings.js?v=uat29";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;

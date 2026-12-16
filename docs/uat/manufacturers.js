@@ -1,17 +1,17 @@
 // For manufacturers: one manufacturer's models, the evidence for each, the
 // problems people found and what works. Worked out from the data files;
 // nothing is curated by hand.
-import { fetchCapabilityIndex } from "./capexplorer.js?v=uat28";
-import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=uat28";
-import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=uat28";
-import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat28";
-import { makeCtx } from "./capabilities.js?v=uat28";
-import { buildFindings, isFinding } from "./findings.js?v=uat28";
-import { makerPairs, recentActivity, makerDiscussions, makerTestCount, KIND_TEXT } from "./maker-extras.js?v=uat28";
-import { fetchOpportunities, oppCardHtml, promiseChip, brandOf, brandSlug, feedUrl, TUYA_LABEL, REPO_URL } from "./opportunities-data.js?v=uat28";
-import { KIND_CHIP, pairUrl } from "./works-together-data.js?v=uat28";
-import { fetchDiscussions, threadHtml, cycleText } from "./discussions-data.js?v=uat28";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat28";
+import { fetchCapabilityIndex } from "./capexplorer.js?v=uat29";
+import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=uat29";
+import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=uat29";
+import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat29";
+import { makeCtx } from "./capabilities.js?v=uat29";
+import { buildFindings, isFinding } from "./findings.js?v=uat29";
+import { makerPairs, recentActivity, makerDiscussions, makerTestCount, KIND_TEXT } from "./maker-extras.js?v=uat29";
+import { fetchOpportunities, oppCardHtml, promiseChip, brandOf, brandSlug, feedUrl, TUYA_LABEL, REPO_URL } from "./opportunities-data.js?v=uat29";
+import { KIND_CHIP, pairUrl } from "./works-together-data.js?v=uat29";
+import { fetchDiscussions, threadHtml, cycleText } from "./discussions-data.js?v=uat29";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat29";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -464,7 +464,7 @@ function exportDoc(label, m) {
     exported_at: new Date().toISOString(),
     manufacturer: label,
     definitions: {
-      binding_tests: "Each test counted once: where one of these models controls a device, plus where one is controlled by another maker's device.",
+      binding_tests: "Each control test counted once: where one of these models controls a device, plus where one is controlled by another maker's device. Technical bindings (Identify and similar) are listed separately and not counted.",
       homes: "Installations with a result. Older reports have no installation ID, so homes can be fewer than reports. A maker's own lab tests never count as homes.",
       proven: "Worked in 2 or more homes.",
     },
@@ -487,6 +487,12 @@ function exportDoc(label, m) {
     pairs: [...own, ...cross].flatMap((g) =>
       g.modes.map((p) => ({ controller: p.source.key, controlled: p.target.key, mode: p.mode, clusters: p.clusters || [], reports: p.reports || 0, homes: p.homes || 0, maker_tested: p.maker_tested || 0, works: p.works || null, accepted: p.accepted || 0, refused: p.refused || 0, systems: p.systems || {}, page: new URL(pairUrl(g.source, g.target), location.href).href }))
     ),
+    technical_bindings: {
+      about: "Bindings for Identify and similar technical clusters: accepted, but with no control function, so not counted as working.",
+      pairs: DATA.technicalPairs
+        .filter((p) => keys.has(p.source.key) || keys.has(p.target.key))
+        .map((p) => ({ source: p.source.key, target: p.target.key, mode: p.mode, clusters: p.clusters, accepted: p.accepted, refused: p.refused, reports: p.reports, homes: p.homes })),
+    },
     statements: makerStatements(keys).map((st) => ({ id: st.id, finding: st.finding, said: st.said, source: st.url, updates: st.updates || [], candidate_firmware: st.candidate_firmware, promises: (st.promises || []).map((p) => ({ id: p.id, label: p.label, status: p.status_text })) })),
     testing_requests: o.failed ? "unavailable" : o.open.map((x) => ({ id: x.id, question: x.question, status: x.status_text, progress: x.progress, page: new URL(`opportunity.html?id=${encodeURIComponent(x.id)}`, location.href).href })),
     answered_requests: o.failed ? "unavailable" : o.completed.map((x) => ({ id: x.id, question: x.question, outcome: x.outcome, completed_at: x.completed_at })),
@@ -660,7 +666,7 @@ async function init() {
       fetchOpportunities(),
     ]);
     OPP = opp;
-    DATA = { index, behaviour, answers, known, questions, pairs: pairs.pairs || [], brands: names.brands || {}, failed };
+    DATA = { index, behaviour, answers, known, questions, pairs: pairs.pairs || [], technicalPairs: pairs.technical_pairs || [], brands: names.brands || {}, failed };
   } catch (e) {
     $("maker-body").textContent = `Couldn't load the database (${e.message || e}). Try reloading.`;
     return;

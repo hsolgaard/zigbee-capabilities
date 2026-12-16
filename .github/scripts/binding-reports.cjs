@@ -34,6 +34,7 @@
 const { cleanContext, realFirmware } = require("./context.cjs");
 const { firmwareName } = require("./firmware-names.cjs");
 const crypto = require("crypto");
+const { purposeOf } = require("./binding-purpose.cjs");
 
 // A short one-way tag for an installation (first 12 hex of SHA-256 of its
 // ID), so a card can tell "my home already counts here" without the
@@ -105,7 +106,9 @@ function validate(input) {
     ids.add(b.report_id);
     if (!["direct", "group"].includes(b.mode)) return errors.push(`Binding ${n + 1}: mode must be direct or group.`);
     if (!["accepted", "refused"].includes(b.accepted)) return errors.push(`Binding ${n + 1}: accepted must be accepted or refused.`);
-    const works = b.accepted === "refused" ? null : WORKS.includes(b.works) ? b.works : "not_sure";
+    // No answer (null): a technical binding (Identify and similar) has no
+    // control function to try, so the card doesn't ask (1.20.1).
+    const works = b.accepted === "refused" || b.works === null ? null : WORKS.includes(b.works) ? b.works : "not_sure";
     const source = { ...cleanEnd(b.source), endpoint: int((b.source || {}).endpoint, 255) };
     if (!source.manufacturer && !source.model) return errors.push(`Binding ${n + 1} has no source model.`);
     const clusters = [...new Set((Array.isArray(b.clusters) ? b.clusters : []).map((c) => String(c).toLowerCase()).filter((c) => HEX.test(c)))].slice(0, 20);
@@ -152,7 +155,12 @@ function eventsFromReport(r) {
     targets: b.mode === "direct" ? [b.target] : (b.target.group_members || []),
     clusters: b.clusters,
     accepted: b.accepted,
-    works: b.works,
+    // What it's for (UAT 29). Only a control binding can "work": for an
+    // Identify-only binding, a "works" answer can't mean the devices operate
+    // each other, so it's kept as accepted only.
+    purpose: purposeOf(b.clusters),
+    works: purposeOf(b.clusters) === "control" ? b.works : null,
+    works_reported: b.works == null ? null : b.works,
     seen: b.seen || null,
     withdrawn: b.withdrawn === true,
   }));
@@ -176,6 +184,7 @@ function eventFromBehaviourReport(r, n) {
     targets: [],
     clusters: (r.clusters || []).map((c) => String(c).toLowerCase()),
     ...m,
+    purpose: purposeOf(r.clusters),
     seen: null,
   };
 }
@@ -302,6 +311,19 @@ function summarise(events, { pairsByKey = {} } = {}) {
   };
   for (const e of latestPerReport(events)) {
     const s = dev(e.source);
+    if (e.purpose && e.purpose !== "control") {
+      // Technical, reporting or unknown bindings: evidence a binding was
+      // accepted, not that one device operates another (UAT 29).
+      const t = (s.technical = s.technical || { reports: 0, accepted: 0, refused: 0, homes: 0, clusters: [], purposes: {}, targets: [], _homes: new Set(), _cl: new Set(), _tg: new Map() });
+      t.reports += 1;
+      if (e.accepted === "accepted") t.accepted += 1;
+      if (e.accepted === "refused") t.refused += 1;
+      t.purposes[e.purpose] = (t.purposes[e.purpose] || 0) + 1;
+      if (e.home) t._homes.add(e.home);
+      (e.clusters || []).forEach((c) => t._cl.add(String(c).toLowerCase()));
+      for (const tg of e.targets) if (tg && tg.model) t._tg.set(keyOf(tg), other(tg));
+      continue;
+    }
     s.binding = s.binding || {};
     const sb = (s.binding[e.mode] = s.binding[e.mode] || layerBlock());
     const tg = new Map(e.targets.map((t) => [keyOf(t), other(t)]));
@@ -319,6 +341,15 @@ function summarise(events, { pairsByKey = {} } = {}) {
   }
   for (const d of Object.values(out)) {
     for (const part of ["binding", "controlled_by"]) for (const b of Object.values(d[part] || {})) finish(b);
+    if (d.technical) {
+      const t = d.technical;
+      t.homes = t._homes.size;
+      t.clusters = [...t._cl].sort();
+      t.targets = [...t._tg.values()].sort((a, b) => a.key.localeCompare(b.key));
+      delete t._homes;
+      delete t._cl;
+      delete t._tg;
+    }
   }
   return out;
 }
@@ -338,8 +369,27 @@ function summarise(events, { pairsByKey = {} } = {}) {
 function pairs(events, { pairsByKey = {} } = {}) {
   PAIRS = pairsByKey;
   const by = new Map();
+  const tech = new Map();
   for (const e of latestPerReport(events)) {
     const src = other(e.source);
+    if (e.purpose && e.purpose !== "control") {
+      // Kept apart (UAT 29): these pairs accepted a binding with no control
+      // function, so they never count as working together.
+      for (const t of e.targets) {
+        const tgt = other(t);
+        if (!tgt.model) continue;
+        const id = `${e.mode}|${src.key}|${tgt.key}`;
+        const p = tech.get(id) || { mode: e.mode, source: src, target: tgt, purpose: e.purpose, reports: 0, homes: 0, accepted: 0, refused: 0, clusters: [], last_reported: null, _homes: new Set(), _cl: new Set() };
+        p.reports += 1;
+        if (e.accepted === "accepted") p.accepted += 1;
+        if (e.accepted === "refused") p.refused += 1;
+        if (e.home) p._homes.add(e.home);
+        (e.clusters || []).forEach((c) => p._cl.add(String(c).toLowerCase()));
+        if (e.at && (!p.last_reported || e.at > p.last_reported)) p.last_reported = e.at;
+        tech.set(id, p);
+      }
+      continue;
+    }
     const seenTargets = new Set();
     for (const t of e.targets) {
       const tgt = other(t);
@@ -406,7 +456,16 @@ function pairs(events, { pairsByKey = {} } = {}) {
   });
   const strength = (p) => p.works.yes * 3 + p.works.some + p.accepted - p.works.no * 2 - p.refused * 2 + Math.min(p.seen.followed, 500) / 50;
   list.sort((a, b) => strength(b) - strength(a) || b.reports - a.reports || a.source.key.localeCompare(b.source.key) || a.target.key.localeCompare(b.target.key));
-  return { pairs: list };
+  const technical = [...tech.values()]
+    .map((p) => {
+      p.homes = p._homes.size;
+      p.clusters = [...p._cl].sort();
+      delete p._homes;
+      delete p._cl;
+      return p;
+    })
+    .sort((a, b) => a.source.key.localeCompare(b.source.key) || a.target.key.localeCompare(b.target.key));
+  return { pairs: list, technical_pairs: technical };
 }
 
 module.exports = {

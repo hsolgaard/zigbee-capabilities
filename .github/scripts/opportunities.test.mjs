@@ -129,3 +129,19 @@ test("pair requests carry the contributing homes' tags, so a card can skip its o
   const P = { mode: "direct", source: { key: "a/s", model: "S" }, target: { key: "b/t", model: "T" }, works: { yes: 1, no: 0, some: 0 }, homes: 1, reports: 1, home_tags: ["abc123def456"] };
   assert.deepEqual(pairOpportunities([P])[0].evidence.home_tags, ["abc123def456"]);
 });
+
+test("technical-only bindings get a follow-up only where a control function exists on both sides (UAT 29)", async () => {
+  const { technicalFollowUps } = await import("./opportunities.mjs");
+  const tech = [{ source: { key: "ikea/vind", manufacturer: "IKEA", model: "VIND" }, target: { key: "x/light" } }];
+  const index = [
+    { manufacturer_slug: "ikea", model_slug: "vind", manufacturer: "IKEA", model: "VIND", out_clusters: ["0x0003", "0x0019", "0x0202"], in_clusters: [] },
+    { manufacturer_slug: "x", model_slug: "light", manufacturer: "X", model: "LIGHT", in_clusters: ["0x0003", "0x0006"] },
+    { manufacturer_slug: "y", model_slug: "fan", manufacturer: "Y", model: "FAN", in_clusters: ["0x0202"] },
+  ];
+  const o = technicalFollowUps(tech, index, []);
+  assert.equal(o.length, 1);
+  assert.equal(o[0].target.model, "FAN");
+  assert.match(o[0].question, /Can VIND control FAN's fan speed when bound\?/);
+  assert.deepEqual(o[0].needs.clusters, ["0x0202"]);
+  assert.equal(technicalFollowUps([], index, []).length, 0);
+});
