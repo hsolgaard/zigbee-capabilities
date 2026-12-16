@@ -583,5 +583,10 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "Zbeacon",
+    "checked_model": "TS0001"
   }
 }
