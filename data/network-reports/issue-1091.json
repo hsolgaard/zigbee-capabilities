@@ -1,0 +1,381 @@
+{
+  "kind": "network_report",
+  "schema": 2,
+  "installation_id": "af86d16991f555f4",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "SONOFF",
+      "model": "ZBDongle-E",
+      "firmware": "8.0.2.0 build 397"
+    },
+    "card_version": "1.20.0",
+    "integration_version": "1.20.0"
+  },
+  "card_version": "1.20.0",
+  "period": {
+    "days": 37.8
+  },
+  "system": "zha",
+  "coordinator": {
+    "manufacturer": "SONOFF",
+    "model": "ZBDongle-E",
+    "firmware": "8.0.2.0 build 397"
+  },
+  "network": {
+    "devices": 32,
+    "routers": 19,
+    "end_devices": 12
+  },
+  "devices": [
+    {
+      "id": "d1",
+      "manufacturer": "SONOFF",
+      "model": "ZBDongle-E",
+      "firmware": "",
+      "power": "mains",
+      "role": "coordinator",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d2",
+      "manufacturer": "Konke",
+      "model": "3AFE130104020015",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d3",
+      "manufacturer": "Konke",
+      "model": "3AFE14010402000D",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d4",
+      "manufacturer": "Konke",
+      "model": "3AFE220103020000",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d5",
+      "manufacturer": "Konke",
+      "model": "3AFE220103020000",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d6",
+      "manufacturer": "eWeLink",
+      "model": "DS01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d7",
+      "manufacturer": "eWeLink",
+      "model": "DS01",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d8",
+      "manufacturer": "LUMI",
+      "model": "lumi.sensor_magnet.aq2",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d9",
+      "manufacturer": "eWeLink",
+      "model": "SNZB-01P",
+      "firmware": "0x00002200",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 323.2,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d10",
+      "manufacturer": "LDS",
+      "model": "ZBT-CCTSwitch-D0001",
+      "firmware": "0x21000006",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d11",
+      "manufacturer": "LDS",
+      "model": "ZBT-CCTSwitch-D0001",
+      "firmware": "0x21000006",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 517.5,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d12",
+      "manufacturer": "LDS",
+      "model": "ZBT-CCTSwitch-D0001",
+      "firmware": "0x21000006",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d13",
+      "manufacturer": "LDS",
+      "model": "ZBT-CCTSwitch-D0001",
+      "firmware": "0x21000006",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d14",
+      "manufacturer": "SONOFF",
+      "model": "01MINIZB",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d15",
+      "manufacturer": "LEDVANCE",
+      "model": "BR30 RGBW",
+      "firmware": "0x00102428",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d16",
+      "manufacturer": "LEDVANCE",
+      "model": "BR30 RGBW",
+      "firmware": "0x00102428",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d17",
+      "manufacturer": "LEDVANCE",
+      "model": "BR30 RGBW",
+      "firmware": "0x00102428",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d18",
+      "manufacturer": "LEDVANCE",
+      "model": "BR30 RGBW",
+      "firmware": "0x00102428",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d19",
+      "manufacturer": "LEDVANCE",
+      "model": "BR30 RGBW",
+      "firmware": "0x00102428",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 36.4,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d20",
+      "manufacturer": "SONOFF",
+      "model": "DONGLE-E_R",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d21",
+      "manufacturer": "The Home Depot",
+      "model": "Ecosmart-ZBT-A19-CCT-Bulb",
+      "firmware": "0x21036500",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d22",
+      "manufacturer": "The Home Depot",
+      "model": "Ecosmart-ZBT-A19-CCT-Bulb",
+      "firmware": "0x21036500",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d23",
+      "manufacturer": "The Home Depot",
+      "model": "Ecosmart-ZBT-A19-CCT-Bulb",
+      "firmware": "0x21036500",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d24",
+      "manufacturer": "The Home Depot",
+      "model": "Ecosmart-ZBT-A19-CCT-Bulb",
+      "firmware": "0x21036500",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d25",
+      "manufacturer": "The Home Depot",
+      "model": "Ecosmart-ZBT-A19-CCT-Bulb",
+      "firmware": "0x21036500",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d26",
+      "manufacturer": "The Home Depot",
+      "model": "Ecosmart-ZBT-A19-CCT-Bulb",
+      "firmware": "0x21036500",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d27",
+      "manufacturer": "The Home Depot",
+      "model": "Ecosmart-ZBT-A19-CCT-Bulb",
+      "firmware": "0x21036500",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d28",
+      "manufacturer": "SONOFF",
+      "model": "S40LITE",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d29",
+      "manufacturer": "SONOFF",
+      "model": "S40LITE",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 189.9,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d30",
+      "manufacturer": "SONOFF",
+      "model": "S40LITE",
+      "firmware": "0x00001100",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d31",
+      "manufacturer": "TexasInstruments",
+      "model": "ti.router",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d32",
+      "manufacturer": "TexasInstruments",
+      "model": "ti.router",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    }
+  ],
+  "pairs": [],
+  "misses": [],
+  "provenance": {
+    "source_issue": 1091,
+    "submitted_at": "2026-12-16T22:01:36Z"
+  }
+}
