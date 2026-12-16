@@ -178,6 +178,10 @@
                   "name": "start_up_on_off"
                 },
                 {
+                  "id": 20480,
+                  "name": "0x5000"
+                },
+                {
                   "id": 32768,
                   "name": "0x8000"
                 },
@@ -188,10 +192,6 @@
                 {
                   "id": 32770,
                   "name": "0x8002"
-                },
-                {
-                  "id": 20480,
-                  "name": "0x5000"
                 },
                 {
                   "id": 65533,
@@ -254,16 +254,16 @@
               "commands_generated": [],
               "attributes_confirmed": [
                 {
-                  "id": 53296,
-                  "name": "0xd030"
+                  "id": 53264,
+                  "name": "0xd010"
                 },
                 {
                   "id": 53280,
                   "name": "0xd020"
                 },
                 {
-                  "id": 53264,
-                  "name": "0xd010"
+                  "id": 53296,
+                  "name": "0xd030"
                 },
                 {
                   "id": 65533,
@@ -284,7 +284,10 @@
       "provenance": {
         "submitted_at": "2026-12-15T20:27:51.758Z",
         "card_version": "1.20.0b1",
-        "source_issue": 1029
+        "source_issue": 1029,
+        "repeat_issues": [
+          1032
+        ]
       },
       "installation_id": "cf40df39be87e2e5",
       "environment": {
@@ -485,6 +488,10 @@
               "name": "start_up_on_off"
             },
             {
+              "id": 20480,
+              "name": "0x5000"
+            },
+            {
               "id": 32768,
               "name": "0x8000"
             },
@@ -495,10 +502,6 @@
             {
               "id": 32770,
               "name": "0x8002"
-            },
-            {
-              "id": 20480,
-              "name": "0x5000"
             },
             {
               "id": 65533,
@@ -558,16 +561,16 @@
           "commands_received_scan_count": 0,
           "attributes_confirmed": [
             {
-              "id": 53296,
-              "name": "0xd030"
+              "id": 53264,
+              "name": "0xd010"
             },
             {
               "id": 53280,
               "name": "0xd020"
             },
             {
-              "id": 53264,
-              "name": "0xd010"
+              "id": 53296,
+              "name": "0xd030"
             },
             {
               "id": 65533,
