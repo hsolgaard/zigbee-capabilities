@@ -1,5 +1,5 @@
 {
-  "reports": 11,
+  "reports": 12,
   "superseded": 0,
   "by_coordinator": {
     "Generic Zigbee Coordinator (EZSP)|unknown": {
@@ -26,6 +26,11 @@
       "reports": 1,
       "devices": 45,
       "address_changes": 26
+    },
+    "SONOFF ZBDongle-E|8.0.2.0 build 397": {
+      "reports": 1,
+      "devices": 31,
+      "address_changes": 4
     },
     "SONOFF ZBDongle-E|unknown": {
       "reports": 1,
@@ -653,6 +658,66 @@
         }
       }
     },
+    "Konke|3AFE130104020015": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "unknown": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "Konke|3AFE14010402000D": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "unknown": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "Konke|3AFE220103020000": {
+      "devices": 2,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "unknown": {
+          "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "LDS|ZBT-CCTSwitch-D0001": {
+      "devices": 4,
+      "devices_with_changes": 1,
+      "address_changes": 1,
+      "by_firmware": {
+        "0x21000006": {
+          "devices": 4,
+          "devices_with_changes": 1,
+          "address_changes": 1
+        }
+      }
+    },
+    "LEDVANCE|BR30 RGBW": {
+      "devices": 5,
+      "devices_with_changes": 1,
+      "address_changes": 1,
+      "by_firmware": {
+        "0x00102428": {
+          "devices": 5,
+          "devices_with_changes": 1,
+          "address_changes": 1
+        }
+      }
+    },
     "LEDVANCE|PLUG EU EM T": {
       "devices": 1,
       "devices_with_changes": 0,
@@ -719,12 +784,12 @@
       }
     },
     "LUMI|lumi.sensor_magnet.aq2": {
-      "devices": 6,
+      "devices": 7,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "unknown": {
-          "devices": 6,
+          "devices": 7,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -843,13 +908,25 @@
         }
       }
     },
-    "SONOFF|DONGLE-E_R": {
+    "SONOFF|01MINIZB": {
       "devices": 1,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "unknown": {
           "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "SONOFF|DONGLE-E_R": {
+      "devices": 2,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "unknown": {
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -888,6 +965,18 @@
           "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
+        }
+      }
+    },
+    "SONOFF|S40LITE": {
+      "devices": 3,
+      "devices_with_changes": 1,
+      "address_changes": 1,
+      "by_firmware": {
+        "0x00001100": {
+          "devices": 3,
+          "devices_with_changes": 1,
+          "address_changes": 1
         }
       }
     },
@@ -1089,6 +1178,30 @@
         },
         "0x02003506": {
           "devices": 6,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "TexasInstruments|ti.router": {
+      "devices": 2,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "unknown": {
+          "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "The Home Depot|Ecosmart-ZBT-A19-CCT-Bulb": {
+      "devices": 7,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x21036500": {
+          "devices": 7,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1607,12 +1720,12 @@
       }
     },
     "eWeLink|DS01": {
-      "devices": 6,
+      "devices": 8,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "unknown": {
-          "devices": 6,
+          "devices": 8,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1631,14 +1744,14 @@
       }
     },
     "eWeLink|SNZB-01P": {
-      "devices": 1,
-      "devices_with_changes": 1,
-      "address_changes": 1,
+      "devices": 2,
+      "devices_with_changes": 2,
+      "address_changes": 2,
       "by_firmware": {
         "0x00002200": {
-          "devices": 1,
-          "devices_with_changes": 1,
-          "address_changes": 1
+          "devices": 2,
+          "devices_with_changes": 2,
+          "address_changes": 2
         }
       }
     },
