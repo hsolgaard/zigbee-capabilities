@@ -248,6 +248,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3210_nuenzetq|TS0002": {
+      "searched_at": "2026-12-16",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3210_ol1uhvza|TS130F": {
       "searched_at": "2026-12-13",
       "manufacturer_candidate": null,
@@ -2005,5 +2010,5 @@
     "https://expo.tuya.com/product/943029": null,
     "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
   },
-  "generated_at": "2026-12-15T23:11:06.068Z"
+  "generated_at": "2026-12-16T02:17:55.859Z"
 }
