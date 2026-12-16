@@ -13839,6 +13839,307 @@
     "homes": 0
   },
   {
+    "manufacturer_slug": "tz3210-yrsv2bnf",
+    "model_slug": "ts011f",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "1.1.2",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T20:40:09.152Z",
+    "first_seen": "2026-12-15T20:40:09.152Z",
+    "manufacturer": "_TZ3210_yrsv2bnf",
+    "model": "TS011F",
+    "in_clusters": [
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0702",
+      "0x0b04",
+      "0xe000",
+      "0xe001",
+      "0x0000"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000a"
+    ],
+    "clusters": {
+      "0x0003": {
+        "name": "Identify",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0004": {
+        "name": "Groups",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0005": {
+        "name": "Scenes",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "count"
+          },
+          {
+            "id": 1,
+            "name": "current_scene"
+          },
+          {
+            "id": 2,
+            "name": "current_group"
+          },
+          {
+            "id": 3,
+            "name": "scene_valid"
+          },
+          {
+            "id": 4,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0006": {
+        "name": "On/Off",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "on_off"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          },
+          {
+            "id": 16385,
+            "name": "on_time"
+          },
+          {
+            "id": 16386,
+            "name": "off_wait_time"
+          },
+          {
+            "id": 32769,
+            "name": "0x8001"
+          },
+          {
+            "id": 32770,
+            "name": "0x8002"
+          },
+          {
+            "id": 20480,
+            "name": "0x5000"
+          },
+          {
+            "id": 32768,
+            "name": "0x8000"
+          }
+        ]
+      },
+      "0x0702": {
+        "name": "Metering",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0b04": {
+        "name": "Electrical Measurement",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 1285,
+            "name": "rms_voltage"
+          },
+          {
+            "id": 1288,
+            "name": "rms_current"
+          },
+          {
+            "id": 1291,
+            "name": "active_power"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0xe000": {
+        "name": "57344",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 53249,
+            "name": "0xd001"
+          },
+          {
+            "id": 53250,
+            "name": "0xd002"
+          },
+          {
+            "id": 53251,
+            "name": "0xd003"
+          },
+          {
+            "id": 53252,
+            "name": "0xd004"
+          },
+          {
+            "id": 53253,
+            "name": "0xd005"
+          }
+        ]
+      },
+      "0xe001": {
+        "name": "manuSpecificTuya3",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 53264,
+            "name": "0xd010"
+          },
+          {
+            "id": 53280,
+            "name": "0xd020"
+          },
+          {
+            "id": 53296,
+            "name": "0xd030"
+          },
+          {
+            "id": 53248,
+            "name": "0xd000"
+          },
+          {
+            "id": 53249,
+            "name": "0xd001"
+          },
+          {
+            "id": 53250,
+            "name": "0xd002"
+          },
+          {
+            "id": 53251,
+            "name": "0xd003"
+          },
+          {
+            "id": 53252,
+            "name": "0xd004"
+          },
+          {
+            "id": 53253,
+            "name": "0xd005"
+          }
+        ]
+      },
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "zcl_version"
+          },
+          {
+            "id": 1,
+            "name": "app_version"
+          },
+          {
+            "id": 2,
+            "name": "stack_version"
+          },
+          {
+            "id": 3,
+            "name": "hw_version"
+          },
+          {
+            "id": 4,
+            "name": "manufacturer"
+          },
+          {
+            "id": 5,
+            "name": "model"
+          },
+          {
+            "id": 6,
+            "name": "date_code"
+          },
+          {
+            "id": 7,
+            "name": "power_source"
+          },
+          {
+            "id": 65502,
+            "name": "0xffde"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          },
+          {
+            "id": 65534,
+            "name": "reporting_status"
+          },
+          {
+            "id": 65506,
+            "name": "0xffe2"
+          },
+          {
+            "id": 65507,
+            "name": "0xffe3"
+          }
+        ]
+      }
+    },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "tz3210-yrsv2bnf",
+    "model_slug": "ts011f",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "1.1.2",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T20:40:09.152Z",
+    "first_seen": "2026-12-15T20:40:09.152Z",
+    "manufacturer": "_TZ3210_yrsv2bnf",
+    "model": "TS011F",
+    "in_clusters": [],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "tz3290-gnl5a6a5xvql7c2a",
     "model_slug": "ts1201",
     "references": {
@@ -16273,6 +16574,169 @@
     "homes": 1
   },
   {
+    "manufacturer_slug": "tze284-5slehgeo",
+    "model_slug": "ts0601",
+    "references": null,
+    "endpoint": 1,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T20:43:10.016Z",
+    "first_seen": "2026-12-15T20:43:10.016Z",
+    "manufacturer": "_TZE284_5slehgeo",
+    "model": "TS0601",
+    "in_clusters": [
+      "0x0000",
+      "0x0004",
+      "0x0005",
+      "0xef00",
+      "0xed00"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000a"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "zcl_version"
+          },
+          {
+            "id": 1,
+            "name": "app_version"
+          },
+          {
+            "id": 2,
+            "name": "stack_version"
+          },
+          {
+            "id": 3,
+            "name": "hw_version"
+          },
+          {
+            "id": 4,
+            "name": "manufacturer"
+          },
+          {
+            "id": 5,
+            "name": "model"
+          },
+          {
+            "id": 6,
+            "name": "date_code"
+          },
+          {
+            "id": 7,
+            "name": "power_source"
+          },
+          {
+            "id": 65502,
+            "name": "0xffde"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          },
+          {
+            "id": 65534,
+            "name": "reporting_status"
+          },
+          {
+            "id": 65504,
+            "name": "0xffe0"
+          },
+          {
+            "id": 65505,
+            "name": "0xffe1"
+          },
+          {
+            "id": 65506,
+            "name": "0xffe2"
+          },
+          {
+            "id": 65507,
+            "name": "0xffe3"
+          }
+        ]
+      },
+      "0x0004": {
+        "name": "Groups",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0005": {
+        "name": "Scenes",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "count"
+          },
+          {
+            "id": 1,
+            "name": "current_scene"
+          },
+          {
+            "id": 2,
+            "name": "current_group"
+          },
+          {
+            "id": 3,
+            "name": "scene_valid"
+          },
+          {
+            "id": 4,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0xef00": {
+        "name": "manuSpecificTuya",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          }
+        ]
+      },
+      "0xed00": {
+        "name": "60672",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      }
+    },
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "tze284-aao3yzhs",
     "model_slug": "ts0601",
     "references": null,
@@ -16610,8 +17074,8 @@
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-15T20:43:50.981Z",
-    "first_seen": "2026-12-15T20:43:50.981Z",
+    "last_seen": "2026-12-15T20:40:08.655Z",
+    "first_seen": "2026-12-15T20:40:08.655Z",
     "manufacturer": "_TZE28C1000000_goecjd1t",
     "model": "TS0601",
     "in_clusters": [
@@ -16679,14 +17143,6 @@
             "name": "0xffde"
           },
           {
-            "id": 65533,
-            "name": "cluster_revision"
-          },
-          {
-            "id": 65534,
-            "name": "reporting_status"
-          },
-          {
             "id": 65504,
             "name": "0xffe0"
           },
@@ -16701,6 +17157,14 @@
           {
             "id": 65507,
             "name": "0xffe3"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          },
+          {
+            "id": 65534,
+            "name": "reporting_status"
           }
         ]
       },
@@ -16749,7 +17213,16 @@
         "name": "Groups",
         "commands_received": [],
         "commands_received_scan_count": 0,
-        "attributes_confirmed": []
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
       },
       "0x0005": {
         "name": "Scenes",
@@ -16840,8 +17313,8 @@
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-15T20:43:50.981Z",
-    "first_seen": "2026-12-15T20:43:50.981Z",
+    "last_seen": "2026-12-15T20:40:08.655Z",
+    "first_seen": "2026-12-15T20:40:08.655Z",
     "manufacturer": "_TZE28C1000000_goecjd1t",
     "model": "TS0601",
     "in_clusters": [],
