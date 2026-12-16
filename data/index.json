@@ -6655,7 +6655,11 @@
   {
     "manufacturer_slug": "tz3000-ogjpfoyn",
     "model_slug": "ts0049",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "_TZ3000_ogjpfoyn",
+      "checked_model": "TS0049"
+    },
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
