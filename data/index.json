@@ -12804,8 +12804,8 @@
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-15T20:43:32.126Z",
-    "first_seen": "2026-12-15T20:43:32.126Z",
+    "last_seen": "2026-12-15T20:38:54.913Z",
+    "first_seen": "2026-12-15T20:38:54.913Z",
     "manufacturer": "_TZ3210_nuenzetq",
     "model": "TS0002",
     "in_clusters": [
@@ -12909,12 +12909,12 @@
             "name": "start_up_on_off"
           },
           {
-            "id": 65533,
-            "name": "cluster_revision"
-          },
-          {
             "id": 32770,
             "name": "0x8002"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
           }
         ]
       },
@@ -12986,16 +12986,16 @@
             "name": "device_enabled"
           },
           {
+            "id": 65502,
+            "name": "0xffde"
+          },
+          {
             "id": 65533,
             "name": "cluster_revision"
           },
           {
             "id": 65534,
             "name": "reporting_status"
-          },
-          {
-            "id": 65502,
-            "name": "0xffde"
           }
         ]
       }
@@ -13011,8 +13011,8 @@
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-15T20:43:32.126Z",
-    "first_seen": "2026-12-15T20:43:32.126Z",
+    "last_seen": "2026-12-15T20:38:54.913Z",
+    "first_seen": "2026-12-15T20:38:54.913Z",
     "manufacturer": "_TZ3210_nuenzetq",
     "model": "TS0002",
     "in_clusters": [
@@ -13130,8 +13130,8 @@
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-15T20:43:32.126Z",
-    "first_seen": "2026-12-15T20:43:32.126Z",
+    "last_seen": "2026-12-15T20:38:54.913Z",
+    "first_seen": "2026-12-15T20:38:54.913Z",
     "manufacturer": "_TZ3210_nuenzetq",
     "model": "TS0002",
     "in_clusters": [],
@@ -16017,6 +16017,127 @@
     "homes": 1
   },
   {
+    "manufacturer_slug": "tze204-5slehgeo",
+    "model_slug": "ts0601",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "Zigbee module: 1.0.10, MCU module: 1.0.0",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T20:38:33.734Z",
+    "first_seen": "2026-12-15T20:38:33.734Z",
+    "manufacturer": "_TZE204_5slehgeo",
+    "model": "TS0601",
+    "in_clusters": [
+      "0x0004",
+      "0x0005",
+      "0xef00",
+      "0x0000"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000a"
+    ],
+    "clusters": {
+      "0x0004": {
+        "name": "Groups",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0005": {
+        "name": "Scenes",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "count"
+          },
+          {
+            "id": 1,
+            "name": "current_scene"
+          },
+          {
+            "id": 2,
+            "name": "current_group"
+          },
+          {
+            "id": 3,
+            "name": "scene_valid"
+          },
+          {
+            "id": 4,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0xef00": {
+        "name": "manuSpecificTuya",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "0x0000"
+          }
+        ]
+      },
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 3,
+            "name": "hw_version",
+            "access": "READ"
+          },
+          {
+            "id": 6,
+            "name": "date_code",
+            "access": "READ"
+          }
+        ]
+      }
+    },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "tze204-5slehgeo",
+    "model_slug": "ts0601",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "Zigbee module: 1.0.10, MCU module: 1.0.0",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T20:38:33.734Z",
+    "first_seen": "2026-12-15T20:38:33.734Z",
+    "manufacturer": "_TZE204_5slehgeo",
+    "model": "TS0601",
+    "in_clusters": [],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "tze204-c2fmom5z",
     "model_slug": "ts0601",
     "references": {
@@ -16612,8 +16733,8 @@
     "scan_count": 1,
     "installations": 1,
     "schema": 2,
-    "last_seen": "2026-12-15T20:43:10.016Z",
-    "first_seen": "2026-12-15T20:43:10.016Z",
+    "last_seen": "2026-12-15T20:38:29.673Z",
+    "first_seen": "2026-12-15T20:38:29.673Z",
     "manufacturer": "_TZE284_5slehgeo",
     "model": "TS0601",
     "in_clusters": [
@@ -16670,14 +16791,6 @@
             "name": "0xffde"
           },
           {
-            "id": 65533,
-            "name": "cluster_revision"
-          },
-          {
-            "id": 65534,
-            "name": "reporting_status"
-          },
-          {
             "id": 65504,
             "name": "0xffe0"
           },
@@ -16692,6 +16805,14 @@
           {
             "id": 65507,
             "name": "0xffe3"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          },
+          {
+            "id": 65534,
+            "name": "reporting_status"
           }
         ]
       },
@@ -136715,6 +136836,272 @@
       "0x0019"
     ],
     "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "zbeacon",
+    "model_slug": "ts0001",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0122052017",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T20:27:51.758Z",
+    "first_seen": "2026-12-15T20:27:51.758Z",
+    "manufacturer": "Zbeacon",
+    "model": "TS0001",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x1888",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x000a",
+      "0xe000",
+      "0xe001",
+      "0x1000"
+    ],
+    "out_clusters": [],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "zcl_version"
+          },
+          {
+            "id": 1,
+            "name": "app_version"
+          },
+          {
+            "id": 2,
+            "name": "stack_version"
+          },
+          {
+            "id": 3,
+            "name": "hw_version"
+          },
+          {
+            "id": 4,
+            "name": "manufacturer"
+          },
+          {
+            "id": 5,
+            "name": "model"
+          },
+          {
+            "id": 7,
+            "name": "power_source"
+          },
+          {
+            "id": 18,
+            "name": "device_enabled"
+          },
+          {
+            "id": 16384,
+            "name": "sw_build_id"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0003": {
+        "name": "Identify",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "identify_time"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x1888": {
+        "name": "0x1888",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      },
+      "0x0004": {
+        "name": "Groups",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0005": {
+        "name": "Scenes",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "count"
+          },
+          {
+            "id": 1,
+            "name": "current_scene"
+          },
+          {
+            "id": 2,
+            "name": "current_group"
+          },
+          {
+            "id": 3,
+            "name": "scene_valid"
+          },
+          {
+            "id": 4,
+            "name": "name_support"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x0006": {
+        "name": "On/Off",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "on_off"
+          },
+          {
+            "id": 16384,
+            "name": "global_scene_control"
+          },
+          {
+            "id": 16385,
+            "name": "on_time"
+          },
+          {
+            "id": 16386,
+            "name": "off_wait_time"
+          },
+          {
+            "id": 16387,
+            "name": "start_up_on_off"
+          },
+          {
+            "id": 32768,
+            "name": "0x8000"
+          },
+          {
+            "id": 32769,
+            "name": "0x8001"
+          },
+          {
+            "id": 32770,
+            "name": "0x8002"
+          },
+          {
+            "id": 20480,
+            "name": "0x5000"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x000a": {
+        "name": "Time",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 7,
+            "name": "local_time"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0xe000": {
+        "name": "0xe000",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 53249,
+            "name": "0xd001"
+          },
+          {
+            "id": 53250,
+            "name": "0xd002"
+          },
+          {
+            "id": 53251,
+            "name": "0xd003"
+          },
+          {
+            "id": 53252,
+            "name": "0xd004"
+          },
+          {
+            "id": 53253,
+            "name": "0xd005"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0xe001": {
+        "name": "0xe001",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 53296,
+            "name": "0xd030"
+          },
+          {
+            "id": 53280,
+            "name": "0xd020"
+          },
+          {
+            "id": 53264,
+            "name": "0xd010"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision"
+          }
+        ]
+      },
+      "0x1000": {
+        "name": "LightLink",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": []
+      }
+    },
     "homes": 1
   },
   {
