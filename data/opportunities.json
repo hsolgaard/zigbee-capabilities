@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-16T15:26:31.548Z",
+ "generated_at": "2026-12-16T15:26:42.434Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -1282,7 +1282,7 @@
    "status_text": "Additional independent confirmation required",
    "brands": [
     "IKEA",
-    "Generic Tuya"
+    "Lidl"
    ],
    "progress": {
     "homes": 1,
