@@ -208,6 +208,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3002_iedhxgyi|TS0726": {
+      "searched_at": "2026-12-16",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3040_bb6xaihh|TS0202": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -2078,5 +2083,5 @@
     "https://expo.tuya.com/product/943029": null,
     "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
   },
-  "generated_at": "2026-12-16T02:22:57.788Z"
+  "generated_at": "2026-12-16T02:24:50.204Z"
 }
