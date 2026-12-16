@@ -8914,7 +8914,11 @@
   {
     "manufacturer_slug": "tz3002-iedhxgyi",
     "model_slug": "ts0726",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "_TZ3002_iedhxgyi",
+      "checked_model": "TS0726"
+    },
     "endpoint": 1,
     "firmware": "1.1.5",
     "scan_count": 1,
@@ -8943,7 +8947,11 @@
   {
     "manufacturer_slug": "tz3002-iedhxgyi",
     "model_slug": "ts0726",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "_TZ3002_iedhxgyi",
+      "checked_model": "TS0726"
+    },
     "endpoint": 2,
     "firmware": "1.1.5",
     "scan_count": 1,
@@ -8966,7 +8974,11 @@
   {
     "manufacturer_slug": "tz3002-iedhxgyi",
     "model_slug": "ts0726",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "_TZ3002_iedhxgyi",
+      "checked_model": "TS0726"
+    },
     "endpoint": 3,
     "firmware": "1.1.5",
     "scan_count": 1,
@@ -8989,7 +9001,11 @@
   {
     "manufacturer_slug": "tz3002-iedhxgyi",
     "model_slug": "ts0726",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "_TZ3002_iedhxgyi",
+      "checked_model": "TS0726"
+    },
     "endpoint": 242,
     "firmware": "1.1.5",
     "scan_count": 1,
