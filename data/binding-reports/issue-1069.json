@@ -1,0 +1,447 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "6cac9355a82076fd",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "zigpy_version": "2.5.2",
+    "radio_type": "deconz",
+    "coordinator": {
+      "manufacturer": "dresden elektronik",
+      "model": "Conbee II",
+      "firmware": "0x26720700"
+    },
+    "card_version": "1.20.0",
+    "integration_version": "1.20.0"
+  },
+  "card_version": "1.20.0",
+  "bindings": [
+    {
+      "report_id": "45e4b6a6f7e1facf",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "_TZ3000_49qchf10",
+        "model": "TS0502A",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000050"
+        },
+        "quirk": {
+          "name": "cct",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "d8ca2e3efbcfb01c",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "_TZ3000_odygigth",
+        "model": "TS0505A",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000050"
+        },
+        "quirk": null,
+        "settings": [],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "6f6bc1a76d770381",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "_TZ3000_00mk2xzy",
+        "model": "TS011F",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000042"
+        },
+        "quirk": {
+          "name": "ts011f_plug",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "backlight_mode",
+            "label": "Backlight mode",
+            "kind": "choice",
+            "value": "LightWhenOn",
+            "endpoint": 11
+          },
+          {
+            "key": "power_on_state",
+            "label": "Power on state",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 11
+          }
+        ],
+        "endpoint": 11
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "4cd1e98c604bd808",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "_TZ3000_7dcddnye",
+        "model": "TS0501A",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000051"
+        },
+        "quirk": {
+          "name": "TS0501A",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "52041ed7d8d06adf",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "_TZ3000_00mk2xzy",
+        "model": "TS011F",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000042"
+        },
+        "quirk": {
+          "name": "ts011f_plug",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "backlight_mode",
+            "label": "Backlight mode",
+            "kind": "choice",
+            "value": "LightWhenOn",
+            "endpoint": 11
+          },
+          {
+            "key": "power_on_state",
+            "label": "Power on state",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 11
+          }
+        ],
+        "endpoint": 11
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "29186377409da85a",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "_TZ3000_nosnx7im",
+        "model": "TS0501A",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000051"
+        },
+        "quirk": {
+          "name": "TS0501A",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "c7e059ddeef864ad",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "_TZ3000_oborybow",
+        "model": "TS0502A",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000050"
+        },
+        "quirk": {
+          "name": "cct",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "2b37d993018fd33c",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "_TZ3000_nosnx7im",
+        "model": "TS0501A",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000051"
+        },
+        "quirk": {
+          "name": "TS0501A",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "9b2943c92b677a55",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "_TZ3000_00mk2xzy",
+        "model": "TS011F",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000042"
+        },
+        "quirk": {
+          "name": "ts011f_plug",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "backlight_mode",
+            "label": "Backlight mode",
+            "kind": "choice",
+            "value": "LightWhenOn",
+            "endpoint": 11
+          },
+          {
+            "key": "power_on_state",
+            "label": "Power on state",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 11
+          }
+        ],
+        "endpoint": 11
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "05412a5ff0d62032",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "_TZ3000_oborybow",
+        "model": "TS0502A",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000050"
+        },
+        "quirk": {
+          "name": "cct",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    }
+  ],
+  "provenance": {
+    "source_issue": 1069,
+    "submitted_at": "2026-12-16T12:54:30Z"
+  }
+}
