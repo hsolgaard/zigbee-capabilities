@@ -72,14 +72,6 @@
                   "name": "0xffde"
                 },
                 {
-                  "id": 65533,
-                  "name": "cluster_revision"
-                },
-                {
-                  "id": 65534,
-                  "name": "reporting_status"
-                },
-                {
                   "id": 65504,
                   "name": "0xffe0"
                 },
@@ -94,6 +86,14 @@
                 {
                   "id": 65507,
                   "name": "0xffe3"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
+                },
+                {
+                  "id": 65534,
+                  "name": "reporting_status"
                 }
               ]
             },
@@ -173,9 +173,12 @@
         }
       ],
       "provenance": {
-        "submitted_at": "2026-12-15T20:43:10.016Z",
+        "submitted_at": "2026-12-15T20:38:29.673Z",
         "card_version": "1.20.0b1",
-        "source_issue": 1057
+        "source_issue": 1031,
+        "repeat_issues": [
+          1057
+        ]
       },
       "installation_id": "cf40df39be87e2e5",
       "environment": {
@@ -218,8 +221,8 @@
       "scan_count": 1,
       "installations": 1,
       "schema": 2,
-      "last_seen": "2026-12-15T20:43:10.016Z",
-      "first_seen": "2026-12-15T20:43:10.016Z",
+      "last_seen": "2026-12-15T20:38:29.673Z",
+      "first_seen": "2026-12-15T20:38:29.673Z",
       "manufacturer": "_TZE284_5slehgeo",
       "model": "TS0601",
       "in_clusters": [
@@ -276,14 +279,6 @@
               "name": "0xffde"
             },
             {
-              "id": 65533,
-              "name": "cluster_revision"
-            },
-            {
-              "id": 65534,
-              "name": "reporting_status"
-            },
-            {
               "id": 65504,
               "name": "0xffe0"
             },
@@ -298,6 +293,14 @@
             {
               "id": 65507,
               "name": "0xffe3"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
+            },
+            {
+              "id": 65534,
+              "name": "reporting_status"
             }
           ]
         },
