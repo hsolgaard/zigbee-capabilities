@@ -8912,6 +8912,101 @@
     "homes": 1
   },
   {
+    "manufacturer_slug": "tz3002-iedhxgyi",
+    "model_slug": "ts0726",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "1.1.5",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T20:41:14.259Z",
+    "first_seen": "2026-12-15T20:41:14.259Z",
+    "manufacturer": "_TZ3002_iedhxgyi",
+    "model": "TS0726",
+    "in_clusters": [
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0xe000",
+      "0xe001",
+      "0x0000"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000a"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "tz3002-iedhxgyi",
+    "model_slug": "ts0726",
+    "references": null,
+    "endpoint": 2,
+    "firmware": "1.1.5",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T20:41:14.259Z",
+    "first_seen": "2026-12-15T20:41:14.259Z",
+    "manufacturer": "_TZ3002_iedhxgyi",
+    "model": "TS0726",
+    "in_clusters": [
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0xe001"
+    ],
+    "out_clusters": [],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "tz3002-iedhxgyi",
+    "model_slug": "ts0726",
+    "references": null,
+    "endpoint": 3,
+    "firmware": "1.1.5",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T20:41:14.259Z",
+    "first_seen": "2026-12-15T20:41:14.259Z",
+    "manufacturer": "_TZ3002_iedhxgyi",
+    "model": "TS0726",
+    "in_clusters": [
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0xe001"
+    ],
+    "out_clusters": [],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "tz3002-iedhxgyi",
+    "model_slug": "ts0726",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "1.1.5",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-15T20:41:14.259Z",
+    "first_seen": "2026-12-15T20:41:14.259Z",
+    "manufacturer": "_TZ3002_iedhxgyi",
+    "model": "TS0726",
+    "in_clusters": [],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "tz3040-bb6xaihh",
     "model_slug": "ts0202",
     "references": null,
@@ -137172,6 +137267,10 @@
             "name": "start_up_on_off"
           },
           {
+            "id": 20480,
+            "name": "0x5000"
+          },
+          {
             "id": 32768,
             "name": "0x8000"
           },
@@ -137182,10 +137281,6 @@
           {
             "id": 32770,
             "name": "0x8002"
-          },
-          {
-            "id": 20480,
-            "name": "0x5000"
           },
           {
             "id": 65533,
@@ -137245,16 +137340,16 @@
         "commands_received_scan_count": 0,
         "attributes_confirmed": [
           {
-            "id": 53296,
-            "name": "0xd030"
+            "id": 53264,
+            "name": "0xd010"
           },
           {
             "id": 53280,
             "name": "0xd020"
           },
           {
-            "id": 53264,
-            "name": "0xd010"
+            "id": 53296,
+            "name": "0xd030"
           },
           {
             "id": 65533,
