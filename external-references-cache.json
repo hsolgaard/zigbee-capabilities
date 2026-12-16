@@ -1037,6 +1037,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "LDS|ZBT-CCTSwitch-D0001": {
+      "searched_at": "2026-12-16",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "LEDVANCE|A19 W 10 year": {
       "searched_at": "2026-12-14",
       "manufacturer_candidate": null,
@@ -2122,5 +2127,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-16T22:20:15.447Z"
+  "generated_at": "2026-12-16T22:47:44.811Z"
 }
