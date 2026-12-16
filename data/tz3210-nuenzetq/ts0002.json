@@ -122,12 +122,12 @@
                   "name": "start_up_on_off"
                 },
                 {
-                  "id": 65533,
-                  "name": "cluster_revision"
-                },
-                {
                   "id": 32770,
                   "name": "0x8002"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision"
                 }
               ]
             },
@@ -202,16 +202,16 @@
                   "name": "device_enabled"
                 },
                 {
+                  "id": 65502,
+                  "name": "0xffde"
+                },
+                {
                   "id": 65533,
                   "name": "cluster_revision"
                 },
                 {
                   "id": 65534,
                   "name": "reporting_status"
-                },
-                {
-                  "id": 65502,
-                  "name": "0xffde"
                 }
               ]
             }
@@ -349,9 +349,12 @@
         }
       ],
       "provenance": {
-        "submitted_at": "2026-12-15T20:43:32.126Z",
+        "submitted_at": "2026-12-15T20:38:54.913Z",
         "card_version": "1.20.0b1",
-        "source_issue": 1059
+        "source_issue": 1038,
+        "repeat_issues": [
+          1059
+        ]
       },
       "installation_id": "cf40df39be87e2e5",
       "environment": {
@@ -394,8 +397,8 @@
       "scan_count": 1,
       "installations": 1,
       "schema": 2,
-      "last_seen": "2026-12-15T20:43:32.126Z",
-      "first_seen": "2026-12-15T20:43:32.126Z",
+      "last_seen": "2026-12-15T20:38:54.913Z",
+      "first_seen": "2026-12-15T20:38:54.913Z",
       "manufacturer": "_TZ3210_nuenzetq",
       "model": "TS0002",
       "in_clusters": [
@@ -499,12 +502,12 @@
               "name": "start_up_on_off"
             },
             {
-              "id": 65533,
-              "name": "cluster_revision"
-            },
-            {
               "id": 32770,
               "name": "0x8002"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision"
             }
           ]
         },
@@ -576,16 +579,16 @@
               "name": "device_enabled"
             },
             {
+              "id": 65502,
+              "name": "0xffde"
+            },
+            {
               "id": 65533,
               "name": "cluster_revision"
             },
             {
               "id": 65534,
               "name": "reporting_status"
-            },
-            {
-              "id": 65502,
-              "name": "0xffde"
             }
           ]
         }
@@ -597,8 +600,8 @@
       "scan_count": 1,
       "installations": 1,
       "schema": 2,
-      "last_seen": "2026-12-15T20:43:32.126Z",
-      "first_seen": "2026-12-15T20:43:32.126Z",
+      "last_seen": "2026-12-15T20:38:54.913Z",
+      "first_seen": "2026-12-15T20:38:54.913Z",
       "manufacturer": "_TZ3210_nuenzetq",
       "model": "TS0002",
       "in_clusters": [
@@ -712,8 +715,8 @@
       "scan_count": 1,
       "installations": 1,
       "schema": 2,
-      "last_seen": "2026-12-15T20:43:32.126Z",
-      "first_seen": "2026-12-15T20:43:32.126Z",
+      "last_seen": "2026-12-15T20:38:54.913Z",
+      "first_seen": "2026-12-15T20:38:54.913Z",
       "manufacturer": "_TZ3210_nuenzetq",
       "model": "TS0002",
       "in_clusters": [],
