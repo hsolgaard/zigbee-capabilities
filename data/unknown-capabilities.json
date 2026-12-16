@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T22:46:39.197Z",
+  "generated_at": "2026-12-16T22:47:48.219Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -212,6 +212,11 @@
         {
           "manufacturer": "LEDVANCE",
           "model": "A19 W 10 year",
+          "count": 1
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "BR30 RGBW",
           "count": 1
         },
         {
@@ -457,6 +462,11 @@
         {
           "manufacturer": "innr",
           "model": "SP 224",
+          "count": 1
+        },
+        {
+          "manufacturer": "The Home Depot",
+          "model": "Ecosmart-ZBT-A19-CCT-Bulb",
           "count": 1
         }
       ]
@@ -2067,6 +2077,37 @@
       ]
     },
     {
+      "cluster_id_hex": "0xfc01",
+      "id_hex": "0x0000",
+      "seen_on": [
+        {
+          "manufacturer": "Keen Home Inc",
+          "model": "SV01-410-MP-1.0",
+          "count": 1
+        },
+        {
+          "manufacturer": "Keen Home Inc",
+          "model": "SV01-410-MP-1.1",
+          "count": 1
+        },
+        {
+          "manufacturer": "Keen Home Inc",
+          "model": "SV02-410-MP-1.3",
+          "count": 1
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "A19 W 10 year",
+          "count": 1
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "BR30 RGBW",
+          "count": 1
+        }
+      ]
+    },
+    {
       "cluster_id_hex": "0xfcc0",
       "id_hex": "0x0009",
       "seen_on": [
@@ -2265,32 +2306,6 @@
         {
           "manufacturer": "Inovelli",
           "model": "VZM32-SN",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc01",
-      "id_hex": "0x0000",
-      "seen_on": [
-        {
-          "manufacturer": "Keen Home Inc",
-          "model": "SV01-410-MP-1.0",
-          "count": 1
-        },
-        {
-          "manufacturer": "Keen Home Inc",
-          "model": "SV01-410-MP-1.1",
-          "count": 1
-        },
-        {
-          "manufacturer": "Keen Home Inc",
-          "model": "SV02-410-MP-1.3",
-          "count": 1
-        },
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "A19 W 10 year",
           "count": 1
         }
       ]
