@@ -1,0 +1,221 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "TexasInstruments",
+      "model": "ti.router",
+      "identity": {
+        "sw_build_id": "20221102",
+        "hw_version": 1,
+        "date_code": null
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 8,
+            "profile": "0x0104",
+            "device_type": "0x00ff",
+            "in_clusters": [
+              "0x0000",
+              "0x0003"
+            ],
+            "out_clusters": [
+              "0x0000"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "BasicCluster",
+              "commands_received": [
+                {
+                  "id": 0,
+                  "name": "Reset to factory defaults",
+                  "present": true
+                }
+              ],
+              "commands_received_confirmed": true,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 3,
+                  "name": "hw_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 5,
+                  "name": "model",
+                  "access": "READ"
+                },
+                {
+                  "id": 16384,
+                  "name": "sw_build_id",
+                  "access": "READ"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision",
+                  "access": "READ"
+                }
+              ]
+            },
+            "0x0003": {
+              "name": "Identify",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "identify_time",
+                  "access": "READ|WRITE"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision",
+                  "access": "READ"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 242,
+            "profile": "0xa1e0",
+            "device_type": "0x0061",
+            "in_clusters": [],
+            "out_clusters": []
+          },
+          "scanned": true,
+          "clusters": {}
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-16T22:16:49.249Z",
+        "card_version": "1.20.0",
+        "source_issue": 1099
+      },
+      "installation_id": "af86d16991f555f4",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.2",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "SONOFF",
+          "model": "ZBDongle-E",
+          "firmware": "8.0.2.0 build 397"
+        },
+        "card_version": "1.20.0",
+        "integration_version": "1.20.0"
+      },
+      "device": {
+        "role": "router",
+        "power_source": "mains",
+        "manufacturer_code": null,
+        "quirk": "router:TiRouter"
+      },
+      "observed": {
+        "bindings": {
+          "count": 0,
+          "to": {
+            "device": 0,
+            "group": 0,
+            "coordinator": 0
+          },
+          "clusters": {},
+          "target_models": []
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "8|20221102": {
+      "endpoint": 8,
+      "firmware": "20221102",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-16T22:16:49.249Z",
+      "first_seen": "2026-12-16T22:16:49.249Z",
+      "manufacturer": "TexasInstruments",
+      "model": "ti.router",
+      "in_clusters": [
+        "0x0000",
+        "0x0003"
+      ],
+      "out_clusters": [
+        "0x0000"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "BasicCluster",
+          "commands_received": [
+            {
+              "id": 0,
+              "name": "Reset to factory defaults",
+              "present": true,
+              "conflicting": false,
+              "scan_count": 1
+            }
+          ],
+          "commands_received_scan_count": 1,
+          "attributes_confirmed": [
+            {
+              "id": 3,
+              "name": "hw_version",
+              "access": "READ"
+            },
+            {
+              "id": 5,
+              "name": "model",
+              "access": "READ"
+            },
+            {
+              "id": 16384,
+              "name": "sw_build_id",
+              "access": "READ"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision",
+              "access": "READ"
+            }
+          ]
+        },
+        "0x0003": {
+          "name": "Identify",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "identify_time",
+              "access": "READ|WRITE"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision",
+              "access": "READ"
+            }
+          ]
+        }
+      }
+    },
+    "242|20221102": {
+      "endpoint": 242,
+      "firmware": "20221102",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-16T22:16:49.249Z",
+      "first_seen": "2026-12-16T22:16:49.249Z",
+      "manufacturer": "TexasInstruments",
+      "model": "ti.router",
+      "in_clusters": [],
+      "out_clusters": [],
+      "clusters": {}
+    }
+  }
+}
