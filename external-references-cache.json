@@ -103,6 +103,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_k4ej3ww2|TS0207": {
+      "searched_at": "2026-12-16",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_kstbkt6a|TS0207": {
       "searched_at": "2026-12-14",
       "manufacturer_candidate": null,
@@ -382,6 +387,11 @@
     },
     "_TZE284_aao3yzhs|TS0601": {
       "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "_TZE284_dikb3dp6|TS0601": {
+      "searched_at": "2026-12-16",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2036,5 +2046,5 @@
     "https://expo.tuya.com/product/943029": null,
     "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
   },
-  "generated_at": "2026-12-16T02:19:45.133Z"
+  "generated_at": "2026-12-16T02:21:13.514Z"
 }
