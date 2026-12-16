@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T22:47:46.145Z",
+  "generated_at": "2026-12-16T15:26:57.697Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -137,6 +137,11 @@
         {
           "manufacturer": "IKEA of Sweden",
           "model": "\u001aTRADFRI bulb GU10 WW 345lm8",
+          "count": 1
+        },
+        {
+          "manufacturer": "IKEA of Sweden",
+          "model": "TRADFRI bulb GU10 WW 400lm",
           "count": 1
         },
         {
@@ -2021,6 +2026,37 @@
       ]
     },
     {
+      "cluster_id_hex": "0xfc7c",
+      "id_hex": "0x0010",
+      "seen_on": [
+        {
+          "manufacturer": "IKEA of Sweden",
+          "model": "TRADFRI bulb E27 CWS opal 600lm",
+          "count": 1
+        },
+        {
+          "manufacturer": "IKEA of Sweden",
+          "model": "TRADFRI bulb E27 WW 806lm",
+          "count": 1
+        },
+        {
+          "manufacturer": "IKEA of Sweden",
+          "model": "TRADFRI bulb E27 WW clear 250lm",
+          "count": 1
+        },
+        {
+          "manufacturer": "IKEA of Sweden",
+          "model": "TRADFRI bulb GU10 WW 400lm",
+          "count": 1
+        },
+        {
+          "manufacturer": "IKEA of Sweden",
+          "model": "TREDANSEN block-out cellul blind",
+          "count": 1
+        }
+      ]
+    },
+    {
       "cluster_id_hex": "0xfcc0",
       "id_hex": "0x0009",
       "seen_on": [
@@ -2198,32 +2234,6 @@
         {
           "manufacturer": "Aqara",
           "model": "lumi.models.4447_6219",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc7c",
-      "id_hex": "0x0010",
-      "seen_on": [
-        {
-          "manufacturer": "IKEA of Sweden",
-          "model": "TRADFRI bulb E27 CWS opal 600lm",
-          "count": 1
-        },
-        {
-          "manufacturer": "IKEA of Sweden",
-          "model": "TRADFRI bulb E27 WW 806lm",
-          "count": 1
-        },
-        {
-          "manufacturer": "IKEA of Sweden",
-          "model": "TRADFRI bulb E27 WW clear 250lm",
-          "count": 1
-        },
-        {
-          "manufacturer": "IKEA of Sweden",
-          "model": "TREDANSEN block-out cellul blind",
           "count": 1
         }
       ]
