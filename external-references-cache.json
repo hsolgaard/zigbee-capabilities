@@ -41,6 +41,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_7dcddnye|TS0501A": {
+      "searched_at": "2026-12-16",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_8yhypbo7|TS0203": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": {
@@ -135,6 +140,11 @@
     },
     "_TZ3000_nkcobies|TS011F": {
       "searched_at": "2026-12-14",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "_TZ3000_oborybow|TS0502A": {
+      "searched_at": "2026-12-16",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -836,6 +846,11 @@
     },
     "IKEA of Sweden|TRADFRI bulb GU10 WW 345lm": {
       "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "IKEA of Sweden|TRADFRI bulb GU10 WW 400lm": {
+      "searched_at": "2026-12-16",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2093,5 +2108,5 @@
     "https://expo.tuya.com/product/943029": null,
     "https://www.philips-hue.com/en-gb/p/-/8719514291256": null
   },
-  "generated_at": "2026-12-16T15:26:05.984Z"
+  "generated_at": "2026-12-16T15:27:54.217Z"
 }
