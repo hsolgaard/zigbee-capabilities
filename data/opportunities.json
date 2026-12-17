@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-17T22:10:24.057Z",
+ "generated_at": "2026-12-17T22:11:06.466Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -648,6 +648,167 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
+   "id": "pair-direct-ewelink-snzb-01p--repenic-ltd-rs-r03azg",
+   "source": {
+    "key": "ewelink/snzb-01p",
+    "manufacturer": "eWeLink",
+    "model": "SNZB-01P"
+   },
+   "target": {
+    "key": "repenic-ltd/rs-r03azg",
+    "manufacturer": "Repenic Ltd.",
+    "model": "RS-R03AZG"
+   },
+   "devices": [
+    "ewelink/snzb-01p",
+    "repenic-ltd/rs-r03azg"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "home_tags": [
+     "60d7815a6784"
+    ],
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 0,
+     "some": 0,
+     "no": 1,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 36,
+     "followed": 0,
+     "missed": 33
+    },
+    "last_reported": "2026-12-17T22:09:05Z"
+   },
+   "needs": {
+    "devices": [
+     "ewelink/snzb-01p",
+     "repenic-ltd/rs-r03azg"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ewelink%2Fsnzb-01p&target=repenic-ltd%2Frs-r03azg"
+   },
+   "category": "confirm",
+   "priority": 55,
+   "question": "Does SNZB-01P → RS-R03AZG (direct binding) fail in another home too?",
+   "why": "A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.",
+   "known": "Didn't work 1 time, in 1 home.",
+   "test": "Bind SNZB-01P to RS-R03AZG with direct binding, press it, and share whether it worked. Either answer helps.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF",
+    "Repenic Ltd."
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 0,
+    "negative": 1
+   },
+   "first_seen": "2026-12-17T22:11:06.466Z"
+  },
+  {
+   "id": "pair-direct-ewelink-snzb-01p--sonoff-zbminir2",
+   "source": {
+    "key": "ewelink/snzb-01p",
+    "manufacturer": "eWeLink",
+    "model": "SNZB-01P"
+   },
+   "target": {
+    "key": "sonoff/zbminir2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIR2"
+   },
+   "devices": [
+    "ewelink/snzb-01p",
+    "sonoff/zbminir2"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "home_tags": [
+     "60d7815a6784"
+    ],
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 0,
+     "some": 0,
+     "no": 2,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 49,
+     "followed": 0,
+     "missed": 46
+    },
+    "last_reported": "2026-12-17T22:09:05Z"
+   },
+   "needs": {
+    "devices": [
+     "ewelink/snzb-01p",
+     "sonoff/zbminir2"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ewelink%2Fsnzb-01p&target=sonoff%2Fzbminir2"
+   },
+   "category": "confirm",
+   "priority": 55,
+   "question": "Does SNZB-01P → ZBMINIR2 (direct binding) fail in another home too?",
+   "why": "A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.",
+   "known": "Didn't work 2 times, in 1 home.",
+   "test": "Bind SNZB-01P to ZBMINIR2 with direct binding, press it, and share whether it worked. Either answer helps.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 0,
+    "negative": 2
+   },
+   "first_seen": "2026-12-17T22:11:06.466Z"
+  },
+  {
    "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-control-outlet",
    "source": {
     "key": "ikea-of-sweden/tradfri-on-off-switch",
@@ -829,17 +990,17 @@
    ],
    "origin": "automatic",
    "evidence": {
-    "reports": 1,
+    "reports": 2,
     "homes": 1,
     "home_tags": [
      "60d7815a6784"
     ],
-    "accepted": 1,
+    "accepted": 2,
     "refused": 0,
     "works": {
      "yes": 0,
      "some": 0,
-     "no": 1,
+     "no": 2,
      "not_sure": 0
     },
     "seen": {
@@ -847,7 +1008,7 @@
      "followed": 0,
      "missed": 0
     },
-    "last_reported": "2026-12-17T21:41:29Z"
+    "last_reported": "2026-12-17T22:09:05Z"
    },
    "needs": {
     "devices": [
@@ -866,7 +1027,7 @@
    "priority": 55,
    "question": "Does SNZB-01P → ZBMINIR2 (group binding) fail in another home too?",
    "why": "A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.",
-   "known": "Didn't work 1 time, in 1 home.",
+   "known": "Didn't work 2 times, in 1 home.",
    "test": "Bind SNZB-01P to ZBMINIR2 with group binding, press it, and share whether it worked. Either answer helps.",
    "objective": {
     "homes": 2,
@@ -881,9 +1042,9 @@
    "progress": {
     "homes": 1,
     "target": 2,
-    "reports": 1,
+    "reports": 2,
     "positive": 0,
-    "negative": 1
+    "negative": 2
    },
    "first_seen": "2026-12-17T22:10:24.057Z"
   },

@@ -3,7 +3,14 @@
   <title>Repenic Ltd.: Zigbee Capabilities Database</title>
   <id>https://zigbee.solgaard.uk/feeds/repenic-ltd</id>
   <link href="https://zigbee.solgaard.uk/manufacturers.html?m=Repenic%20Ltd."/>
-  <updated>2026-12-14T23:11:53.697Z</updated>
+  <updated>2026-12-17T22:11:06.466Z</updated>
+  <entry>
+    <title>Help wanted: Does SNZB-01P → RS-R03AZG (direct binding) fail in another home too?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-ewelink-snzb-01p--repenic-ltd-rs-r03azg</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ewelink-snzb-01p--repenic-ltd-rs-r03azg"/>
+    <updated>2026-12-17T22:11:06.466Z</updated>
+    <summary>A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.</summary>
+  </entry>
   <entry>
     <title>Help wanted: Does ZBM5-2C-80/86 → RS-R03AZG (group binding) fail in another home too?</title>
     <id>https://zigbee.solgaard.uk/#pair-group-sonoff-zbm5-2c-80-86--repenic-ltd-rs-r03azg</id>

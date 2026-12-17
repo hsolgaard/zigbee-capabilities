@@ -3,7 +3,21 @@
   <title>SONOFF: Zigbee Capabilities Database</title>
   <id>https://zigbee.solgaard.uk/feeds/sonoff</id>
   <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF"/>
-  <updated>2026-12-17T22:10:24.057Z</updated>
+  <updated>2026-12-17T22:11:06.466Z</updated>
+  <entry>
+    <title>Help wanted: Does SNZB-01P → RS-R03AZG (direct binding) fail in another home too?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-ewelink-snzb-01p--repenic-ltd-rs-r03azg</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ewelink-snzb-01p--repenic-ltd-rs-r03azg"/>
+    <updated>2026-12-17T22:11:06.466Z</updated>
+    <summary>A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does SNZB-01P → ZBMINIR2 (direct binding) fail in another home too?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-ewelink-snzb-01p--sonoff-zbminir2</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ewelink-snzb-01p--sonoff-zbminir2"/>
+    <updated>2026-12-17T22:11:06.466Z</updated>
+    <summary>A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.</summary>
+  </entry>
   <entry>
     <title>Help wanted: Does SNZB-01P → ZBMINIR2 (group binding) fail in another home too?</title>
     <id>https://zigbee.solgaard.uk/#pair-group-ewelink-snzb-01p--sonoff-zbminir2</id>
@@ -197,20 +211,6 @@
     <title>Help wanted: SNZB-01P: Does a long press dim a bound light?</title>
     <id>https://zigbee.solgaard.uk/#verify-sonoff-snzb-01p-binding-level</id>
     <link href="https://zigbee.solgaard.uk/opportunity.html?id=verify-sonoff-snzb-01p-binding-level"/>
-    <updated>2026-12-14T23:11:53.697Z</updated>
-    <summary>SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.</summary>
-  </entry>
-  <entry>
-    <title>Help wanted: SNZB-01P: On the new firmware, does a press switch a bound light or group?</title>
-    <id>https://zigbee.solgaard.uk/#verify-sonoff-snzb-01p-binding-switching</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=verify-sonoff-snzb-01p-binding-switching"/>
-    <updated>2026-12-14T23:11:53.697Z</updated>
-    <summary>SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.</summary>
-  </entry>
-  <entry>
-    <title>Help wanted: SNZB-01P: Does a single press toggle the bound light, even after it was switched another way?</title>
-    <id>https://zigbee.solgaard.uk/#verify-sonoff-snzb-01p-binding-toggle</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=verify-sonoff-snzb-01p-binding-toggle"/>
     <updated>2026-12-14T23:11:53.697Z</updated>
     <summary>SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.</summary>
   </entry>
