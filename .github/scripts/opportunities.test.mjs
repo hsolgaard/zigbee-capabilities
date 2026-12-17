@@ -130,18 +130,21 @@ test("pair requests carry the contributing homes' tags, so a card can skip its o
   assert.deepEqual(pairOpportunities([P])[0].evidence.home_tags, ["abc123def456"]);
 });
 
-test("technical-only bindings get a follow-up only where a control function exists on both sides (UAT 29)", async () => {
-  const { technicalFollowUps } = await import("./opportunities.mjs");
-  const tech = [{ source: { key: "ikea/vind", manufacturer: "IKEA", model: "VIND" }, target: { key: "x/light" } }];
-  const index = [
-    { manufacturer_slug: "ikea", model_slug: "vind", manufacturer: "IKEA", model: "VIND", out_clusters: ["0x0003", "0x0019", "0x0202"], in_clusters: [] },
-    { manufacturer_slug: "x", model_slug: "light", manufacturer: "X", model: "LIGHT", in_clusters: ["0x0003", "0x0006"] },
-    { manufacturer_slug: "y", model_slug: "fan", manufacturer: "Y", model: "FAN", in_clusters: ["0x0202"] },
-  ];
-  const o = technicalFollowUps(tech, index, []);
-  assert.equal(o.length, 1);
-  assert.equal(o[0].target.model, "FAN");
-  assert.match(o[0].question, /Can VIND control FAN's fan speed when bound\?/);
-  assert.deepEqual(o[0].needs.clusters, ["0x0202"]);
-  assert.equal(technicalFollowUps([], index, []).length, 0);
+test("technical-only bindings never produce testing requests (UAT 29)", async () => {
+  const { buildAll } = await import("./opportunities.mjs");
+  const doc = buildAll(
+    {
+      index: [{ manufacturer_slug: "ikea", model_slug: "vind", manufacturer: "IKEA", model: "VIND", out_clusters: ["0x0003", "0x0202"] }, { manufacturer_slug: "y", model_slug: "fan", manufacturer: "Y", model: "FAN", in_clusters: ["0x0202"] }],
+      behaviour: {},
+      answers: {},
+      pairs: [],
+      technicalPairs: [{ source: { key: "ikea/vind", model: "VIND" }, target: { key: "x/light", model: "L" }, clusters: ["0x0003"] }],
+      statements: { statements: [] },
+      requests: { requests: [] },
+      names: {},
+    },
+    null,
+    { now: "2026-12-17T00:00:00Z" }
+  );
+  assert.equal(doc.opportunities.length, 0);
 });

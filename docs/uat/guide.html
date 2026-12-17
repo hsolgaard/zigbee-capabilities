@@ -181,6 +181,7 @@
       <li><strong>Reporting and maker-specific:</strong> readings such as temperature sent to another device, or a maker's own cluster whose purpose can't be told from the cluster alone. Kept, but not counted as working either.</li>
     </ul>
     <p>A binding with both (Identify and On/Off, say) counts as control: the result is about the switching.</p>
+    <p class="hint">One known limit: a few devices are controlled by a sensor's readings, such as a radiator valve that uses a temperature sensor bound to it. Those bindings carry a reading (Temperature Measurement), not a control cluster, so for now they're listed as reporting and not counted as working, even when they do work. They'll be counted once the first one is shared and the pairing is known.</p>
     <p>Three different numbers are kept apart: how many binding results were shared, how many different pairs of devices they cover, and how many homes they came from. Ten results from one home are one home, so they never make a pair Proven on their own.</p>
   </section>
 
