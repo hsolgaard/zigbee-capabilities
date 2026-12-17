@@ -466,7 +466,7 @@ export function requestOpportunities(requests = []) {
  * is no longer open because its objective was met (a pair that became
  * Proven) is kept, with an outcome, in `completed`.
  */
-export function carryCompleted(previous, openIds, pairs, now) {
+export function carryCompleted(previous, openIds, pairs, now, { behaviour = {}, statements = [] } = {}) {
   const kept = [...((previous && previous.completed) || [])];
   const done = new Set(kept.map((o) => o.id));
   const pairBy = new Map(pairs.map((p) => [`pair-${p.mode}-${slug(p.source.key)}--${slug(p.target.key)}`, p]));
@@ -476,8 +476,19 @@ export function carryCompleted(previous, openIds, pairs, now) {
     let outcome = null;
     if (o.category === "confirm" && p && (p.homes || 0) >= PROVEN_HOMES && works(p).yes && !works(p).no) outcome = `Confirmed in ${p.homes} homes: ${o.source.model} → ${o.target.model} works with ${modeText(o.mode)}.`;
     else if (o.category === "untried" && p && works(p).yes + works(p).no + works(p).some) outcome = works(p).yes ? `Presses arrive: it works (${works(p).yes} of ${works(p).yes + works(p).no + works(p).some} tests).` : `Accepted, but presses don't arrive (${works(p).no + works(p).some} tests).`;
-    else if (o.category === "verify") outcome = "Independently confirmed on the new firmware.";
-    else if (o.category === "firmware") outcome = "Binding has now been tested on this firmware.";
+    else if (o.category === "verify") {
+      // Only when owners actually confirmed that promise in 2+ homes.
+      const st = statements.find((x) => x.id === o.statement);
+      const pr = st && (st.promises || []).find((x) => x.id === o.promise);
+      if (pr && pr.status === "confirmed_many") outcome = "Independently confirmed on the new firmware.";
+    } else if (o.category === "firmware") {
+      // Only when a binding test on that exact firmware now exists; a request
+      // that went away for another reason gets no outcome.
+      const key = o.source && o.source.key;
+      const fw = o.needs && o.needs.firmware;
+      const b = (behaviour[key] || {}).binding || {};
+      if (fw && Object.values(b).some((m) => m && m.by_firmware && m.by_firmware[fw])) outcome = "Binding has now been tested on this firmware.";
+    }
     if (!outcome) continue; // gone for another reason (data changed): don't invent an outcome
     kept.push({ ...o, status: "met", status_text: STATUS.met, outcome, completed_at: now });
   }
@@ -517,7 +528,7 @@ export function buildAll(data, rules, { previous = null, now = new Date().toISOS
   // One record per id (a pair can't be both mixed and confirm, but be safe).
   const seen = new Set();
   const opportunities = opps.filter((o) => (seen.has(o.id) ? false : seen.add(o.id))).sort((a, b) => b.priority - a.priority || a.id.localeCompare(b.id));
-  const completed = carryCompleted(previous, new Set(opportunities.map((o) => o.id)), data.pairs, now).map((o) => ({ ...o, brands: o.brands || [...new Set((o.devices || []).map(brandKey))] }));
+  const completed = carryCompleted(previous, new Set(opportunities.map((o) => o.id)), data.pairs, now, { behaviour: data.behaviour, statements }).map((o) => ({ ...o, brands: o.brands || [...new Set((o.devices || []).map(brandKey))] }));
   return {
     version: OPP_VERSION,
     generated_at: now,

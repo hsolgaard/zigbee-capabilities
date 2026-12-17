@@ -154,3 +154,14 @@ test("firmware known only by a number the maker's numbering can't name isn't cal
   const behaviour = { "ikea/v": { binding: { direct: { by_firmware: { "0x01000011": {} } } } } };
   assert.equal(firmwareOpportunities({ index, behaviour }, RULES).length, 0);
 });
+
+test("a request that disappears only counts as answered with evidence for it", () => {
+  const prev = { opportunities: [
+    { id: "firmware-x-1-1-0", category: "firmware", source: { key: "x/a" }, needs: { firmware: "1.1.0" } },
+    { id: "firmware-x-1-2-0", category: "firmware", source: { key: "x/a" }, needs: { firmware: "1.2.0" } },
+    { id: "verify-s-toggle", category: "verify", statement: "s", promise: "toggle" },
+  ], completed: [] };
+  const behaviour = { "x/a": { binding: { direct: { by_firmware: { "1.1.0": {} } } } } };
+  const done = carryCompleted(prev, new Set(), [], "2026-12-17", { behaviour, statements: [{ id: "s", promises: [{ id: "toggle", status: "candidate" }] }] });
+  assert.deepEqual(done.map((d) => d.id), ["firmware-x-1-1-0"]);
+});
