@@ -365,6 +365,11 @@ export function firmwareOpportunities({ index = [], behaviour = {} }, rules, nam
     const tested = new Set();
     for (const m of Object.values(b)) Object.keys((m && m.by_firmware) || {}).forEach((f) => tested.add(fwName(d.manufacturer, f, rules)));
     if (!tested.size) continue;
+    // A tested version known only by its number (0x01000011) that the
+    // maker's numbering can't name may be the same as a named one (1.0.11):
+    // can't tell, so don't call any named version untested.
+    const unnamed = [...tested].some((f) => /^0x[0-9a-f]+$/i.test(f));
+    if (unnamed && [...d.fw].some((f) => !/^0x[0-9a-f]+$/i.test(f))) continue;
     const untested = [...d.fw].filter((f) => !tested.has(f));
     if (!untested.length) continue;
     // Newer than anything tested first: a change there matters most.

@@ -148,3 +148,9 @@ test("technical-only bindings never produce testing requests (UAT 29)", async ()
   );
   assert.equal(doc.opportunities.length, 0);
 });
+
+test("firmware known only by a number the maker's numbering can't name isn't called untested", () => {
+  const index = [{ manufacturer_slug: "ikea", model_slug: "v", manufacturer: "IKEA of Sweden", model: "V", firmware: "1.0.11" }];
+  const behaviour = { "ikea/v": { binding: { direct: { by_firmware: { "0x01000011": {} } } } } };
+  assert.equal(firmwareOpportunities({ index, behaviour }, RULES).length, 0);
+});
