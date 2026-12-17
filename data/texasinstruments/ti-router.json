@@ -217,5 +217,10 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "TexasInstruments",
+    "checked_model": "ti.router"
   }
 }

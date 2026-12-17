@@ -848,5 +848,18 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Sonoff_ZBMINI.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "SONOFF",
+    "checked_model": "01MINIZB",
+    "manufacturer": {
+      "url": "https://itead.cc/product/sonoff-zbmini-zigbee-smart-switch/",
+      "confidence": "high"
+    }
   }
 }

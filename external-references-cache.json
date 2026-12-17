@@ -1052,6 +1052,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "LEDVANCE|BR30 RGBW": {
+      "searched_at": "2026-12-17",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "LEDVANCE|LEDVANCE DIM": {
       "searched_at": "2026-11-28",
       "manufacturer_candidate": null,
@@ -1370,6 +1375,17 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "SONOFF|01MINIZB": {
+      "searched_at": "2026-12-17",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-zbmini-extreme-zigbee-smart-switch-zbminil2",
+        "title": "SONOFF ZBMINI Extreme Zigbee Smart Switch ZBMINIL2",
+        "shop": true,
+        "evidence": "page mentions \"zbmini\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "SONOFF|DONGLE-E_R": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": {
@@ -1608,6 +1624,16 @@
     },
     "Texas Instruments|CC2652": {
       "searched_at": "2026-11-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "TexasInstruments|ti.router": {
+      "searched_at": "2026-12-17",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "The Home Depot|Ecosmart-ZBT-A19-CCT-Bulb": {
+      "searched_at": "2026-12-17",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2127,5 +2153,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-16T22:47:44.811Z"
+  "generated_at": "2026-12-17T22:09:50.438Z"
 }
