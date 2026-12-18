@@ -3,7 +3,7 @@
   "about": "Problems people observed, per manufacturer, model and firmware, built from this database's own submissions. No entry means nobody has reported a problem, not that a device has none.",
   "totals": {
     "devices": 14,
-    "issues": 25,
+    "issues": 27,
     "fixed": 2,
     "broke": 3
   },
@@ -70,6 +70,62 @@
       "manufacturer": "IKEA of Sweden",
       "model": "Remote Control N2",
       "issues": [
+        {
+          "id": "answers:presses_arrive",
+          "source": "answers",
+          "kind": "reported_problem",
+          "title": "Does every press arrive? Sometimes missed",
+          "question": "Does every press arrive?",
+          "summary": "Owners answered: Sometimes missed (1).",
+          "reports": 1,
+          "evidence": [
+            1109
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x02040016",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        },
+        {
+          "id": "answers:stays_connected",
+          "source": "answers",
+          "kind": "reported_problem",
+          "title": "Does it stay connected? Drops off occasionally",
+          "question": "Does it stay connected?",
+          "summary": "Owners answered: Drops off occasionally (1).",
+          "reports": 1,
+          "evidence": [
+            1109
+          ],
+          "confirmed": false,
+          "firmware": [
+            {
+              "firmware": "0x02040016",
+              "bad": 1,
+              "good": 0
+            }
+          ],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": true,
+          "links": []
+        },
         {
           "id": "binding:group_binding",
           "source": "binding",
