@@ -685,5 +685,56 @@
         "source_issue": 490
       }
     }
+  ],
+  "device_answers": [
+    {
+      "kind": "device_answers",
+      "schema": 1,
+      "questions_version": 3,
+      "manufacturer": "IKEA of Sweden",
+      "model": "Remote Control N2",
+      "firmware": {
+        "registry_sw_version": "0x02040016"
+      },
+      "device_type": "remote",
+      "use": "automations",
+      "answers": {
+        "presses_arrive": "sometimes_missed",
+        "stays_connected": "drops_occasionally",
+        "routers": "not_sure",
+        "rejoins": "by_itself",
+        "pairing": "other",
+        "battery_life": "m6_12",
+        "battery_report": "accurate",
+        "ota": "never_offered"
+      },
+      "other": {
+        "pairing": "I want to control from Home Assistant, but, It often Bind directly to lights (TouchLink), difficult to remove those direct bindings"
+      },
+      "rating": 5,
+      "tip": "Using Blueprint \"Controller - IKEA E2001/E2002 STYRBAR Remote control\" Works well Plenty of scope for use",
+      "context": {
+        "system": "zha"
+      },
+      "installation_id": "81a37cfbbf00e088",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.2",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "SONOFF",
+          "model": "Dongle-M",
+          "firmware": "7.4.5.0 build 0"
+        },
+        "card_version": "1.20.0",
+        "integration_version": "1.20.0"
+      },
+      "card_version": "1.20.0",
+      "provenance": {
+        "submitted_at": "2026-12-18T12:15:05.811Z",
+        "source_issue": 1109
+      }
+    }
   ]
 }
