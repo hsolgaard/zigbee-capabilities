@@ -1067,6 +1067,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "LEDVANCE|P40 TW T": {
+      "searched_at": "2026-12-19",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "LEDVANCE|P40 TW Value": {
       "searched_at": "2026-12-04",
       "manufacturer_candidate": null,
@@ -2168,5 +2173,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-19T19:11:41.408Z"
+  "generated_at": "2026-12-19T23:38:04.208Z"
 }
