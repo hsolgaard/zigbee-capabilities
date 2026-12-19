@@ -1622,6 +1622,11 @@
       },
       "buy_candidate": null
     },
+    "Sunricher|HK-LN-SOCKET-A": {
+      "searched_at": "2026-12-19",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Texas Instruments|CC2652": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -2153,5 +2158,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-17T22:09:50.438Z"
+  "generated_at": "2026-12-19T08:59:51.887Z"
 }
