@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:37:16.597Z",
+  "generated_at": "2026-12-19T23:37:57.240Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -497,6 +497,21 @@
       ]
     },
     {
+      "id_hex": "0xfc07",
+      "seen_on": [
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "P40 TW T",
+          "count": 1
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG EU EM T",
+          "count": 1
+        }
+      ]
+    },
+    {
       "id_hex": "0xfc08",
       "seen_on": [
         {
@@ -577,16 +592,6 @@
         {
           "manufacturer": "LDS",
           "model": "ZBT-CCTSwitch-D0001",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id_hex": "0xfc07",
-      "seen_on": [
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "PLUG EU EM T",
           "count": 1
         }
       ]
@@ -2639,6 +2644,118 @@
       ]
     },
     {
+      "cluster_id_hex": "0xfc07",
+      "id_hex": "0x0000",
+      "seen_on": [
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "P40 TW T",
+          "count": 1
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG EU EM T",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc07",
+      "id_hex": "0x0001",
+      "seen_on": [
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "P40 TW T",
+          "count": 1
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG EU EM T",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc07",
+      "id_hex": "0x0002",
+      "seen_on": [
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "P40 TW T",
+          "count": 1
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG EU EM T",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc07",
+      "id_hex": "0x0003",
+      "seen_on": [
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "P40 TW T",
+          "count": 1
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG EU EM T",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc07",
+      "id_hex": "0x0004",
+      "seen_on": [
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "P40 TW T",
+          "count": 1
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG EU EM T",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc07",
+      "id_hex": "0x0005",
+      "seen_on": [
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "P40 TW T",
+          "count": 1
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG EU EM T",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc07",
+      "id_hex": "0x0006",
+      "seen_on": [
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "P40 TW T",
+          "count": 1
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG EU EM T",
+          "count": 1
+        }
+      ]
+    },
+    {
       "cluster_id_hex": "0xfcc0",
       "id_hex": "0x0100",
       "seen_on": [
@@ -3617,83 +3734,6 @@
         {
           "manufacturer": "LDS",
           "model": "ZBT-CCTSwitch-D0001",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc07",
-      "id_hex": "0x0000",
-      "seen_on": [
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "PLUG EU EM T",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc07",
-      "id_hex": "0x0001",
-      "seen_on": [
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "PLUG EU EM T",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc07",
-      "id_hex": "0x0002",
-      "seen_on": [
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "PLUG EU EM T",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc07",
-      "id_hex": "0x0003",
-      "seen_on": [
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "PLUG EU EM T",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc07",
-      "id_hex": "0x0004",
-      "seen_on": [
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "PLUG EU EM T",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc07",
-      "id_hex": "0x0005",
-      "seen_on": [
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "PLUG EU EM T",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc07",
-      "id_hex": "0x0006",
-      "seen_on": [
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "PLUG EU EM T",
           "count": 1
         }
       ]
