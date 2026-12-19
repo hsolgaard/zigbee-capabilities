@@ -1,0 +1,85 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "eWeLight",
+      "model": "ZB-CL01",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0x0008",
+              "0x0300",
+              "0x1000",
+              "0x0b05"
+            ],
+            "out_clusters": []
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-18T23:04:25.770Z",
+        "card_version": "1.20.0",
+        "source_issue": 1111
+      },
+      "installation_id": "efcfe1249f45d6da",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.2",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "Nabu Casa",
+          "model": "Home Assistant Connect ZBT-1",
+          "firmware": "7.5.1.0 build 0 (20260224005823)"
+        },
+        "card_version": "1.20.0",
+        "integration_version": "1.20.0"
+      },
+      "device": {
+        "role": "router",
+        "power_source": "mains",
+        "manufacturer_code": 4107,
+        "quirk": null
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-18T23:04:25.770Z",
+      "first_seen": "2026-12-18T23:04:25.770Z",
+      "manufacturer": "eWeLight",
+      "model": "ZB-CL01",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0x0008",
+        "0x0300",
+        "0x1000",
+        "0x0b05"
+      ],
+      "out_clusters": [],
+      "clusters": {}
+    }
+  }
+}
