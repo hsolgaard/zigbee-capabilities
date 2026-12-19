@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:46:29.248Z",
+  "generated_at": "2026-12-19T23:37:16.597Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -2322,6 +2322,69 @@
       ]
     },
     {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0000",
+      "seen_on": [
+        {
+          "manufacturer": "OSRAM",
+          "model": "Plug 01",
+          "count": 2
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0001",
+      "seen_on": [
+        {
+          "manufacturer": "OSRAM",
+          "model": "Plug 01",
+          "count": 2
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc0f",
+      "id_hex": "0x0002",
+      "seen_on": [
+        {
+          "manufacturer": "OSRAM",
+          "model": "Plug 01",
+          "count": 2
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "OSRAM",
+          "model": "CLA60 RGBW OSRAM",
+          "count": 1
+        }
+      ]
+    },
+    {
       "cluster_id_hex": "0xfc31",
       "id_hex": "0x0107",
       "seen_on": [
@@ -2464,69 +2527,6 @@
         {
           "manufacturer": "Aqara",
           "model": "lumi.light.agl003",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0000",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.models.4447_6219",
-          "count": 1
-        },
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
-          "count": 1
-        },
-        {
-          "manufacturer": "OSRAM",
-          "model": "Plug 01",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0001",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.models.4447_6219",
-          "count": 1
-        },
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
-          "count": 1
-        },
-        {
-          "manufacturer": "OSRAM",
-          "model": "Plug 01",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc0f",
-      "id_hex": "0x0002",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.models.4447_6219",
-          "count": 1
-        },
-        {
-          "manufacturer": "OSRAM",
-          "model": "CLA60 RGBW OSRAM",
-          "count": 1
-        },
-        {
-          "manufacturer": "OSRAM",
-          "model": "Plug 01",
           "count": 1
         }
       ]

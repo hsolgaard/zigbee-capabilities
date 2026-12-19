@@ -690,7 +690,9 @@
               "name": "2",
               "access": "READ"
             }
-          ]
+          ],
+          "resolved_name": "OsramLight",
+          "resolved_source": "zha-device-handlers"
         }
       }
     },
@@ -883,7 +885,9 @@
               "name": "2",
               "access": "READ"
             }
-          ]
+          ],
+          "resolved_name": "OsramLight",
+          "resolved_source": "zha-device-handlers"
         }
       }
     }
