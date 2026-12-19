@@ -90,6 +90,11 @@
       "confidence": "high"
     },
     "checked_manufacturer": "GLEDOPTO",
-    "checked_model": "GL-C-009P"
+    "checked_model": "GL-C-009P",
+    "manufacturer": {
+      "url": "https://www.gledopto.com/GL-C-009P.html",
+      "confidence": "high",
+      "source": "vendor_search"
+    }
   }
 }
