@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-19T19:12:31.308Z",
+ "generated_at": "2026-12-19T23:37:57.105Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -4456,9 +4456,9 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-group-philips-rwl020--philips-lct024",
+   "id": "pair-group-philips-rwl021--philips-lct024",
    "source": {
-    "key": "philips/rwl020",
+    "key": "philips/rwl021",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -4468,7 +4468,7 @@
     "model": "LCT024"
    },
    "devices": [
-    "philips/rwl020",
+    "philips/rwl021",
     "philips/lct024"
    ],
    "mode": "group",
@@ -4500,7 +4500,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl020",
+     "philips/rwl021",
      "philips/lct024"
     ],
     "mode": "group",
@@ -4510,7 +4510,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl020&target=philips%2Flct024"
+    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Flct024"
    },
    "category": "confirm",
    "priority": 51,
@@ -4535,12 +4535,12 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-19T19:12:31.308Z"
+   "first_seen": "2026-12-19T23:37:57.105Z"
   },
   {
-   "id": "pair-group-philips-rwl020--signify-netherlands-b-v-lca003",
+   "id": "pair-group-philips-rwl021--signify-netherlands-b-v-lca003",
    "source": {
-    "key": "philips/rwl020",
+    "key": "philips/rwl021",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -4550,7 +4550,7 @@
     "model": "LCA003"
    },
    "devices": [
-    "philips/rwl020",
+    "philips/rwl021",
     "signify-netherlands-b-v/lca003"
    ],
    "mode": "group",
@@ -4582,7 +4582,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl020",
+     "philips/rwl021",
      "signify-netherlands-b-v/lca003"
     ],
     "mode": "group",
@@ -4592,7 +4592,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl020&target=signify-netherlands-b-v%2Flca003"
+    "pair": "pair.html?source=philips%2Frwl021&target=signify-netherlands-b-v%2Flca003"
    },
    "category": "confirm",
    "priority": 51,
@@ -4617,7 +4617,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-19T19:12:31.308Z"
+   "first_seen": "2026-12-19T23:37:57.105Z"
   },
   {
    "id": "pair-group-sonoff-zbm5-3c-80-86--sonoff-zbm5-3c-80-86",
