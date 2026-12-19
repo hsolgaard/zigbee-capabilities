@@ -810,5 +810,10 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "mtnpt6ws",
+    "checked_model": "TS0002-AVB"
   }
 }

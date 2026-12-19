@@ -1142,6 +1142,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "mtnpt6ws|TS0002-AVB": {
+      "searched_at": "2026-12-19",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Nabu Casa|Home Assistant Connect ZBT-1": {
       "searched_at": "2026-11-26",
       "manufacturer_candidate": null,
@@ -2158,5 +2163,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-19T08:59:51.887Z"
+  "generated_at": "2026-12-19T15:41:14.919Z"
 }
