@@ -556,6 +556,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "eWeLight|ZB-CL01": {
+      "searched_at": "2026-12-19",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "eWeLink|CK-BL702-AL-01(7009_Z102LG03-1)": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -2163,5 +2168,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-19T15:41:14.919Z"
+  "generated_at": "2026-12-19T19:11:41.408Z"
 }
