@@ -711,6 +711,10 @@
       "confidence": "high"
     },
     "checked_manufacturer": "_TZ3000_oborybow",
-    "checked_model": "TS0502A"
+    "checked_model": "TS0502A",
+    "manufacturer": {
+      "url": "https://www.lidl.com/",
+      "confidence": "high"
+    }
   }
 }
