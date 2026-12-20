@@ -486,6 +486,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "AoYan  |TS0201": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Aqara|Ceiling Light T1M": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -876,6 +881,11 @@
     },
     "IKEA of Sweden|TRADFRI bulb GU10 CWS 345lm": {
       "searched_at": "2026-11-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "IKEA of Sweden|TRADFRI bulb GU10 W 400lm": {
+      "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2198,5 +2208,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-20T13:00:16.563Z"
+  "generated_at": "2026-12-20T13:02:14.483Z"
 }
