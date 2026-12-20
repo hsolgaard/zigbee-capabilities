@@ -1,0 +1,87 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "HOBEIAN",
+      "model": "ZG-204ZV",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0500",
+              "0xef00",
+              "0x0402",
+              "0x0405",
+              "0x0001",
+              "0x0400"
+            ],
+            "out_clusters": [
+              "0x0003"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-20T12:38:25.258Z",
+        "card_version": "1.20.0",
+        "source_issue": 1158
+      },
+      "installation_id": "00e04487e98be256",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.2",
+        "zigpy_version": "2.5.2",
+        "radio_type": "znp",
+        "coordinator": {
+          "manufacturer": "Texas Instruments",
+          "model": "CC2652",
+          "firmware": "Z-Stack 20250321"
+        },
+        "card_version": "1.20.0",
+        "integration_version": "1.20.0"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 4742,
+        "quirk": null
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-20T12:38:25.258Z",
+      "first_seen": "2026-12-20T12:38:25.258Z",
+      "manufacturer": "HOBEIAN",
+      "model": "ZG-204ZV",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0500",
+        "0xef00",
+        "0x0402",
+        "0x0405",
+        "0x0001",
+        "0x0400"
+      ],
+      "out_clusters": [
+        "0x0003"
+      ],
+      "clusters": {}
+    }
+  }
+}
