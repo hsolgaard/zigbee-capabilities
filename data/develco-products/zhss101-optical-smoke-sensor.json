@@ -1,0 +1,147 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "Develco Products",
+      "model": "ZHSS101 - Optical Smoke Sensor",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0002",
+              "0x0003",
+              "0x0005"
+            ],
+            "out_clusters": [
+              "0x0001"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 35,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0001",
+              "0x0500",
+              "0x0502"
+            ],
+            "out_clusters": []
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 38,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0001",
+              "0x0402"
+            ],
+            "out_clusters": [
+              "0x000a"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-20T12:38:25.313Z",
+        "card_version": "1.20.0",
+        "source_issue": 1167
+      },
+      "installation_id": "00e04487e98be256",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.2",
+        "zigpy_version": "2.5.2",
+        "radio_type": "znp",
+        "coordinator": {
+          "manufacturer": "Texas Instruments",
+          "model": "CC2652",
+          "firmware": "Z-Stack 20250321"
+        },
+        "card_version": "1.20.0",
+        "integration_version": "1.20.0"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": null,
+        "quirk": null
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-20T12:38:25.313Z",
+      "first_seen": "2026-12-20T12:38:25.313Z",
+      "manufacturer": "Develco Products",
+      "model": "ZHSS101 - Optical Smoke Sensor",
+      "in_clusters": [
+        "0x0002",
+        "0x0003",
+        "0x0005"
+      ],
+      "out_clusters": [
+        "0x0001"
+      ],
+      "clusters": {}
+    },
+    "35|unknown": {
+      "endpoint": 35,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-20T12:38:25.313Z",
+      "first_seen": "2026-12-20T12:38:25.313Z",
+      "manufacturer": "Develco Products",
+      "model": "ZHSS101 - Optical Smoke Sensor",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0001",
+        "0x0500",
+        "0x0502"
+      ],
+      "out_clusters": [],
+      "clusters": {}
+    },
+    "38|unknown": {
+      "endpoint": 38,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-20T12:38:25.313Z",
+      "first_seen": "2026-12-20T12:38:25.313Z",
+      "manufacturer": "Develco Products",
+      "model": "ZHSS101 - Optical Smoke Sensor",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0001",
+        "0x0402"
+      ],
+      "out_clusters": [
+        "0x000a"
+      ],
+      "clusters": {}
+    }
+  }
+}
