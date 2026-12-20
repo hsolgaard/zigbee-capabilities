@@ -21307,7 +21307,11 @@
   {
     "manufacturer_slug": "aoyan",
     "model_slug": "ts0201",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "AoYan  ",
+      "checked_model": "TS0201"
+    },
     "endpoint": 1,
     "firmware": "0x10033607",
     "scan_count": 1,
@@ -62668,7 +62672,19 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "tradfri-bulb-gu10-w-400lm",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Ikea_LED1650R5.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "TRADFRI bulb GU10 W 400lm",
+      "manufacturer": {
+        "url": "https://www.ikea.com/jo/en/catalog/products/80365270/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "0x23094631",
     "scan_count": 1,
@@ -62700,7 +62716,19 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "tradfri-bulb-gu10-w-400lm",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Ikea_LED1650R5.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "TRADFRI bulb GU10 W 400lm",
+      "manufacturer": {
+        "url": "https://www.ikea.com/jo/en/catalog/products/80365270/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 242,
     "firmware": "0x23094631",
     "scan_count": 1,
