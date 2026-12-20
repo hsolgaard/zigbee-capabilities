@@ -34350,6 +34350,58 @@
   },
   {
     "manufacturer_slug": "heiman",
+    "model_slug": "ht-em",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x00000016",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T11:28:24.298Z",
+    "first_seen": "2026-12-20T11:28:24.298Z",
+    "manufacturer": "HEIMAN",
+    "model": "HT-EM",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0009",
+      "0x0402"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "heiman",
+    "model_slug": "ht-em",
+    "references": null,
+    "endpoint": 2,
+    "firmware": "0x00000016",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T11:28:24.298Z",
+    "first_seen": "2026-12-20T11:28:24.298Z",
+    "manufacturer": "HEIMAN",
+    "model": "HT-EM",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0405"
+    ],
+    "out_clusters": [
+      "0x0003"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "heiman",
     "model_slug": "pirsensor-em",
     "references": null,
     "endpoint": 1,
@@ -35213,7 +35265,11 @@
   {
     "manufacturer_slug": "hobeian",
     "model_slug": "zg-204zv",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "HOBEIAN",
+      "checked_model": "ZG-204ZV"
+    },
     "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
@@ -68016,6 +68072,58 @@
       }
     },
     "homes": 0
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "tradfri-transformer-10w",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x23086631",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T11:28:24.320Z",
+    "first_seen": "2026-12-20T11:28:24.320Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI transformer 10W",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x1000",
+      "0xfc7c"
+    ],
+    "out_clusters": [
+      "0x0005",
+      "0x0019",
+      "0x0020",
+      "0x1000"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "tradfri-transformer-10w",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "0x23086631",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T11:28:24.320Z",
+    "first_seen": "2026-12-20T11:28:24.320Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI transformer 10W",
+    "in_clusters": [],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 1
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
