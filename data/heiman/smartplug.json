@@ -84,5 +84,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Heiman_HS2SK.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "Heiman",
+    "checked_model": "SmartPlug",
+    "manufacturer": {
+      "url": "http://www.heimantech.com/product/?type=detail&id=15",
+      "confidence": "high"
+    }
   }
 }

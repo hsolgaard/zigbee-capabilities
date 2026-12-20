@@ -699,6 +699,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Heiman|SmartPlug": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Heimgard|HT-MOT-2": {
       "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
@@ -2206,7 +2211,11 @@
     "https://www.ikea.com/gb/en/p/tradfri-led-bulb-gu10-400-lumen-wireless-dimmable-warm-white-60420041/": {
       "title": "Products - Discover Our Full Range Of Furniture And Homeware",
       "shop": true
+    },
+    "https://www.ikea.com/jo/en/catalog/products/80365270/": {
+      "title": "Products",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-20T13:02:14.483Z"
+  "generated_at": "2026-12-20T13:03:21.532Z"
 }
