@@ -3,7 +3,7 @@
   "about": "Problems people observed, per manufacturer, model and firmware, built from this database's own submissions. No entry means nobody has reported a problem, not that a device has none.",
   "totals": {
     "devices": 14,
-    "issues": 27,
+    "issues": 29,
     "fixed": 2,
     "broke": 3
   },
@@ -37,6 +37,25 @@
           "different_on": [],
           "newer_untested": [],
           "ordered": true,
+          "links": []
+        },
+        {
+          "id": "network:missed_presses",
+          "source": "network",
+          "kind": "reported_problem",
+          "title": "Presses missed by directly bound lights",
+          "summary": "91 of 106 presses (86%) weren't followed by the bound light; 0 came after the light's network address had changed.",
+          "reports": 91,
+          "evidence": [],
+          "confirmed": true,
+          "firmware": [],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": false,
           "links": []
         }
       ]
@@ -762,6 +781,25 @@
           "newer_untested": [],
           "ordered": true,
           "links": []
+        },
+        {
+          "id": "network:missed_presses",
+          "source": "network",
+          "kind": "reported_problem",
+          "title": "Presses missed by directly bound lights",
+          "summary": "1 of 202 presses (0%) weren't followed by the bound light; 0 came after the light's network address had changed.",
+          "reports": 1,
+          "evidence": [],
+          "confirmed": false,
+          "firmware": [],
+          "fixed_in": null,
+          "broke_in": null,
+          "worked_on": null,
+          "mixed": [],
+          "different_on": [],
+          "newer_untested": [],
+          "ordered": false,
+          "links": []
         }
       ]
     },
@@ -774,8 +812,8 @@
           "source": "network",
           "kind": "reported_problem",
           "title": "Presses missed by directly bound lights",
-          "summary": "4 of 56 presses (7%) weren't followed by the bound light; 0 came after the light's network address had changed.",
-          "reports": 4,
+          "summary": "6 of 226 presses (3%) weren't followed by the bound light; 0 came after the light's network address had changed.",
+          "reports": 6,
           "evidence": [],
           "confirmed": true,
           "firmware": [],

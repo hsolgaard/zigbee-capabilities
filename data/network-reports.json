@@ -1,6 +1,6 @@
 {
   "reports": 12,
-  "superseded": 0,
+  "superseded": 1,
   "by_coordinator": {
     "Generic Zigbee Coordinator (EZSP)|unknown": {
       "reports": 3,
@@ -24,8 +24,8 @@
     },
     "SONOFF Dongle-M|7.4.5.0 build 0": {
       "reports": 1,
-      "devices": 45,
-      "address_changes": 26
+      "devices": 48,
+      "address_changes": 27
     },
     "SONOFF ZBDongle-E|8.0.2.0 build 397": {
       "reports": 1,
@@ -897,14 +897,14 @@
       }
     },
     "Repenic Ltd.|RS-R03AZG": {
-      "devices": 5,
-      "devices_with_changes": 2,
-      "address_changes": 4,
+      "devices": 6,
+      "devices_with_changes": 3,
+      "address_changes": 5,
       "by_firmware": {
         "0x00000017": {
-          "devices": 5,
-          "devices_with_changes": 2,
-          "address_changes": 4
+          "devices": 6,
+          "devices_with_changes": 3,
+          "address_changes": 5
         }
       }
     },
@@ -937,7 +937,7 @@
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
-        "0x00001007": {
+        "0x00001102": {
           "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
@@ -949,7 +949,7 @@
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
-        "0x00001004": {
+        "0x00001007": {
           "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
@@ -1074,13 +1074,8 @@
       "devices_with_changes": 1,
       "address_changes": 2,
       "by_firmware": {
-        "0x00001006": {
-          "devices": 1,
-          "devices_with_changes": 0,
-          "address_changes": 0
-        },
         "0x00001100": {
-          "devices": 3,
+          "devices": 4,
           "devices_with_changes": 1,
           "address_changes": 2
         }
@@ -1099,7 +1094,7 @@
       }
     },
     "SONOFF|ZBMINIR2": {
-      "devices": 15,
+      "devices": 16,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
@@ -1114,7 +1109,7 @@
           "address_changes": 0
         },
         "0x00001101": {
-          "devices": 11,
+          "devices": 12,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1744,12 +1739,12 @@
       }
     },
     "eWeLink|SNZB-01P": {
-      "devices": 2,
+      "devices": 3,
       "devices_with_changes": 2,
       "address_changes": 2,
       "by_firmware": {
         "0x00002200": {
-          "devices": 2,
+          "devices": 3,
           "devices_with_changes": 2,
           "address_changes": 2
         }
@@ -1882,9 +1877,9 @@
     }
   },
   "misses": {
-    "total": 66,
+    "total": 160,
     "address_changed_before": 6,
-    "binding_in_table": 65
+    "binding_in_table": 159
   },
   "remotes": {
     "IKEA of Sweden|09BA": {
@@ -1892,28 +1887,49 @@
       "missed": 5,
       "missed_after_address_change": 0
     },
+    "IKEA of Sweden|RODRET wireless dimmer": {
+      "presses": 4,
+      "missed": 0,
+      "missed_after_address_change": 0,
+      "presses_after_address_change": 0,
+      "homes": 1
+    },
     "IKEA of Sweden|TRADFRI on/off switch": {
       "presses": 963,
       "missed": 57,
       "missed_after_address_change": 6
     },
+    "SONOFF|SNZB-01M": {
+      "presses": 4,
+      "missed": 0,
+      "missed_after_address_change": 0,
+      "presses_after_address_change": 0,
+      "homes": 1
+    },
     "SONOFF|ZBM5-1C-80/86": {
-      "presses": 6,
+      "presses": 39,
       "missed": 0,
       "missed_after_address_change": 0,
       "presses_after_address_change": 0,
       "homes": 1
     },
     "SONOFF|ZBM5-2C-80/86": {
-      "presses": 61,
-      "missed": 0,
+      "presses": 202,
+      "missed": 1,
       "missed_after_address_change": 0,
       "presses_after_address_change": 0,
       "homes": 1
     },
     "SONOFF|ZBM5-3C-80/86": {
-      "presses": 56,
-      "missed": 4,
+      "presses": 226,
+      "missed": 6,
+      "missed_after_address_change": 0,
+      "presses_after_address_change": 0,
+      "homes": 1
+    },
+    "eWeLink|SNZB-01P": {
+      "presses": 106,
+      "missed": 91,
       "missed_after_address_change": 0,
       "presses_after_address_change": 0,
       "homes": 1
