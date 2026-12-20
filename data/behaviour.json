@@ -3914,215 +3914,49 @@
   "ikea-of-sweden/vindstyrka": {
     "manufacturer": "IKEA of Sweden",
     "model": "VINDSTYRKA",
-    "direct_binding": {
-      "counts": {
-        "works": 10
+    "technical": {
+      "reports": 10,
+      "accepted": 10,
+      "refused": 0,
+      "homes": 1,
+      "clusters": [
+        "0x0003"
+      ],
+      "purposes": {
+        "technical": 10
       },
-      "by_firmware": {
-        "0x01000011": {
-          "works": 10
+      "targets": [
+        {
+          "key": "tz3000-00mk2xzy/ts011f",
+          "manufacturer": "_TZ3000_00mk2xzy",
+          "model": "TS011F"
+        },
+        {
+          "key": "tz3000-49qchf10/ts0502a",
+          "manufacturer": "_TZ3000_49qchf10",
+          "model": "TS0502A"
+        },
+        {
+          "key": "tz3000-7dcddnye/ts0501a",
+          "manufacturer": "_TZ3000_7dcddnye",
+          "model": "TS0501A"
+        },
+        {
+          "key": "tz3000-nosnx7im/ts0501a",
+          "manufacturer": "_TZ3000_nosnx7im",
+          "model": "TS0501A"
+        },
+        {
+          "key": "tz3000-oborybow/ts0502a",
+          "manufacturer": "_TZ3000_oborybow",
+          "model": "TS0502A"
+        },
+        {
+          "key": "tz3000-odygigth/ts0505a",
+          "manufacturer": "_TZ3000_odygigth",
+          "model": "TS0505A"
         }
-      },
-      "by_clusters": {
-        "0x0003": {
-          "counts": {
-            "works": 10
-          },
-          "by_firmware": {
-            "0x01000011": {
-              "works": 10
-            }
-          }
-        }
-      },
-      "last_reported": "2026-12-16T12:54:30Z",
-      "homes": 0
-    },
-    "binding": {
-      "direct": {
-        "accepted": 10,
-        "refused": 0,
-        "works": {
-          "yes": 10,
-          "some": 0,
-          "no": 0,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 10,
-        "homes": 1,
-        "by_firmware": {
-          "0x01000011": {
-            "accepted": 10,
-            "refused": 0,
-            "works": {
-              "yes": 10,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          }
-        },
-        "by_clusters": {
-          "0x0003": {
-            "accepted": 10,
-            "refused": 0,
-            "works": {
-              "yes": 10,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {},
-        "by_quirk": {
-          "vindstyrka": {
-            "builtin": null,
-            "accepted": 10,
-            "refused": 0,
-            "works": {
-              "yes": 10,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "reports": 10,
-            "homes": 1
-          }
-        },
-        "partners": {
-          "tz3000-49qchf10/ts0502a": {
-            "manufacturer": "_TZ3000_49qchf10",
-            "model": "TS0502A",
-            "reports": 1,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          },
-          "tz3000-odygigth/ts0505a": {
-            "manufacturer": "_TZ3000_odygigth",
-            "model": "TS0505A",
-            "reports": 1,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          },
-          "tz3000-00mk2xzy/ts011f": {
-            "manufacturer": "_TZ3000_00mk2xzy",
-            "model": "TS011F",
-            "reports": 3,
-            "accepted": 3,
-            "refused": 0,
-            "works": {
-              "yes": 3,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          },
-          "tz3000-7dcddnye/ts0501a": {
-            "manufacturer": "_TZ3000_7dcddnye",
-            "model": "TS0501A",
-            "reports": 1,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          },
-          "tz3000-nosnx7im/ts0501a": {
-            "manufacturer": "_TZ3000_nosnx7im",
-            "model": "TS0501A",
-            "reports": 2,
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          },
-          "tz3000-oborybow/ts0502a": {
-            "manufacturer": "_TZ3000_oborybow",
-            "model": "TS0502A",
-            "reports": 2,
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "last_reported": "2026-12-16T12:54:30Z"
-      }
+      ]
     }
   },
   "inovelli/vzm31-sn": {
@@ -6422,7 +6256,7 @@
           }
         },
         "partners": {
-          "philips/rwl020": {
+          "philips/rwl021": {
             "manufacturer": "Philips",
             "model": "RWL020",
             "reports": 1,
@@ -6445,41 +6279,88 @@
       }
     }
   },
-  "philips/rwl020": {
+  "philips/rwl021": {
     "manufacturer": "Philips",
-    "model": "RWL020",
+    "model": "RWL021",
     "group_binding": {
       "counts": {
-        "works": 1
+        "stored_ignored": 1,
+        "works": 3
       },
       "by_firmware": {
         "0x43007401": {
+          "stored_ignored": 1,
+          "works": 2
+        },
+        "0x42006f9d": {
           "works": 1
         }
       },
       "by_clusters": {
         "0x0006,0x0008": {
           "counts": {
-            "works": 1
+            "stored_ignored": 1,
+            "works": 3
           },
           "by_firmware": {
             "0x43007401": {
+              "stored_ignored": 1,
+              "works": 2
+            },
+            "0x42006f9d": {
               "works": 1
             }
           }
         }
       },
       "last_reported": "2026-12-13T20:05:28Z",
-      "homes": 0
+      "homes": 2,
+      "older": {
+        "counts": {
+          "stored_ignored": 1,
+          "works": 2
+        },
+        "homes": 2
+      }
+    },
+    "direct_binding": {
+      "counts": {
+        "stored_ignored": 1
+      },
+      "by_firmware": {
+        "0x43007401": {
+          "stored_ignored": 1
+        }
+      },
+      "by_clusters": {
+        "0x0006,0x0008": {
+          "counts": {
+            "stored_ignored": 1
+          },
+          "by_firmware": {
+            "0x43007401": {
+              "stored_ignored": 1
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-01T17:55:17.394Z",
+      "homes": 0,
+      "older": {
+        "counts": {
+          "stored_ignored": 1
+        },
+        "homes": 0
+      }
     },
     "binding": {
       "group": {
-        "accepted": 1,
+        "accepted": 4,
         "refused": 0,
         "works": {
-          "yes": 1,
+          "yes": 3,
           "some": 0,
-          "no": 0,
+          "no": 1,
           "not_sure": 0
         },
         "seen": {
@@ -6487,10 +6368,26 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 1,
-        "homes": 1,
+        "reports": 4,
+        "homes": 3,
         "by_firmware": {
           "0x43007401": {
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "homes": 2
+          },
+          "0x42006f9d": {
             "accepted": 1,
             "refused": 0,
             "works": {
@@ -6509,12 +6406,12 @@
         },
         "by_clusters": {
           "0x0006,0x0008": {
-            "accepted": 1,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 3,
               "some": 0,
-              "no": 0,
+              "no": 1,
               "not_sure": 0
             },
             "seen": {
@@ -6584,155 +6481,6 @@
           }
         },
         "last_reported": "2026-12-13T20:05:28Z"
-      }
-    }
-  },
-  "philips/rwl021": {
-    "manufacturer": "Philips",
-    "model": "RWL021",
-    "group_binding": {
-      "counts": {
-        "stored_ignored": 1,
-        "works": 2
-      },
-      "by_firmware": {
-        "0x43007401": {
-          "stored_ignored": 1,
-          "works": 1
-        },
-        "0x42006f9d": {
-          "works": 1
-        }
-      },
-      "by_clusters": {
-        "0x0006,0x0008": {
-          "counts": {
-            "stored_ignored": 1,
-            "works": 2
-          },
-          "by_firmware": {
-            "0x43007401": {
-              "stored_ignored": 1,
-              "works": 1
-            },
-            "0x42006f9d": {
-              "works": 1
-            }
-          }
-        }
-      },
-      "last_reported": "2026-12-07T18:09:57.781Z",
-      "homes": 2,
-      "older": {
-        "counts": {
-          "stored_ignored": 1,
-          "works": 2
-        },
-        "homes": 2
-      }
-    },
-    "direct_binding": {
-      "counts": {
-        "stored_ignored": 1
-      },
-      "by_firmware": {
-        "0x43007401": {
-          "stored_ignored": 1
-        }
-      },
-      "by_clusters": {
-        "0x0006,0x0008": {
-          "counts": {
-            "stored_ignored": 1
-          },
-          "by_firmware": {
-            "0x43007401": {
-              "stored_ignored": 1
-            }
-          }
-        }
-      },
-      "last_reported": "2026-12-01T17:55:17.394Z",
-      "homes": 0,
-      "older": {
-        "counts": {
-          "stored_ignored": 1
-        },
-        "homes": 0
-      }
-    },
-    "binding": {
-      "group": {
-        "accepted": 3,
-        "refused": 0,
-        "works": {
-          "yes": 2,
-          "some": 0,
-          "no": 1,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 3,
-        "homes": 2,
-        "by_firmware": {
-          "0x43007401": {
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          },
-          "0x42006f9d": {
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          }
-        },
-        "by_clusters": {
-          "0x0006,0x0008": {
-            "accepted": 3,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {},
-        "by_quirk": {},
-        "partners": {},
-        "last_reported": "2026-12-07T18:09:57.781Z"
       },
       "direct": {
         "accepted": 1,
@@ -7206,7 +6954,7 @@
           }
         },
         "partners": {
-          "philips/rwl020": {
+          "philips/rwl021": {
             "manufacturer": "Philips",
             "model": "RWL020",
             "reports": 1,
@@ -11909,661 +11657,6 @@
           }
         },
         "last_reported": "2026-12-11T21:37:16Z"
-      }
-    }
-  },
-  "tz3000-00mk2xzy/ts011f": {
-    "manufacturer": "_TZ3000_00mk2xzy",
-    "model": "TS011F",
-    "controlled_by": {
-      "direct": {
-        "accepted": 3,
-        "refused": 0,
-        "works": {
-          "yes": 3,
-          "some": 0,
-          "no": 0,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 3,
-        "homes": 1,
-        "by_firmware": {
-          "0x00000042": {
-            "accepted": 3,
-            "refused": 0,
-            "works": {
-              "yes": 3,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          }
-        },
-        "by_clusters": {
-          "0x0003": {
-            "accepted": 3,
-            "refused": 0,
-            "works": {
-              "yes": 3,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {
-          "backlight_mode": {
-            "label": "Backlight mode",
-            "kind": "choice",
-            "quirks": {
-              "ts011f_plug": 3
-            },
-            "values": {
-              "LightWhenOn": {
-                "accepted": 3,
-                "refused": 0,
-                "works": {
-                  "yes": 3,
-                  "some": 0,
-                  "no": 0,
-                  "not_sure": 0
-                },
-                "seen": {
-                  "presses": 0,
-                  "followed": 0,
-                  "missed": 0
-                },
-                "reports": 3,
-                "homes": 1
-              }
-            },
-            "per_endpoint": true
-          },
-          "power_on_state": {
-            "label": "Power on state",
-            "kind": "choice",
-            "quirks": {
-              "ts011f_plug": 3
-            },
-            "values": {
-              "Off": {
-                "accepted": 3,
-                "refused": 0,
-                "works": {
-                  "yes": 3,
-                  "some": 0,
-                  "no": 0,
-                  "not_sure": 0
-                },
-                "seen": {
-                  "presses": 0,
-                  "followed": 0,
-                  "missed": 0
-                },
-                "reports": 3,
-                "homes": 1
-              }
-            },
-            "per_endpoint": true
-          }
-        },
-        "by_quirk": {
-          "ts011f_plug": {
-            "builtin": true,
-            "accepted": 3,
-            "refused": 0,
-            "works": {
-              "yes": 3,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "reports": 3,
-            "homes": 1
-          }
-        },
-        "partners": {
-          "ikea-of-sweden/vindstyrka": {
-            "manufacturer": "IKEA of Sweden",
-            "model": "VINDSTYRKA",
-            "reports": 3,
-            "accepted": 3,
-            "refused": 0,
-            "works": {
-              "yes": 3,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "last_reported": "2026-12-16T12:54:30Z"
-      }
-    }
-  },
-  "tz3000-49qchf10/ts0502a": {
-    "manufacturer": "_TZ3000_49qchf10",
-    "model": "TS0502A",
-    "controlled_by": {
-      "direct": {
-        "accepted": 1,
-        "refused": 0,
-        "works": {
-          "yes": 1,
-          "some": 0,
-          "no": 0,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 1,
-        "homes": 1,
-        "by_firmware": {
-          "0x00000050": {
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          }
-        },
-        "by_clusters": {
-          "0x0003": {
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {},
-        "by_quirk": {
-          "cct": {
-            "builtin": true,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "reports": 1,
-            "homes": 1
-          }
-        },
-        "partners": {
-          "ikea-of-sweden/vindstyrka": {
-            "manufacturer": "IKEA of Sweden",
-            "model": "VINDSTYRKA",
-            "reports": 1,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "last_reported": "2026-12-16T12:54:30Z"
-      }
-    }
-  },
-  "tz3000-7dcddnye/ts0501a": {
-    "manufacturer": "_TZ3000_7dcddnye",
-    "model": "TS0501A",
-    "controlled_by": {
-      "direct": {
-        "accepted": 1,
-        "refused": 0,
-        "works": {
-          "yes": 1,
-          "some": 0,
-          "no": 0,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 1,
-        "homes": 1,
-        "by_firmware": {
-          "0x00000051": {
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          }
-        },
-        "by_clusters": {
-          "0x0003": {
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {},
-        "by_quirk": {
-          "TS0501A": {
-            "builtin": true,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "reports": 1,
-            "homes": 1
-          }
-        },
-        "partners": {
-          "ikea-of-sweden/vindstyrka": {
-            "manufacturer": "IKEA of Sweden",
-            "model": "VINDSTYRKA",
-            "reports": 1,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "last_reported": "2026-12-16T12:54:30Z"
-      }
-    }
-  },
-  "tz3000-nosnx7im/ts0501a": {
-    "manufacturer": "_TZ3000_nosnx7im",
-    "model": "TS0501A",
-    "controlled_by": {
-      "direct": {
-        "accepted": 2,
-        "refused": 0,
-        "works": {
-          "yes": 2,
-          "some": 0,
-          "no": 0,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 2,
-        "homes": 1,
-        "by_firmware": {
-          "0x00000051": {
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          }
-        },
-        "by_clusters": {
-          "0x0003": {
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {},
-        "by_quirk": {
-          "TS0501A": {
-            "builtin": true,
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "reports": 2,
-            "homes": 1
-          }
-        },
-        "partners": {
-          "ikea-of-sweden/vindstyrka": {
-            "manufacturer": "IKEA of Sweden",
-            "model": "VINDSTYRKA",
-            "reports": 2,
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "last_reported": "2026-12-16T12:54:30Z"
-      }
-    }
-  },
-  "tz3000-oborybow/ts0502a": {
-    "manufacturer": "_TZ3000_oborybow",
-    "model": "TS0502A",
-    "controlled_by": {
-      "direct": {
-        "accepted": 2,
-        "refused": 0,
-        "works": {
-          "yes": 2,
-          "some": 0,
-          "no": 0,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 2,
-        "homes": 1,
-        "by_firmware": {
-          "0x00000050": {
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          }
-        },
-        "by_clusters": {
-          "0x0003": {
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {},
-        "by_quirk": {
-          "cct": {
-            "builtin": true,
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "reports": 2,
-            "homes": 1
-          }
-        },
-        "partners": {
-          "ikea-of-sweden/vindstyrka": {
-            "manufacturer": "IKEA of Sweden",
-            "model": "VINDSTYRKA",
-            "reports": 2,
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "last_reported": "2026-12-16T12:54:30Z"
-      }
-    }
-  },
-  "tz3000-odygigth/ts0505a": {
-    "manufacturer": "_TZ3000_odygigth",
-    "model": "TS0505A",
-    "controlled_by": {
-      "direct": {
-        "accepted": 1,
-        "refused": 0,
-        "works": {
-          "yes": 1,
-          "some": 0,
-          "no": 0,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 1,
-        "homes": 1,
-        "by_firmware": {
-          "0x00000050": {
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          }
-        },
-        "by_clusters": {
-          "0x0003": {
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {},
-        "by_quirk": {
-          "none": {
-            "builtin": null,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "reports": 1,
-            "homes": 1
-          }
-        },
-        "partners": {
-          "ikea-of-sweden/vindstyrka": {
-            "manufacturer": "IKEA of Sweden",
-            "model": "VINDSTYRKA",
-            "reports": 1,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "last_reported": "2026-12-16T12:54:30Z"
       }
     }
   }
