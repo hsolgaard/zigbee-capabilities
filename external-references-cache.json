@@ -694,6 +694,16 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "HEIMAN|DoorSensor-EM": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "HEIMAN|HT-EM": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "HEIMAN|PIRSensor-EM": {
       "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
@@ -2242,5 +2252,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-20T14:29:19.893Z"
+  "generated_at": "2026-12-20T14:30:43.841Z"
 }

@@ -116,5 +116,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Heiman_HS1HT.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "HEIMAN",
+    "checked_model": "HT-EM",
+    "manufacturer": {
+      "url": "http://www.heimantech.com/product/?type=detail&id=12",
+      "confidence": "high"
+    }
   }
 }
