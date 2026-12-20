@@ -1247,6 +1247,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "MLI|tint smart power strip": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "mtnpt6ws|TS0002-AVB": {
       "searched_at": "2026-12-19",
       "manufacturer_candidate": null,
@@ -2279,7 +2284,11 @@
     "http://www.heimantech.com/product/?type=detail&id=12": {
       "title": null,
       "shop": false
+    },
+    "https://danalock.com/products/danalock-v3-smart-lock/": {
+      "title": "Danalock V3 Smart Lock &#183; Danalock - Salto Home Solution",
+      "shop": false
     }
   },
-  "generated_at": "2026-12-20T14:33:17.225Z"
+  "generated_at": "2026-12-20T22:09:02.693Z"
 }
