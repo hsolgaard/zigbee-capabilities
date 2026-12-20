@@ -1,0 +1,140 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "IKEA of Sweden",
+      "model": "SOMRIG shortcut button",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "0x01000021"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0020",
+              "0x1000",
+              "0xfc7c",
+              "0xfc80"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0004",
+              "0x0006",
+              "0x0008",
+              "0x0019",
+              "0x1000",
+              "0xfc80"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0xfc80"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0004",
+              "0x0006",
+              "0x0008",
+              "0xfc80"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-20T11:28:24.150Z",
+        "card_version": "1.20.0",
+        "source_issue": 1149
+      },
+      "installation_id": "00e04487e98be256",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.2",
+        "zigpy_version": "2.5.2",
+        "radio_type": "znp",
+        "coordinator": {
+          "manufacturer": "Texas Instruments",
+          "model": "CC2652",
+          "firmware": "Z-Stack 20250321"
+        },
+        "card_version": "1.20.0",
+        "integration_version": "1.20.0"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 4476,
+        "quirk": "somrigsmartbtn:IkeaSomrigSmartButton"
+      }
+    }
+  ],
+  "capabilities": {
+    "1|0x01000021": {
+      "endpoint": 1,
+      "firmware": "0x01000021",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-20T11:28:24.150Z",
+      "first_seen": "2026-12-20T11:28:24.150Z",
+      "manufacturer": "IKEA of Sweden",
+      "model": "SOMRIG shortcut button",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0020",
+        "0x1000",
+        "0xfc7c",
+        "0xfc80"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0004",
+        "0x0006",
+        "0x0008",
+        "0x0019",
+        "0x1000",
+        "0xfc80"
+      ],
+      "clusters": {}
+    },
+    "2|0x01000021": {
+      "endpoint": 2,
+      "firmware": "0x01000021",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-20T11:28:24.150Z",
+      "first_seen": "2026-12-20T11:28:24.150Z",
+      "manufacturer": "IKEA of Sweden",
+      "model": "SOMRIG shortcut button",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0xfc80"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0004",
+        "0x0006",
+        "0x0008",
+        "0xfc80"
+      ],
+      "clusters": {}
+    }
+  }
+}
