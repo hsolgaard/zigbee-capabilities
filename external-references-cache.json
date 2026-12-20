@@ -769,8 +769,18 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "IKEA of Sweden|FYRTUR block-out roller blind": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "IKEA of Sweden|JETSTROM 3030 wall": {
       "searched_at": "2026-11-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "IKEA of Sweden|KADRILJ roller blind": {
+      "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2223,5 +2233,5 @@
     },
     "http://www.heimantech.com/product/?type=detail&id=15": null
   },
-  "generated_at": "2026-12-20T13:04:37.618Z"
+  "generated_at": "2026-12-20T13:44:03.160Z"
 }
