@@ -30672,6 +30672,79 @@
     "homes": 1
   },
   {
+    "manufacturer_slug": "develco-products",
+    "model_slug": "zhss101-optical-smoke-sensor",
+    "references": null,
+    "endpoint": 1,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T12:38:25.313Z",
+    "first_seen": "2026-12-20T12:38:25.313Z",
+    "manufacturer": "Develco Products",
+    "model": "ZHSS101 - Optical Smoke Sensor",
+    "in_clusters": [
+      "0x0002",
+      "0x0003",
+      "0x0005"
+    ],
+    "out_clusters": [
+      "0x0001"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "develco-products",
+    "model_slug": "zhss101-optical-smoke-sensor",
+    "references": null,
+    "endpoint": 35,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T12:38:25.313Z",
+    "first_seen": "2026-12-20T12:38:25.313Z",
+    "manufacturer": "Develco Products",
+    "model": "ZHSS101 - Optical Smoke Sensor",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0001",
+      "0x0500",
+      "0x0502"
+    ],
+    "out_clusters": [],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "develco-products",
+    "model_slug": "zhss101-optical-smoke-sensor",
+    "references": null,
+    "endpoint": 38,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T12:38:25.313Z",
+    "first_seen": "2026-12-20T12:38:25.313Z",
+    "manufacturer": "Develco Products",
+    "model": "ZHSS101 - Optical Smoke Sensor",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0001",
+      "0x0402"
+    ],
+    "out_clusters": [
+      "0x000a"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "dresden-elektronik",
     "model_slug": "fls-ct",
     "references": {
