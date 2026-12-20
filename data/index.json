@@ -30605,7 +30605,19 @@
   {
     "manufacturer_slug": "danalock",
     "model_slug": "v3-btzb",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Danalock_V3-BTZB.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Danalock",
+      "checked_model": "V3-BTZB",
+      "manufacturer": {
+        "url": "https://danalock.com/products/danalock-v3-smart-lock/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "0x0000000e",
     "scan_count": 1,
@@ -42555,7 +42567,11 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "somrig-shortcut-button",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "SOMRIG shortcut button"
+    },
     "endpoint": 1,
     "firmware": "0x01000021",
     "scan_count": 1,
@@ -42589,7 +42605,11 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "somrig-shortcut-button",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "SOMRIG shortcut button"
+    },
     "endpoint": 2,
     "firmware": "0x01000021",
     "scan_count": 1,
