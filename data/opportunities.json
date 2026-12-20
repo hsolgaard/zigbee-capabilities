@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T14:34:31.370Z",
+ "generated_at": "2026-12-20T17:35:16.399Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -1454,87 +1454,6 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-direct-ikea-of-sweden-vindstyrka--tz3000-00mk2xzy-ts011f",
-   "source": {
-    "key": "ikea-of-sweden/vindstyrka",
-    "manufacturer": "IKEA of Sweden",
-    "model": "VINDSTYRKA"
-   },
-   "target": {
-    "key": "tz3000-00mk2xzy/ts011f",
-    "manufacturer": "_TZ3000_00mk2xzy",
-    "model": "TS011F"
-   },
-   "devices": [
-    "ikea-of-sweden/vindstyrka",
-    "tz3000-00mk2xzy/ts011f"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0003"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 3,
-    "homes": 1,
-    "home_tags": [
-     "6834e90f3d56"
-    ],
-    "accepted": 3,
-    "refused": 0,
-    "works": {
-     "yes": 3,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-16T12:54:30Z"
-   },
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/vindstyrka",
-     "tz3000-00mk2xzy/ts011f"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0003"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ikea-of-sweden%2Fvindstyrka&target=tz3000-00mk2xzy%2Fts011f"
-   },
-   "category": "confirm",
-   "priority": 53,
-   "question": "Does VINDSTYRKA → TS011F (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 3 times, all in one home.",
-   "test": "Bind VINDSTYRKA to TS011F with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "IKEA",
-    "Lidl"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 3,
-    "positive": 3,
-    "negative": 0
-   },
-   "first_seen": "2026-12-16T15:26:31.548Z"
-  },
-  {
    "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-zbminir2",
    "source": {
     "key": "sonoff/zbm5-1c-80-86",
@@ -1939,168 +1858,6 @@
     "negative": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "pair-direct-ikea-of-sweden-vindstyrka--tz3000-nosnx7im-ts0501a",
-   "source": {
-    "key": "ikea-of-sweden/vindstyrka",
-    "manufacturer": "IKEA of Sweden",
-    "model": "VINDSTYRKA"
-   },
-   "target": {
-    "key": "tz3000-nosnx7im/ts0501a",
-    "manufacturer": "_TZ3000_nosnx7im",
-    "model": "TS0501A"
-   },
-   "devices": [
-    "ikea-of-sweden/vindstyrka",
-    "tz3000-nosnx7im/ts0501a"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0003"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 2,
-    "homes": 1,
-    "home_tags": [
-     "6834e90f3d56"
-    ],
-    "accepted": 2,
-    "refused": 0,
-    "works": {
-     "yes": 2,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-16T12:54:30Z"
-   },
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/vindstyrka",
-     "tz3000-nosnx7im/ts0501a"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0003"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ikea-of-sweden%2Fvindstyrka&target=tz3000-nosnx7im%2Fts0501a"
-   },
-   "category": "confirm",
-   "priority": 52,
-   "question": "Does VINDSTYRKA → TS0501A (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 2 times, all in one home.",
-   "test": "Bind VINDSTYRKA to TS0501A with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "IKEA",
-    "Generic Tuya"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 2,
-    "positive": 2,
-    "negative": 0
-   },
-   "first_seen": "2026-12-16T15:26:31.548Z"
-  },
-  {
-   "id": "pair-direct-ikea-of-sweden-vindstyrka--tz3000-oborybow-ts0502a",
-   "source": {
-    "key": "ikea-of-sweden/vindstyrka",
-    "manufacturer": "IKEA of Sweden",
-    "model": "VINDSTYRKA"
-   },
-   "target": {
-    "key": "tz3000-oborybow/ts0502a",
-    "manufacturer": "_TZ3000_oborybow",
-    "model": "TS0502A"
-   },
-   "devices": [
-    "ikea-of-sweden/vindstyrka",
-    "tz3000-oborybow/ts0502a"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0003"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 2,
-    "homes": 1,
-    "home_tags": [
-     "6834e90f3d56"
-    ],
-    "accepted": 2,
-    "refused": 0,
-    "works": {
-     "yes": 2,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-16T12:54:30Z"
-   },
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/vindstyrka",
-     "tz3000-oborybow/ts0502a"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0003"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ikea-of-sweden%2Fvindstyrka&target=tz3000-oborybow%2Fts0502a"
-   },
-   "category": "confirm",
-   "priority": 52,
-   "question": "Does VINDSTYRKA → TS0502A (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 2 times, all in one home.",
-   "test": "Bind VINDSTYRKA to TS0502A with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "IKEA",
-    "Generic Tuya"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 2,
-    "positive": 2,
-    "negative": 0
-   },
-   "first_seen": "2026-12-16T15:26:31.548Z"
   },
   {
    "id": "pair-direct-jasco-products-45857--jasco-products-45857",
@@ -3567,249 +3324,6 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-direct-ikea-of-sweden-vindstyrka--tz3000-49qchf10-ts0502a",
-   "source": {
-    "key": "ikea-of-sweden/vindstyrka",
-    "manufacturer": "IKEA of Sweden",
-    "model": "VINDSTYRKA"
-   },
-   "target": {
-    "key": "tz3000-49qchf10/ts0502a",
-    "manufacturer": "_TZ3000_49qchf10",
-    "model": "TS0502A"
-   },
-   "devices": [
-    "ikea-of-sweden/vindstyrka",
-    "tz3000-49qchf10/ts0502a"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0003"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 1,
-    "homes": 1,
-    "home_tags": [
-     "6834e90f3d56"
-    ],
-    "accepted": 1,
-    "refused": 0,
-    "works": {
-     "yes": 1,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-16T12:54:30Z"
-   },
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/vindstyrka",
-     "tz3000-49qchf10/ts0502a"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0003"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ikea-of-sweden%2Fvindstyrka&target=tz3000-49qchf10%2Fts0502a"
-   },
-   "category": "confirm",
-   "priority": 51,
-   "question": "Does VINDSTYRKA → TS0502A (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 1 time, all in one home.",
-   "test": "Bind VINDSTYRKA to TS0502A with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "IKEA",
-    "Generic Tuya"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 1,
-    "positive": 1,
-    "negative": 0
-   },
-   "first_seen": "2026-12-16T15:26:31.548Z"
-  },
-  {
-   "id": "pair-direct-ikea-of-sweden-vindstyrka--tz3000-7dcddnye-ts0501a",
-   "source": {
-    "key": "ikea-of-sweden/vindstyrka",
-    "manufacturer": "IKEA of Sweden",
-    "model": "VINDSTYRKA"
-   },
-   "target": {
-    "key": "tz3000-7dcddnye/ts0501a",
-    "manufacturer": "_TZ3000_7dcddnye",
-    "model": "TS0501A"
-   },
-   "devices": [
-    "ikea-of-sweden/vindstyrka",
-    "tz3000-7dcddnye/ts0501a"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0003"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 1,
-    "homes": 1,
-    "home_tags": [
-     "6834e90f3d56"
-    ],
-    "accepted": 1,
-    "refused": 0,
-    "works": {
-     "yes": 1,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-16T12:54:30Z"
-   },
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/vindstyrka",
-     "tz3000-7dcddnye/ts0501a"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0003"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ikea-of-sweden%2Fvindstyrka&target=tz3000-7dcddnye%2Fts0501a"
-   },
-   "category": "confirm",
-   "priority": 51,
-   "question": "Does VINDSTYRKA → TS0501A (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 1 time, all in one home.",
-   "test": "Bind VINDSTYRKA to TS0501A with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "IKEA",
-    "Generic Tuya"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 1,
-    "positive": 1,
-    "negative": 0
-   },
-   "first_seen": "2026-12-16T15:26:31.548Z"
-  },
-  {
-   "id": "pair-direct-ikea-of-sweden-vindstyrka--tz3000-odygigth-ts0505a",
-   "source": {
-    "key": "ikea-of-sweden/vindstyrka",
-    "manufacturer": "IKEA of Sweden",
-    "model": "VINDSTYRKA"
-   },
-   "target": {
-    "key": "tz3000-odygigth/ts0505a",
-    "manufacturer": "_TZ3000_odygigth",
-    "model": "TS0505A"
-   },
-   "devices": [
-    "ikea-of-sweden/vindstyrka",
-    "tz3000-odygigth/ts0505a"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0003"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 1,
-    "homes": 1,
-    "home_tags": [
-     "6834e90f3d56"
-    ],
-    "accepted": 1,
-    "refused": 0,
-    "works": {
-     "yes": 1,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-16T12:54:30Z"
-   },
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/vindstyrka",
-     "tz3000-odygigth/ts0505a"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0003"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ikea-of-sweden%2Fvindstyrka&target=tz3000-odygigth%2Fts0505a"
-   },
-   "category": "confirm",
-   "priority": 51,
-   "question": "Does VINDSTYRKA → TS0505A (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 1 time, all in one home.",
-   "test": "Bind VINDSTYRKA to TS0505A with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "IKEA",
-    "Generic Tuya"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 1,
-    "positive": 1,
-    "negative": 0
-   },
-   "first_seen": "2026-12-16T15:26:31.548Z"
-  },
-  {
    "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-s60zbtpg",
    "source": {
     "key": "sonoff/zbm5-1c-80-86",
@@ -4456,9 +3970,9 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-group-philips-rwl020--philips-lct024",
+   "id": "pair-group-philips-rwl021--philips-lct024",
    "source": {
-    "key": "philips/rwl020",
+    "key": "philips/rwl021",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -4468,7 +3982,7 @@
     "model": "LCT024"
    },
    "devices": [
-    "philips/rwl020",
+    "philips/rwl021",
     "philips/lct024"
    ],
    "mode": "group",
@@ -4500,7 +4014,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl020",
+     "philips/rwl021",
      "philips/lct024"
     ],
     "mode": "group",
@@ -4510,7 +4024,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl020&target=philips%2Flct024"
+    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Flct024"
    },
    "category": "confirm",
    "priority": 51,
@@ -4535,12 +4049,12 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-20T14:34:31.370Z"
+   "first_seen": "2026-12-20T17:35:16.399Z"
   },
   {
-   "id": "pair-group-philips-rwl020--signify-netherlands-b-v-lca003",
+   "id": "pair-group-philips-rwl021--signify-netherlands-b-v-lca003",
    "source": {
-    "key": "philips/rwl020",
+    "key": "philips/rwl021",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -4550,7 +4064,7 @@
     "model": "LCA003"
    },
    "devices": [
-    "philips/rwl020",
+    "philips/rwl021",
     "signify-netherlands-b-v/lca003"
    ],
    "mode": "group",
@@ -4582,7 +4096,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl020",
+     "philips/rwl021",
      "signify-netherlands-b-v/lca003"
     ],
     "mode": "group",
@@ -4592,7 +4106,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl020&target=signify-netherlands-b-v%2Flca003"
+    "pair": "pair.html?source=philips%2Frwl021&target=signify-netherlands-b-v%2Flca003"
    },
    "category": "confirm",
    "priority": 51,
@@ -4617,7 +4131,7 @@
     "positive": 1,
     "negative": 0
    },
-   "first_seen": "2026-12-20T14:34:31.370Z"
+   "first_seen": "2026-12-20T17:35:16.399Z"
   },
   {
    "id": "pair-group-sonoff-zbm5-3c-80-86--sonoff-zbm5-3c-80-86",
@@ -4982,365 +4496,6 @@
    "status_text": "Evidence gap identified",
    "brands": [
     "SONOFF"
-   ],
-   "progress": {
-    "homes": 0,
-    "target": 1,
-    "reports": 0,
-    "positive": 0,
-    "negative": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "firmware-ikea-of-sweden-remote-control-n2-2-4-16",
-   "category": "firmware",
-   "priority": 25,
-   "source": {
-    "key": "ikea-of-sweden/remote-control-n2",
-    "manufacturer": "IKEA of Sweden",
-    "model": "Remote Control N2"
-   },
-   "devices": [
-    "ikea-of-sweden/remote-control-n2"
-   ],
-   "origin": "automatic",
-   "question": "Does binding from Remote Control N2 still work on firmware 2.4.16?",
-   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
-   "known": "Binding tested on 0x00010024, 0x02040016; owners also have 2.4.16.",
-   "test": "If your Remote Control N2 is on 2.4.16, bind it to a light or group, press it, and share the result.",
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/remote-control-n2"
-    ],
-    "firmware": "2.4.16"
-   },
-   "evidence": {
-    "tested": [
-     "0x00010024",
-     "0x02040016"
-    ],
-    "untested": [
-     "2.4.16"
-    ]
-   },
-   "objective": {
-    "homes": 1,
-    "kind": "try"
-   },
-   "status": "gap",
-   "links": {},
-   "category_text": "Help investigate firmware behaviour",
-   "status_text": "Evidence gap identified",
-   "brands": [
-    "IKEA"
-   ],
-   "progress": {
-    "homes": 0,
-    "target": 1,
-    "reports": 0,
-    "positive": 0,
-    "negative": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "firmware-ikea-of-sweden-rodret-wireless-dimmer-1-0-57",
-   "category": "firmware",
-   "priority": 25,
-   "source": {
-    "key": "ikea-of-sweden/rodret-wireless-dimmer",
-    "manufacturer": "IKEA of Sweden",
-    "model": "RODRET wireless dimmer"
-   },
-   "devices": [
-    "ikea-of-sweden/rodret-wireless-dimmer"
-   ],
-   "origin": "automatic",
-   "question": "Does binding from RODRET wireless dimmer still work on firmware 1.0.57?",
-   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
-   "known": "Binding tested on 0x01000057; owners also have 1.0.57.",
-   "test": "If your RODRET wireless dimmer is on 1.0.57, bind it to a light or group, press it, and share the result.",
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/rodret-wireless-dimmer"
-    ],
-    "firmware": "1.0.57"
-   },
-   "evidence": {
-    "tested": [
-     "0x01000057"
-    ],
-    "untested": [
-     "1.0.57"
-    ]
-   },
-   "objective": {
-    "homes": 1,
-    "kind": "try"
-   },
-   "status": "gap",
-   "links": {},
-   "category_text": "Help investigate firmware behaviour",
-   "status_text": "Evidence gap identified",
-   "brands": [
-    "IKEA"
-   ],
-   "progress": {
-    "homes": 0,
-    "target": 1,
-    "reports": 0,
-    "positive": 0,
-    "negative": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "firmware-ikea-of-sweden-tradfri-remote-control-24-4-5",
-   "category": "firmware",
-   "priority": 25,
-   "source": {
-    "key": "ikea-of-sweden/tradfri-remote-control",
-    "manufacturer": "IKEA of Sweden",
-    "model": "TRADFRI remote control"
-   },
-   "devices": [
-    "ikea-of-sweden/tradfri-remote-control"
-   ],
-   "origin": "automatic",
-   "question": "Does binding from TRADFRI remote control still work on firmware 24.4.5?",
-   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
-   "known": "Binding tested on 0x24040005; owners also have 24.4.5.",
-   "test": "If your TRADFRI remote control is on 24.4.5, bind it to a light or group, press it, and share the result.",
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/tradfri-remote-control"
-    ],
-    "firmware": "24.4.5"
-   },
-   "evidence": {
-    "tested": [
-     "0x24040005"
-    ],
-    "untested": [
-     "24.4.5"
-    ]
-   },
-   "objective": {
-    "homes": 1,
-    "kind": "try"
-   },
-   "status": "gap",
-   "links": {},
-   "category_text": "Help investigate firmware behaviour",
-   "status_text": "Evidence gap identified",
-   "brands": [
-    "IKEA"
-   ],
-   "progress": {
-    "homes": 0,
-    "target": 1,
-    "reports": 0,
-    "positive": 0,
-    "negative": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "firmware-ikea-of-sweden-vallhorn-wireless-motion-sensor-1-0-64",
-   "category": "firmware",
-   "priority": 25,
-   "source": {
-    "key": "ikea-of-sweden/vallhorn-wireless-motion-sensor",
-    "manufacturer": "IKEA of Sweden",
-    "model": "VALLHORN Wireless Motion Sensor"
-   },
-   "devices": [
-    "ikea-of-sweden/vallhorn-wireless-motion-sensor"
-   ],
-   "origin": "automatic",
-   "question": "Does binding from VALLHORN Wireless Motion Sensor still work on firmware 1.0.64?",
-   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
-   "known": "Binding tested on 0x01000064; owners also have 1.0.64.",
-   "test": "If your VALLHORN Wireless Motion Sensor is on 1.0.64, bind it to a light or group, press it, and share the result.",
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/vallhorn-wireless-motion-sensor"
-    ],
-    "firmware": "1.0.64"
-   },
-   "evidence": {
-    "tested": [
-     "0x01000064"
-    ],
-    "untested": [
-     "1.0.64"
-    ]
-   },
-   "objective": {
-    "homes": 1,
-    "kind": "try"
-   },
-   "status": "gap",
-   "links": {},
-   "category_text": "Help investigate firmware behaviour",
-   "status_text": "Evidence gap identified",
-   "brands": [
-    "IKEA"
-   ],
-   "progress": {
-    "homes": 0,
-    "target": 1,
-    "reports": 0,
-    "positive": 0,
-    "negative": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "firmware-ikea-of-sweden-vindstyrka-1-0-11",
-   "category": "firmware",
-   "priority": 25,
-   "source": {
-    "key": "ikea-of-sweden/vindstyrka",
-    "manufacturer": "IKEA of Sweden",
-    "model": "VINDSTYRKA"
-   },
-   "devices": [
-    "ikea-of-sweden/vindstyrka"
-   ],
-   "origin": "automatic",
-   "question": "Does binding from VINDSTYRKA still work on firmware 1.0.11?",
-   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
-   "known": "Binding tested on 0x01000011; owners also have 1.0.11.",
-   "test": "If your VINDSTYRKA is on 1.0.11, bind it to a light or group, press it, and share the result.",
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/vindstyrka"
-    ],
-    "firmware": "1.0.11"
-   },
-   "evidence": {
-    "tested": [
-     "0x01000011"
-    ],
-    "untested": [
-     "1.0.11"
-    ]
-   },
-   "objective": {
-    "homes": 1,
-    "kind": "try"
-   },
-   "status": "gap",
-   "links": {},
-   "category_text": "Help investigate firmware behaviour",
-   "status_text": "Evidence gap identified",
-   "brands": [
-    "IKEA"
-   ],
-   "progress": {
-    "homes": 0,
-    "target": 1,
-    "reports": 0,
-    "positive": 0,
-    "negative": 0
-   },
-   "first_seen": "2026-12-16T15:26:31.548Z"
-  },
-  {
-   "id": "firmware-inovelli-vzm31-sn-3-07",
-   "category": "firmware",
-   "priority": 25,
-   "source": {
-    "key": "inovelli/vzm31-sn",
-    "manufacturer": "Inovelli",
-    "model": "VZM31-SN"
-   },
-   "devices": [
-    "inovelli/vzm31-sn"
-   ],
-   "origin": "automatic",
-   "question": "Does binding from VZM31-SN still work on firmware 3.07?",
-   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
-   "known": "Binding tested on 0x01020304; owners also have 3.07, 3.04.",
-   "test": "If your VZM31-SN is on 3.07, bind it to a light or group, press it, and share the result.",
-   "needs": {
-    "devices": [
-     "inovelli/vzm31-sn"
-    ],
-    "firmware": "3.07"
-   },
-   "evidence": {
-    "tested": [
-     "0x01020304"
-    ],
-    "untested": [
-     "3.07",
-     "3.04"
-    ]
-   },
-   "objective": {
-    "homes": 1,
-    "kind": "try"
-   },
-   "status": "gap",
-   "links": {},
-   "category_text": "Help investigate firmware behaviour",
-   "status_text": "Evidence gap identified",
-   "brands": [
-    "Inovelli"
-   ],
-   "progress": {
-    "homes": 0,
-    "target": 1,
-    "reports": 0,
-    "positive": 0,
-    "negative": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "firmware-inovelli-vzm32-sn-1-02",
-   "category": "firmware",
-   "priority": 25,
-   "source": {
-    "key": "inovelli/vzm32-sn",
-    "manufacturer": "Inovelli",
-    "model": "VZM32-SN"
-   },
-   "devices": [
-    "inovelli/vzm32-sn"
-   ],
-   "origin": "automatic",
-   "question": "Does binding from VZM32-SN still work on firmware 1.02?",
-   "why": "This firmware is in use but its binding behaviour hasn't been tested.",
-   "known": "Binding tested on 0x01030102; owners also have 1.02.",
-   "test": "If your VZM32-SN is on 1.02, bind it to a light or group, press it, and share the result.",
-   "needs": {
-    "devices": [
-     "inovelli/vzm32-sn"
-    ],
-    "firmware": "1.02"
-   },
-   "evidence": {
-    "tested": [
-     "0x01030102"
-    ],
-    "untested": [
-     "1.02"
-    ]
-   },
-   "objective": {
-    "homes": 1,
-    "kind": "try"
-   },
-   "status": "gap",
-   "links": {},
-   "category_text": "Help investigate firmware behaviour",
-   "status_text": "Evidence gap identified",
-   "brands": [
-    "Inovelli"
    ],
    "progress": {
     "homes": 0,
