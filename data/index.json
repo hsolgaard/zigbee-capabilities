@@ -30545,6 +30545,78 @@
     "homes": 1
   },
   {
+    "manufacturer_slug": "develco-products-a-s",
+    "model_slug": "wiszb-120",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x00040003",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T12:38:25.345Z",
+    "first_seen": "2026-12-20T12:38:25.345Z",
+    "manufacturer": "Develco Products A/S",
+    "model": "WISZB-120",
+    "in_clusters": [
+      "0x0003",
+      "0x0005",
+      "0x0006"
+    ],
+    "out_clusters": [],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "develco-products-a-s",
+    "model_slug": "wiszb-120",
+    "references": null,
+    "endpoint": 35,
+    "firmware": "0x00040003",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T12:38:25.345Z",
+    "first_seen": "2026-12-20T12:38:25.345Z",
+    "manufacturer": "Develco Products A/S",
+    "model": "WISZB-120",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x000f",
+      "0x0020",
+      "0x0500"
+    ],
+    "out_clusters": [
+      "0x000a",
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "develco-products-a-s",
+    "model_slug": "wiszb-120",
+    "references": null,
+    "endpoint": 38,
+    "firmware": "0x00040003",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T12:38:25.345Z",
+    "first_seen": "2026-12-20T12:38:25.345Z",
+    "manufacturer": "Develco Products A/S",
+    "model": "WISZB-120",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0402"
+    ],
+    "out_clusters": [],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "dresden-elektronik",
     "model_slug": "fls-ct",
     "references": {
