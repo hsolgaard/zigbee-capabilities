@@ -561,6 +561,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Develco Products|ZHSS101 - Optical Smoke Sensor": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "dresden elektronik|FLS-CT": {
       "searched_at": "2026-12-15",
       "manufacturer_candidate": null,
@@ -2188,5 +2193,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-20T12:52:41.540Z"
+  "generated_at": "2026-12-20T12:58:43.074Z"
 }
