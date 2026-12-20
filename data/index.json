@@ -35791,7 +35791,11 @@
   {
     "manufacturer_slug": "home-control",
     "model_slug": "hc-bpb8-1",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Home Control",
+      "checked_model": "HC-BPB8-1"
+    },
     "endpoint": 1,
     "firmware": "0x00000016",
     "scan_count": 1,
@@ -35824,7 +35828,11 @@
   {
     "manufacturer_slug": "home-control",
     "model_slug": "hc-bpb8-1",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Home Control",
+      "checked_model": "HC-BPB8-1"
+    },
     "endpoint": 2,
     "firmware": "0x00000016",
     "scan_count": 1,
@@ -35857,7 +35865,11 @@
   {
     "manufacturer_slug": "home-control",
     "model_slug": "hc-bpb8-1",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Home Control",
+      "checked_model": "HC-BPB8-1"
+    },
     "endpoint": 3,
     "firmware": "0x00000016",
     "scan_count": 1,
@@ -35890,7 +35902,11 @@
   {
     "manufacturer_slug": "home-control",
     "model_slug": "hc-bpb8-1",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Home Control",
+      "checked_model": "HC-BPB8-1"
+    },
     "endpoint": 4,
     "firmware": "0x00000016",
     "scan_count": 1,
