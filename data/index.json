@@ -102821,7 +102821,11 @@
   {
     "manufacturer_slug": "mli",
     "model_slug": "tint-smart-power-strip",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "MLI",
+      "checked_model": "tint smart power strip"
+    },
     "endpoint": 1,
     "firmware": "0x10012001",
     "scan_count": 1,
@@ -103032,7 +103036,11 @@
   {
     "manufacturer_slug": "mli",
     "model_slug": "tint-smart-power-strip",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "MLI",
+      "checked_model": "tint smart power strip"
+    },
     "endpoint": 242,
     "firmware": "0x10012001",
     "scan_count": 1,
