@@ -400,6 +400,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE204_p3lqqy2r|TS0601": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE204_t1blo2bj|TS0601": {
       "searched_at": "2026-12-13",
       "manufacturer_candidate": null,
@@ -553,6 +558,11 @@
     },
     "CentraLite|Motion Sensor-A": {
       "searched_at": "2026-12-05",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Danalock|V3-BTZB": {
+      "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -714,6 +724,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Heimgard Technologies|HT-SLM-2": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Heimgard|HT-MOT-2": {
       "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
@@ -811,6 +826,11 @@
     },
     "IKEA of Sweden|RODRET Dimmer": {
       "searched_at": "2026-11-30",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "IKEA of Sweden|SOMRIG shortcut button": {
+      "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -971,6 +991,11 @@
     },
     "IKEA of Sweden|TRADFRI Signal Repeater": {
       "searched_at": "2026-11-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "IKEA of Sweden|TRADFRI transformer 10W": {
+      "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2250,7 +2275,11 @@
     "https://www.ikea.com/nl/en/p/kadrilj-roller-blind-wireless-battery-operated-grey-20408116/": {
       "title": "Products",
       "shop": true
+    },
+    "http://www.heimantech.com/product/?type=detail&id=12": {
+      "title": null,
+      "shop": false
     }
   },
-  "generated_at": "2026-12-20T14:30:43.841Z"
+  "generated_at": "2026-12-20T14:33:17.225Z"
 }

@@ -86,5 +86,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Danalock_V3-BTZB.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "Danalock",
+    "checked_model": "V3-BTZB",
+    "manufacturer": {
+      "url": "https://danalock.com/products/danalock-v3-smart-lock/",
+      "confidence": "high"
+    }
   }
 }
