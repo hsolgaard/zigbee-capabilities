@@ -739,6 +739,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "HOBEIAN|ZG-204ZV": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "HOBEIAN|ZG-204ZX": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -2231,7 +2236,11 @@
       "title": "Products",
       "shop": true
     },
-    "http://www.heimantech.com/product/?type=detail&id=15": null
+    "http://www.heimantech.com/product/?type=detail&id=15": null,
+    "https://www.ikea.com/nl/en/p/kadrilj-roller-blind-wireless-battery-operated-grey-20408116/": {
+      "title": "Products",
+      "shop": true
+    }
   },
-  "generated_at": "2026-12-20T13:44:03.160Z"
+  "generated_at": "2026-12-20T14:29:19.893Z"
 }
