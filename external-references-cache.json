@@ -694,6 +694,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Heimgard|HT-MOT-2": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "hhiodade|Moes-1-gang": {
       "searched_at": "2026-11-24",
       "manufacturer_candidate": null,
@@ -2193,5 +2198,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-20T12:58:43.074Z"
+  "generated_at": "2026-12-20T13:00:16.563Z"
 }
