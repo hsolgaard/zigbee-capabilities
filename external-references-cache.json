@@ -551,6 +551,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Develco Products A/S|SPLZB-131": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Develco Products A/S|WISZB-120": {
       "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
@@ -676,6 +681,11 @@
     },
     "Heiman|DOOR_TPV13": {
       "searched_at": "2026-11-16",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "HEIMAN|PIRSensor-EM": {
+      "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2178,5 +2188,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-20T12:50:48.028Z"
+  "generated_at": "2026-12-20T12:52:41.540Z"
 }
