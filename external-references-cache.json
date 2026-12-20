@@ -314,6 +314,11 @@
       },
       "buy_candidate": null
     },
+    "_TZ3210_w0qqde0g|TS011F": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3210_yrsv2bnf|TS011F": {
       "searched_at": "2026-12-16",
       "manufacturer_candidate": null,
@@ -2290,5 +2295,5 @@
       "shop": false
     }
   },
-  "generated_at": "2026-12-20T22:09:02.693Z"
+  "generated_at": "2026-12-20T22:10:15.879Z"
 }
