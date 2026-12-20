@@ -71,6 +71,47 @@ jobs:
             const fs = require("fs");
             const path = require("path");
 
+            // Pushing and opening the PR can fail for reasons that have
+            // nothing to do with the submission: a network timeout (#1111,
+            // 18 Dec) or GitHub's limit on creating many PRs at once (#1127 to
+            // #1137, 20 Dec). Both are retried with a pause; if they still
+            // fail, the issue gets a comment and the daily recovery run
+            // (recover-submissions.yml) tries again.
+            const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+            const pushBranch = async (branch) => {
+              let last;
+              for (let i = 1; i <= 4; i++) {
+                try {
+                  await exec.exec("git", ["push", "--force", "origin", branch]);
+                  return;
+                } catch (e) {
+                  last = e;
+                  core.warning(`Push of ${branch} failed (try ${i} of 4): ${e.message}`);
+                  if (i < 4) await sleep(i * 20000);
+                }
+              }
+              throw Object.assign(last, { zcdStep: "push" });
+            };
+            const createPr = async (params) => {
+              let last;
+              for (let i = 1; i <= 4; i++) {
+                try {
+                  return await github.rest.pulls.create(params);
+                } catch (e) {
+                  last = e;
+                  // Already open (a retry raced an earlier try): use that one.
+                  if (e.status === 422 && /already exists/i.test(e.message || "")) {
+                    const open = await github.rest.pulls.list({ ...context.repo, head: `${context.repo.owner}:${params.head}`, state: "open" });
+                    if (open.data.length) return { data: open.data[0] };
+                  }
+                  core.warning(`Opening the PR for ${params.head} failed (try ${i} of 4): ${e.status || ""} ${e.message}`);
+                  if (i < 4) await sleep(i * 60000);
+                }
+              }
+              throw Object.assign(last, { zcdStep: "pr" });
+            };
+            try {
+
             const refreshed = context.eventName === "workflow_dispatch";
             let issue = context.payload.issue;
             if (refreshed) {
@@ -234,7 +275,7 @@ jobs:
               await exec.exec("git", ["checkout", "-B", branch]);
               await exec.exec("git", ["add", reportPath]);
               await exec.exec("git", ["commit", "-m", `Add binding report from #${issue.number}`]);
-              await exec.exec("git", ["push", "--force", "origin", branch]);
+              await pushBranch(branch);
               const n = report.bindings.length;
               const models = new Set(report.bindings.flatMap((b) => [`${b.source.manufacturer} ${b.source.model}`])).size;
               const worked = report.bindings.filter((b) => b.works === "yes").length;
@@ -243,7 +284,7 @@ jobs:
               const prNumber = open.data.length
                 ? open.data[0].number
                 : (
-                    await github.rest.pulls.create({
+                    await createPr({
                       ...context.repo,
                       title: `Add binding report (${n} binding${n === 1 ? "" : "s"}, ${models} model${models === 1 ? "" : "s"})`,
                       head: branch,
@@ -283,12 +324,12 @@ jobs:
               await exec.exec("git", ["checkout", "-B", branch]);
               await exec.exec("git", ["add", reportPath]);
               await exec.exec("git", ["commit", "-m", `Add network report from #${issue.number}`]);
-              await exec.exec("git", ["push", "--force", "origin", branch]);
+              await pushBranch(branch);
               const open = await github.rest.pulls.list({ ...context.repo, head: `${context.repo.owner}:${branch}`, state: "open" });
               const prNumber = open.data.length
                 ? open.data[0].number
                 : (
-                    await github.rest.pulls.create({
+                    await createPr({
                       ...context.repo,
                       title: `Add network report (${report.devices.length} devices, coordinator ${report.coordinator.model || report.coordinator.manufacturer})`,
                       head: branch,
@@ -744,7 +785,7 @@ jobs:
               "-m",
               `Add/update ${record.manufacturer || manufacturer} ${record.model || model} from #${issue.number}`,
             ]);
-            await exec.exec("git", ["push", "--force", "origin", branch]);
+            await pushBranch(branch);
 
             const existingPrs = await github.rest.pulls.list({
               ...context.repo,
@@ -756,7 +797,7 @@ jobs:
             if (existingPrs.data.length) {
               prNumber = existingPrs.data[0].number;
             } else {
-              const pr = await github.rest.pulls.create({
+              const pr = await createPr({
                 ...context.repo,
                 title: `Add/update ${record.manufacturer || manufacturer} ${record.model || model}`,
                 head: branch,
@@ -781,3 +822,16 @@ jobs:
                 ? `Rebuilt #${prNumber} on top of the latest data: another submission for this device was merged first, so this one now adds to it. It can be merged again.${contributionSummary}`
                 : `Opened/updated #${prNumber} with this data — review and merge to add it, or close the PR to reject it. Merging will close this issue automatically.${contributionSummary}`,
             });
+            } catch (err) {
+              // Only failures of the push or PR step are about GitHub, not the
+              // submission: say so on the issue, so nobody waits for a PR that isn't coming.
+              const num = (context.payload.issue && context.payload.issue.number) || Number((context.payload.inputs || {}).issue_number) || null;
+              if (num && err && err.zcdStep) {
+                await github.rest.issues.createComment({
+                  ...context.repo,
+                  issue_number: num,
+                  body: `Your data is fine, but GitHub didn't let me ${err.zcdStep === "push" ? "save it" : "open the pull request"} just now (${(err.message || "").slice(0, 120)}). It's retried automatically within a day; nothing for you to do.\n\n<!-- ingest-retry -->`,
+                }).catch(() => {});
+              }
+              throw err;
+            }
