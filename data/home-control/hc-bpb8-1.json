@@ -1,0 +1,252 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "Home Control",
+      "model": "HC-BPB8-1",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "0x00000016"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0b05",
+              "0x1000"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0x0008",
+              "0x0019",
+              "0x0300",
+              "0x1000"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0b05",
+              "0x1000"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0x0008",
+              "0x0019",
+              "0x0300",
+              "0x1000"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 3,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0b05",
+              "0x1000"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0x0008",
+              "0x0019",
+              "0x0300",
+              "0x1000"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 4,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0b05",
+              "0x1000"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0x0008",
+              "0x0019",
+              "0x0300",
+              "0x1000"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-20T11:28:24.219Z",
+        "card_version": "1.20.0",
+        "source_issue": 1127
+      },
+      "installation_id": "00e04487e98be256",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.2",
+        "zigpy_version": "2.5.2",
+        "radio_type": "znp",
+        "coordinator": {
+          "manufacturer": "Texas Instruments",
+          "model": "CC2652",
+          "firmware": "Z-Stack 20250321"
+        },
+        "card_version": "1.20.0",
+        "integration_version": "1.20.0"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 4644,
+        "quirk": null
+      }
+    }
+  ],
+  "capabilities": {
+    "1|0x00000016": {
+      "endpoint": 1,
+      "firmware": "0x00000016",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-20T11:28:24.219Z",
+      "first_seen": "2026-12-20T11:28:24.219Z",
+      "manufacturer": "Home Control",
+      "model": "HC-BPB8-1",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0b05",
+        "0x1000"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0x0008",
+        "0x0019",
+        "0x0300",
+        "0x1000"
+      ],
+      "clusters": {}
+    },
+    "2|0x00000016": {
+      "endpoint": 2,
+      "firmware": "0x00000016",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-20T11:28:24.219Z",
+      "first_seen": "2026-12-20T11:28:24.219Z",
+      "manufacturer": "Home Control",
+      "model": "HC-BPB8-1",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0b05",
+        "0x1000"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0x0008",
+        "0x0019",
+        "0x0300",
+        "0x1000"
+      ],
+      "clusters": {}
+    },
+    "3|0x00000016": {
+      "endpoint": 3,
+      "firmware": "0x00000016",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-20T11:28:24.219Z",
+      "first_seen": "2026-12-20T11:28:24.219Z",
+      "manufacturer": "Home Control",
+      "model": "HC-BPB8-1",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0b05",
+        "0x1000"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0x0008",
+        "0x0019",
+        "0x0300",
+        "0x1000"
+      ],
+      "clusters": {}
+    },
+    "4|0x00000016": {
+      "endpoint": 4,
+      "firmware": "0x00000016",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-20T11:28:24.219Z",
+      "first_seen": "2026-12-20T11:28:24.219Z",
+      "manufacturer": "Home Control",
+      "model": "HC-BPB8-1",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0b05",
+        "0x1000"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0x0008",
+        "0x0019",
+        "0x0300",
+        "0x1000"
+      ],
+      "clusters": {}
+    }
+  }
+}
