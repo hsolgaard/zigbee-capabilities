@@ -37272,7 +37272,19 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "fyrtur-block-out-roller-blind",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Ikea_E1757.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "FYRTUR block-out roller blind",
+      "manufacturer": {
+        "url": "https://www.ikea.com/us/en/p/tredansen-black-out-cellular-blind-smart-wireless-battery-operated-white-90512464/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "0x24040013",
     "scan_count": 1,
@@ -38878,7 +38890,19 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "kadrilj-roller-blind",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Ikea_E1926.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "KADRILJ roller blind",
+      "manufacturer": {
+        "url": "https://www.ikea.com/nl/en/p/kadrilj-roller-blind-wireless-battery-operated-grey-20408116/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "0x24040013",
     "scan_count": 1,
