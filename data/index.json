@@ -17734,6 +17734,33 @@
     "homes": 0
   },
   {
+    "manufacturer_slug": "tze204-p3lqqy2r",
+    "model_slug": "ts0601",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x00000046",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T11:28:24.162Z",
+    "first_seen": "2026-12-20T11:28:24.162Z",
+    "manufacturer": "_TZE204_p3lqqy2r",
+    "model": "TS0601",
+    "in_clusters": [
+      "0x0000",
+      "0x0004",
+      "0x0005",
+      "0xef00",
+      "0x0201"
+    ],
+    "out_clusters": [
+      "0x0019",
+      "0x000a"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "tze204-t1blo2bj",
     "model_slug": "ts0601",
     "references": {
@@ -30576,6 +30603,36 @@
     "homes": 1
   },
   {
+    "manufacturer_slug": "danalock",
+    "model_slug": "v3-btzb",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x0000000e",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T11:28:24.374Z",
+    "first_seen": "2026-12-20T11:28:24.374Z",
+    "manufacturer": "Danalock",
+    "model": "V3-BTZB",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0009",
+      "0x0020",
+      "0x0101",
+      "0x0b05"
+    ],
+    "out_clusters": [
+      "0x000a",
+      "0x0019",
+      "0x0b05"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "develco-products-a-s",
     "model_slug": "splzb-131",
     "references": null,
@@ -34326,7 +34383,19 @@
   {
     "manufacturer_slug": "heiman",
     "model_slug": "doorsensor-em",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Heiman_HS1DS.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "HEIMAN",
+      "checked_model": "DoorSensor-EM",
+      "manufacturer": {
+        "url": "http://www.heimantech.com/product/?type=detail&id=9",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "0x00000012",
     "scan_count": 1,
@@ -34351,7 +34420,19 @@
   {
     "manufacturer_slug": "heiman",
     "model_slug": "ht-em",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Heiman_HS1HT.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "HEIMAN",
+      "checked_model": "HT-EM",
+      "manufacturer": {
+        "url": "http://www.heimantech.com/product/?type=detail&id=12",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "0x00000016",
     "scan_count": 1,
@@ -34378,7 +34459,19 @@
   {
     "manufacturer_slug": "heiman",
     "model_slug": "ht-em",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Heiman_HS1HT.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "HEIMAN",
+      "checked_model": "HT-EM",
+      "manufacturer": {
+        "url": "http://www.heimantech.com/product/?type=detail&id=12",
+        "confidence": "high"
+      }
+    },
     "endpoint": 2,
     "firmware": "0x00000016",
     "scan_count": 1,
@@ -34458,6 +34551,35 @@
       "0x0009",
       "0x0702",
       "0x0b04"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "heimgard-technologies",
+    "model_slug": "ht-slm-2",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x0000271c",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T11:28:24.424Z",
+    "first_seen": "2026-12-20T11:28:24.424Z",
+    "manufacturer": "Heimgard Technologies",
+    "model": "HT-SLM-2",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0020",
+      "0x0101"
     ],
     "out_clusters": [
       "0x0003",
@@ -42429,6 +42551,68 @@
       }
     },
     "homes": 0
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "somrig-shortcut-button",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x01000021",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T11:28:24.150Z",
+    "first_seen": "2026-12-20T11:28:24.150Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "SOMRIG shortcut button",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0020",
+      "0x1000",
+      "0xfc7c",
+      "0xfc80"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0004",
+      "0x0006",
+      "0x0008",
+      "0x0019",
+      "0x1000",
+      "0xfc80"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "somrig-shortcut-button",
+    "references": null,
+    "endpoint": 2,
+    "firmware": "0x01000021",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T11:28:24.150Z",
+    "first_seen": "2026-12-20T11:28:24.150Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "SOMRIG shortcut button",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0xfc80"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0004",
+      "0x0006",
+      "0x0008",
+      "0xfc80"
+    ],
+    "clusters": {},
+    "homes": 1
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -67721,6 +67905,48 @@
       "checked_model": "TRADFRI on/off switch"
     },
     "endpoint": 1,
+    "firmware": "0x24040006",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-20T11:28:24.437Z",
+    "first_seen": "2026-12-20T11:28:24.437Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI on/off switch",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0009",
+      "0x0020",
+      "0x1000",
+      "0xfc7c"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0004",
+      "0x0006",
+      "0x0008",
+      "0x0019",
+      "0x0102",
+      "0x1000"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "tradfri-on-off-switch",
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Ikea_E1743.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "TRADFRI on/off switch"
+    },
+    "endpoint": 1,
     "firmware": null,
     "scan_count": 1,
     "installations": 0,
@@ -67748,7 +67974,7 @@
       "0x1000"
     ],
     "clusters": {},
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
