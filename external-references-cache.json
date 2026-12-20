@@ -749,6 +749,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Home Control|HC-BPB8-1": {
+      "searched_at": "2026-12-20",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "HORNBACH Baumarkt AG|VIYU_GU10_350_CCT_10454470": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -2215,7 +2220,8 @@
     "https://www.ikea.com/jo/en/catalog/products/80365270/": {
       "title": "Products",
       "shop": true
-    }
+    },
+    "http://www.heimantech.com/product/?type=detail&id=15": null
   },
-  "generated_at": "2026-12-20T13:03:21.532Z"
+  "generated_at": "2026-12-20T13:04:37.618Z"
 }
