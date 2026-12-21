@@ -3,11 +3,11 @@
 // ?pair=a~b), with that filter shown and removable, plus category, source
 // and "answered" filters. See discussions-data.js.
 
-import { escapeHtml as esc } from "./issues-data.js?v=2026.12.15";
-import { deviceUrl } from "./evidence.js?v=2026.12.15";
-import { brandOf } from "./opportunities-data.js?v=2026.12.15";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.15";
-import { fetchDiscussions, threadHtml, aboutPair, aboutDevice, askHtml, kindOf, isOld, checkedLine, whereToAskHtml, aboutDiscussionsHtml, externalSearchHtml, trackDiscussions, countEvent } from "./discussions-data.js?v=2026.12.15";
+import { escapeHtml as esc } from "./issues-data.js?v=2026.12.21";
+import { deviceUrl } from "./evidence.js?v=2026.12.21";
+import { brandOf } from "./opportunities-data.js?v=2026.12.21";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.21";
+import { fetchDiscussions, threadHtml, aboutPair, aboutDevice, askHtml, kindOf, isOld, checkedLine, whereToAskHtml, aboutDiscussionsHtml, externalSearchHtml, trackDiscussions, countEvent } from "./discussions-data.js?v=2026.12.21";
 
 const PAGE = 40;
 const qs = new URLSearchParams(location.search);

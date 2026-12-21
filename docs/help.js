@@ -1,8 +1,8 @@
 // Help the Zigbee community (UAT 26): every open testing opportunity, with
 // filters by device, manufacturer, kind of help and status. One record per
 // opportunity, the same one linked from device, pair and maker pages.
-import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=2026.12.15";
-import { escapeHtml as esc } from "./issues-data.js?v=2026.12.15";
+import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=2026.12.21";
+import { escapeHtml as esc } from "./issues-data.js?v=2026.12.21";
 
 const $ = (id) => document.getElementById(id);
 const norm = (s) => String(s || "").toLowerCase();
@@ -22,7 +22,7 @@ function render() {
   const list = pool.filter(
     (o) =>
       (!brand || (o.brands || []).includes(brand)) &&
-      (!cat || o.category === cat) &&
+      (!cat || o.category_text === cat || o.category === cat) &&
       (!device || (o.devices || []).includes(device)) &&
       q.every((w) => words(o).includes(w))
   );
@@ -50,12 +50,17 @@ async function init() {
   const all = [...DOC.opportunities, ...DOC.completed];
   const brands = [...new Set(all.flatMap((o) => o.brands || []))].sort((a, b) => a.localeCompare(b));
   $("h-brand").insertAdjacentHTML("beforeend", brands.map((b) => `<option>${esc(b)}</option>`).join(""));
-  const cats = new Map(all.map((o) => [o.category, o.category_text]));
-  $("h-cat").insertAdjacentHTML("beforeend", [...cats].map(([v, t]) => `<option value="${esc(v)}">${esc(t)}</option>`).join(""));
+  // By label: confirming a failure shares its category with confirming a
+  // working pair, but is its own kind of help. ?cat=<category> still works.
+  const cats = [...new Set(all.map((o) => o.category_text).filter(Boolean))];
+  $("h-cat").insertAdjacentHTML("beforeend", cats.map((t) => `<option value="${esc(t)}">${esc(t)}</option>`).join(""));
   const p = new URLSearchParams(location.search);
   $("h-q").value = p.get("q") || "";
   if (p.get("m")) $("h-brand").value = p.get("m");
-  if (p.get("cat")) $("h-cat").value = p.get("cat");
+  if (p.get("cat")) {
+    const c = p.get("cat");
+    $("h-cat").value = cats.includes(c) ? c : (all.find((o) => o.category === c) || {}).category_text || "";
+  }
   if (p.get("show")) $("h-status").value = p.get("show");
   ["h-q", "h-brand", "h-cat", "h-status"].forEach((id) => $(id).addEventListener("input", render));
   render();

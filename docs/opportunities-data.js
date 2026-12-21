@@ -3,8 +3,8 @@
 // works nothing out here: status, progress and outcomes come from the file,
 // so every page shows the same answer.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.15";
-import { escapeHtml as esc } from "./issues-data.js?v=2026.12.15";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.21";
+import { escapeHtml as esc } from "./issues-data.js?v=2026.12.21";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/`;
 export const REPO_URL = `https://github.com/${CAPABILITY_DB_REPO}`;
@@ -78,7 +78,12 @@ export function progressHtml(o) {
   const pct = Math.round((homes / target) * 100);
   const extra = [];
   if (p.positive) extra.push(`${p.positive} worked`);
-  if (p.negative) extra.push(`${p.negative} not fully`);
+  // Older files have "negative" (didn't work or only partly).
+  const failed = p.failed != null ? p.failed : 0;
+  const partial = p.partial != null ? p.partial : 0;
+  if (failed) extra.push(`${failed} didn't work`);
+  if (partial) extra.push(`${partial} partly worked`);
+  if (p.failed == null && p.negative) extra.push(`${p.negative} didn't work fully`);
   return `<div class="opp-progress" title="Counts homes with a qualifying result, not views or replies">
     <div class="bar"><span style="width:${pct}%"></span></div>
     <span class="small">${homes} of ${target} home${target === 1 ? "" : "s"}${extra.length ? ` · ${esc(extra.join(", "))}` : ""}</span>

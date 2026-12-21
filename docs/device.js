@@ -1,15 +1,15 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2026.12.15";
-import { fetchOpportunities, promiseChip, helpWantedHtml } from "./opportunities-data.js?v=2026.12.15";
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.15";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.15";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.15";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.15";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=2026.12.15";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.15";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=2026.12.15";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2026.12.21";
+import { fetchOpportunities, promiseChip, helpWantedHtml } from "./opportunities-data.js?v=2026.12.21";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.21";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.21";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.21";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.21";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=2026.12.21";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.21";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=2026.12.21";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -20,7 +20,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=2026.12.15";
+} from "./evidence.js?v=2026.12.21";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -29,6 +29,22 @@ const SCAN_HOW = "Recorded in community scans of the device.";
 
 
 // ---- Rendering ----
+
+
+// Technical bindings (UAT 29): Identify and similar, accepted but with no
+// control function, so they say nothing about this device operating another.
+const TECH_NAMES = { "0x0000": "Basic", "0x0001": "Battery", "0x0003": "Identify", "0x0004": "Groups", "0x000a": "Time", "0x0019": "Firmware updates", "0x0020": "Poll control", "0x0021": "Green Power", "0x1000": "Touchlink" };
+function technicalBindingsHtml(b) {
+  const t = b && b.technical;
+  if (!t || !t.reports) return "";
+  const names = (t.clusters || []).map((c) => TECH_NAMES[c] || c).join(", ");
+  const targets = (t.targets || []).map((d) => d.model).filter((m, i, a) => a.indexOf(m) === i);
+  return `<div class="tech-bindings">
+    <h3>Technical bindings</h3>
+    <p>${t.accepted} binding${t.accepted === 1 ? "" : "s"} for ${esc(names)} accepted${targets.length ? `, to ${esc(targets.slice(0, 6).join(", "))}${targets.length > 6 ? ` and ${targets.length - 6} more` : ""}` : ""}${t.homes ? `, from ${t.homes} home${t.homes === 1 ? "" : "s"}` : ""}.</p>
+    <p class="small muted">These have no control function, so they don't show that this device can switch, dim or otherwise operate another device, and they aren't counted as working. <a href="guide.html#what-works">What counts as working</a></p>
+  </div>`;
+}
 
 function rowHtml(r, i) {
   return `<div class="cap-row">
@@ -361,7 +377,8 @@ function render(ctx) {
 
     <section id="tests">
       <h2>Binding results</h2>
-      ${bindingTestsHtml(ctx.behaviour) || `<p class="muted">Nobody has shared a binding result yet.</p>`}
+      ${bindingTestsHtml(ctx.behaviour) || `<p class="muted">${ctx.behaviour && ctx.behaviour.technical ? "No results yet for bindings that control something." : "Nobody has shared a binding result yet."}</p>`}
+      ${technicalBindingsHtml(ctx.behaviour)}
       <p class="small muted">Have a binding with this device, made any way, either end? ZHA Bindings Manager and Zigbee Network Manager offer to share your bindings: whether each device accepted it, and whether it works. <a href="contribute.html#test">How to share</a></p>
     </section>
 

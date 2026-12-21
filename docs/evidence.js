@@ -5,7 +5,7 @@
 // Until submissions carry an installation ID (schema 2), the site can't tell
 // homes apart, so these levels use scans, binding tests and owner reports.
 
-import { scansOf, slugify } from "./capexplorer.js?v=2026.12.15";
+import { scansOf, slugify } from "./capexplorer.js?v=2026.12.21";
 
 export const CURRENT_SCHEMA = 2; // ZHA Bindings Manager 1.14.0+ sends schema 2
 

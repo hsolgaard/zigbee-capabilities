@@ -6,7 +6,7 @@
 <title>Guide - Zigbee Capabilities</title>
 <meta name="description" content="How to use Zigbee Capabilities: choosing a device, checking one before you buy, bind or update it, finding devices that work together, finding out why something stopped working, and how to read the evidence.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=2026.12.15">
+<link rel="stylesheet" href="style.css?v=2026.12.21">
 <script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -38,6 +38,7 @@
     <a href="#together">Works together</a>
     <a href="#insights">Real-world insights</a>
     <a href="#discussions">Community discussions</a>
+    <a href="#what-works">What counts as working</a>
     <a href="#help-community">Testing requests and manufacturers</a>
     <a href="#manufacturers">For manufacturers</a>
     <a href="#evidence">Reading the evidence</a>
@@ -170,6 +171,19 @@
       discussions</em> at the top of the <a href="discussions.html">Find discussions</a> page.</p>
   </section>
 
+  <section id="what-works">
+    <h2>What counts as working <span class="muted small">"Does a binding mean they work together?"</span></h2>
+    <p>Not always. A binding says which messages one device sends to another, and the cluster says what kind of message. The site sorts each binding by what it's for:</p>
+    <ul>
+      <li><strong>Control:</strong> switching (On/Off), dimming, colour, blinds and covers, fan speed, heating and cooling, locks and scenes. These are the bindings that let one device operate another, so only these count towards "works", Works together, proven pairs and testing requests.</li>
+      <li><strong>Technical:</strong> Identify, firmware updates, poll control and similar. A device accepting one shows the binding was stored, not that one device can operate the other. They're listed separately on device and pair pages as technical bindings, and never counted as working.</li>
+      <li><strong>Reporting and maker-specific:</strong> readings such as temperature sent to another device, or a maker's own cluster whose purpose can't be told from the cluster alone. Kept, but not counted as working either.</li>
+    </ul>
+    <p>A binding with both (Identify and On/Off, say) counts as control: the result is about the switching.</p>
+    <p class="hint">One known limit: a few devices are controlled by a sensor's readings, such as a radiator valve that uses a temperature sensor bound to it. Those bindings carry a reading (Temperature Measurement), not a control cluster, so for now they're listed as reporting and not counted as working, even when they do work. They'll be counted once the first one is shared and the pairing is known.</p>
+    <p>Three different numbers are kept apart: how many binding results were shared, how many different pairs of devices they cover, and how many homes they came from. Ten results from one home are one home, so they never make a pair Proven on their own.</p>
+  </section>
+
   <section id="help-community">
     <h2>Testing requests and manufacturers <span class="muted small">"Can I help, and does it make a difference?"</span></h2>
     <p><a href="help.html">Help the community</a> lists specific questions the evidence can't answer yet, each with its own page:</p>
@@ -299,7 +313,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="small">Release 2026.12.15</p>
+    <p class="small">Release 2026.12.21</p>
     <p class="footer-links"><a href="guide.html">Guide</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
     <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
     <p>Data is community-submitted and openly licensed - see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository.</p>

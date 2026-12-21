@@ -4,8 +4,8 @@
 // here: every item opens the original, and "Ask about this" opens a new post
 // on the forum the visitor picks, with a link back to the page it came from.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.15";
-import { escapeHtml as esc } from "./issues-data.js?v=2026.12.15";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.21";
+import { escapeHtml as esc } from "./issues-data.js?v=2026.12.21";
 
 const URL_ = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/discussions.json`;
 const LIVE = "https://zigbee.solgaard.uk/";
