@@ -1,0 +1,116 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "f2b5ce3f5df2d511",
+  "environment": {
+    "system": "zigbee2mqtt",
+    "ha_version": "2026.12.2",
+    "radio_type": "EmberZNet",
+    "coordinator": {
+      "manufacturer": "",
+      "model": "",
+      "firmware": "8.0.2 [GA]"
+    },
+    "card_version": "1.20.0b1"
+  },
+  "card_version": "1.20.0b1",
+  "bindings": [
+    {
+      "report_id": "7d555b14e7af7523",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Shelly",
+        "model": "I4",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "2.2.2-beta1"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "momentary_toggle_binding_sw1",
+            "label": "Momentary toggle binding sw1",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "momentary_toggle_binding_sw2",
+            "label": "Momentary toggle binding sw2",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "momentary_toggle_binding_sw3",
+            "label": "Momentary toggle binding sw3",
+            "kind": "on_off",
+            "value": "off"
+          },
+          {
+            "key": "momentary_toggle_binding_sw4",
+            "label": "Momentary toggle binding sw4",
+            "kind": "on_off",
+            "value": "on"
+          },
+          {
+            "key": "switch_type_sw1",
+            "label": "Switch type sw1",
+            "kind": "choice",
+            "value": "momentary"
+          },
+          {
+            "key": "switch_type_sw2",
+            "label": "Switch type sw2",
+            "kind": "choice",
+            "value": "momentary"
+          },
+          {
+            "key": "switch_type_sw3",
+            "label": "Switch type sw3",
+            "kind": "choice",
+            "value": "toggle"
+          },
+          {
+            "key": "switch_type_sw4",
+            "label": "Switch type sw4",
+            "kind": "choice",
+            "value": "momentary"
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "HORNBACH Baumarkt AG",
+            "model": "VIYU_GU10_350_CCT_10454470",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "2.03.00"
+            },
+            "quirk": null,
+            "settings": [
+              {
+                "key": "power_on_behavior",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "on"
+              }
+            ],
+            "count": 3
+          }
+        ],
+        "member_count": 3
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    }
+  ],
+  "provenance": {
+    "source_issue": 1209,
+    "submitted_at": "2026-12-21T21:29:35Z"
+  }
+}
