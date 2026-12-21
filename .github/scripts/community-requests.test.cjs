@@ -90,3 +90,20 @@ test("a statement needs devices from the database and a company", () => {
   assert.equal(s.ok, false);
   assert.equal(s.errors.length, 2);
 });
+
+test("placeholder text, or the same text as question and test, isn't listed", () => {
+  const same = lib.checkRequest(issue(10, reqBody({ "Question to answer": "test to be deleted", "What to test": "test to be deleted", "Why it matters": "test to be deleted" })), { knownKeys: known });
+  assert.equal(same.ok, false);
+  assert.match(same.errors.join(" "), /same text/);
+  const ph = lib.checkRequest(issue(11, reqBody({ "Question to answer": "testing testing" })), { knownKeys: known });
+  assert.equal(ph.ok, false);
+  assert.match(ph.errors.join(" "), /placeholder/);
+  // A real question that mentions a test mode is fine.
+  assert.equal(lib.checkRequest(issue(12, reqBody({ "Question to answer": "Does test mode stop the relay from clicking?" })), { knownKeys: known }).ok, true);
+});
+
+test("a why that only repeats the question is dropped", () => {
+  const r = lib.checkRequest(issue(13, reqBody({ "Why it matters": "Does Toggle work on 1.2.0?" })), { knownKeys: known });
+  assert.equal(r.ok, true);
+  assert.equal(r.request.why, "");
+});

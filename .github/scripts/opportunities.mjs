@@ -246,7 +246,7 @@ export const CATEGORY = {
   verify: "Verify a manufacturer improvement",
   firmware: "Help investigate firmware behaviour",
   evidence: "Contribute missing technical evidence",
-  request: "Manufacturer request for assistance",
+  request: "Testing request",
 };
 
 export const STATUS = {
@@ -325,6 +325,7 @@ export function pairOpportunities(pairs, nameOf = (d) => d.model) {
       out.push({
         ...base,
         category: "confirm",
+        category_text: "Independently confirm a failure",
         priority: 55,
         question: `Does ${src} → ${tgt} (${modeText(p.mode)}) fail in another home too?`,
         why: "A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.",
@@ -475,6 +476,7 @@ export function carryCompleted(previous, openIds, pairs, now, { behaviour = {}, 
     const p = pairBy.get(o.id);
     let outcome = null;
     if (o.category === "confirm" && p && (p.homes || 0) >= PROVEN_HOMES && works(p).yes && !works(p).no) outcome = `Confirmed in ${p.homes} homes: ${o.source.model} → ${o.target.model} works with ${modeText(o.mode)}.`;
+    else if (o.category === "confirm" && p && (p.homes || 0) >= PROVEN_HOMES && works(p).no && !works(p).yes && !works(p).some) outcome = `Confirmed in ${p.homes} homes: ${o.source.model} → ${o.target.model} doesn't work with ${modeText(o.mode)}.`;
     else if (o.category === "untried" && p && works(p).yes + works(p).no + works(p).some) outcome = works(p).yes ? `Presses arrive: it works (${works(p).yes} of ${works(p).yes + works(p).no + works(p).some} tests).` : `Accepted, but presses don't arrive (${works(p).no + works(p).some} tests).`;
     else if (o.category === "verify") {
       // Only when owners actually confirmed that promise in 2+ homes.
@@ -500,7 +502,11 @@ export function progressOf(o) {
   const e = o.evidence || {};
   const target = (o.objective && o.objective.homes) || PROVEN_HOMES;
   const homes = e.homes || 0;
-  return { homes, target, reports: e.reports || 0, positive: e.positive != null ? e.positive : (e.works || {}).yes || 0, negative: e.negative != null ? e.negative : ((e.works || {}).no || 0) + ((e.works || {}).some || 0) };
+  const w = e.works || {};
+  // Binding results say which way they went; promise evidence only says
+  // for or against.
+  if (e.positive == null && e.works) return { homes, target, reports: e.reports || 0, positive: w.yes || 0, failed: w.no || 0, partial: w.some || 0 };
+  return { homes, target, reports: e.reports || 0, positive: e.positive || 0, failed: e.negative || 0, partial: 0 };
 }
 
 export function buildAll(data, rules, { previous = null, now = new Date().toISOString(), names = {} } = {}) {
@@ -519,7 +525,7 @@ export function buildAll(data, rules, { previous = null, now = new Date().toISOS
     ...firmwareOpportunities(data, rules, nameOf),
   ].map((o) => ({
     ...o,
-    category_text: CATEGORY[o.category],
+    category_text: o.category_text || CATEGORY[o.category],
     status_text: STATUS[o.status],
     brands: [...new Set((o.devices || []).map(brandKey))],
     progress: progressOf(o),

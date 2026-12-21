@@ -47,10 +47,23 @@ function deviceKeys(text) {
 const clip = (s, n) => String(s || "").trim().slice(0, n);
 const httpUrl = (s) => (/^https?:\/\/\S+$/.test(String(s || "").trim()) ? String(s).trim() : null);
 
+const norm = (t) => String(t || "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+
+// Short text with a placeholder word and no question in it, like
+// "test to be deleted" or "testing". A real question can mention a test
+// mode, so it needs all three.
+function looksLikePlaceholder(text) {
+  const t = norm(text);
+  if (!t) return false;
+  const words = t.split(" ").length;
+  return words < 6 && !/\?/.test(text) && /\b(test|testing|tests|delete|deleted|ignore|dummy|placeholder|asdf|lorem|foo|xxx|todo|tbd)\b/.test(t);
+}
+
 /**
  * A test request from its issue, checked:
  *  - device keys that are in the database;
- *  - a question and something to test;
+ *  - a question and something to test, not placeholder text and not
+ *    the same text twice;
  *  - at most MAX_OPEN_PER_USER listed requests per GitHub account.
  * Returns { ok, errors, request }.
  */
@@ -66,6 +79,9 @@ function checkRequest(issue, { knownKeys, listed = [] }) {
   const test = clip(f["What to test"], 1500);
   if (question.length < 10) errors.push("The question is missing or too short.");
   if (test.length < 10) errors.push("What to test is missing or too short.");
+  const same = (a, b) => norm(a) && norm(a) === norm(b);
+  if (question.length >= 10 && test.length >= 10 && same(question, test)) errors.push("The question and what to test are the same text. Say what you want to know, and separately what someone should do to find out.");
+  else if (looksLikePlaceholder(question)) errors.push("The question looks like placeholder text. Ask what you want to know about the device, for example \"Does a long press dim a bound light?\"");
   const author = (issue.user && issue.user.login) || null;
   const mine = listed.filter((r) => r.author && r.author === author && r.issue !== issue.number);
   if (author && mine.length >= MAX_OPEN_PER_USER) errors.push(`You already have ${mine.length} requests listed (${mine.map((r) => `#${r.issue}`).join(", ")}). Close one to list another.`);
@@ -85,7 +101,8 @@ function checkRequest(issue, { knownKeys, listed = [] }) {
       journey: clip(f["What kind of help?"], 80) || null,
       devices: known,
       question,
-      why: clip(f["Why it matters"], 800),
+      // A "why" that only repeats the question adds nothing to show.
+      why: same(f["Why it matters"], question) ? "" : clip(f["Why it matters"], 800),
       known: "",
       test,
       needs: { devices: known, firmware: clip(f["Firmware versions"], 60) || null, targets: clip(f["Other devices needed"], 120) || null },

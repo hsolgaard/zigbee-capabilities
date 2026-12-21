@@ -78,7 +78,12 @@ export function progressHtml(o) {
   const pct = Math.round((homes / target) * 100);
   const extra = [];
   if (p.positive) extra.push(`${p.positive} worked`);
-  if (p.negative) extra.push(`${p.negative} not fully`);
+  // Older files have "negative" (didn't work or only partly).
+  const failed = p.failed != null ? p.failed : 0;
+  const partial = p.partial != null ? p.partial : 0;
+  if (failed) extra.push(`${failed} didn't work`);
+  if (partial) extra.push(`${partial} partly worked`);
+  if (p.failed == null && p.negative) extra.push(`${p.negative} didn't work fully`);
   return `<div class="opp-progress" title="Counts homes with a qualifying result, not views or replies">
     <div class="bar"><span style="width:${pct}%"></span></div>
     <span class="small">${homes} of ${target} home${target === 1 ? "" : "s"}${extra.length ? ` · ${esc(extra.join(", "))}` : ""}</span>

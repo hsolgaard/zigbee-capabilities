@@ -165,3 +165,10 @@ test("a request that disappears only counts as answered with evidence for it", (
   const done = carryCompleted(prev, new Set(), [], "2026-12-17", { behaviour, statements: [{ id: "s", promises: [{ id: "toggle", status: "candidate" }] }] });
   assert.deepEqual(done.map((d) => d.id), ["firmware-x-1-1-0"]);
 });
+
+test("a failure to confirm is labelled as one, and progress says which way results went", async () => {
+  const m = await import("./opportunities.mjs");
+  const o = { evidence: { homes: 1, reports: 3, works: { yes: 0, no: 2, some: 1 } }, objective: { homes: 2 } };
+  assert.deepEqual(m.progressOf(o), { homes: 1, target: 2, reports: 3, positive: 0, failed: 2, partial: 1 });
+  assert.equal(m.CATEGORY.request, "Testing request");
+});
