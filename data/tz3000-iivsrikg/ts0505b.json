@@ -782,5 +782,14 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Aldi_L122AA63H11A6.5W.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZ3000_iivsrikg",
+    "checked_model": "TS0505B"
   }
 }
