@@ -1838,6 +1838,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Xiaomi|LYWSD03MMC-z": {
+      "searched_at": "2026-12-21",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Zbeacon|TH01": {
       "searched_at": "2026-12-14",
       "manufacturer_candidate": {
@@ -2300,5 +2305,5 @@
       "shop": false
     }
   },
-  "generated_at": "2026-12-20T22:11:49.979Z"
+  "generated_at": "2026-12-21T22:52:40.204Z"
 }
