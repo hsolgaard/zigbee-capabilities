@@ -1,6 +1,6 @@
 {
  "source": "zigbee-herdsman-converters (Zigbee2MQTT device definitions, MIT licence)",
- "source_version": "26.144.0",
+ "source_version": "26.145.0",
  "note": "What Zigbee2MQTT offers a device on each firmware version. Zigbee2MQTT's claim, not scan evidence.",
  "models": {
   "inovelli/vzm31-sn": {
@@ -164,6 +164,20 @@
    "newer": {
     "from": "1.0.5",
     "added": [
+     {
+      "kind": "setting",
+      "id": "manual_calibration_compensation",
+      "label": "Manual calibration compensation",
+      "description": "Enable Extra Time in manual calibration mode to add additional runtime when fully opening/closing the blind",
+      "endpoints": []
+     },
+     {
+      "kind": "setting",
+      "id": "manual_calibration_compensation_time",
+      "label": "Manual calibration compensation time",
+      "description": "Position accuracy with manual calibration may drift slightly over long-term use. Extra Time adds additional runtime to keep the blind opening/closing as expected. When enabled: Actual travel time = Calibrated travel time + Extra time",
+      "endpoints": []
+     },
      {
       "kind": "setting",
       "id": "single_switch_mode",
