@@ -9088,7 +9088,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -9228,7 +9228,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -9363,6 +9363,700 @@
       "last_reported": "2026-12-13T20:05:28Z",
       "home_tags": [
         "74acfd51319e"
+      ]
+    },
+    {
+      "mode": "group",
+      "source": {
+        "key": "shelly/i4",
+        "manufacturer": "Shelly",
+        "model": "I4"
+      },
+      "target": {
+        "key": "hornbach-baumarkt-ag/viyu-gu10-350-cct-10454470",
+        "manufacturer": "HORNBACH Baumarkt AG",
+        "model": "VIYU_GU10_350_CCT_10454470"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "2.2.2-beta1|2.03.00": {
+          "source": "2.2.2-beta1",
+          "target": "2.03.00",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "d119c0828cfd"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "momentary_toggle_binding_sw1": {
+              "label": "Momentary toggle binding sw1",
+              "kind": "on_off",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "momentary_toggle_binding_sw2": {
+              "label": "Momentary toggle binding sw2",
+              "kind": "on_off",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "momentary_toggle_binding_sw3": {
+              "label": "Momentary toggle binding sw3",
+              "kind": "on_off",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "momentary_toggle_binding_sw4": {
+              "label": "Momentary toggle binding sw4",
+              "kind": "on_off",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "switch_type_sw1": {
+              "label": "Switch type sw1",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "momentary": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "switch_type_sw2": {
+              "label": "Switch type sw2",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "momentary": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "switch_type_sw3": {
+              "label": "Switch type sw3",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "toggle": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "switch_type_sw4": {
+              "label": "Switch type sw4",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "momentary": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "power_on_behavior": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zigbee2mqtt": 1
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-21T21:29:35Z",
+      "home_tags": [
+        "d119c0828cfd"
+      ]
+    },
+    {
+      "mode": "group",
+      "source": {
+        "key": "shelly/i4",
+        "manufacturer": "Shelly",
+        "model": "I4"
+      },
+      "target": {
+        "key": "signify-netherlands-b-v/lcg008",
+        "manufacturer": "Signify Netherlands B.V.",
+        "model": "LCG008"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "2.2.2-beta1|1.164.2": {
+          "source": "2.2.2-beta1",
+          "target": "1.164.2",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "d119c0828cfd"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "momentary_toggle_binding_sw1": {
+              "label": "Momentary toggle binding sw1",
+              "kind": "on_off",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "momentary_toggle_binding_sw2": {
+              "label": "Momentary toggle binding sw2",
+              "kind": "on_off",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "momentary_toggle_binding_sw3": {
+              "label": "Momentary toggle binding sw3",
+              "kind": "on_off",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "momentary_toggle_binding_sw4": {
+              "label": "Momentary toggle binding sw4",
+              "kind": "on_off",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "switch_type_sw1": {
+              "label": "Switch type sw1",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "momentary": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "switch_type_sw2": {
+              "label": "Switch type sw2",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "momentary": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "switch_type_sw3": {
+              "label": "Switch type sw3",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "toggle": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            },
+            "switch_type_sw4": {
+              "label": "Switch type sw4",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "momentary": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "power_on_behavior": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "on": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              }
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zigbee2mqtt": 1
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-21T21:30:10Z",
+      "home_tags": [
+        "d119c0828cfd"
       ]
     },
     {
