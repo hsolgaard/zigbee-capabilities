@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-20T22:12:05.307Z",
+ "generated_at": "2026-12-21T18:29:01.543Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -194,7 +194,8 @@
     "target": 2,
     "reports": 1,
     "positive": 0,
-    "negative": 1
+    "failed": 0,
+    "partial": 1
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -274,7 +275,8 @@
     "target": 2,
     "reports": 14,
     "positive": 14,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -354,7 +356,8 @@
     "target": 2,
     "reports": 12,
     "positive": 12,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -435,7 +438,8 @@
     "target": 2,
     "reports": 6,
     "positive": 6,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -515,7 +519,8 @@
     "target": 2,
     "reports": 6,
     "positive": 4,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -597,7 +602,8 @@
     "target": 2,
     "reports": 6,
     "positive": 6,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -657,6 +663,7 @@
     "pair": "pair.html?source=ewelink%2Fsnzb-01p&target=repenic-ltd%2Frs-r03azg"
    },
    "category": "confirm",
+   "category_text": "Independently confirm a failure",
    "priority": 55,
    "question": "Does SNZB-01P → RS-R03AZG (direct binding) fail in another home too?",
    "why": "A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.",
@@ -667,7 +674,6 @@
     "kind": "confirm"
    },
    "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
    "status_text": "Additional independent confirmation required",
    "brands": [
     "SONOFF",
@@ -678,7 +684,8 @@
     "target": 2,
     "reports": 1,
     "positive": 0,
-    "negative": 1
+    "failed": 1,
+    "partial": 0
    },
    "first_seen": "2026-12-17T22:11:06.466Z"
   },
@@ -738,6 +745,7 @@
     "pair": "pair.html?source=ewelink%2Fsnzb-01p&target=sonoff%2Fzbminir2"
    },
    "category": "confirm",
+   "category_text": "Independently confirm a failure",
    "priority": 55,
    "question": "Does SNZB-01P → ZBMINIR2 (direct binding) fail in another home too?",
    "why": "A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.",
@@ -748,7 +756,6 @@
     "kind": "confirm"
    },
    "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
    "status_text": "Additional independent confirmation required",
    "brands": [
     "SONOFF"
@@ -758,7 +765,8 @@
     "target": 2,
     "reports": 2,
     "positive": 0,
-    "negative": 2
+    "failed": 2,
+    "partial": 0
    },
    "first_seen": "2026-12-17T22:11:06.466Z"
   },
@@ -838,7 +846,8 @@
     "target": 2,
     "reports": 5,
     "positive": 5,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -918,7 +927,8 @@
     "target": 2,
     "reports": 5,
     "positive": 5,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -978,6 +988,7 @@
     "pair": "pair.html?source=ewelink%2Fsnzb-01p&target=sonoff%2Fzbminir2"
    },
    "category": "confirm",
+   "category_text": "Independently confirm a failure",
    "priority": 55,
    "question": "Does SNZB-01P → ZBMINIR2 (group binding) fail in another home too?",
    "why": "A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.",
@@ -988,7 +999,6 @@
     "kind": "confirm"
    },
    "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
    "status_text": "Additional independent confirmation required",
    "brands": [
     "SONOFF"
@@ -998,7 +1008,8 @@
     "target": 2,
     "reports": 2,
     "positive": 0,
-    "negative": 2
+    "failed": 2,
+    "partial": 0
    },
    "first_seen": "2026-12-17T22:10:24.057Z"
   },
@@ -1080,7 +1091,8 @@
     "target": 2,
     "reports": 5,
     "positive": 5,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -1140,6 +1152,7 @@
     "pair": "pair.html?source=sonoff%2Fzbm5-2c-80-86&target=repenic-ltd%2Frs-r03azg"
    },
    "category": "confirm",
+   "category_text": "Independently confirm a failure",
    "priority": 55,
    "question": "Does ZBM5-2C-80/86 → RS-R03AZG (group binding) fail in another home too?",
    "why": "A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.",
@@ -1150,7 +1163,6 @@
     "kind": "confirm"
    },
    "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
    "status_text": "Additional independent confirmation required",
    "brands": [
     "SONOFF",
@@ -1161,7 +1173,8 @@
     "target": 2,
     "reports": 1,
     "positive": 0,
-    "negative": 1
+    "failed": 1,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -1241,7 +1254,8 @@
     "target": 2,
     "reports": 4,
     "positive": 4,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -1323,7 +1337,8 @@
     "target": 2,
     "reports": 4,
     "positive": 4,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -1403,7 +1418,8 @@
     "target": 2,
     "reports": 4,
     "positive": 4,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -1483,7 +1499,8 @@
     "target": 2,
     "reports": 3,
     "positive": 3,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -1565,7 +1582,8 @@
     "target": 2,
     "reports": 2,
     "positive": 2,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -1645,7 +1663,8 @@
     "target": 2,
     "reports": 2,
     "positive": 2,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -1727,7 +1746,8 @@
     "target": 2,
     "reports": 2,
     "positive": 2,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -1809,7 +1829,8 @@
     "target": 2,
     "reports": 2,
     "positive": 2,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -1891,7 +1912,8 @@
     "target": 2,
     "reports": 2,
     "positive": 2,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -1971,7 +1993,8 @@
     "target": 2,
     "reports": 2,
     "positive": 2,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -2051,7 +2074,8 @@
     "target": 2,
     "reports": 2,
     "positive": 2,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -2131,7 +2155,8 @@
     "target": 2,
     "reports": 2,
     "positive": 2,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -2211,7 +2236,8 @@
     "target": 2,
     "reports": 2,
     "positive": 2,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -2293,7 +2319,8 @@
     "target": 2,
     "reports": 2,
     "positive": 2,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -2375,7 +2402,8 @@
     "target": 2,
     "reports": 2,
     "positive": 2,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -2455,7 +2483,8 @@
     "target": 2,
     "reports": 2,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -2537,7 +2566,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -2619,7 +2649,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -2701,7 +2732,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-15T13:21:01.430Z"
   },
@@ -2781,7 +2813,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -2863,7 +2896,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -2945,7 +2979,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -3027,7 +3062,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -3110,7 +3146,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -3193,7 +3230,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -3273,7 +3311,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -3353,7 +3392,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -3433,7 +3473,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -3514,7 +3555,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -3594,7 +3636,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -3675,7 +3718,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -3755,7 +3799,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -3837,7 +3882,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -3919,7 +3965,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -4001,7 +4048,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-20T22:12:05.307Z"
   },
@@ -4083,7 +4131,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-20T22:12:05.307Z"
   },
@@ -4163,7 +4212,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:23:04.489Z"
   },
@@ -4243,7 +4293,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -4323,7 +4374,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -4403,7 +4455,8 @@
     "target": 2,
     "reports": 1,
     "positive": 1,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -4456,7 +4509,8 @@
     "target": 1,
     "reports": 0,
     "positive": 0,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -4507,7 +4561,8 @@
     "target": 1,
     "reports": 0,
     "positive": 0,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -4560,7 +4615,8 @@
     "target": 2,
     "reports": 0,
     "positive": 0,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -4615,7 +4671,8 @@
     "target": 2,
     "reports": 0,
     "positive": 0,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -4670,7 +4727,8 @@
     "target": 2,
     "reports": 0,
     "positive": 0,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
@@ -4723,7 +4781,8 @@
     "target": 2,
     "reports": 0,
     "positive": 0,
-    "negative": 0
+    "failed": 0,
+    "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
   }
