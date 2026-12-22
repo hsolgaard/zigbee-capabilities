@@ -109013,7 +109013,11 @@
   {
     "manufacturer_slug": "paulmann-licht-gmbh",
     "model_slug": "rgbw-light",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Paulmann Licht GmbH ",
+      "checked_model": "RGBW light "
+    },
     "endpoint": 1,
     "firmware": "0x19012417",
     "scan_count": 1,
