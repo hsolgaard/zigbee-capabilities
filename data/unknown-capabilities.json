@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:37:57.240Z",
+  "generated_at": "2026-12-22T06:13:59.570Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -2914,6 +2914,28 @@
       ]
     },
     {
+      "cluster_id_hex": "0xff03",
+      "id_hex": "0x0012",
+      "seen_on": [
+        {
+          "manufacturer": "Third Reality, Inc",
+          "model": "3RSP02028BZ",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xff03",
+      "id_hex": "0x0020",
+      "seen_on": [
+        {
+          "manufacturer": "Third Reality, Inc",
+          "model": "3RSP02028BZ",
+          "count": 2
+        }
+      ]
+    },
+    {
       "cluster_id_hex": "0xfcc0",
       "id_hex": "0x0201",
       "seen_on": [
@@ -4339,28 +4361,6 @@
         {
           "manufacturer": "SONOFF",
           "model": "TRVZB",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xff03",
-      "id_hex": "0x0012",
-      "seen_on": [
-        {
-          "manufacturer": "Third Reality, Inc",
-          "model": "3RSP02028BZ",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xff03",
-      "id_hex": "0x0020",
-      "seen_on": [
-        {
-          "manufacturer": "Third Reality, Inc",
-          "model": "3RSP02028BZ",
           "count": 1
         }
       ]
