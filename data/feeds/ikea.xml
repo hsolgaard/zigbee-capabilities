@@ -3,7 +3,49 @@
   <title>IKEA: Zigbee Capabilities Database</title>
   <id>https://zigbee.solgaard.uk/feeds/ikea</id>
   <link href="https://zigbee.solgaard.uk/manufacturers.html?m=IKEA"/>
-  <updated>2026-12-15T13:21:01.430Z</updated>
+  <updated>2026-12-22T14:03:41.574Z</updated>
+  <entry>
+    <title>Answered: Does TRADFRI on/off switch → TRADFRI control outlet (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-control-outlet-done</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-control-outlet"/>
+    <updated>2026-12-22T14:03:41.574Z</updated>
+    <summary>Confirmed in 2 homes: TRADFRI on/off switch → TRADFRI control outlet works with direct binding.</summary>
+  </entry>
+  <entry>
+    <title>Answered: Does TRADFRI on/off switch → TRADFRI bulb E14 WS globe 470lm (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-bulb-e14-ws-globe-470lm-done</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-bulb-e14-ws-globe-470lm"/>
+    <updated>2026-12-22T14:03:41.574Z</updated>
+    <summary>Confirmed in 2 homes: TRADFRI on/off switch → TRADFRI bulb E14 WS globe 470lm works with direct binding.</summary>
+  </entry>
+  <entry>
+    <title>Answered: Does TRADFRI on/off switch → TRETAKT Smart plug (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tretakt-smart-plug-done</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tretakt-smart-plug"/>
+    <updated>2026-12-22T14:03:41.574Z</updated>
+    <summary>Confirmed in 2 homes: TRADFRI on/off switch → TRETAKT Smart plug works with direct binding.</summary>
+  </entry>
+  <entry>
+    <title>Answered: Does Remote Control N2 → TRADFRI Driver 10W (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-10w-done</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-10w"/>
+    <updated>2026-12-22T14:03:41.574Z</updated>
+    <summary>Confirmed in 2 homes: Remote Control N2 → TRADFRI Driver 10W works with direct binding.</summary>
+  </entry>
+  <entry>
+    <title>Answered: Does Remote Control N2 → TRADFRI Driver 30W (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-30w-done</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-30w"/>
+    <updated>2026-12-22T14:03:41.574Z</updated>
+    <summary>Confirmed in 2 homes: Remote Control N2 → TRADFRI Driver 30W works with direct binding.</summary>
+  </entry>
+  <entry>
+    <title>Answered: Does TRADFRI on/off switch → TRADFRI Driver 10W (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-driver-10w-done</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-driver-10w"/>
+    <updated>2026-12-22T14:03:41.574Z</updated>
+    <summary>Confirmed in 2 homes: TRADFRI on/off switch → TRADFRI Driver 10W works with direct binding.</summary>
+  </entry>
   <entry>
     <title>Help wanted: Does RODRET wireless dimmer → SILVERGLANS IP44 LED driver (direct binding) work in another home?</title>
     <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-rodret-wireless-dimmer--ikea-of-sweden-silverglans-ip44-led-driver</id>
@@ -15,27 +57,6 @@
     <title>Help wanted: Does RODRET wireless dimmer → ZBMINIR2 (direct binding) work in another home?</title>
     <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-rodret-wireless-dimmer--sonoff-zbminir2</id>
     <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-rodret-wireless-dimmer--sonoff-zbminir2"/>
-    <updated>2026-12-14T23:11:53.697Z</updated>
-    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
-  </entry>
-  <entry>
-    <title>Help wanted: Does TRADFRI on/off switch → TRADFRI control outlet (direct binding) work in another home?</title>
-    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-control-outlet</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-control-outlet"/>
-    <updated>2026-12-14T23:11:53.697Z</updated>
-    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
-  </entry>
-  <entry>
-    <title>Help wanted: Does TRADFRI on/off switch → TRADFRI bulb E14 WS globe 470lm (direct binding) work in another home?</title>
-    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-bulb-e14-ws-globe-470lm</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-bulb-e14-ws-globe-470lm"/>
-    <updated>2026-12-14T23:11:53.697Z</updated>
-    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
-  </entry>
-  <entry>
-    <title>Help wanted: Does TRADFRI on/off switch → TRETAKT Smart plug (direct binding) work in another home?</title>
-    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tretakt-smart-plug</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tretakt-smart-plug"/>
     <updated>2026-12-14T23:11:53.697Z</updated>
     <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
   </entry>
@@ -54,30 +75,9 @@
     <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
   </entry>
   <entry>
-    <title>Help wanted: Does Remote Control N2 → TRADFRI Driver 10W (direct binding) work in another home?</title>
-    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-10w</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-10w"/>
-    <updated>2026-12-14T23:11:53.697Z</updated>
-    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
-  </entry>
-  <entry>
-    <title>Help wanted: Does Remote Control N2 → TRADFRI Driver 30W (direct binding) work in another home?</title>
-    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-30w</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-30w"/>
-    <updated>2026-12-14T23:11:53.697Z</updated>
-    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
-  </entry>
-  <entry>
     <title>Help wanted: Does RODRET wireless dimmer → TRETAKT Smart plug (direct binding) work in another home?</title>
     <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-rodret-wireless-dimmer--ikea-of-sweden-tretakt-smart-plug</id>
     <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-rodret-wireless-dimmer--ikea-of-sweden-tretakt-smart-plug"/>
-    <updated>2026-12-14T23:11:53.697Z</updated>
-    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
-  </entry>
-  <entry>
-    <title>Help wanted: Does TRADFRI on/off switch → TRADFRI Driver 10W (direct binding) work in another home?</title>
-    <id>https://zigbee.solgaard.uk/#pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-driver-10w</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-driver-10w"/>
     <updated>2026-12-14T23:11:53.697Z</updated>
     <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
   </entry>

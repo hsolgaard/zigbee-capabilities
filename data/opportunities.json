@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-22T08:33:57.215Z",
+ "generated_at": "2026-12-22T14:03:41.574Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -771,87 +771,6 @@
    "first_seen": "2026-12-17T22:11:06.466Z"
   },
   {
-   "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-control-outlet",
-   "source": {
-    "key": "ikea-of-sweden/tradfri-on-off-switch",
-    "manufacturer": "IKEA of Sweden",
-    "model": "TRADFRI on/off switch"
-   },
-   "target": {
-    "key": "ikea-of-sweden/tradfri-control-outlet",
-    "manufacturer": "IKEA of Sweden",
-    "model": "TRADFRI control outlet"
-   },
-   "devices": [
-    "ikea-of-sweden/tradfri-on-off-switch",
-    "ikea-of-sweden/tradfri-control-outlet"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0006"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 5,
-    "homes": 1,
-    "home_tags": [
-     "6781009c9f3d"
-    ],
-    "accepted": 5,
-    "refused": 0,
-    "works": {
-     "yes": 5,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-10T19:51:14Z"
-   },
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/tradfri-on-off-switch",
-     "ikea-of-sweden/tradfri-control-outlet"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0006"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-on-off-switch&target=ikea-of-sweden%2Ftradfri-control-outlet"
-   },
-   "category": "confirm",
-   "priority": 55,
-   "question": "Does TRADFRI on/off switch → TRADFRI control outlet (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 5 times, all in one home.",
-   "test": "Bind TRADFRI on/off switch to TRADFRI control outlet with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "IKEA"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 5,
-    "positive": 5,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
    "id": "pair-direct-sonoff-zbm5-2c-80-86--sonoff-zbm5-2c-80-86",
    "source": {
     "key": "sonoff/zbm5-2c-80-86",
@@ -1499,170 +1418,6 @@
     "target": 2,
     "reports": 3,
     "positive": 3,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-bulb-e14-ws-globe-470lm",
-   "source": {
-    "key": "ikea-of-sweden/tradfri-on-off-switch",
-    "manufacturer": "IKEA of Sweden",
-    "model": "TRADFRI on/off switch"
-   },
-   "target": {
-    "key": "ikea-of-sweden/tradfri-bulb-e14-ws-globe-470lm",
-    "manufacturer": "IKEA of Sweden",
-    "model": "TRADFRI bulb E14 WS globe 470lm"
-   },
-   "devices": [
-    "ikea-of-sweden/tradfri-on-off-switch",
-    "ikea-of-sweden/tradfri-bulb-e14-ws-globe-470lm"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0006",
-    "0x0008"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 2,
-    "homes": 1,
-    "home_tags": [
-     "6781009c9f3d"
-    ],
-    "accepted": 2,
-    "refused": 0,
-    "works": {
-     "yes": 2,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-10T19:51:14Z"
-   },
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/tradfri-on-off-switch",
-     "ikea-of-sweden/tradfri-bulb-e14-ws-globe-470lm"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0006",
-     "0x0008"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-on-off-switch&target=ikea-of-sweden%2Ftradfri-bulb-e14-ws-globe-470lm"
-   },
-   "category": "confirm",
-   "priority": 52,
-   "question": "Does TRADFRI on/off switch → TRADFRI bulb E14 WS globe 470lm (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 2 times, all in one home.",
-   "test": "Bind TRADFRI on/off switch to TRADFRI bulb E14 WS globe 470lm with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "IKEA"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 2,
-    "positive": 2,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tretakt-smart-plug",
-   "source": {
-    "key": "ikea-of-sweden/tradfri-on-off-switch",
-    "manufacturer": "IKEA of Sweden",
-    "model": "TRADFRI on/off switch"
-   },
-   "target": {
-    "key": "ikea-of-sweden/tretakt-smart-plug",
-    "manufacturer": "IKEA of Sweden",
-    "model": "TRETAKT Smart plug"
-   },
-   "devices": [
-    "ikea-of-sweden/tradfri-on-off-switch",
-    "ikea-of-sweden/tretakt-smart-plug"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0006"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 2,
-    "homes": 1,
-    "home_tags": [
-     "6781009c9f3d"
-    ],
-    "accepted": 2,
-    "refused": 0,
-    "works": {
-     "yes": 2,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-10T19:51:14Z"
-   },
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/tradfri-on-off-switch",
-     "ikea-of-sweden/tretakt-smart-plug"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0006"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-on-off-switch&target=ikea-of-sweden%2Ftretakt-smart-plug"
-   },
-   "category": "confirm",
-   "priority": 52,
-   "question": "Does TRADFRI on/off switch → TRETAKT Smart plug (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 2 times, all in one home.",
-   "test": "Bind TRADFRI on/off switch to TRETAKT Smart plug with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "IKEA"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 2,
-    "positive": 2,
     "failed": 0,
     "partial": 0
    },
@@ -2489,172 +2244,6 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-10w",
-   "source": {
-    "key": "ikea-of-sweden/remote-control-n2",
-    "manufacturer": "IKEA of Sweden",
-    "model": "Remote Control N2"
-   },
-   "target": {
-    "key": "ikea-of-sweden/tradfri-driver-10w",
-    "manufacturer": "IKEA of Sweden",
-    "model": "TRADFRI Driver 10W"
-   },
-   "devices": [
-    "ikea-of-sweden/remote-control-n2",
-    "ikea-of-sweden/tradfri-driver-10w"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0006",
-    "0x0008"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 1,
-    "homes": 1,
-    "home_tags": [
-     "6781009c9f3d"
-    ],
-    "accepted": 1,
-    "refused": 0,
-    "works": {
-     "yes": 1,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-10T19:51:14Z"
-   },
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/remote-control-n2",
-     "ikea-of-sweden/tradfri-driver-10w"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0006",
-     "0x0008"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ikea-of-sweden%2Fremote-control-n2&target=ikea-of-sweden%2Ftradfri-driver-10w"
-   },
-   "category": "confirm",
-   "priority": 51,
-   "question": "Does Remote Control N2 → TRADFRI Driver 10W (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 1 time, all in one home.",
-   "test": "Bind Remote Control N2 to TRADFRI Driver 10W with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "IKEA"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 1,
-    "positive": 1,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-30w",
-   "source": {
-    "key": "ikea-of-sweden/remote-control-n2",
-    "manufacturer": "IKEA of Sweden",
-    "model": "Remote Control N2"
-   },
-   "target": {
-    "key": "ikea-of-sweden/tradfri-driver-30w",
-    "manufacturer": "IKEA of Sweden",
-    "model": "TRADFRI Driver 30W"
-   },
-   "devices": [
-    "ikea-of-sweden/remote-control-n2",
-    "ikea-of-sweden/tradfri-driver-30w"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0006",
-    "0x0008"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 1,
-    "homes": 1,
-    "home_tags": [
-     "6781009c9f3d"
-    ],
-    "accepted": 1,
-    "refused": 0,
-    "works": {
-     "yes": 1,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-10T19:51:14Z"
-   },
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/remote-control-n2",
-     "ikea-of-sweden/tradfri-driver-30w"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0006",
-     "0x0008"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ikea-of-sweden%2Fremote-control-n2&target=ikea-of-sweden%2Ftradfri-driver-30w"
-   },
-   "category": "confirm",
-   "priority": 51,
-   "question": "Does Remote Control N2 → TRADFRI Driver 30W (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 1 time, all in one home.",
-   "test": "Bind Remote Control N2 to TRADFRI Driver 30W with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "IKEA"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 1,
-    "positive": 1,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
    "id": "pair-direct-ikea-of-sweden-rodret-wireless-dimmer--ikea-of-sweden-silverglans-ip44-led-driver",
    "source": {
     "key": "ikea-of-sweden/rodret-wireless-dimmer",
@@ -2798,89 +2387,6 @@
    "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
    "known": "Worked 1 time, all in one home.",
    "test": "Bind RODRET wireless dimmer to TRETAKT Smart plug with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "IKEA"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 1,
-    "positive": 1,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-driver-10w",
-   "source": {
-    "key": "ikea-of-sweden/tradfri-on-off-switch",
-    "manufacturer": "IKEA of Sweden",
-    "model": "TRADFRI on/off switch"
-   },
-   "target": {
-    "key": "ikea-of-sweden/tradfri-driver-10w",
-    "manufacturer": "IKEA of Sweden",
-    "model": "TRADFRI Driver 10W"
-   },
-   "devices": [
-    "ikea-of-sweden/tradfri-on-off-switch",
-    "ikea-of-sweden/tradfri-driver-10w"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0006",
-    "0x0008"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 1,
-    "homes": 1,
-    "home_tags": [
-     "6781009c9f3d"
-    ],
-    "accepted": 1,
-    "refused": 0,
-    "works": {
-     "yes": 1,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-10T19:51:14Z"
-   },
-   "needs": {
-    "devices": [
-     "ikea-of-sweden/tradfri-on-off-switch",
-     "ikea-of-sweden/tradfri-driver-10w"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0006",
-     "0x0008"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-on-off-switch&target=ikea-of-sweden%2Ftradfri-driver-10w"
-   },
-   "category": "confirm",
-   "priority": 51,
-   "question": "Does TRADFRI on/off switch → TRADFRI Driver 10W (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 1 time, all in one home.",
-   "test": "Bind TRADFRI on/off switch to TRADFRI Driver 10W with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
    "objective": {
     "homes": 2,
     "kind": "confirm"
@@ -3971,9 +3477,9 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-group-philips-rwl020--philips-lct024",
+   "id": "pair-group-philips-rwl021--philips-lct024",
    "source": {
-    "key": "philips/rwl020",
+    "key": "philips/rwl021",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -3983,7 +3489,7 @@
     "model": "LCT024"
    },
    "devices": [
-    "philips/rwl020",
+    "philips/rwl021",
     "philips/lct024"
    ],
    "mode": "group",
@@ -4015,7 +3521,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl020",
+     "philips/rwl021",
      "philips/lct024"
     ],
     "mode": "group",
@@ -4025,7 +3531,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl020&target=philips%2Flct024"
+    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Flct024"
    },
    "category": "confirm",
    "priority": 51,
@@ -4051,12 +3557,12 @@
     "failed": 0,
     "partial": 0
    },
-   "first_seen": "2026-12-22T08:33:57.215Z"
+   "first_seen": "2026-12-22T14:03:41.574Z"
   },
   {
-   "id": "pair-group-philips-rwl020--signify-netherlands-b-v-lca003",
+   "id": "pair-group-philips-rwl021--signify-netherlands-b-v-lca003",
    "source": {
-    "key": "philips/rwl020",
+    "key": "philips/rwl021",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -4066,7 +3572,7 @@
     "model": "LCA003"
    },
    "devices": [
-    "philips/rwl020",
+    "philips/rwl021",
     "signify-netherlands-b-v/lca003"
    ],
    "mode": "group",
@@ -4098,7 +3604,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl020",
+     "philips/rwl021",
      "signify-netherlands-b-v/lca003"
     ],
     "mode": "group",
@@ -4108,7 +3614,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl020&target=signify-netherlands-b-v%2Flca003"
+    "pair": "pair.html?source=philips%2Frwl021&target=signify-netherlands-b-v%2Flca003"
    },
    "category": "confirm",
    "priority": 51,
@@ -4134,7 +3640,7 @@
     "failed": 0,
     "partial": 0
    },
-   "first_seen": "2026-12-22T08:33:57.215Z"
+   "first_seen": "2026-12-22T14:03:41.574Z"
   },
   {
    "id": "pair-group-shelly-i4--hornbach-baumarkt-ag-viyu-gu10-350-cct-10454470",
@@ -4951,5 +4457,512 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   }
  ],
- "completed": []
+ "completed": [
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-control-outlet",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-on-off-switch",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI on/off switch"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-control-outlet",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI control outlet"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-on-off-switch",
+    "ikea-of-sweden/tradfri-control-outlet"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 5,
+    "homes": 1,
+    "home_tags": [
+     "6781009c9f3d"
+    ],
+    "accepted": 5,
+    "refused": 0,
+    "works": {
+     "yes": 5,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T19:51:14Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-on-off-switch",
+     "ikea-of-sweden/tradfri-control-outlet"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-on-off-switch&target=ikea-of-sweden%2Ftradfri-control-outlet"
+   },
+   "category": "confirm",
+   "priority": 55,
+   "question": "Does TRADFRI on/off switch → TRADFRI control outlet (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 5 times, all in one home.",
+   "test": "Bind TRADFRI on/off switch to TRADFRI control outlet with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "met",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Objective met",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 5,
+    "positive": 5,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z",
+   "outcome": "Confirmed in 2 homes: TRADFRI on/off switch → TRADFRI control outlet works with direct binding.",
+   "completed_at": "2026-12-22T14:03:41.574Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-bulb-e14-ws-globe-470lm",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-on-off-switch",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI on/off switch"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-bulb-e14-ws-globe-470lm",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb E14 WS globe 470lm"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-on-off-switch",
+    "ikea-of-sweden/tradfri-bulb-e14-ws-globe-470lm"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "home_tags": [
+     "6781009c9f3d"
+    ],
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T19:51:14Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-on-off-switch",
+     "ikea-of-sweden/tradfri-bulb-e14-ws-globe-470lm"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-on-off-switch&target=ikea-of-sweden%2Ftradfri-bulb-e14-ws-globe-470lm"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does TRADFRI on/off switch → TRADFRI bulb E14 WS globe 470lm (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind TRADFRI on/off switch to TRADFRI bulb E14 WS globe 470lm with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "met",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Objective met",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z",
+   "outcome": "Confirmed in 2 homes: TRADFRI on/off switch → TRADFRI bulb E14 WS globe 470lm works with direct binding.",
+   "completed_at": "2026-12-22T14:03:41.574Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tretakt-smart-plug",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-on-off-switch",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI on/off switch"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tretakt-smart-plug",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRETAKT Smart plug"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-on-off-switch",
+    "ikea-of-sweden/tretakt-smart-plug"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "home_tags": [
+     "6781009c9f3d"
+    ],
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T19:51:14Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-on-off-switch",
+     "ikea-of-sweden/tretakt-smart-plug"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-on-off-switch&target=ikea-of-sweden%2Ftretakt-smart-plug"
+   },
+   "category": "confirm",
+   "priority": 52,
+   "question": "Does TRADFRI on/off switch → TRETAKT Smart plug (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 2 times, all in one home.",
+   "test": "Bind TRADFRI on/off switch to TRETAKT Smart plug with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "met",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Objective met",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 2,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z",
+   "outcome": "Confirmed in 2 homes: TRADFRI on/off switch → TRETAKT Smart plug works with direct binding.",
+   "completed_at": "2026-12-22T14:03:41.574Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-10w",
+   "source": {
+    "key": "ikea-of-sweden/remote-control-n2",
+    "manufacturer": "IKEA of Sweden",
+    "model": "Remote Control N2"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-driver-10w",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI Driver 10W"
+   },
+   "devices": [
+    "ikea-of-sweden/remote-control-n2",
+    "ikea-of-sweden/tradfri-driver-10w"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "home_tags": [
+     "6781009c9f3d"
+    ],
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T19:51:14Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/remote-control-n2",
+     "ikea-of-sweden/tradfri-driver-10w"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Fremote-control-n2&target=ikea-of-sweden%2Ftradfri-driver-10w"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does Remote Control N2 → TRADFRI Driver 10W (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind Remote Control N2 to TRADFRI Driver 10W with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "met",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Objective met",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z",
+   "outcome": "Confirmed in 2 homes: Remote Control N2 → TRADFRI Driver 10W works with direct binding.",
+   "completed_at": "2026-12-22T14:03:41.574Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-remote-control-n2--ikea-of-sweden-tradfri-driver-30w",
+   "source": {
+    "key": "ikea-of-sweden/remote-control-n2",
+    "manufacturer": "IKEA of Sweden",
+    "model": "Remote Control N2"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-driver-30w",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI Driver 30W"
+   },
+   "devices": [
+    "ikea-of-sweden/remote-control-n2",
+    "ikea-of-sweden/tradfri-driver-30w"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "home_tags": [
+     "6781009c9f3d"
+    ],
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T19:51:14Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/remote-control-n2",
+     "ikea-of-sweden/tradfri-driver-30w"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Fremote-control-n2&target=ikea-of-sweden%2Ftradfri-driver-30w"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does Remote Control N2 → TRADFRI Driver 30W (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind Remote Control N2 to TRADFRI Driver 30W with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "met",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Objective met",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z",
+   "outcome": "Confirmed in 2 homes: Remote Control N2 → TRADFRI Driver 30W works with direct binding.",
+   "completed_at": "2026-12-22T14:03:41.574Z"
+  },
+  {
+   "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-driver-10w",
+   "source": {
+    "key": "ikea-of-sweden/tradfri-on-off-switch",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI on/off switch"
+   },
+   "target": {
+    "key": "ikea-of-sweden/tradfri-driver-10w",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI Driver 10W"
+   },
+   "devices": [
+    "ikea-of-sweden/tradfri-on-off-switch",
+    "ikea-of-sweden/tradfri-driver-10w"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "home_tags": [
+     "6781009c9f3d"
+    ],
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-10T19:51:14Z"
+   },
+   "needs": {
+    "devices": [
+     "ikea-of-sweden/tradfri-on-off-switch",
+     "ikea-of-sweden/tradfri-driver-10w"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ikea-of-sweden%2Ftradfri-on-off-switch&target=ikea-of-sweden%2Ftradfri-driver-10w"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does TRADFRI on/off switch → TRADFRI Driver 10W (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind TRADFRI on/off switch to TRADFRI Driver 10W with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "met",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Objective met",
+   "brands": [
+    "IKEA"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z",
+   "outcome": "Confirmed in 2 homes: TRADFRI on/off switch → TRADFRI Driver 10W works with direct binding.",
+   "completed_at": "2026-12-22T14:03:41.574Z"
+  }
+ ]
 }
