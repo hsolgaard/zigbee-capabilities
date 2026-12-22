@@ -784,26 +784,26 @@
     },
     "direct_binding": {
       "counts": {
-        "works": 3
+        "works": 5
       },
       "by_firmware": {
         "0x02040016": {
-          "works": 3
+          "works": 5
         }
       },
       "by_clusters": {
         "0x0006,0x0008": {
           "counts": {
-            "works": 3
+            "works": 5
           },
           "by_firmware": {
             "0x02040016": {
-              "works": 3
+              "works": 5
             }
           }
         }
       },
-      "last_reported": "2026-12-10T19:51:14Z",
+      "last_reported": "2026-12-22T13:42:48Z",
       "homes": 0,
       "older": {
         "counts": {
@@ -923,10 +923,10 @@
         "last_reported": "2026-12-08T16:38:24Z"
       },
       "direct": {
-        "accepted": 3,
+        "accepted": 5,
         "refused": 0,
         "works": {
-          "yes": 3,
+          "yes": 5,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -936,14 +936,14 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 3,
-        "homes": 1,
+        "reports": 5,
+        "homes": 2,
         "by_firmware": {
           "0x02040016": {
-            "accepted": 3,
+            "accepted": 5,
             "refused": 0,
             "works": {
-              "yes": 3,
+              "yes": 5,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -953,15 +953,15 @@
               "followed": 0,
               "missed": 0
             },
-            "homes": 1
+            "homes": 2
           }
         },
         "by_clusters": {
           "0x0006,0x0008": {
-            "accepted": 3,
+            "accepted": 5,
             "refused": 0,
             "works": {
-              "yes": 3,
+              "yes": 5,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -977,10 +977,10 @@
         "by_quirk": {
           "fourbtnremote": {
             "builtin": true,
-            "accepted": 2,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 2,
+              "yes": 4,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -990,19 +990,19 @@
               "followed": 0,
               "missed": 0
             },
-            "reports": 2,
-            "homes": 1
+            "reports": 4,
+            "homes": 2
           }
         },
         "partners": {
           "ikea-of-sweden/tradfri-driver-10w": {
             "manufacturer": "IKEA of Sweden",
             "model": "TRADFRI Driver 10W",
-            "reports": 1,
-            "accepted": 1,
+            "reports": 2,
+            "accepted": 2,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 2,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -1016,11 +1016,11 @@
           "ikea-of-sweden/tradfri-driver-30w": {
             "manufacturer": "IKEA of Sweden",
             "model": "TRADFRI Driver 30W",
-            "reports": 1,
-            "accepted": 1,
+            "reports": 2,
+            "accepted": 2,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 2,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -1032,7 +1032,7 @@
             }
           }
         },
-        "last_reported": "2026-12-10T19:51:14Z"
+        "last_reported": "2026-12-22T13:42:48Z"
       }
     }
   },
@@ -1412,10 +1412,10 @@
     "model": "TRADFRI bulb E14 WS globe 470lm",
     "controlled_by": {
       "direct": {
-        "accepted": 2,
+        "accepted": 4,
         "refused": 0,
         "works": {
-          "yes": 2,
+          "yes": 4,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -1425,14 +1425,14 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 2,
-        "homes": 1,
+        "reports": 4,
+        "homes": 2,
         "by_firmware": {
           "0x01010020": {
-            "accepted": 2,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 2,
+              "yes": 4,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -1442,15 +1442,15 @@
               "followed": 0,
               "missed": 0
             },
-            "homes": 1
+            "homes": 2
           }
         },
         "by_clusters": {
           "0x0006,0x0008": {
-            "accepted": 2,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 2,
+              "yes": 4,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -1467,14 +1467,14 @@
             "label": "Power-on behavior",
             "kind": "choice",
             "quirks": {
-              "none": 2
+              "none": 4
             },
             "values": {
               "On": {
-                "accepted": 2,
+                "accepted": 4,
                 "refused": 0,
                 "works": {
-                  "yes": 2,
+                  "yes": 4,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -1484,8 +1484,8 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 2,
-                "homes": 1
+                "reports": 4,
+                "homes": 2
               }
             },
             "per_endpoint": true
@@ -1494,10 +1494,10 @@
         "by_quirk": {
           "none": {
             "builtin": null,
-            "accepted": 2,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 2,
+              "yes": 4,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -1507,19 +1507,19 @@
               "followed": 0,
               "missed": 0
             },
-            "reports": 2,
-            "homes": 1
+            "reports": 4,
+            "homes": 2
           }
         },
         "partners": {
           "ikea-of-sweden/tradfri-on-off-switch": {
             "manufacturer": "IKEA of Sweden",
             "model": "TRADFRI on/off switch",
-            "reports": 2,
-            "accepted": 2,
+            "reports": 4,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 2,
+              "yes": 4,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -1531,7 +1531,7 @@
             }
           }
         },
-        "last_reported": "2026-12-10T19:51:14Z"
+        "last_reported": "2026-12-22T13:42:48Z"
       }
     }
   },
@@ -2231,10 +2231,10 @@
     "model": "TRADFRI control outlet",
     "controlled_by": {
       "direct": {
-        "accepted": 5,
+        "accepted": 11,
         "refused": 0,
         "works": {
-          "yes": 5,
+          "yes": 11,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -2244,14 +2244,14 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 5,
-        "homes": 1,
+        "reports": 11,
+        "homes": 2,
         "by_firmware": {
           "0x23089631": {
-            "accepted": 5,
+            "accepted": 11,
             "refused": 0,
             "works": {
-              "yes": 5,
+              "yes": 11,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2261,15 +2261,15 @@
               "followed": 0,
               "missed": 0
             },
-            "homes": 1
+            "homes": 2
           }
         },
         "by_clusters": {
           "0x0006": {
-            "accepted": 5,
+            "accepted": 11,
             "refused": 0,
             "works": {
-              "yes": 5,
+              "yes": 11,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2286,14 +2286,14 @@
             "label": "Power-on behavior",
             "kind": "choice",
             "quirks": {
-              "plug": 5
+              "plug": 11
             },
             "values": {
               "PreviousValue": {
-                "accepted": 4,
+                "accepted": 8,
                 "refused": 0,
                 "works": {
-                  "yes": 4,
+                  "yes": 8,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -2303,10 +2303,27 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 4,
-                "homes": 1
+                "reports": 8,
+                "homes": 2
               },
               "Off": {
+                "accepted": 2,
+                "refused": 0,
+                "works": {
+                  "yes": 2,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 2,
+                "homes": 2
+              },
+              "On": {
                 "accepted": 1,
                 "refused": 0,
                 "works": {
@@ -2330,10 +2347,10 @@
         "by_quirk": {
           "plug": {
             "builtin": true,
-            "accepted": 5,
+            "accepted": 11,
             "refused": 0,
             "works": {
-              "yes": 5,
+              "yes": 11,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2343,19 +2360,19 @@
               "followed": 0,
               "missed": 0
             },
-            "reports": 5,
-            "homes": 1
+            "reports": 11,
+            "homes": 2
           }
         },
         "partners": {
           "ikea-of-sweden/tradfri-on-off-switch": {
             "manufacturer": "IKEA of Sweden",
             "model": "TRADFRI on/off switch",
-            "reports": 5,
-            "accepted": 5,
+            "reports": 11,
+            "accepted": 11,
             "refused": 0,
             "works": {
-              "yes": 5,
+              "yes": 11,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2367,13 +2384,159 @@
             }
           }
         },
-        "last_reported": "2026-12-10T19:51:14Z"
+        "last_reported": "2026-12-22T13:42:48Z"
       }
     }
   },
   "ikea-of-sweden/tradfri-driver-10w": {
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI Driver 10W",
+    "controlled_by": {
+      "direct": {
+        "accepted": 4,
+        "refused": 0,
+        "works": {
+          "yes": 4,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 4,
+        "homes": 2,
+        "by_firmware": {
+          "0x23086631": {
+            "accepted": 4,
+            "refused": 0,
+            "works": {
+              "yes": 4,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "homes": 2
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 4,
+            "refused": 0,
+            "works": {
+              "yes": 4,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {
+          "start_up_on_off": {
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "quirks": {
+              "none": 4
+            },
+            "values": {
+              "On": {
+                "accepted": 4,
+                "refused": 0,
+                "works": {
+                  "yes": 4,
+                  "some": 0,
+                  "no": 0,
+                  "not_sure": 0
+                },
+                "seen": {
+                  "presses": 0,
+                  "followed": 0,
+                  "missed": 0
+                },
+                "reports": 4,
+                "homes": 2
+              }
+            },
+            "per_endpoint": true
+          }
+        },
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 4,
+            "refused": 0,
+            "works": {
+              "yes": 4,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 4,
+            "homes": 2
+          }
+        },
+        "partners": {
+          "ikea-of-sweden/tradfri-on-off-switch": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "TRADFRI on/off switch",
+            "reports": 2,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "ikea-of-sweden/remote-control-n2": {
+            "manufacturer": "IKEA of Sweden",
+            "model": "Remote Control N2",
+            "reports": 2,
+            "accepted": 2,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-22T13:42:48Z"
+      }
+    }
+  },
+  "ikea-of-sweden/tradfri-driver-30w": {
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI Driver 30W",
     "controlled_by": {
       "direct": {
         "accepted": 2,
@@ -2390,7 +2553,7 @@
           "missed": 0
         },
         "reports": 2,
-        "homes": 1,
+        "homes": 2,
         "by_firmware": {
           "0x23086631": {
             "accepted": 2,
@@ -2406,7 +2569,7 @@
               "followed": 0,
               "missed": 0
             },
-            "homes": 1
+            "homes": 2
           }
         },
         "by_clusters": {
@@ -2449,7 +2612,7 @@
                   "missed": 0
                 },
                 "reports": 2,
-                "homes": 1
+                "homes": 2
               }
             },
             "per_endpoint": true
@@ -2472,164 +2635,18 @@
               "missed": 0
             },
             "reports": 2,
-            "homes": 1
-          }
-        },
-        "partners": {
-          "ikea-of-sweden/tradfri-on-off-switch": {
-            "manufacturer": "IKEA of Sweden",
-            "model": "TRADFRI on/off switch",
-            "reports": 1,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          },
-          "ikea-of-sweden/remote-control-n2": {
-            "manufacturer": "IKEA of Sweden",
-            "model": "Remote Control N2",
-            "reports": 1,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "last_reported": "2026-12-10T19:51:14Z"
-      }
-    }
-  },
-  "ikea-of-sweden/tradfri-driver-30w": {
-    "manufacturer": "IKEA of Sweden",
-    "model": "TRADFRI Driver 30W",
-    "controlled_by": {
-      "direct": {
-        "accepted": 1,
-        "refused": 0,
-        "works": {
-          "yes": 1,
-          "some": 0,
-          "no": 0,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 1,
-        "homes": 1,
-        "by_firmware": {
-          "0x23086631": {
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          }
-        },
-        "by_clusters": {
-          "0x0006,0x0008": {
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {
-          "start_up_on_off": {
-            "label": "Power-on behavior",
-            "kind": "choice",
-            "quirks": {
-              "none": 1
-            },
-            "values": {
-              "On": {
-                "accepted": 1,
-                "refused": 0,
-                "works": {
-                  "yes": 1,
-                  "some": 0,
-                  "no": 0,
-                  "not_sure": 0
-                },
-                "seen": {
-                  "presses": 0,
-                  "followed": 0,
-                  "missed": 0
-                },
-                "reports": 1,
-                "homes": 1
-              }
-            },
-            "per_endpoint": true
-          }
-        },
-        "by_quirk": {
-          "none": {
-            "builtin": null,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "reports": 1,
-            "homes": 1
+            "homes": 2
           }
         },
         "partners": {
           "ikea-of-sweden/remote-control-n2": {
             "manufacturer": "IKEA of Sweden",
             "model": "Remote Control N2",
-            "reports": 1,
-            "accepted": 1,
+            "reports": 2,
+            "accepted": 2,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 2,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2641,7 +2658,7 @@
             }
           }
         },
-        "last_reported": "2026-12-10T19:51:14Z"
+        "last_reported": "2026-12-22T13:42:48Z"
       }
     }
   },
@@ -2689,12 +2706,12 @@
     },
     "direct_binding": {
       "counts": {
-        "works": 11,
+        "works": 22,
         "stored_ignored": 1
       },
       "by_firmware": {
         "0x24040006": {
-          "works": 11
+          "works": 22
         },
         "0x22010631": {
           "stored_ignored": 1
@@ -2703,12 +2720,12 @@
       "by_clusters": {
         "0x0006,0x0008": {
           "counts": {
-            "works": 4,
+            "works": 7,
             "stored_ignored": 1
           },
           "by_firmware": {
             "0x24040006": {
-              "works": 4
+              "works": 7
             },
             "0x22010631": {
               "stored_ignored": 1
@@ -2717,16 +2734,16 @@
         },
         "0x0006": {
           "counts": {
-            "works": 7
+            "works": 15
           },
           "by_firmware": {
             "0x24040006": {
-              "works": 7
+              "works": 15
             }
           }
         }
       },
-      "last_reported": "2026-12-10T19:51:14Z",
+      "last_reported": "2026-12-22T13:42:48Z",
       "homes": 0,
       "older": {
         "counts": {
@@ -2810,10 +2827,10 @@
         "last_reported": "2026-11-25T13:03:30.840Z"
       },
       "direct": {
-        "accepted": 12,
+        "accepted": 23,
         "refused": 0,
         "works": {
-          "yes": 11,
+          "yes": 22,
           "some": 0,
           "no": 1,
           "not_sure": 0
@@ -2823,14 +2840,14 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 12,
-        "homes": 1,
+        "reports": 23,
+        "homes": 2,
         "by_firmware": {
           "0x24040006": {
-            "accepted": 11,
+            "accepted": 22,
             "refused": 0,
             "works": {
-              "yes": 11,
+              "yes": 22,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2840,7 +2857,7 @@
               "followed": 0,
               "missed": 0
             },
-            "homes": 1
+            "homes": 2
           },
           "0x22010631": {
             "accepted": 1,
@@ -2861,10 +2878,10 @@
         },
         "by_clusters": {
           "0x0006,0x0008": {
-            "accepted": 5,
+            "accepted": 8,
             "refused": 0,
             "works": {
-              "yes": 4,
+              "yes": 7,
               "some": 0,
               "no": 1,
               "not_sure": 0
@@ -2876,10 +2893,10 @@
             }
           },
           "0x0006": {
-            "accepted": 7,
+            "accepted": 15,
             "refused": 0,
             "works": {
-              "yes": 7,
+              "yes": 15,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2895,10 +2912,10 @@
         "by_quirk": {
           "twobtnremote": {
             "builtin": true,
-            "accepted": 10,
+            "accepted": 21,
             "refused": 0,
             "works": {
-              "yes": 10,
+              "yes": 21,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2908,19 +2925,19 @@
               "followed": 0,
               "missed": 0
             },
-            "reports": 10,
-            "homes": 1
+            "reports": 21,
+            "homes": 2
           }
         },
         "partners": {
           "ikea-of-sweden/tradfri-driver-10w": {
             "manufacturer": "IKEA of Sweden",
             "model": "TRADFRI Driver 10W",
-            "reports": 1,
-            "accepted": 1,
+            "reports": 2,
+            "accepted": 2,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 2,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2934,11 +2951,11 @@
           "ikea-of-sweden/tretakt-smart-plug": {
             "manufacturer": "IKEA of Sweden",
             "model": "TRETAKT Smart plug",
-            "reports": 2,
-            "accepted": 2,
+            "reports": 4,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 2,
+              "yes": 4,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2952,11 +2969,11 @@
           "ikea-of-sweden/tradfri-control-outlet": {
             "manufacturer": "IKEA of Sweden",
             "model": "TRADFRI control outlet",
-            "reports": 5,
-            "accepted": 5,
+            "reports": 11,
+            "accepted": 11,
             "refused": 0,
             "works": {
-              "yes": 5,
+              "yes": 11,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2970,11 +2987,11 @@
           "ikea-of-sweden/tradfri-bulb-e14-ws-globe-470lm": {
             "manufacturer": "IKEA of Sweden",
             "model": "TRADFRI bulb E14 WS globe 470lm",
-            "reports": 2,
-            "accepted": 2,
+            "reports": 4,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 2,
+              "yes": 4,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -2986,7 +3003,7 @@
             }
           }
         },
-        "last_reported": "2026-12-10T19:51:14Z"
+        "last_reported": "2026-12-22T13:42:48Z"
       }
     }
   },
@@ -3651,10 +3668,10 @@
     "model": "TRETAKT Smart plug",
     "controlled_by": {
       "direct": {
-        "accepted": 3,
+        "accepted": 5,
         "refused": 0,
         "works": {
-          "yes": 3,
+          "yes": 5,
           "some": 0,
           "no": 0,
           "not_sure": 0
@@ -3664,14 +3681,14 @@
           "followed": 3,
           "missed": 0
         },
-        "reports": 3,
-        "homes": 2,
+        "reports": 5,
+        "homes": 3,
         "by_firmware": {
           "0x02040004": {
-            "accepted": 3,
+            "accepted": 5,
             "refused": 0,
             "works": {
-              "yes": 3,
+              "yes": 5,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -3681,15 +3698,15 @@
               "followed": 3,
               "missed": 0
             },
-            "homes": 2
+            "homes": 3
           }
         },
         "by_clusters": {
           "0x0006": {
-            "accepted": 3,
+            "accepted": 5,
             "refused": 0,
             "works": {
-              "yes": 3,
+              "yes": 5,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -3706,14 +3723,14 @@
             "label": "Child lock",
             "kind": "on_off",
             "quirks": {
-              "plug_g2": 3
+              "plug_g2": 5
             },
             "values": {
               "off": {
-                "accepted": 3,
+                "accepted": 5,
                 "refused": 0,
                 "works": {
-                  "yes": 3,
+                  "yes": 5,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -3723,8 +3740,8 @@
                   "followed": 3,
                   "missed": 0
                 },
-                "reports": 3,
-                "homes": 2
+                "reports": 5,
+                "homes": 3
               }
             },
             "per_endpoint": true
@@ -3733,14 +3750,14 @@
             "label": "Disable LED",
             "kind": "on_off",
             "quirks": {
-              "plug_g2": 3
+              "plug_g2": 5
             },
             "values": {
               "on": {
-                "accepted": 2,
+                "accepted": 4,
                 "refused": 0,
                 "works": {
-                  "yes": 2,
+                  "yes": 4,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -3750,8 +3767,8 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 2,
-                "homes": 1
+                "reports": 4,
+                "homes": 2
               },
               "off": {
                 "accepted": 1,
@@ -3777,14 +3794,14 @@
             "label": "Power-on behavior",
             "kind": "choice",
             "quirks": {
-              "plug_g2": 3
+              "plug_g2": 5
             },
             "values": {
               "Off": {
-                "accepted": 2,
+                "accepted": 4,
                 "refused": 0,
                 "works": {
-                  "yes": 2,
+                  "yes": 4,
                   "some": 0,
                   "no": 0,
                   "not_sure": 0
@@ -3794,8 +3811,8 @@
                   "followed": 0,
                   "missed": 0
                 },
-                "reports": 2,
-                "homes": 1
+                "reports": 4,
+                "homes": 2
               },
               "Toggle": {
                 "accepted": 1,
@@ -3821,10 +3838,10 @@
         "by_quirk": {
           "plug_g2": {
             "builtin": true,
-            "accepted": 3,
+            "accepted": 5,
             "refused": 0,
             "works": {
-              "yes": 3,
+              "yes": 5,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -3834,19 +3851,19 @@
               "followed": 3,
               "missed": 0
             },
-            "reports": 3,
-            "homes": 2
+            "reports": 5,
+            "homes": 3
           }
         },
         "partners": {
           "ikea-of-sweden/tradfri-on-off-switch": {
             "manufacturer": "IKEA of Sweden",
             "model": "TRADFRI on/off switch",
-            "reports": 2,
-            "accepted": 2,
+            "reports": 4,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 2,
+              "yes": 4,
               "some": 0,
               "no": 0,
               "not_sure": 0
@@ -3876,7 +3893,7 @@
             }
           }
         },
-        "last_reported": "2026-12-12T13:35:52Z"
+        "last_reported": "2026-12-22T13:42:48Z"
       }
     }
   },
@@ -6383,7 +6400,7 @@
           }
         },
         "partners": {
-          "philips/rwl020": {
+          "philips/rwl021": {
             "manufacturer": "Philips",
             "model": "RWL020",
             "reports": 1,
@@ -6406,41 +6423,88 @@
       }
     }
   },
-  "philips/rwl020": {
+  "philips/rwl021": {
     "manufacturer": "Philips",
-    "model": "RWL020",
+    "model": "RWL021",
     "group_binding": {
       "counts": {
-        "works": 1
+        "stored_ignored": 1,
+        "works": 3
       },
       "by_firmware": {
         "0x43007401": {
+          "stored_ignored": 1,
+          "works": 2
+        },
+        "0x42006f9d": {
           "works": 1
         }
       },
       "by_clusters": {
         "0x0006,0x0008": {
           "counts": {
-            "works": 1
+            "stored_ignored": 1,
+            "works": 3
           },
           "by_firmware": {
             "0x43007401": {
+              "stored_ignored": 1,
+              "works": 2
+            },
+            "0x42006f9d": {
               "works": 1
             }
           }
         }
       },
       "last_reported": "2026-12-13T20:05:28Z",
-      "homes": 0
+      "homes": 2,
+      "older": {
+        "counts": {
+          "stored_ignored": 1,
+          "works": 2
+        },
+        "homes": 2
+      }
+    },
+    "direct_binding": {
+      "counts": {
+        "stored_ignored": 1
+      },
+      "by_firmware": {
+        "0x43007401": {
+          "stored_ignored": 1
+        }
+      },
+      "by_clusters": {
+        "0x0006,0x0008": {
+          "counts": {
+            "stored_ignored": 1
+          },
+          "by_firmware": {
+            "0x43007401": {
+              "stored_ignored": 1
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-01T17:55:17.394Z",
+      "homes": 0,
+      "older": {
+        "counts": {
+          "stored_ignored": 1
+        },
+        "homes": 0
+      }
     },
     "binding": {
       "group": {
-        "accepted": 1,
+        "accepted": 4,
         "refused": 0,
         "works": {
-          "yes": 1,
+          "yes": 3,
           "some": 0,
-          "no": 0,
+          "no": 1,
           "not_sure": 0
         },
         "seen": {
@@ -6448,10 +6512,26 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 1,
-        "homes": 1,
+        "reports": 4,
+        "homes": 3,
         "by_firmware": {
           "0x43007401": {
+            "accepted": 3,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "homes": 2
+          },
+          "0x42006f9d": {
             "accepted": 1,
             "refused": 0,
             "works": {
@@ -6470,12 +6550,12 @@
         },
         "by_clusters": {
           "0x0006,0x0008": {
-            "accepted": 1,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 3,
               "some": 0,
-              "no": 0,
+              "no": 1,
               "not_sure": 0
             },
             "seen": {
@@ -6545,155 +6625,6 @@
           }
         },
         "last_reported": "2026-12-13T20:05:28Z"
-      }
-    }
-  },
-  "philips/rwl021": {
-    "manufacturer": "Philips",
-    "model": "RWL021",
-    "group_binding": {
-      "counts": {
-        "stored_ignored": 1,
-        "works": 2
-      },
-      "by_firmware": {
-        "0x43007401": {
-          "stored_ignored": 1,
-          "works": 1
-        },
-        "0x42006f9d": {
-          "works": 1
-        }
-      },
-      "by_clusters": {
-        "0x0006,0x0008": {
-          "counts": {
-            "stored_ignored": 1,
-            "works": 2
-          },
-          "by_firmware": {
-            "0x43007401": {
-              "stored_ignored": 1,
-              "works": 1
-            },
-            "0x42006f9d": {
-              "works": 1
-            }
-          }
-        }
-      },
-      "last_reported": "2026-12-07T18:09:57.781Z",
-      "homes": 2,
-      "older": {
-        "counts": {
-          "stored_ignored": 1,
-          "works": 2
-        },
-        "homes": 2
-      }
-    },
-    "direct_binding": {
-      "counts": {
-        "stored_ignored": 1
-      },
-      "by_firmware": {
-        "0x43007401": {
-          "stored_ignored": 1
-        }
-      },
-      "by_clusters": {
-        "0x0006,0x0008": {
-          "counts": {
-            "stored_ignored": 1
-          },
-          "by_firmware": {
-            "0x43007401": {
-              "stored_ignored": 1
-            }
-          }
-        }
-      },
-      "last_reported": "2026-12-01T17:55:17.394Z",
-      "homes": 0,
-      "older": {
-        "counts": {
-          "stored_ignored": 1
-        },
-        "homes": 0
-      }
-    },
-    "binding": {
-      "group": {
-        "accepted": 3,
-        "refused": 0,
-        "works": {
-          "yes": 2,
-          "some": 0,
-          "no": 1,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 3,
-        "homes": 2,
-        "by_firmware": {
-          "0x43007401": {
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          },
-          "0x42006f9d": {
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          }
-        },
-        "by_clusters": {
-          "0x0006,0x0008": {
-            "accepted": 3,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {},
-        "by_quirk": {},
-        "partners": {},
-        "last_reported": "2026-12-07T18:09:57.781Z"
       },
       "direct": {
         "accepted": 1,
@@ -7518,7 +7449,7 @@
           }
         },
         "partners": {
-          "philips/rwl020": {
+          "philips/rwl021": {
             "manufacturer": "Philips",
             "model": "RWL020",
             "reports": 1,
