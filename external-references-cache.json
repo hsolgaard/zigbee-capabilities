@@ -339,6 +339,17 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3210_wxa85bwk|TS0505B": {
+      "searched_at": "2026-12-22",
+      "manufacturer_candidate": {
+        "url": "https://moeshouse.com/products/zigbee-smart-bulb-zb-tda9-rcw-e27-ms",
+        "title": "MOES ZigBee Smart LED Light|RGB Music Sync Dimmable Scenes Remote Bulb",
+        "shop": true,
+        "evidence": "page mentions \"zbtda9rcwe27ms\"",
+        "method": "shop search on moeshouse.com"
+      },
+      "buy_candidate": null
+    },
     "_TZ3210_yrsv2bnf|TS011F": {
       "searched_at": "2026-12-16",
       "manufacturer_candidate": null,
@@ -2330,5 +2341,5 @@
       "shop": false
     }
   },
-  "generated_at": "2026-12-22T06:14:33.026Z"
+  "generated_at": "2026-12-22T15:56:59.030Z"
 }
