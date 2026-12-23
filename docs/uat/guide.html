@@ -13,7 +13,7 @@
 <body>
 <header class="site-header">
   <div class="wrap">
-    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a> <span class="uat-tag" title="Test version 30, 21 Dec 2026">UAT 30</span></p>
+    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a> <span class="uat-tag" title="Test version 31, 23 Dec 2026">UAT 31</span></p>
     <h1>Guide</h1>
     <p class="tagline">What this site is for, how to get an answer quickly, and how far to trust it.</p>
     <nav class="site-nav" aria-label="Site">
@@ -33,6 +33,7 @@
 
 <main class="wrap about guide">
   <nav class="guide-toc small" aria-label="On this page">
+    <a href="#why">Why this exists</a>
     <a href="#built-for">What it's built for</a>
     <a href="#find">Find the right device</a>
     <a href="#explore">Explore a device</a>
@@ -48,6 +49,25 @@
     <a href="#developers">For developers</a>
     <a href="#privacy">Privacy</a>
   </nav>
+
+  <section id="why">
+    <h2>Why this exists</h2>
+    <p>Zigbee is a really useful standard, but a lot of devices don't implement it fully, and binding is where it shows
+      most: one remote works with a light directly, another accepts the binding and ignores it, a third only works through
+      a group. I built this to do three things:</p>
+    <ol class="guide-aims">
+      <li><strong>Make binding easy.</strong> <a href="https://github.com/hsolgaard/zha-bindings-manager">ZHA Bindings Manager</a>
+        (and <a href="https://github.com/hsolgaard/zigbee-network-manager-integration">Zigbee Network Manager</a> for
+        Zigbee2MQTT) let you create and see bindings, and spot problems in your network, without needing to know the
+        Zigbee internals.</li>
+      <li><strong>Pool what owners find.</strong> This site collects what happens in real homes, so you can see which
+        devices actually work together before you buy or bind them.</li>
+      <li><strong>Give manufacturers clear evidence.</strong> When many homes report the same problem, it's hard to
+        ignore. SONOFF have already <a href="https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820">committed
+        to a firmware fix</a> after results like these were raised, and I think we can do much better together.</li>
+    </ol>
+    <p class="guide-signoff">Hans</p>
+  </section>
 
   <section id="built-for">
     <h2>What this site is built for</h2>
@@ -314,7 +334,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="small">UAT version 30 (21 Dec 2026)</p>
+    <p class="small">UAT version 31 (23 Dec 2026)</p>
     <p class="footer-links"><a href="guide.html">Guide</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
     <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
     <p>Data is community-submitted and openly licensed - see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository.</p>

@@ -765,3 +765,8 @@ table.wt-models td { text-align: center; }
 .gm-bad { background: var(--red-bg); color: var(--red); }
 .gm-part { background: var(--border); color: var(--muted); }
 .opp-kicker { margin: 8px 0 0; }
+
+/* Guide: why this exists */
+.guide-aims { padding-left: 1.4em; }
+.guide-aims li { margin: 0.4em 0; }
+.guide-signoff { font-style: italic; color: var(--muted, #555); margin-top: 0.6em; }
