@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Signify Netherlands B.V.: Zigbee Capabilities Database</title>
+  <id>https://zigbee.solgaard.uk/feeds/signify-netherlands-b-v</id>
+  <link href="https://zigbee.solgaard.uk/manufacturers.html?m=Signify%20Netherlands%20B.V."/>
+  <updated>2026-12-23T18:25:21.109Z</updated>
+  <entry>
+    <title>Help wanted: Why does RWL022 → LCA015 (direct binding) only partly work?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-signify-netherlands-b-v-rwl022--signify-netherlands-b-v-lca015</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-signify-netherlands-b-v-rwl022--signify-netherlands-b-v-lca015"/>
+    <updated>2026-12-23T18:25:21.109Z</updated>
+    <summary>Partly working usually means some presses or functions get through and others don't. Knowing which, and on what firmware, tells buyers what to expect.</summary>
+  </entry>
+</feed>
