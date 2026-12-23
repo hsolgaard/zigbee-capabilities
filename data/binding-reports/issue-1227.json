@@ -1,0 +1,74 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "61af9a9b6bbab106",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.3",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "",
+      "model": "Generic Zigbee Coordinator (EZSP)",
+      "firmware": "9.1.2.0 build 0"
+    },
+    "card_version": "1.20.2",
+    "integration_version": "1.20.2"
+  },
+  "card_version": "1.20.2",
+  "bindings": [
+    {
+      "report_id": "5bfbc3ab5008f25a",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "Signify Netherlands B.V.",
+        "model": "RWL022",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02005501"
+        },
+        "quirk": {
+          "name": "rwl022",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "Signify Netherlands B.V.",
+        "model": "LCA015",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01001200"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 11
+          }
+        ],
+        "endpoint": 11
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "some",
+      "how": "existing",
+      "seen": {
+        "presses": 1,
+        "followed": 1,
+        "missed": 0
+      }
+    }
+  ],
+  "provenance": {
+    "source_issue": 1227,
+    "submitted_at": "2026-12-23T18:21:59Z"
+  }
+}
