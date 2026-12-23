@@ -1,0 +1,256 @@
+{
+  "kind": "network_report",
+  "schema": 2,
+  "installation_id": "cbe156957a7a3b8c",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.3",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "",
+      "model": "Generic Zigbee Coordinator (EZSP)",
+      "firmware": "6.10.9.0 build 464"
+    },
+    "card_version": "1.20.2",
+    "integration_version": "1.20.2"
+  },
+  "card_version": "1.20.2",
+  "period": {
+    "days": 44.2
+  },
+  "system": "zha",
+  "coordinator": {
+    "manufacturer": "",
+    "model": "Generic Zigbee Coordinator (EZSP)",
+    "firmware": "6.10.9.0 build 464"
+  },
+  "network": {
+    "devices": 21,
+    "routers": 9,
+    "end_devices": 11
+  },
+  "devices": [
+    {
+      "id": "d1",
+      "manufacturer": "",
+      "model": "Generic Zigbee Coordinator (EZSP)",
+      "firmware": "",
+      "power": "mains",
+      "role": "coordinator",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d2",
+      "manufacturer": "Third Reality, Inc",
+      "model": "3RWS18BZ",
+      "firmware": "0x00000049",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d3",
+      "manufacturer": "Samjin",
+      "model": "button",
+      "firmware": "0x00000014",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d4",
+      "manufacturer": "CentraLite",
+      "model": "Motion Sensor-A",
+      "firmware": "0x1e005310",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d5",
+      "manufacturer": "Samjin",
+      "model": "multi",
+      "firmware": "0x00000014",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d6",
+      "manufacturer": "IKEA of Sweden",
+      "model": "Remote Control N2",
+      "firmware": "0x00010024",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d7",
+      "manufacturer": "Keen Home Inc",
+      "model": "SV01-410-MP-1.0",
+      "firmware": "0x00000012",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d8",
+      "manufacturer": "Keen Home Inc",
+      "model": "SV01-410-MP-1.1",
+      "firmware": "0x00000012",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d9",
+      "manufacturer": "Keen Home Inc",
+      "model": "SV01-410-MP-1.1",
+      "firmware": "0x00000012",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d10",
+      "manufacturer": "Keen Home Inc",
+      "model": "SV01-410-MP-1.1",
+      "firmware": "0x00000012",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 967,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d11",
+      "manufacturer": "Keen Home Inc",
+      "model": "SV02-410-MP-1.3",
+      "firmware": "0x21095a10",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d12",
+      "manufacturer": "Samjin",
+      "model": "water",
+      "firmware": "0x00000014",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d13",
+      "manufacturer": "Third Reality, Inc",
+      "model": "3RCB01057Z",
+      "firmware": "0x0000004a",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d14",
+      "manufacturer": "Third Reality, Inc",
+      "model": "3RCB01057Z",
+      "firmware": "0x0000004a",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d15",
+      "manufacturer": "CentraLite",
+      "model": "4257050-RZHAC",
+      "firmware": "0x16015010",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d16",
+      "manufacturer": "eWeLink",
+      "model": "SA-003-Zigbee",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d17",
+      "manufacturer": "Sinope Technologies",
+      "model": "SP2600ZB",
+      "firmware": "0x00000012",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d18",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb E12 CWS 450lm",
+      "firmware": "0x10021655",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d19",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb E26 CWS 800lm",
+      "firmware": "0x10021655",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d20",
+      "manufacturer": "IKEA of Sweden",
+      "model": "TRADFRI bulb E26 CWS globe 800lm",
+      "firmware": "0x01000038",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d21",
+      "manufacturer": "IKEA of Sweden",
+      "model": "VINDSTYRKA",
+      "firmware": "0x00010010",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    }
+  ],
+  "pairs": [],
+  "misses": [],
+  "provenance": {
+    "source_issue": 1223,
+    "submitted_at": "2026-12-23T16:53:23Z"
+  }
+}
