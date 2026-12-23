@@ -1,7 +1,12 @@
 {
-  "reports": 12,
+  "reports": 13,
   "superseded": 2,
   "by_coordinator": {
+    "Generic Zigbee Coordinator (EZSP)|6.10.9.0 build 464": {
+      "reports": 1,
+      "devices": 20,
+      "address_changes": 1
+    },
     "Generic Zigbee Coordinator (EZSP)|unknown": {
       "reports": 3,
       "devices": 235,
@@ -75,6 +80,30 @@
       "by_firmware": {
         "0x0000001d": {
           "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "CentraLite|4257050-RZHAC": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x16015010": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "CentraLite|Motion Sensor-A": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x1e005310": {
+          "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -334,12 +363,17 @@
       }
     },
     "IKEA of Sweden|Remote Control N2": {
-      "devices": 2,
+      "devices": 3,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "0x02040016": {
           "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        },
+        "0x00010024": {
+          "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -400,6 +434,42 @@
       "by_firmware": {
         "0x23086631": {
           "devices": 4,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "IKEA of Sweden|TRADFRI bulb E12 CWS 450lm": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x10021655": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "IKEA of Sweden|TRADFRI bulb E26 CWS 800lm": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x10021655": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "IKEA of Sweden|TRADFRI bulb E26 CWS globe 800lm": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x01000038": {
+          "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -653,6 +723,54 @@
       "by_firmware": {
         "0x01000064": {
           "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "IKEA of Sweden|VINDSTYRKA": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00010010": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "Keen Home Inc|SV01-410-MP-1.0": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000012": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "Keen Home Inc|SV01-410-MP-1.1": {
+      "devices": 3,
+      "devices_with_changes": 1,
+      "address_changes": 1,
+      "by_firmware": {
+        "0x00000012": {
+          "devices": 3,
+          "devices_with_changes": 1,
+          "address_changes": 1
+        }
+      }
+    },
+    "Keen Home Inc|SV02-410-MP-1.3": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x21095a10": {
+          "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1115,6 +1233,42 @@
         }
       }
     },
+    "Samjin|button": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000014": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "Samjin|multi": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000014": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "Samjin|water": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000014": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "Signify Netherlands B.V.|LCG008": {
       "devices": 4,
       "devices_with_changes": 0,
@@ -1178,6 +1332,18 @@
         }
       }
     },
+    "Sinope Technologies|SP2600ZB": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000012": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "TexasInstruments|ti.router": {
       "devices": 2,
       "devices_with_changes": 0,
@@ -1197,6 +1363,30 @@
       "by_firmware": {
         "0x21036500": {
           "devices": 7,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "Third Reality, Inc|3RCB01057Z": {
+      "devices": 2,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x0000004a": {
+          "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "Third Reality, Inc|3RWS18BZ": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000049": {
+          "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1733,6 +1923,18 @@
       "by_firmware": {
         "unknown": {
           "devices": 5,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "eWeLink|SA-003-Zigbee": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "unknown": {
+          "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
         }

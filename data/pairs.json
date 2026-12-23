@@ -9117,7 +9117,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -9257,7 +9257,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -11524,6 +11524,148 @@
       "last_reported": "2026-12-11T21:37:16Z",
       "home_tags": [
         "e73ff20fc914"
+      ]
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "signify-netherlands-b-v/rwl022",
+        "manufacturer": "Signify Netherlands B.V.",
+        "model": "RWL022"
+      },
+      "target": {
+        "key": "signify-netherlands-b-v/lca015",
+        "manufacturer": "Signify Netherlands B.V.",
+        "model": "LCA015"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 0,
+        "some": 1,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 1,
+        "followed": 1,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x02005501|0x01001200": {
+          "source": "0x02005501",
+          "target": "0x01001200",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 0,
+            "some": 1,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 1,
+            "followed": 1,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "aba8c3fd6931"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "rwl022": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 0,
+                "some": 1,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 1,
+                "followed": 1,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 0,
+                "some": 1,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 1,
+                "followed": 1,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "On": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 0,
+                    "some": 1,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 1,
+                    "followed": 1,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|11": 1
+      },
+      "systems": {
+        "zha": 1
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-23T18:21:59Z",
+      "home_tags": [
+        "aba8c3fd6931"
       ]
     },
     {
