@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-23T18:25:21.109Z",
+ "generated_at": "2026-12-23T18:25:35.292Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -270,8 +270,7 @@
    "category_text": "Investigate conflicting results",
    "status_text": "Mixed results",
    "brands": [
-    "Philips",
-    "Signify Netherlands B.V."
+    "Philips"
    ],
    "progress": {
     "homes": 1,
