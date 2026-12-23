@@ -1,0 +1,96 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "61af9a9b6bbab106",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.3",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "",
+      "model": "Generic Zigbee Coordinator (EZSP)",
+      "firmware": "9.1.2.0 build 0"
+    },
+    "card_version": "1.20.2",
+    "integration_version": "1.20.2"
+  },
+  "card_version": "1.20.2",
+  "bindings": [
+    {
+      "report_id": "276d752b29f5cb5b",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Philips",
+        "model": "RWL020",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x43007401"
+        },
+        "quirk": {
+          "name": "rwlfirstgen",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Philips",
+            "model": "Hue white and color ambiance E26/E27/E14",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01002a00"
+            },
+            "quirk": {
+              "name": "hue_light",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "On",
+                "endpoint": 11
+              }
+            ],
+            "count": 3
+          },
+          {
+            "manufacturer": "Signify Netherlands B.V.",
+            "model": "LCA003",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01002a00"
+            },
+            "quirk": null,
+            "settings": [
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behavior",
+                "kind": "choice",
+                "value": "On",
+                "endpoint": 11
+              }
+            ],
+            "count": 1
+          }
+        ],
+        "member_count": 4
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "no",
+      "how": "made"
+    }
+  ],
+  "provenance": {
+    "source_issue": 1225,
+    "submitted_at": "2026-12-23T18:13:53Z"
+  }
+}
