@@ -116,5 +116,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Philips_5060731P7.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "Philips",
+    "checked_model": "5060731P7_01",
+    "manufacturer": {
+      "url": "https://www.philips-hue.com/en-gb/p/-t/5060731P7",
+      "confidence": "high"
+    }
   }
 }

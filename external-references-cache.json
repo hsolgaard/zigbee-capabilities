@@ -602,6 +602,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Danfoss|0x0200": {
+      "searched_at": "2026-12-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Develco Products A/S|SPLZB-131": {
       "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
@@ -1348,6 +1353,16 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Philips|5060731P7_01": {
+      "searched_at": "2026-12-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Philips|Hue white ambiance E27 with Bluetooth": {
+      "searched_at": "2026-12-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Philips|LCT024": {
       "searched_at": "2026-12-13",
       "manufacturer_candidate": null,
@@ -1513,6 +1528,11 @@
     },
     "Signify Netherlands B.V.|LCG008": {
       "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Signify Netherlands B.V.|LCT007": {
+      "searched_at": "2026-12-24",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1841,6 +1861,11 @@
     },
     "Third Reality, Inc|3RSB22BZ": {
       "searched_at": "2026-12-01",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Third Reality, Inc|3RSM0147Z": {
+      "searched_at": "2026-12-24",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2344,7 +2369,11 @@
     "https://danalock.com/products/danalock-v3-smart-lock/": {
       "title": "Danalock V3 Smart Lock &#183; Danalock - Salto Home Solution",
       "shop": false
+    },
+    "https://www.ikea.com/nl/en/p/stoftmoln-led-ceiling-wall-lamp-wireless-dimmable-warm-white-white-20510779/": {
+      "title": "LED ceiling/wall lamp, STOFTMOLN, smart wireless dimmable, 37 cm",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-24T10:15:31.185Z"
+  "generated_at": "2026-12-24T10:17:24.077Z"
 }
