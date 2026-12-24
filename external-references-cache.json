@@ -875,6 +875,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "IKEA of Sweden|STOFTMOLN ceiling/wall lamp WW37": {
+      "searched_at": "2026-12-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "IKEA of Sweden|TRADFRI bulb E12 CWS 450lm": {
       "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
@@ -2341,5 +2346,5 @@
       "shop": false
     }
   },
-  "generated_at": "2026-12-23T18:28:20.460Z"
+  "generated_at": "2026-12-24T10:15:31.185Z"
 }
