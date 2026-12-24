@@ -9117,7 +9117,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -11389,7 +11389,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -11973,7 +11973,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -12727,6 +12727,50 @@
         "model": "VINDSTYRKA"
       },
       "target": {
+        "key": "danfoss/0x0200",
+        "manufacturer": "Danfoss",
+        "model": "0x0200"
+      },
+      "purpose": "technical",
+      "reports": 5,
+      "homes": 1,
+      "accepted": 5,
+      "refused": 0,
+      "clusters": [
+        "0x0003"
+      ],
+      "last_reported": "2026-12-24T06:49:05Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "ikea-of-sweden/vindstyrka",
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA"
+      },
+      "target": {
+        "key": "ikea-of-sweden/tradfri-bulb-gu10-ws-400lm",
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb GU10 WS 400lm"
+      },
+      "purpose": "technical",
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "clusters": [
+        "0x0003"
+      ],
+      "last_reported": "2026-12-24T06:49:05Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "ikea-of-sweden/vindstyrka",
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA"
+      },
+      "target": {
         "key": "tz3000-00mk2xzy/ts011f",
         "manufacturer": "_TZ3000_00mk2xzy",
         "model": "TS011F"
@@ -12850,6 +12894,28 @@
         "0x0003"
       ],
       "last_reported": "2026-12-16T12:54:30Z"
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "ikea-of-sweden/vindstyrka",
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA"
+      },
+      "target": {
+        "key": "tz3210-dbilpfqk/ts0501b",
+        "manufacturer": "_TZ3210_dbilpfqk",
+        "model": "TS0501B"
+      },
+      "purpose": "technical",
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "clusters": [
+        "0x0003"
+      ],
+      "last_reported": "2026-12-24T06:49:05Z"
     }
   ]
 }
