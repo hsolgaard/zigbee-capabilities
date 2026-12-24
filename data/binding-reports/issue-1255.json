@@ -1,0 +1,461 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "9fb5c016ca915173",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.3",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "Nabu Casa",
+      "model": "Home Assistant Connect ZBT-2",
+      "firmware": "7.5.1.0 build 0 (20260224005837)"
+    },
+    "card_version": "1.20.2",
+    "integration_version": "1.20.2"
+  },
+  "card_version": "1.20.2",
+  "bindings": [
+    {
+      "report_id": "8f873bba111184a6",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "Danfoss",
+        "model": "0x0200",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000214"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 1
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 2
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 3
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 4
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 5
+          }
+        ],
+        "endpoint": 232
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": null,
+      "how": "existing"
+    },
+    {
+      "report_id": "d4a888ee1c422273",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "Danfoss",
+        "model": "0x0200",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000214"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 1
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 2
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 3
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 4
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 5
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": null,
+      "how": "existing"
+    },
+    {
+      "report_id": "8781032eecfcc750",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "Danfoss",
+        "model": "0x0200",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000214"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 1
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 2
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 3
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 4
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 5
+          }
+        ],
+        "endpoint": 2
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": null,
+      "how": "existing"
+    },
+    {
+      "report_id": "55686fa956c709a8",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "Danfoss",
+        "model": "0x0200",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000214"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 1
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 2
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 3
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 4
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 5
+          }
+        ],
+        "endpoint": 3
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": null,
+      "how": "existing"
+    },
+    {
+      "report_id": "6e236d5738ce77fb",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "_TZ3210_dbilpfqk",
+        "model": "TS0501B",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000065"
+        },
+        "quirk": {
+          "name": "ts0501bs",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": null,
+      "how": "existing"
+    },
+    {
+      "report_id": "7baa5335ec373348",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "Danfoss",
+        "model": "0x0200",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000214"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 1
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 2
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 3
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 4
+          },
+          {
+            "key": "keypad_lockout",
+            "label": "Keypad lockout",
+            "kind": "choice",
+            "value": "Unlock",
+            "endpoint": 5
+          }
+        ],
+        "endpoint": 4
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": null,
+      "how": "existing"
+    },
+    {
+      "report_id": "d5b372f93532d3fa",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "VINDSTYRKA",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01000011"
+        },
+        "quirk": {
+          "name": "vindstyrka",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "IKEA of Sweden",
+        "model": "TRADFRI bulb GU10 WS 400lm",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x23095631"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behavior",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0003"
+      ],
+      "accepted": "accepted",
+      "works": null,
+      "how": "existing"
+    }
+  ],
+  "provenance": {
+    "source_issue": 1255,
+    "submitted_at": "2026-12-24T06:49:05Z"
+  }
+}
