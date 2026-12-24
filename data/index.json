@@ -46139,7 +46139,19 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "symfonisk-sound-remote-gen2",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Ikea_E2123.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "SYMFONISK sound remote gen2",
+      "manufacturer": {
+        "url": "https://www.ikea.com/us/en/p/symfonisk-sound-remote-gen-2-30527312/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "0x01000035",
     "scan_count": 1,
@@ -46171,7 +46183,19 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "symfonisk-sound-remote-gen2",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Ikea_E2123.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "SYMFONISK sound remote gen2",
+      "manufacturer": {
+        "url": "https://www.ikea.com/us/en/p/symfonisk-sound-remote-gen-2-30527312/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 2,
     "firmware": "0x01000035",
     "scan_count": 1,
@@ -46197,7 +46221,19 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "symfonisk-sound-remote-gen2",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Ikea_E2123.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "SYMFONISK sound remote gen2",
+      "manufacturer": {
+        "url": "https://www.ikea.com/us/en/p/symfonisk-sound-remote-gen-2-30527312/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 3,
     "firmware": "0x01000035",
     "scan_count": 1,
@@ -102513,7 +102549,19 @@
   {
     "manufacturer_slug": "lumi",
     "model_slug": "lumi-curtain-acn003",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Aqara_ZNCLBL01LM.html",
+        "match_method": "vendor_alias_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "LUMI",
+      "checked_model": "lumi.curtain.acn003",
+      "manufacturer": {
+        "url": "https://www.aqara.com/en/product/curtain-driver-e1",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "0x0000001f",
     "scan_count": 1,
@@ -110508,7 +110556,11 @@
   {
     "manufacturer_slug": "philips",
     "model_slug": "915005997001",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Philips",
+      "checked_model": "915005997001"
+    },
     "endpoint": 11,
     "firmware": "0x01002900",
     "scan_count": 1,
@@ -110539,7 +110591,11 @@
   {
     "manufacturer_slug": "philips",
     "model_slug": "915005997001",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Philips",
+      "checked_model": "915005997001"
+    },
     "endpoint": 242,
     "firmware": "0x01002900",
     "scan_count": 1,
@@ -110993,7 +111049,19 @@
   {
     "manufacturer_slug": "philips",
     "model_slug": "sml001",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Philips_SML001.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Philips",
+      "checked_model": "SML001",
+      "manufacturer": {
+        "url": "https://www2.meethue.com/en-us/p/hue-motion-sensor/046677473389",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "0x43007401",
     "scan_count": 1,
@@ -111021,7 +111089,19 @@
   {
     "manufacturer_slug": "philips",
     "model_slug": "sml001",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Philips_SML001.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Philips",
+      "checked_model": "SML001",
+      "manufacturer": {
+        "url": "https://www2.meethue.com/en-us/p/hue-motion-sensor/046677473389",
+        "confidence": "high"
+      }
+    },
     "endpoint": 2,
     "firmware": "0x43007401",
     "scan_count": 1,
