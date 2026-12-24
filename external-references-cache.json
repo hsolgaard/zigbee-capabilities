@@ -990,6 +990,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "IKEA of Sweden|TRADFRI bulb GU10 WS 345lm": {
+      "searched_at": "2026-12-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "IKEA of Sweden|TRADFRI bulb GU10 WS 400lm": {
       "searched_at": "2026-12-23",
       "manufacturer_candidate": null,
@@ -2373,7 +2378,8 @@
     "https://www.ikea.com/nl/en/p/stoftmoln-led-ceiling-wall-lamp-wireless-dimmable-warm-white-white-20510779/": {
       "title": "LED ceiling/wall lamp, STOFTMOLN, smart wireless dimmable, 37 cm",
       "shop": true
-    }
+    },
+    "https://www.philips-hue.com/en-gb/p/-t/5060731P7": null
   },
-  "generated_at": "2026-12-24T10:17:24.077Z"
+  "generated_at": "2026-12-24T10:18:32.499Z"
 }
