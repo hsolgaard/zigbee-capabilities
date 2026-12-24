@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-24T10:15:35.548Z",
+ "generated_at": "2026-12-24T10:16:16.993Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -116,9 +116,9 @@
  ],
  "opportunities": [
   {
-   "id": "pair-group-philips-rwl021--signify-netherlands-b-v-lca003",
+   "id": "pair-group-philips-rwl020--signify-netherlands-b-v-lca003",
    "source": {
-    "key": "philips/rwl021",
+    "key": "philips/rwl020",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -128,7 +128,7 @@
     "model": "LCA003"
    },
    "devices": [
-    "philips/rwl021",
+    "philips/rwl020",
     "signify-netherlands-b-v/lca003"
    ],
    "mode": "group",
@@ -161,7 +161,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl021",
+     "philips/rwl020",
      "signify-netherlands-b-v/lca003"
     ],
     "mode": "group",
@@ -171,7 +171,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl021&target=signify-netherlands-b-v%2Flca003"
+    "pair": "pair.html?source=philips%2Frwl020&target=signify-netherlands-b-v%2Flca003"
    },
    "category": "mixed",
    "priority": 82,
@@ -197,7 +197,7 @@
     "failed": 1,
     "partial": 0
    },
-   "first_seen": "2026-12-24T10:15:35.548Z"
+   "first_seen": "2026-12-24T10:16:16.993Z"
   },
   {
    "id": "pair-direct-signify-netherlands-b-v-rwl022--signify-netherlands-b-v-lca015",
@@ -1183,9 +1183,9 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-group-philips-rwl021--philips-hue-white-and-color-ambiance-e26-e27-e14",
+   "id": "pair-group-philips-rwl020--philips-hue-white-and-color-ambiance-e26-e27-e14",
    "source": {
-    "key": "philips/rwl021",
+    "key": "philips/rwl020",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -1195,7 +1195,7 @@
     "model": "Hue white and color ambiance E26/E27/E14"
    },
    "devices": [
-    "philips/rwl021",
+    "philips/rwl020",
     "philips/hue-white-and-color-ambiance-e26-e27-e14"
    ],
    "mode": "group",
@@ -1227,7 +1227,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl021",
+     "philips/rwl020",
      "philips/hue-white-and-color-ambiance-e26-e27-e14"
     ],
     "mode": "group",
@@ -1237,7 +1237,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Fhue-white-and-color-ambiance-e26-e27-e14"
+    "pair": "pair.html?source=philips%2Frwl020&target=philips%2Fhue-white-and-color-ambiance-e26-e27-e14"
    },
    "category": "confirm",
    "category_text": "Independently confirm a failure",
@@ -1263,7 +1263,7 @@
     "failed": 1,
     "partial": 0
    },
-   "first_seen": "2026-12-24T10:15:35.548Z"
+   "first_seen": "2026-12-24T10:16:16.993Z"
   },
   {
    "id": "pair-group-sonoff-zbm5-2c-80-86--repenic-ltd-rs-r03azg",
@@ -3727,9 +3727,9 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-group-philips-rwl021--philips-lct024",
+   "id": "pair-group-philips-rwl020--philips-lct024",
    "source": {
-    "key": "philips/rwl021",
+    "key": "philips/rwl020",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -3739,7 +3739,7 @@
     "model": "LCT024"
    },
    "devices": [
-    "philips/rwl021",
+    "philips/rwl020",
     "philips/lct024"
    ],
    "mode": "group",
@@ -3771,7 +3771,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl021",
+     "philips/rwl020",
      "philips/lct024"
     ],
     "mode": "group",
@@ -3781,7 +3781,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Flct024"
+    "pair": "pair.html?source=philips%2Frwl020&target=philips%2Flct024"
    },
    "category": "confirm",
    "priority": 51,
@@ -3807,7 +3807,7 @@
     "failed": 0,
     "partial": 0
    },
-   "first_seen": "2026-12-24T10:15:35.548Z"
+   "first_seen": "2026-12-24T10:16:16.993Z"
   },
   {
    "id": "pair-group-shelly-i4--hornbach-baumarkt-ag-viyu-gu10-350-cct-10454470",
