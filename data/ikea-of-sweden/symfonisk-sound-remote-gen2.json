@@ -1,0 +1,170 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "IKEA of Sweden",
+      "model": "SYMFONISK sound remote gen2",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "0x01000035"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0020",
+              "0x1000",
+              "0xfc7c"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0004",
+              "0x0006",
+              "0x0008",
+              "0x0019",
+              "0x1000"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0xfc80"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0004",
+              "0xfc80"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 3,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0xfc80"
+            ],
+            "out_clusters": [
+              "0x0003",
+              "0x0004",
+              "0xfc80"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-24T06:35:00.280Z",
+        "card_version": "1.20.2",
+        "source_issue": 1230
+      },
+      "installation_id": "9fb5c016ca915173",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.3",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "Nabu Casa",
+          "model": "Home Assistant Connect ZBT-2",
+          "firmware": "7.5.1.0 build 0 (20260224005837)"
+        },
+        "card_version": "1.20.2",
+        "integration_version": "1.20.2"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 4476,
+        "quirk": "symfonisk2:IkeaSymfoniskGen2v2"
+      }
+    }
+  ],
+  "capabilities": {
+    "1|0x01000035": {
+      "endpoint": 1,
+      "firmware": "0x01000035",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-24T06:35:00.280Z",
+      "first_seen": "2026-12-24T06:35:00.280Z",
+      "manufacturer": "IKEA of Sweden",
+      "model": "SYMFONISK sound remote gen2",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0020",
+        "0x1000",
+        "0xfc7c"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0004",
+        "0x0006",
+        "0x0008",
+        "0x0019",
+        "0x1000"
+      ],
+      "clusters": {}
+    },
+    "2|0x01000035": {
+      "endpoint": 2,
+      "firmware": "0x01000035",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-24T06:35:00.280Z",
+      "first_seen": "2026-12-24T06:35:00.280Z",
+      "manufacturer": "IKEA of Sweden",
+      "model": "SYMFONISK sound remote gen2",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0xfc80"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0004",
+        "0xfc80"
+      ],
+      "clusters": {}
+    },
+    "3|0x01000035": {
+      "endpoint": 3,
+      "firmware": "0x01000035",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-24T06:35:00.280Z",
+      "first_seen": "2026-12-24T06:35:00.280Z",
+      "manufacturer": "IKEA of Sweden",
+      "model": "SYMFONISK sound remote gen2",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0xfc80"
+      ],
+      "out_clusters": [
+        "0x0003",
+        "0x0004",
+        "0xfc80"
+      ],
+      "clusters": {}
+    }
+  }
+}
