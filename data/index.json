@@ -46138,6 +46138,90 @@
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "symfonisk-sound-remote-gen2",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x01000035",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.280Z",
+    "first_seen": "2026-12-24T06:35:00.280Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "SYMFONISK sound remote gen2",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0020",
+      "0x1000",
+      "0xfc7c"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0004",
+      "0x0006",
+      "0x0008",
+      "0x0019",
+      "0x1000"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "symfonisk-sound-remote-gen2",
+    "references": null,
+    "endpoint": 2,
+    "firmware": "0x01000035",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.280Z",
+    "first_seen": "2026-12-24T06:35:00.280Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "SYMFONISK sound remote gen2",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0xfc80"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0004",
+      "0xfc80"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "symfonisk-sound-remote-gen2",
+    "references": null,
+    "endpoint": 3,
+    "firmware": "0x01000035",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.280Z",
+    "first_seen": "2026-12-24T06:35:00.280Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "SYMFONISK sound remote gen2",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0xfc80"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0004",
+      "0xfc80"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "tradfri-bulb-e12-cws-450lm",
     "references": {
       "blakadder": {
@@ -65806,7 +65890,11 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "tradfri-bulb-gu10-ws-345lm",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "TRADFRI bulb GU10 WS 345lm"
+    },
     "endpoint": 1,
     "firmware": "0x03000021",
     "scan_count": 1,
@@ -65836,7 +65924,11 @@
   {
     "manufacturer_slug": "ikea-of-sweden",
     "model_slug": "tradfri-bulb-gu10-ws-345lm",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "IKEA of Sweden",
+      "checked_model": "TRADFRI bulb GU10 WS 345lm"
+    },
     "endpoint": 242,
     "firmware": "0x03000021",
     "scan_count": 1,
@@ -102420,6 +102512,36 @@
   },
   {
     "manufacturer_slug": "lumi",
+    "model_slug": "lumi-curtain-acn003",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x0000001f",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.338Z",
+    "first_seen": "2026-12-24T06:35:00.338Z",
+    "manufacturer": "LUMI",
+    "model": "lumi.curtain.acn003",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0xfcc0",
+      "0x0102",
+      "0x000a"
+    ],
+    "out_clusters": [
+      "0x0003",
+      "0x0019",
+      "0xfcc0",
+      "0x000a"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "lumi",
     "model_slug": "lumi-magnet-agl02",
     "references": {
       "blakadder": {
@@ -121571,6 +121693,109 @@
     "model": "LTO004",
     "in_clusters": [],
     "out_clusters": [],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "signify-netherlands-b-v",
+    "model_slug": "ltw013",
+    "references": null,
+    "endpoint": 11,
+    "firmware": "0x01002a00",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.318Z",
+    "first_seen": "2026-12-24T06:35:00.318Z",
+    "manufacturer": "Signify Netherlands B.V.",
+    "model": "LTW013",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x1000",
+      "0xfc03",
+      "0xfc04",
+      "0x0300"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "signify-netherlands-b-v",
+    "model_slug": "ltw013",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "0x01002a00",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.318Z",
+    "first_seen": "2026-12-24T06:35:00.318Z",
+    "manufacturer": "Signify Netherlands B.V.",
+    "model": "LTW013",
+    "in_clusters": [
+      "0x0021"
+    ],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "signify-netherlands-b-v",
+    "model_slug": "lwb006",
+    "references": null,
+    "endpoint": 11,
+    "firmware": "0x4300740c",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.274Z",
+    "first_seen": "2026-12-24T06:35:00.274Z",
+    "manufacturer": "Signify Netherlands B.V.",
+    "model": "LWB006",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x1000"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "signify-netherlands-b-v",
+    "model_slug": "lwb006",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "0x4300740c",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.274Z",
+    "first_seen": "2026-12-24T06:35:00.274Z",
+    "manufacturer": "Signify Netherlands B.V.",
+    "model": "LWB006",
+    "in_clusters": [
+      "0x0021"
+    ],
+    "out_clusters": [
+      "0x0021"
+    ],
     "clusters": {},
     "homes": 1
   },
