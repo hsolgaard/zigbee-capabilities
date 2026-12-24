@@ -1,6 +1,6 @@
 {
  "source": "zigbee-herdsman-converters (Zigbee2MQTT device definitions, MIT licence)",
- "source_version": "26.145.0",
+ "source_version": "26.146.0",
  "note": "What Zigbee2MQTT offers a device on each firmware version. Zigbee2MQTT's claim, not scan evidence.",
  "models": {
   "inovelli/vzm31-sn": {
@@ -183,6 +183,26 @@
       "id": "single_switch_mode",
       "label": "Single switch mode",
       "description": "Single-button pulse mode: both external switch inputs toggle open/close on a short press, and move the curtain until the switch is released on a long press. Only effective while the external trigger mode is pulse.",
+      "endpoints": []
+     }
+    ],
+    "removed": []
+   }
+  },
+  "sonoff/trv-zbt": {
+   "z2m_model": "TRV-ZBT",
+   "versions": [
+    "1.1.3"
+   ],
+   "changes": [],
+   "newer": {
+    "from": "1.1.3",
+    "added": [
+     {
+      "kind": "reading",
+      "id": "valve_opening",
+      "label": "Valve opening",
+      "description": "Current valve opening percentage.",
       "endpoints": []
      }
     ],
