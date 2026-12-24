@@ -86,5 +86,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Aqara_ZNCLBL01LM.html",
+      "match_method": "vendor_alias_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "LUMI",
+    "checked_model": "lumi.curtain.acn003",
+    "manufacturer": {
+      "url": "https://www.aqara.com/en/product/curtain-driver-e1",
+      "confidence": "high"
+    }
   }
 }

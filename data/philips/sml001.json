@@ -122,5 +122,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Philips_SML001.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "Philips",
+    "checked_model": "SML001",
+    "manufacturer": {
+      "url": "https://www2.meethue.com/en-us/p/hue-motion-sensor/046677473389",
+      "confidence": "high"
+    }
   }
 }
