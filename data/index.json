@@ -32836,7 +32836,11 @@
   {
     "manufacturer_slug": "danfoss",
     "model_slug": "0x0200",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Danfoss",
+      "checked_model": "0x0200"
+    },
     "endpoint": 1,
     "firmware": "0x00000214",
     "scan_count": 1,
@@ -32862,7 +32866,11 @@
   {
     "manufacturer_slug": "danfoss",
     "model_slug": "0x0200",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Danfoss",
+      "checked_model": "0x0200"
+    },
     "endpoint": 2,
     "firmware": "0x00000214",
     "scan_count": 1,
@@ -32888,7 +32896,11 @@
   {
     "manufacturer_slug": "danfoss",
     "model_slug": "0x0200",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Danfoss",
+      "checked_model": "0x0200"
+    },
     "endpoint": 3,
     "firmware": "0x00000214",
     "scan_count": 1,
@@ -32914,7 +32926,11 @@
   {
     "manufacturer_slug": "danfoss",
     "model_slug": "0x0200",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Danfoss",
+      "checked_model": "0x0200"
+    },
     "endpoint": 4,
     "firmware": "0x00000214",
     "scan_count": 1,
@@ -32940,7 +32956,11 @@
   {
     "manufacturer_slug": "danfoss",
     "model_slug": "0x0200",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Danfoss",
+      "checked_model": "0x0200"
+    },
     "endpoint": 5,
     "firmware": "0x00000214",
     "scan_count": 1,
@@ -32966,7 +32986,11 @@
   {
     "manufacturer_slug": "danfoss",
     "model_slug": "0x0200",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Danfoss",
+      "checked_model": "0x0200"
+    },
     "endpoint": 232,
     "firmware": "0x00000214",
     "scan_count": 1,
@@ -32991,7 +33015,11 @@
   {
     "manufacturer_slug": "danfoss",
     "model_slug": "0x0200",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Danfoss",
+      "checked_model": "0x0200"
+    },
     "endpoint": 242,
     "firmware": "0x00000214",
     "scan_count": 1,
@@ -65769,6 +65797,58 @@
     "manufacturer": "IKEA of Sweden",
     "model": "TRADFRI bulb GU10 W 400lm",
     "in_clusters": [],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "tradfri-bulb-gu10-ws-345lm",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x03000021",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.311Z",
+    "first_seen": "2026-12-24T06:35:00.311Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb GU10 WS 345lm",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x0300",
+      "0x1000",
+      "0xfc7c"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "ikea-of-sweden",
+    "model_slug": "tradfri-bulb-gu10-ws-345lm",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "0x03000021",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.311Z",
+    "first_seen": "2026-12-24T06:35:00.311Z",
+    "manufacturer": "IKEA of Sweden",
+    "model": "TRADFRI bulb GU10 WS 345lm",
+    "in_clusters": [
+      "0x0021"
+    ],
     "out_clusters": [
       "0x0021"
     ],
@@ -110230,7 +110310,19 @@
   {
     "manufacturer_slug": "philips",
     "model_slug": "5060731p7-01",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Philips_5060731P7.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Philips",
+      "checked_model": "5060731P7_01",
+      "manufacturer": {
+        "url": "https://www.philips-hue.com/en-gb/p/-t/5060731P7",
+        "confidence": "high"
+      }
+    },
     "endpoint": 11,
     "firmware": "0x01002900",
     "scan_count": 1,
@@ -110262,7 +110354,19 @@
   {
     "manufacturer_slug": "philips",
     "model_slug": "5060731p7-01",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Philips_5060731P7.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Philips",
+      "checked_model": "5060731P7_01",
+      "manufacturer": {
+        "url": "https://www.philips-hue.com/en-gb/p/-t/5060731P7",
+        "confidence": "high"
+      }
+    },
     "endpoint": 242,
     "firmware": "0x01002900",
     "scan_count": 1,
@@ -110281,8 +110385,63 @@
   },
   {
     "manufacturer_slug": "philips",
-    "model_slug": "hue-white-ambiance-e27-with-bluetooth",
+    "model_slug": "915005997001",
     "references": null,
+    "endpoint": 11,
+    "firmware": "0x01002900",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.364Z",
+    "first_seen": "2026-12-24T06:35:00.364Z",
+    "manufacturer": "Philips",
+    "model": "915005997001",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x1000",
+      "0xfc03",
+      "0xfc04",
+      "0x0300"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "philips",
+    "model_slug": "915005997001",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "0x01002900",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.364Z",
+    "first_seen": "2026-12-24T06:35:00.364Z",
+    "manufacturer": "Philips",
+    "model": "915005997001",
+    "in_clusters": [],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "philips",
+    "model_slug": "hue-white-ambiance-e27-with-bluetooth",
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Philips",
+      "checked_model": "Hue white ambiance E27 with Bluetooth"
+    },
     "endpoint": 11,
     "firmware": "0x01002f00",
     "scan_count": 1,
@@ -110313,7 +110472,11 @@
   {
     "manufacturer_slug": "philips",
     "model_slug": "hue-white-ambiance-e27-with-bluetooth",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Philips",
+      "checked_model": "Hue white ambiance E27 with Bluetooth"
+    },
     "endpoint": 242,
     "firmware": "0x01002f00",
     "scan_count": 1,
@@ -110704,6 +110867,61 @@
     ],
     "clusters": {},
     "homes": 0
+  },
+  {
+    "manufacturer_slug": "philips",
+    "model_slug": "sml001",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x43007401",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.333Z",
+    "first_seen": "2026-12-24T06:35:00.333Z",
+    "manufacturer": "Philips",
+    "model": "SML001",
+    "in_clusters": [
+      "0x0000"
+    ],
+    "out_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x0300"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "philips",
+    "model_slug": "sml001",
+    "references": null,
+    "endpoint": 2,
+    "firmware": "0x43007401",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.333Z",
+    "first_seen": "2026-12-24T06:35:00.333Z",
+    "manufacturer": "Philips",
+    "model": "SML001",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0003",
+      "0x0400",
+      "0x0402",
+      "0x0406"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
   },
   {
     "manufacturer_slug": "phoscon",
@@ -121083,6 +121301,60 @@
     "manufacturer": "Signify Netherlands B.V.",
     "model": "LCG008",
     "in_clusters": [],
+    "out_clusters": [
+      "0x0021"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "signify-netherlands-b-v",
+    "model_slug": "lct007",
+    "references": null,
+    "endpoint": 11,
+    "firmware": "0x4300740c",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.305Z",
+    "first_seen": "2026-12-24T06:35:00.305Z",
+    "manufacturer": "Signify Netherlands B.V.",
+    "model": "LCT007",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0008",
+      "0x1000",
+      "0xfc03",
+      "0xfc04",
+      "0x0300",
+      "0xfc01"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "signify-netherlands-b-v",
+    "model_slug": "lct007",
+    "references": null,
+    "endpoint": 242,
+    "firmware": "0x4300740c",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-24T06:35:00.305Z",
+    "first_seen": "2026-12-24T06:35:00.305Z",
+    "manufacturer": "Signify Netherlands B.V.",
+    "model": "LCT007",
+    "in_clusters": [
+      "0x0021"
+    ],
     "out_clusters": [
       "0x0021"
     ],
@@ -149587,7 +149859,11 @@
   {
     "manufacturer_slug": "third-reality-inc",
     "model_slug": "3rsm0147z",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Third Reality, Inc",
+      "checked_model": "3RSM0147Z"
+    },
     "endpoint": 1,
     "firmware": "0x00000033",
     "scan_count": 1,
