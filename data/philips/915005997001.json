@@ -1,0 +1,118 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "Philips",
+      "model": "915005997001",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "0x01002900"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 11,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0x0008",
+              "0x1000",
+              "0xfc03",
+              "0xfc04",
+              "0x0300"
+            ],
+            "out_clusters": [
+              "0x0019"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 242,
+            "in_clusters": [],
+            "out_clusters": [
+              "0x0021"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-24T06:35:00.364Z",
+        "card_version": "1.20.2",
+        "source_issue": 1244
+      },
+      "installation_id": "9fb5c016ca915173",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.3",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "Nabu Casa",
+          "model": "Home Assistant Connect ZBT-2",
+          "firmware": "7.5.1.0 build 0 (20260224005837)"
+        },
+        "card_version": "1.20.2",
+        "integration_version": "1.20.2"
+      },
+      "device": {
+        "role": "router",
+        "power_source": "mains",
+        "manufacturer_code": 4107,
+        "quirk": null
+      }
+    }
+  ],
+  "capabilities": {
+    "11|0x01002900": {
+      "endpoint": 11,
+      "firmware": "0x01002900",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-24T06:35:00.364Z",
+      "first_seen": "2026-12-24T06:35:00.364Z",
+      "manufacturer": "Philips",
+      "model": "915005997001",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0x0008",
+        "0x1000",
+        "0xfc03",
+        "0xfc04",
+        "0x0300"
+      ],
+      "out_clusters": [
+        "0x0019"
+      ],
+      "clusters": {}
+    },
+    "242|0x01002900": {
+      "endpoint": 242,
+      "firmware": "0x01002900",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-24T06:35:00.364Z",
+      "first_seen": "2026-12-24T06:35:00.364Z",
+      "manufacturer": "Philips",
+      "model": "915005997001",
+      "in_clusters": [],
+      "out_clusters": [
+        "0x0021"
+      ],
+      "clusters": {}
+    }
+  }
+}
