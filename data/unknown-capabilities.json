@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T10:46:57.158Z",
+  "generated_at": "2026-12-26T21:59:57.258Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -246,6 +246,11 @@
         },
         {
           "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA008",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
           "model": "LCA014",
           "count": 1
         },
@@ -267,6 +272,11 @@
         {
           "manufacturer": "Signify Netherlands B.V.",
           "model": "LCD006",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCG002",
           "count": 1
         }
       ]
@@ -311,6 +321,11 @@
         },
         {
           "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA008",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
           "model": "LCA014",
           "count": 1
         },
@@ -336,12 +351,22 @@
         },
         {
           "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCG002",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
           "model": "LTA002",
           "count": 1
         },
         {
           "manufacturer": "Signify Netherlands B.V.",
           "model": "LTD021",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LTG002",
           "count": 1
         },
         {
@@ -381,6 +406,11 @@
         },
         {
           "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA008",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
           "model": "LCA014",
           "count": 1
         },
@@ -406,12 +436,22 @@
         },
         {
           "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCG002",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
           "model": "LTA002",
           "count": 1
         },
         {
           "manufacturer": "Signify Netherlands B.V.",
           "model": "LTD021",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LTG002",
           "count": 1
         },
         {
