@@ -1283,6 +1283,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "LUMI|lumi.remote.cagl02": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "LUMI|lumi.sen_ill.mgl01": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -2420,5 +2425,5 @@
     },
     "https://www2.meethue.com/en-us/p/hue-motion-sensor/046677473389": null
   },
-  "generated_at": "2026-12-26T10:40:48.634Z"
+  "generated_at": "2026-12-26T10:42:50.342Z"
 }

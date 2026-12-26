@@ -146,5 +146,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Aqara_MFKZQ12LM.html",
+      "match_method": "vendor_alias_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "LUMI",
+    "checked_model": "lumi.remote.cagl02",
+    "manufacturer": {
+      "url": "https://www.aqara.com/aqara_qube_t1_pro_overview",
+      "confidence": "high"
+    }
   }
 }
