@@ -1,6 +1,121 @@
 {
-  "observations": [],
-  "capabilities": {},
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "Philips",
+      "model": "RWL021",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "0x43007305"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000"
+            ],
+            "out_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0006",
+              "0x0008",
+              "0x0005"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x000f",
+              "0xfc00"
+            ],
+            "out_clusters": [
+              "0x0019"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-25T22:28:40.385Z",
+        "card_version": "1.20.2",
+        "source_issue": 1261
+      },
+      "installation_id": "514eca0369a7f102",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.3",
+        "coordinator": {
+          "manufacturer": "Nabu Casa",
+          "model": "Home Assistant Connect ZBT-1",
+          "firmware": ""
+        },
+        "card_version": "1.20.2"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 4107,
+        "quirk": "rwlfirstgen:PhilipsRWLFirstGen"
+      }
+    }
+  ],
+  "capabilities": {
+    "1|0x43007305": {
+      "endpoint": 1,
+      "firmware": "0x43007305",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-25T22:28:40.385Z",
+      "first_seen": "2026-12-25T22:28:40.385Z",
+      "manufacturer": "Philips",
+      "model": "RWL021",
+      "in_clusters": [
+        "0x0000"
+      ],
+      "out_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0006",
+        "0x0008",
+        "0x0005"
+      ],
+      "clusters": {}
+    },
+    "2|0x43007305": {
+      "endpoint": 2,
+      "firmware": "0x43007305",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-25T22:28:40.385Z",
+      "first_seen": "2026-12-25T22:28:40.385Z",
+      "manufacturer": "Philips",
+      "model": "RWL021",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x000f",
+        "0xfc00"
+      ],
+      "out_clusters": [
+        "0x0019"
+      ],
+      "clusters": {}
+    }
+  },
   "behaviour_reports": [
     {
       "kind": "behaviour_report",
