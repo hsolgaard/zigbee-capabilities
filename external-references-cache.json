@@ -431,6 +431,11 @@
       },
       "buy_candidate": null
     },
+    "_TZE204_bxoo2swd|TS0601": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE204_c2fmom5z|TS0601": {
       "searched_at": "2026-12-12",
       "manufacturer_candidate": null,
@@ -2602,7 +2607,8 @@
       "title": "Smart Pet Feeder C1",
       "shop": true
     },
-    "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157": null
+    "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157": null,
+    "https://www.innr.com/en/product/smart-plug-zigbee30/": null
   },
-  "generated_at": "2026-12-26T22:02:16.854Z"
+  "generated_at": "2026-12-26T22:41:59.879Z"
 }
