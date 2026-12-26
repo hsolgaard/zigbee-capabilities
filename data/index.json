@@ -23734,7 +23734,19 @@
   {
     "manufacturer_slug": "aqara",
     "model_slug": "aqara-feeder-acn001",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Aqara_ZNCWWSQ01LM.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Aqara",
+      "checked_model": "aqara.feeder.acn001",
+      "manufacturer": {
+        "url": "https://www.aqara.com/en/product/smart-pet-feeder-c1",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "0x00002521",
     "scan_count": 1,
@@ -23762,7 +23774,19 @@
   {
     "manufacturer_slug": "aqara",
     "model_slug": "aqara-feeder-acn001",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Aqara_ZNCWWSQ01LM.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Aqara",
+      "checked_model": "aqara.feeder.acn001",
+      "manufacturer": {
+        "url": "https://www.aqara.com/en/product/smart-pet-feeder-c1",
+        "confidence": "high"
+      }
+    },
     "endpoint": 242,
     "firmware": "0x00002521",
     "scan_count": 1,
@@ -112423,7 +112447,19 @@
   {
     "manufacturer_slug": "philips",
     "model_slug": "rwl021",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Philips_RWL021.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Philips",
+      "checked_model": "RWL021",
+      "manufacturer": {
+        "url": "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "0x43007305",
     "scan_count": 1,
@@ -112450,7 +112486,19 @@
   {
     "manufacturer_slug": "philips",
     "model_slug": "rwl021",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Philips_RWL021.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Philips",
+      "checked_model": "RWL021",
+      "manufacturer": {
+        "url": "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157",
+        "confidence": "high"
+      }
+    },
     "endpoint": 2,
     "firmware": "0x43007305",
     "scan_count": 1,
