@@ -612,6 +612,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Candeo|C-ZB-RD1P-REM": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "CentraLite|4257050-RZHAC": {
       "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
@@ -1646,6 +1651,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Signify Netherlands B.V.|LCG002": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Signify Netherlands B.V.|LCG008": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1662,6 +1672,11 @@
       "buy_candidate": null
     },
     "Signify Netherlands B.V.|LTD021": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Signify Netherlands B.V.|LTG002": {
       "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
@@ -2563,5 +2578,5 @@
     },
     "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157": null
   },
-  "generated_at": "2026-12-26T21:58:33.001Z"
+  "generated_at": "2026-12-26T22:00:14.181Z"
 }

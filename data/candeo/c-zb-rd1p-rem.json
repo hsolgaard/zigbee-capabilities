@@ -857,5 +857,10 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "Candeo",
+    "checked_model": "C-ZB-RD1P-REM"
   }
 }
