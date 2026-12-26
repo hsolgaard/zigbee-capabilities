@@ -1,0 +1,123 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "Philips",
+      "model": "SML002",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "0x43007305"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000"
+            ],
+            "out_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0x0008",
+              "0x0300"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0400",
+              "0x0402",
+              "0x0406"
+            ],
+            "out_clusters": [
+              "0x0019"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-25T22:28:40.397Z",
+        "card_version": "1.20.2",
+        "source_issue": 1266
+      },
+      "installation_id": "514eca0369a7f102",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.3",
+        "coordinator": {
+          "manufacturer": "Nabu Casa",
+          "model": "Home Assistant Connect ZBT-1",
+          "firmware": ""
+        },
+        "card_version": "1.20.2"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 4107,
+        "quirk": "motion:PhilipsMotion"
+      }
+    }
+  ],
+  "capabilities": {
+    "1|0x43007305": {
+      "endpoint": 1,
+      "firmware": "0x43007305",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-25T22:28:40.397Z",
+      "first_seen": "2026-12-25T22:28:40.397Z",
+      "manufacturer": "Philips",
+      "model": "SML002",
+      "in_clusters": [
+        "0x0000"
+      ],
+      "out_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0x0008",
+        "0x0300"
+      ],
+      "clusters": {}
+    },
+    "2|0x43007305": {
+      "endpoint": 2,
+      "firmware": "0x43007305",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-25T22:28:40.397Z",
+      "first_seen": "2026-12-25T22:28:40.397Z",
+      "manufacturer": "Philips",
+      "model": "SML002",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0400",
+        "0x0402",
+        "0x0406"
+      ],
+      "out_clusters": [
+        "0x0019"
+      ],
+      "clusters": {}
+    }
+  }
+}
