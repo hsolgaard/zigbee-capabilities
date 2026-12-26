@@ -3,39 +3,74 @@
   <title>Philips: Zigbee Capabilities Database</title>
   <id>https://zigbee.solgaard.uk/feeds/philips</id>
   <link href="https://zigbee.solgaard.uk/manufacturers.html?m=Philips"/>
-  <updated>2026-12-26T10:42:04.741Z</updated>
+  <updated>2026-12-26T10:47:12.851Z</updated>
   <entry>
     <title>Help wanted: Why does RWL020 → LCA003 (group binding) work in some tests and not others?</title>
-    <id>https://zigbee.solgaard.uk/#pair-group-philips-rwl020--signify-netherlands-b-v-lca003</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-group-philips-rwl020--signify-netherlands-b-v-lca003"/>
-    <updated>2026-12-26T10:42:04.741Z</updated>
+    <id>https://zigbee.solgaard.uk/#pair-group-philips-rwl021--signify-netherlands-b-v-lca003</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-group-philips-rwl021--signify-netherlands-b-v-lca003"/>
+    <updated>2026-12-26T10:47:12.851Z</updated>
     <summary>Conflicting results usually point to a firmware or setup difference. Pinning it down tells buyers what to check, and tells the maker what to fix.</summary>
   </entry>
   <entry>
+    <title>Help wanted: Does CH2AX/SWITCH/1 → LTD021 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-schneider-electric-ch2ax-switch-1--signify-netherlands-b-v-ltd021</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-schneider-electric-ch2ax-switch-1--signify-netherlands-b-v-ltd021"/>
+    <updated>2026-12-26T10:47:12.851Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does CH2AX/SWITCH/1 → Hue Akari downlight (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-schneider-electric-ch2ax-switch-1--philips-hue-akari-downlight</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-schneider-electric-ch2ax-switch-1--philips-hue-akari-downlight"/>
+    <updated>2026-12-26T10:47:12.851Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
     <title>Help wanted: Does RWL020 → Hue white and color ambiance E26/E27/E14 (group binding) fail in another home too?</title>
-    <id>https://zigbee.solgaard.uk/#pair-group-philips-rwl020--philips-hue-white-and-color-ambiance-e26-e27-e14</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-group-philips-rwl020--philips-hue-white-and-color-ambiance-e26-e27-e14"/>
-    <updated>2026-12-26T10:42:04.741Z</updated>
+    <id>https://zigbee.solgaard.uk/#pair-group-philips-rwl021--philips-hue-white-and-color-ambiance-e26-e27-e14</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-group-philips-rwl021--philips-hue-white-and-color-ambiance-e26-e27-e14"/>
+    <updated>2026-12-26T10:47:12.851Z</updated>
     <summary>A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.</summary>
   </entry>
   <entry>
+    <title>Help wanted: Does CH2AX/SWITCH/1 → 915005997201 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-schneider-electric-ch2ax-switch-1--philips-915005997201</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-schneider-electric-ch2ax-switch-1--philips-915005997201"/>
+    <updated>2026-12-26T10:47:12.851Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does CH2AX/SWITCH/1 → Hue white and color ambiance LightStrip plus (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-schneider-electric-ch2ax-switch-1--philips-hue-white-and-color-ambiance-lightstrip-plus</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-schneider-electric-ch2ax-switch-1--philips-hue-white-and-color-ambiance-lightstrip-plus"/>
+    <updated>2026-12-26T10:47:12.851Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
     <title>Help wanted: Does RWL020 → LCT024 (group binding) work in another home?</title>
-    <id>https://zigbee.solgaard.uk/#pair-group-philips-rwl020--philips-lct024</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-group-philips-rwl020--philips-lct024"/>
-    <updated>2026-12-26T10:42:04.741Z</updated>
+    <id>https://zigbee.solgaard.uk/#pair-group-philips-rwl021--philips-lct024</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-group-philips-rwl021--philips-lct024"/>
+    <updated>2026-12-26T10:47:12.851Z</updated>
+    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does binding from RWL021 still work on firmware 0x43007305?</title>
+    <id>https://zigbee.solgaard.uk/#firmware-philips-rwl021-0x43007305</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=firmware-philips-rwl021-0x43007305"/>
+    <updated>2026-12-26T10:47:12.851Z</updated>
+    <summary>This firmware is in use but its binding behaviour hasn't been tested.</summary>
+  </entry>
+  <entry>
+    <title>Help wanted: Does CH10AX/SWITCH/1 → LTD021 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-schneider-electric-ch10ax-switch-1--signify-netherlands-b-v-ltd021</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-schneider-electric-ch10ax-switch-1--signify-netherlands-b-v-ltd021"/>
+    <updated>2026-12-26T10:40:18.938Z</updated>
     <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
   </entry>
   <entry>
     <title>Help wanted: Does CH10AX/SWITCH/1 → Hue Akari downlight (direct binding) work in another home?</title>
     <id>https://zigbee.solgaard.uk/#pair-direct-schneider-electric-ch10ax-switch-1--philips-hue-akari-downlight</id>
     <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-schneider-electric-ch10ax-switch-1--philips-hue-akari-downlight"/>
-    <updated>2026-12-26T10:40:18.938Z</updated>
-    <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
-  </entry>
-  <entry>
-    <title>Help wanted: Does CH10AX/SWITCH/1 → LTD021 (direct binding) work in another home?</title>
-    <id>https://zigbee.solgaard.uk/#pair-direct-schneider-electric-ch10ax-switch-1--signify-netherlands-b-v-ltd021</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-schneider-electric-ch10ax-switch-1--signify-netherlands-b-v-ltd021"/>
     <updated>2026-12-26T10:40:18.938Z</updated>
     <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
   </entry>
