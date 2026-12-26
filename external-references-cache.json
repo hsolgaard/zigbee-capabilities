@@ -72,6 +72,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_bgtzm4ny|TS0044": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_dowj6gyi|TS0201": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -482,6 +487,16 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZE284_o9ofysmo|TS0601": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "_TZE284_oitavov2|TS0601": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZE284_tdg4ckyh|TS0601": {
       "searched_at": "2026-12-15",
       "manufacturer_candidate": null,
@@ -790,6 +805,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "HOBEIAN|ZG-102ZL": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "HOBEIAN|ZG-102ZM": {
       "searched_at": "2026-12-12",
       "manufacturer_candidate": null,
@@ -812,6 +832,11 @@
     },
     "HOBEIAN|ZG-204ZX": {
       "searched_at": "2026-12-23",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "HOBEIAN|ZG-227Z": {
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1782,6 +1807,17 @@
       },
       "buy_candidate": null
     },
+    "SONOFF|SNZB-02M": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-airguard-th-pressure-zigbee-temperature-humidity-air-pressure-sensor-snzb-02m",
+        "title": "SONOFF AirGuard TH Pressure Zigbee Temperature Humidity Air Pressure Sensor - SNZB-02M",
+        "shop": true,
+        "evidence": "page mentions \"snzb02m\"",
+        "method": "shop search on sonoff.tech"
+      },
+      "buy_candidate": null
+    },
     "SONOFF|SNZB-02WD": {
       "searched_at": "2026-12-11",
       "manufacturer_candidate": {
@@ -1941,6 +1977,11 @@
     },
     "tqlv4ug4|TS0001-custom": {
       "searched_at": "2026-12-23",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "unk_manufacturer|lumi.weather": {
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2423,7 +2464,8 @@
       "title": "Curtain Driver E1 (Track Version)",
       "shop": true
     },
-    "https://www2.meethue.com/en-us/p/hue-motion-sensor/046677473389": null
+    "https://www2.meethue.com/en-us/p/hue-motion-sensor/046677473389": null,
+    "https://www.aqara.com/aqara_qube_t1_pro_overview": null
   },
-  "generated_at": "2026-12-26T10:42:50.342Z"
+  "generated_at": "2026-12-26T10:44:32.660Z"
 }
