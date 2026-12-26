@@ -194,7 +194,8 @@
       "last_reported": "2026-12-26T07:28:38Z",
       "home_tags": [
         "98fd88045f6a"
-      ]
+      ],
+      "separate_working": 13
     },
     {
       "mode": "direct",
@@ -408,7 +409,8 @@
       "last_reported": "2026-12-26T07:13:55Z",
       "home_tags": [
         "98fd88045f6a"
-      ]
+      ],
+      "separate_working": 13
     },
     {
       "mode": "direct",
@@ -824,7 +826,8 @@
       "last_reported": "2026-12-10T08:47:40Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 14
     },
     {
       "mode": "direct",
@@ -1168,7 +1171,8 @@
       "last_reported": "2026-12-10T09:56:55Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 12
     },
     {
       "mode": "direct",
@@ -1183,7 +1187,7 @@
         "model": "TRADFRI control outlet"
       },
       "reports": 11,
-      "homes": 2,
+      "homes": 1,
       "accepted": 11,
       "refused": 0,
       "works": {
@@ -1217,7 +1221,7 @@
             "followed": 0,
             "missed": 0
           },
-          "homes": 2,
+          "homes": 1,
           "home_tags": [
             "03fe6207e047",
             "6781009c9f3d"
@@ -1243,7 +1247,7 @@
                 "missed": 0
               },
               "reports": 11,
-              "homes": 2
+              "homes": 1
             }
           },
           "by_setting": {}
@@ -1266,7 +1270,7 @@
                 "missed": 0
               },
               "reports": 11,
-              "homes": 2
+              "homes": 1
             }
           },
           "by_setting": {
@@ -1292,7 +1296,7 @@
                     "missed": 0
                   },
                   "reports": 8,
-                  "homes": 2
+                  "homes": 1
                 },
                 "Off": {
                   "accepted": 2,
@@ -1309,7 +1313,7 @@
                     "missed": 0
                   },
                   "reports": 2,
-                  "homes": 2
+                  "homes": 1
                 },
                 "On": {
                   "accepted": 1,
@@ -1345,7 +1349,8 @@
       "home_tags": [
         "03fe6207e047",
         "6781009c9f3d"
-      ]
+      ],
+      "separate_working": 6
     },
     {
       "mode": "direct",
@@ -1542,7 +1547,8 @@
       "last_reported": "2026-12-26T07:13:55Z",
       "home_tags": [
         "98fd88045f6a"
-      ]
+      ],
+      "separate_working": 9
     },
     {
       "mode": "direct",
@@ -1787,7 +1793,8 @@
       "last_reported": "2026-12-09T20:07:06Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 5
     },
     {
       "mode": "direct",
@@ -2005,7 +2012,8 @@
       "last_reported": "2026-12-09T20:07:06Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 4
     },
     {
       "mode": "direct",
@@ -2296,7 +2304,8 @@
       "last_reported": "2026-12-10T23:14:27Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 6
     },
     {
       "mode": "group",
@@ -2936,7 +2945,8 @@
       "last_reported": "2026-12-12T17:53:12Z",
       "home_tags": [
         "04f8c1f3b570"
-      ]
+      ],
+      "separate_working": 6
     },
     {
       "mode": "direct",
@@ -3150,7 +3160,8 @@
       "last_reported": "2026-12-26T07:28:38Z",
       "home_tags": [
         "98fd88045f6a"
-      ]
+      ],
+      "separate_working": 5
     },
     {
       "mode": "group",
@@ -3830,7 +3841,8 @@
       "last_reported": "2026-12-12T17:53:12Z",
       "home_tags": [
         "04f8c1f3b570"
-      ]
+      ],
+      "separate_working": 5
     },
     {
       "mode": "direct",
@@ -4123,7 +4135,8 @@
       "last_reported": "2026-12-14T23:21:17Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 4
     },
     {
       "mode": "direct",
@@ -4138,7 +4151,7 @@
         "model": "TRADFRI bulb E14 WS globe 470lm"
       },
       "reports": 4,
-      "homes": 2,
+      "homes": 1,
       "accepted": 4,
       "refused": 0,
       "works": {
@@ -4173,7 +4186,7 @@
             "followed": 0,
             "missed": 0
           },
-          "homes": 2,
+          "homes": 1,
           "home_tags": [
             "03fe6207e047",
             "6781009c9f3d"
@@ -4199,7 +4212,7 @@
                 "missed": 0
               },
               "reports": 4,
-              "homes": 2
+              "homes": 1
             }
           },
           "by_setting": {}
@@ -4222,7 +4235,7 @@
                 "missed": 0
               },
               "reports": 4,
-              "homes": 2
+              "homes": 1
             }
           },
           "by_setting": {
@@ -4248,7 +4261,7 @@
                     "missed": 0
                   },
                   "reports": 4,
-                  "homes": 2
+                  "homes": 1
                 }
               },
               "per_endpoint": true
@@ -4267,7 +4280,8 @@
       "home_tags": [
         "03fe6207e047",
         "6781009c9f3d"
-      ]
+      ],
+      "separate_working": 2
     },
     {
       "mode": "direct",
@@ -4282,7 +4296,7 @@
         "model": "TRETAKT Smart plug"
       },
       "reports": 4,
-      "homes": 2,
+      "homes": 1,
       "accepted": 4,
       "refused": 0,
       "works": {
@@ -4316,7 +4330,7 @@
             "followed": 0,
             "missed": 0
           },
-          "homes": 2,
+          "homes": 1,
           "home_tags": [
             "03fe6207e047",
             "6781009c9f3d"
@@ -4342,7 +4356,7 @@
                 "missed": 0
               },
               "reports": 4,
-              "homes": 2
+              "homes": 1
             }
           },
           "by_setting": {}
@@ -4365,7 +4379,7 @@
                 "missed": 0
               },
               "reports": 4,
-              "homes": 2
+              "homes": 1
             }
           },
           "by_setting": {
@@ -4391,7 +4405,7 @@
                     "missed": 0
                   },
                   "reports": 4,
-                  "homes": 2
+                  "homes": 1
                 }
               },
               "per_endpoint": true
@@ -4418,7 +4432,7 @@
                     "missed": 0
                   },
                   "reports": 4,
-                  "homes": 2
+                  "homes": 1
                 }
               },
               "per_endpoint": true
@@ -4445,7 +4459,7 @@
                     "missed": 0
                   },
                   "reports": 4,
-                  "homes": 2
+                  "homes": 1
                 }
               },
               "per_endpoint": true
@@ -4464,7 +4478,8 @@
       "home_tags": [
         "03fe6207e047",
         "6781009c9f3d"
-      ]
+      ],
+      "separate_working": 2
     },
     {
       "mode": "direct",
@@ -4735,7 +4750,8 @@
       "last_reported": "2026-12-13T00:17:26Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 4
     },
     {
       "mode": "direct",
@@ -4880,7 +4896,8 @@
       "last_reported": "2026-12-09T20:07:06Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 4
     },
     {
       "mode": "direct",
@@ -5226,7 +5243,8 @@
       "last_reported": "2026-12-10T23:14:27Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 3
     },
     {
       "mode": "direct",
@@ -5422,7 +5440,8 @@
       "last_reported": "2026-12-26T07:28:38Z",
       "home_tags": [
         "98fd88045f6a"
-      ]
+      ],
+      "separate_working": 3
     },
     {
       "mode": "direct",
@@ -5612,7 +5631,8 @@
       "last_reported": "2026-12-09T20:07:06Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 2
     },
     {
       "mode": "direct",
@@ -5688,7 +5708,8 @@
       "last_reported": "2026-12-09T08:38:12Z",
       "home_tags": [
         "9b43a0ec00e6"
-      ]
+      ],
+      "separate_working": 2
     },
     {
       "mode": "direct",
@@ -5830,7 +5851,8 @@
       "last_reported": "2026-12-14T10:46:16Z",
       "home_tags": [
         "b396d3d4e424"
-      ]
+      ],
+      "separate_working": 2
     },
     {
       "mode": "direct",
@@ -5989,7 +6011,8 @@
       "last_reported": "2026-12-14T10:46:16Z",
       "home_tags": [
         "b396d3d4e424"
-      ]
+      ],
+      "separate_working": 2
     },
     {
       "mode": "direct",
@@ -6158,7 +6181,8 @@
       "last_reported": "2026-12-09T23:15:38Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 2
     },
     {
       "mode": "direct",
@@ -6173,7 +6197,7 @@
         "model": "TRADFRI Driver 10W"
       },
       "reports": 2,
-      "homes": 2,
+      "homes": 1,
       "accepted": 2,
       "refused": 0,
       "works": {
@@ -6208,7 +6232,7 @@
             "followed": 0,
             "missed": 0
           },
-          "homes": 2,
+          "homes": 1,
           "home_tags": [
             "03fe6207e047",
             "6781009c9f3d"
@@ -6234,7 +6258,7 @@
                 "missed": 0
               },
               "reports": 2,
-              "homes": 2
+              "homes": 1
             }
           },
           "by_setting": {}
@@ -6257,7 +6281,7 @@
                 "missed": 0
               },
               "reports": 2,
-              "homes": 2
+              "homes": 1
             }
           },
           "by_setting": {
@@ -6283,7 +6307,7 @@
                     "missed": 0
                   },
                   "reports": 2,
-                  "homes": 2
+                  "homes": 1
                 }
               },
               "per_endpoint": true
@@ -6302,7 +6326,8 @@
       "home_tags": [
         "03fe6207e047",
         "6781009c9f3d"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -6317,7 +6342,7 @@
         "model": "TRADFRI Driver 30W"
       },
       "reports": 2,
-      "homes": 2,
+      "homes": 1,
       "accepted": 2,
       "refused": 0,
       "works": {
@@ -6352,7 +6377,7 @@
             "followed": 0,
             "missed": 0
           },
-          "homes": 2,
+          "homes": 1,
           "home_tags": [
             "03fe6207e047",
             "6781009c9f3d"
@@ -6378,7 +6403,7 @@
                 "missed": 0
               },
               "reports": 2,
-              "homes": 2
+              "homes": 1
             }
           },
           "by_setting": {}
@@ -6401,7 +6426,7 @@
                 "missed": 0
               },
               "reports": 2,
-              "homes": 2
+              "homes": 1
             }
           },
           "by_setting": {
@@ -6427,7 +6452,7 @@
                     "missed": 0
                   },
                   "reports": 2,
-                  "homes": 2
+                  "homes": 1
                 }
               },
               "per_endpoint": true
@@ -6446,7 +6471,8 @@
       "home_tags": [
         "03fe6207e047",
         "6781009c9f3d"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -6461,7 +6487,7 @@
         "model": "TRADFRI Driver 10W"
       },
       "reports": 2,
-      "homes": 2,
+      "homes": 1,
       "accepted": 2,
       "refused": 0,
       "works": {
@@ -6496,7 +6522,7 @@
             "followed": 0,
             "missed": 0
           },
-          "homes": 2,
+          "homes": 1,
           "home_tags": [
             "03fe6207e047",
             "6781009c9f3d"
@@ -6522,7 +6548,7 @@
                 "missed": 0
               },
               "reports": 2,
-              "homes": 2
+              "homes": 1
             }
           },
           "by_setting": {}
@@ -6545,7 +6571,7 @@
                 "missed": 0
               },
               "reports": 2,
-              "homes": 2
+              "homes": 1
             }
           },
           "by_setting": {
@@ -6571,7 +6597,7 @@
                     "missed": 0
                   },
                   "reports": 2,
-                  "homes": 2
+                  "homes": 1
                 }
               },
               "per_endpoint": true
@@ -6590,7 +6616,8 @@
       "home_tags": [
         "03fe6207e047",
         "6781009c9f3d"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "group",
@@ -7270,7 +7297,8 @@
       "last_reported": "2026-12-12T17:53:12Z",
       "home_tags": [
         "04f8c1f3b570"
-      ]
+      ],
+      "separate_working": 2
     },
     {
       "mode": "group",
@@ -7842,7 +7870,8 @@
       "last_reported": "2026-12-12T17:53:12Z",
       "home_tags": [
         "04f8c1f3b570"
-      ]
+      ],
+      "separate_working": 2
     },
     {
       "mode": "direct",
@@ -8039,7 +8068,8 @@
       "last_reported": "2026-12-26T07:28:38Z",
       "home_tags": [
         "98fd88045f6a"
-      ]
+      ],
+      "separate_working": 2
     },
     {
       "mode": "direct",
@@ -8364,7 +8394,8 @@
       "last_reported": "2026-12-13T00:17:26Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 2
     },
     {
       "mode": "direct",
@@ -8560,7 +8591,8 @@
       "last_reported": "2026-12-09T23:15:38Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 2
     },
     {
       "mode": "direct",
@@ -8757,7 +8789,8 @@
       "last_reported": "2026-12-26T07:13:55Z",
       "home_tags": [
         "98fd88045f6a"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "group",
@@ -9080,7 +9113,8 @@
       "last_reported": "2026-12-14T23:21:17Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -9329,7 +9363,8 @@
       "last_reported": "2026-12-12T10:50:47Z",
       "home_tags": [
         "bef29b8943c4"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -9471,7 +9506,8 @@
       "last_reported": "2026-12-14T10:46:16Z",
       "home_tags": [
         "b396d3d4e424"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -9613,7 +9649,8 @@
       "last_reported": "2026-12-14T10:46:16Z",
       "home_tags": [
         "b396d3d4e424"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -9755,7 +9792,8 @@
       "last_reported": "2026-12-14T10:46:16Z",
       "home_tags": [
         "b396d3d4e424"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -9897,7 +9935,8 @@
       "last_reported": "2026-12-14T10:46:16Z",
       "home_tags": [
         "b396d3d4e424"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -10094,7 +10133,8 @@
       "last_reported": "2026-12-26T07:13:55Z",
       "home_tags": [
         "98fd88045f6a"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -10289,7 +10329,8 @@
       "last_reported": "2026-12-12T13:35:52Z",
       "home_tags": [
         "4a2df4643c7e"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "group",
@@ -10363,7 +10404,8 @@
       "last_reported": "2026-12-08T16:38:24Z",
       "home_tags": [
         "43c429b3f074"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "group",
@@ -10437,7 +10479,8 @@
       "last_reported": "2026-12-08T16:38:24Z",
       "home_tags": [
         "43c429b3f074"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -10551,7 +10594,8 @@
       "last_reported": "2026-12-15T08:48:23Z",
       "home_tags": [
         "abd09a01f09c"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -10720,12 +10764,13 @@
       "last_reported": "2026-12-12T13:35:52Z",
       "home_tags": [
         "4a2df4643c7e"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -10860,7 +10905,8 @@
       "last_reported": "2026-12-13T20:05:28Z",
       "home_tags": [
         "74acfd51319e"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "group",
@@ -11207,7 +11253,8 @@
       "last_reported": "2026-12-21T21:29:35Z",
       "home_tags": [
         "d119c0828cfd"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "group",
@@ -11554,7 +11601,8 @@
       "last_reported": "2026-12-21T21:30:10Z",
       "home_tags": [
         "d119c0828cfd"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -11629,7 +11677,8 @@
       "last_reported": "2026-12-07T22:48:58Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -11852,7 +11901,8 @@
       "last_reported": "2026-12-09T20:07:06Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -12021,7 +12071,8 @@
       "last_reported": "2026-12-09T20:07:06Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "group",
@@ -12242,7 +12293,8 @@
       "last_reported": "2026-12-14T23:21:17Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -12465,7 +12517,8 @@
       "last_reported": "2026-12-09T20:07:06Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "group",
@@ -12603,7 +12656,8 @@
       "last_reported": "2026-12-11T21:39:52Z",
       "home_tags": [
         "e73ff20fc914"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "group",
@@ -12741,7 +12795,8 @@
       "last_reported": "2026-12-11T21:39:52Z",
       "home_tags": [
         "e73ff20fc914"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "group",
@@ -12879,7 +12934,8 @@
       "last_reported": "2026-12-11T21:39:52Z",
       "home_tags": [
         "e73ff20fc914"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -12992,12 +13048,13 @@
       "last_reported": "2026-12-11T21:37:16Z",
       "home_tags": [
         "e73ff20fc914"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -13151,7 +13208,8 @@
       "home_tags": [
         "74acfd51319e",
         "aba8c3fd6931"
-      ]
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -13293,7 +13351,8 @@
       "last_reported": "2026-12-23T18:21:59Z",
       "home_tags": [
         "aba8c3fd6931"
-      ]
+      ],
+      "separate_working": 0
     },
     {
       "mode": "direct",
@@ -13435,7 +13494,8 @@
       "last_reported": "2026-12-13T02:24:25Z",
       "home_tags": [
         "19eafee7af9a"
-      ]
+      ],
+      "separate_working": 0
     },
     {
       "mode": "direct",
@@ -13576,12 +13636,13 @@
       "last_reported": "2026-12-17T22:09:05Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 0
     },
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -13716,7 +13777,8 @@
       "last_reported": "2026-12-23T18:13:53Z",
       "home_tags": [
         "aba8c3fd6931"
-      ]
+      ],
+      "separate_working": 0
     },
     {
       "mode": "group",
@@ -13789,7 +13851,8 @@
       "last_reported": "2026-12-07T22:48:58Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 0
     },
     {
       "mode": "group",
@@ -14057,7 +14120,8 @@
       "last_reported": "2026-12-17T22:09:05Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 0
     },
     {
       "mode": "direct",
@@ -14323,7 +14387,8 @@
       "last_reported": "2026-12-17T22:09:05Z",
       "home_tags": [
         "60d7815a6784"
-      ]
+      ],
+      "separate_working": 0
     }
   ],
   "technical_pairs": [
