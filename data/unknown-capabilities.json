@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:13:59.570Z",
+  "generated_at": "2026-12-26T10:46:57.158Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -221,48 +221,18 @@
         },
         {
           "manufacturer": "Philips",
-          "model": "LCT024",
+          "model": "915005997201",
           "count": 1
         },
         {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LCA005",
+          "manufacturer": "Philips",
+          "model": "Hue Akari downlight",
           "count": 1
         },
         {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LCA014",
+          "manufacturer": "Philips",
+          "model": "Hue white and color ambiance LightStrip plus",
           "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LCB001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LCB002",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LCB003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LCD006",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id_hex": "0xfc03",
-      "seen_on": [
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LCA003",
-          "count": 2
         },
         {
           "manufacturer": "Philips",
@@ -270,11 +240,6 @@
           "count": 1
         },
         {
-          "manufacturer": "sengled",
-          "model": "E1F-N5E",
-          "count": 1
-        },
-        {
           "manufacturer": "Signify Netherlands B.V.",
           "model": "LCA005",
           "count": 1
@@ -302,16 +267,6 @@
         {
           "manufacturer": "Signify Netherlands B.V.",
           "model": "LCD006",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LTA002",
-          "count": 1
-        },
-        {
-          "manufacturer": "Signify Netherlands B.V.",
-          "model": "LWV006",
           "count": 1
         }
       ]
@@ -326,6 +281,21 @@
         },
         {
           "manufacturer": "Philips",
+          "model": "915005997201",
+          "count": 1
+        },
+        {
+          "manufacturer": "Philips",
+          "model": "Hue Akari downlight",
+          "count": 1
+        },
+        {
+          "manufacturer": "Philips",
+          "model": "Hue white and color ambiance LightStrip plus",
+          "count": 1
+        },
+        {
+          "manufacturer": "Philips",
           "model": "LCT024",
           "count": 1
         },
@@ -367,6 +337,81 @@
         {
           "manufacturer": "Signify Netherlands B.V.",
           "model": "LTA002",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LTD021",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LWV006",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xfc03",
+      "seen_on": [
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA003",
+          "count": 2
+        },
+        {
+          "manufacturer": "Philips",
+          "model": "915005997201",
+          "count": 1
+        },
+        {
+          "manufacturer": "Philips",
+          "model": "LCT024",
+          "count": 1
+        },
+        {
+          "manufacturer": "sengled",
+          "model": "E1F-N5E",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA005",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCA014",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCB001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCB002",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCB003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LCD006",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LTA002",
+          "count": 1
+        },
+        {
+          "manufacturer": "Signify Netherlands B.V.",
+          "model": "LTD021",
           "count": 1
         },
         {

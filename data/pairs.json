@@ -3,6 +3,416 @@
     {
       "mode": "direct",
       "source": {
+        "key": "schneider-electric/ch2ax-switch-1",
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1"
+      },
+      "target": {
+        "key": "schneider-electric/ch2ax-switch-1",
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1"
+      },
+      "reports": 13,
+      "homes": 1,
+      "accepted": 13,
+      "refused": 0,
+      "works": {
+        "yes": 13,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 540,
+        "followed": 539,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "0x02050aff|0x02050aff": {
+          "source": "0x02050aff",
+          "target": "0x02050aff",
+          "accepted": 13,
+          "refused": 0,
+          "works": {
+            "yes": 13,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 540,
+            "followed": 539,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "98fd88045f6a"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "clipsal_wiser_switches": {
+              "builtin": null,
+              "accepted": 13,
+              "refused": 0,
+              "works": {
+                "yes": 13,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 540,
+                "followed": 539,
+                "missed": 0
+              },
+              "reports": 13,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "switch_actions": {
+              "label": "Switch actions",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 13
+              },
+              "values": {
+                "AlternateLight": {
+                  "accepted": 13,
+                  "refused": 0,
+                  "works": {
+                    "yes": 13,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 540,
+                    "followed": 539,
+                    "missed": 0
+                  },
+                  "reports": 13,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_indication": {
+              "label": "Switch indication",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 13
+              },
+              "values": {
+                "AlwaysOn": {
+                  "accepted": 13,
+                  "refused": 0,
+                  "works": {
+                    "yes": 13,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 540,
+                    "followed": 539,
+                    "missed": 0
+                  },
+                  "reports": 13,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "clipsal_wiser_switches": {
+              "builtin": null,
+              "accepted": 13,
+              "refused": 0,
+              "works": {
+                "yes": 13,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 540,
+                "followed": 539,
+                "missed": 0
+              },
+              "reports": 13,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "on_time_reload_options": {
+              "label": "On time reload options",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 13
+              },
+              "values": {
+                "OnTimeReloadCanceledByOffCommand": {
+                  "accepted": 13,
+                  "refused": 0,
+                  "works": {
+                    "yes": 13,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 540,
+                    "followed": 539,
+                    "missed": 0
+                  },
+                  "reports": 13,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "21|1": 13
+      },
+      "systems": {
+        "zha": 13
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-26T07:28:38Z",
+      "home_tags": [
+        "98fd88045f6a"
+      ]
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "schneider-electric/ch2ax-switch-1",
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1"
+      },
+      "target": {
+        "key": "signify-netherlands-b-v/ltd021",
+        "manufacturer": "Signify Netherlands B.V.",
+        "model": "LTD021"
+      },
+      "reports": 13,
+      "homes": 1,
+      "accepted": 13,
+      "refused": 0,
+      "works": {
+        "yes": 13,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 1012,
+        "followed": 1008,
+        "missed": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x02050aff|0x01002b00": {
+          "source": "0x02050aff",
+          "target": "0x01002b00",
+          "accepted": 13,
+          "refused": 0,
+          "works": {
+            "yes": 13,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 1012,
+            "followed": 1008,
+            "missed": 1
+          },
+          "homes": 1,
+          "home_tags": [
+            "98fd88045f6a"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "clipsal_wiser_switches": {
+              "builtin": null,
+              "accepted": 13,
+              "refused": 0,
+              "works": {
+                "yes": 13,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 1012,
+                "followed": 1008,
+                "missed": 1
+              },
+              "reports": 13,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "switch_actions": {
+              "label": "Switch actions",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 13
+              },
+              "values": {
+                "AlternateLight": {
+                  "accepted": 13,
+                  "refused": 0,
+                  "works": {
+                    "yes": 13,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 1012,
+                    "followed": 1008,
+                    "missed": 1
+                  },
+                  "reports": 13,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_indication": {
+              "label": "Switch indication",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 13
+              },
+              "values": {
+                "AlwaysOn": {
+                  "accepted": 13,
+                  "refused": 0,
+                  "works": {
+                    "yes": 13,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 1012,
+                    "followed": 1008,
+                    "missed": 1
+                  },
+                  "reports": 13,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 13,
+              "refused": 0,
+              "works": {
+                "yes": 13,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 1012,
+                "followed": 1008,
+                "missed": 1
+              },
+              "reports": 13,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "none": 13
+              },
+              "values": {
+                "On": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 184,
+                    "followed": 183,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                },
+                "Off": {
+                  "accepted": 12,
+                  "refused": 0,
+                  "works": {
+                    "yes": 12,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 828,
+                    "followed": 825,
+                    "missed": 1
+                  },
+                  "reports": 12,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "21|11": 13
+      },
+      "systems": {
+        "zha": 13
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-26T07:13:55Z",
+      "home_tags": [
+        "98fd88045f6a"
+      ]
+    },
+    {
+      "mode": "direct",
+      "source": {
         "key": "sonoff/zbm5-3c-80-86",
         "manufacturer": "SONOFF",
         "model": "ZBM5-3C-80/86"
@@ -935,6 +1345,203 @@
       "home_tags": [
         "03fe6207e047",
         "6781009c9f3d"
+      ]
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "schneider-electric/ch2ax-switch-1",
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1"
+      },
+      "target": {
+        "key": "philips/hue-akari-downlight",
+        "manufacturer": "Philips",
+        "model": "Hue Akari downlight"
+      },
+      "reports": 9,
+      "homes": 1,
+      "accepted": 9,
+      "refused": 0,
+      "works": {
+        "yes": 9,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 244,
+        "followed": 229,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x02050aff|0x01002b00": {
+          "source": "0x02050aff",
+          "target": "0x01002b00",
+          "accepted": 9,
+          "refused": 0,
+          "works": {
+            "yes": 9,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 244,
+            "followed": 229,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "98fd88045f6a"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "clipsal_wiser_switches": {
+              "builtin": null,
+              "accepted": 9,
+              "refused": 0,
+              "works": {
+                "yes": 9,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 244,
+                "followed": 229,
+                "missed": 0
+              },
+              "reports": 9,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "switch_actions": {
+              "label": "Switch actions",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 9
+              },
+              "values": {
+                "AlternateLight": {
+                  "accepted": 9,
+                  "refused": 0,
+                  "works": {
+                    "yes": 9,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 244,
+                    "followed": 229,
+                    "missed": 0
+                  },
+                  "reports": 9,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_indication": {
+              "label": "Switch indication",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 9
+              },
+              "values": {
+                "AlwaysOn": {
+                  "accepted": 9,
+                  "refused": 0,
+                  "works": {
+                    "yes": 9,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 244,
+                    "followed": 229,
+                    "missed": 0
+                  },
+                  "reports": 9,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "hue_light": {
+              "builtin": true,
+              "accepted": 9,
+              "refused": 0,
+              "works": {
+                "yes": 9,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 244,
+                "followed": 229,
+                "missed": 0
+              },
+              "reports": 9,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "hue_light": 9
+              },
+              "values": {
+                "Off": {
+                  "accepted": 9,
+                  "refused": 0,
+                  "works": {
+                    "yes": 9,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 244,
+                    "followed": 229,
+                    "missed": 0
+                  },
+                  "reports": 9,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "21|11": 9
+      },
+      "systems": {
+        "zha": 9
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-26T07:13:55Z",
+      "home_tags": [
+        "98fd88045f6a"
       ]
     },
     {
@@ -2334,14 +2941,14 @@
     {
       "mode": "direct",
       "source": {
-        "key": "schneider-electric/ch2ax-switch-1",
+        "key": "schneider-electric/ch10ax-switch-1",
         "manufacturer": "Schneider Electric",
-        "model": "CH2AX/SWITCH/1"
+        "model": "CH10AX/SWITCH/1"
       },
       "target": {
-        "key": "schneider-electric/ch2ax-switch-1",
-        "manufacturer": "Schneider Electric",
-        "model": "CH2AX/SWITCH/1"
+        "key": "signify-netherlands-b-v/ltd021",
+        "manufacturer": "Signify Netherlands B.V.",
+        "model": "LTD021"
       },
       "reports": 5,
       "homes": 1,
@@ -2354,17 +2961,18 @@
         "not_sure": 0
       },
       "seen": {
-        "presses": 73,
-        "followed": 73,
+        "presses": 3,
+        "followed": 3,
         "missed": 0
       },
       "clusters": [
-        "0x0006"
+        "0x0006",
+        "0x0008"
       ],
       "by_firmware": {
-        "0x02050aff|0x02050aff": {
-          "source": "0x02050aff",
-          "target": "0x02050aff",
+        "002.010.009 R|0x01002b00": {
+          "source": "002.010.009 R",
+          "target": "0x01002b00",
           "accepted": 5,
           "refused": 0,
           "works": {
@@ -2374,8 +2982,8 @@
             "not_sure": 0
           },
           "seen": {
-            "presses": 73,
-            "followed": 73,
+            "presses": 3,
+            "followed": 3,
             "missed": 0
           },
           "homes": 1,
@@ -2398,8 +3006,8 @@
                 "not_sure": 0
               },
               "seen": {
-                "presses": 73,
-                "followed": 73,
+                "presses": 3,
+                "followed": 3,
                 "missed": 0
               },
               "reports": 5,
@@ -2424,8 +3032,8 @@
                     "not_sure": 0
                   },
                   "seen": {
-                    "presses": 73,
-                    "followed": 73,
+                    "presses": 3,
+                    "followed": 3,
                     "missed": 0
                   },
                   "reports": 5,
@@ -2451,8 +3059,8 @@
                     "not_sure": 0
                   },
                   "seen": {
-                    "presses": 73,
-                    "followed": 73,
+                    "presses": 3,
+                    "followed": 3,
                     "missed": 0
                   },
                   "reports": 5,
@@ -2465,7 +3073,7 @@
         },
         "target": {
           "by_quirk": {
-            "clipsal_wiser_switches": {
+            "none": {
               "builtin": null,
               "accepted": 5,
               "refused": 0,
@@ -2476,8 +3084,8 @@
                 "not_sure": 0
               },
               "seen": {
-                "presses": 73,
-                "followed": 73,
+                "presses": 3,
+                "followed": 3,
                 "missed": 0
               },
               "reports": 5,
@@ -2485,28 +3093,45 @@
             }
           },
           "by_setting": {
-            "on_time_reload_options": {
-              "label": "On time reload options",
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
               "kind": "choice",
               "quirks": {
-                "clipsal_wiser_switches": 5
+                "none": 5
               },
               "values": {
-                "OnTimeReloadCanceledByOffCommand": {
-                  "accepted": 5,
+                "On": {
+                  "accepted": 2,
                   "refused": 0,
                   "works": {
-                    "yes": 5,
+                    "yes": 2,
                     "some": 0,
                     "no": 0,
                     "not_sure": 0
                   },
                   "seen": {
-                    "presses": 73,
-                    "followed": 73,
+                    "presses": 0,
+                    "followed": 0,
                     "missed": 0
                   },
-                  "reports": 5,
+                  "reports": 2,
+                  "homes": 1
+                },
+                "Off": {
+                  "accepted": 3,
+                  "refused": 0,
+                  "works": {
+                    "yes": 3,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 3,
+                    "followed": 3,
+                    "missed": 0
+                  },
+                  "reports": 3,
                   "homes": 1
                 }
               },
@@ -2516,7 +3141,7 @@
         }
       },
       "endpoints": {
-        "21|1": 5
+        "21|11": 5
       },
       "systems": {
         "zha": 5
@@ -4601,6 +5226,202 @@
       "last_reported": "2026-12-10T23:14:27Z",
       "home_tags": [
         "60d7815a6784"
+      ]
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "schneider-electric/ch10ax-switch-1",
+        "manufacturer": "Schneider Electric",
+        "model": "CH10AX/SWITCH/1"
+      },
+      "target": {
+        "key": "schneider-electric/ch10ax-switch-1",
+        "manufacturer": "Schneider Electric",
+        "model": "CH10AX/SWITCH/1"
+      },
+      "reports": 3,
+      "homes": 1,
+      "accepted": 3,
+      "refused": 0,
+      "works": {
+        "yes": 3,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 1,
+        "followed": 1,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "002.010.009 R|002.010.009 R": {
+          "source": "002.010.009 R",
+          "target": "002.010.009 R",
+          "accepted": 3,
+          "refused": 0,
+          "works": {
+            "yes": 3,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 1,
+            "followed": 1,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "98fd88045f6a"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "clipsal_wiser_switches": {
+              "builtin": null,
+              "accepted": 3,
+              "refused": 0,
+              "works": {
+                "yes": 3,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 1,
+                "followed": 1,
+                "missed": 0
+              },
+              "reports": 3,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "switch_actions": {
+              "label": "Switch actions",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 3
+              },
+              "values": {
+                "AlternateLight": {
+                  "accepted": 3,
+                  "refused": 0,
+                  "works": {
+                    "yes": 3,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 1,
+                    "followed": 1,
+                    "missed": 0
+                  },
+                  "reports": 3,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_indication": {
+              "label": "Switch indication",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 3
+              },
+              "values": {
+                "AlwaysOn": {
+                  "accepted": 3,
+                  "refused": 0,
+                  "works": {
+                    "yes": 3,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 1,
+                    "followed": 1,
+                    "missed": 0
+                  },
+                  "reports": 3,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "clipsal_wiser_switches": {
+              "builtin": null,
+              "accepted": 3,
+              "refused": 0,
+              "works": {
+                "yes": 3,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 1,
+                "followed": 1,
+                "missed": 0
+              },
+              "reports": 3,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "on_time_reload_options": {
+              "label": "On time reload options",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 3
+              },
+              "values": {
+                "OnTimeReloadCanceledByOffCommand": {
+                  "accepted": 3,
+                  "refused": 0,
+                  "works": {
+                    "yes": 3,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 1,
+                    "followed": 1,
+                    "missed": 0
+                  },
+                  "reports": 3,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "21|1": 3
+      },
+      "systems": {
+        "zha": 3
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-26T07:28:38Z",
+      "home_tags": [
+        "98fd88045f6a"
       ]
     },
     {
@@ -7026,6 +7847,203 @@
     {
       "mode": "direct",
       "source": {
+        "key": "schneider-electric/ch10ax-switch-1",
+        "manufacturer": "Schneider Electric",
+        "model": "CH10AX/SWITCH/1"
+      },
+      "target": {
+        "key": "philips/hue-akari-downlight",
+        "manufacturer": "Philips",
+        "model": "Hue Akari downlight"
+      },
+      "reports": 2,
+      "homes": 1,
+      "accepted": 2,
+      "refused": 0,
+      "works": {
+        "yes": 2,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "002.010.009 R|0x01002b00": {
+          "source": "002.010.009 R",
+          "target": "0x01002b00",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "98fd88045f6a"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "clipsal_wiser_switches": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "switch_actions": {
+              "label": "Switch actions",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 2
+              },
+              "values": {
+                "AlternateLight": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_indication": {
+              "label": "Switch indication",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 2
+              },
+              "values": {
+                "AlwaysOn": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "hue_light": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "hue_light": 2
+              },
+              "values": {
+                "Off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "21|11": 2
+      },
+      "systems": {
+        "zha": 2
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-26T07:28:38Z",
+      "home_tags": [
+        "98fd88045f6a"
+      ]
+    },
+    {
+      "mode": "direct",
+      "source": {
         "key": "sonoff/zbm5-1c-80-86",
         "manufacturer": "SONOFF",
         "model": "ZBM5-1C-80/86"
@@ -7542,6 +8560,203 @@
       "last_reported": "2026-12-09T23:15:38Z",
       "home_tags": [
         "60d7815a6784"
+      ]
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "schneider-electric/ch2ax-switch-1",
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1"
+      },
+      "target": {
+        "key": "philips/hue-white-and-color-ambiance-lightstrip-plus",
+        "manufacturer": "Philips",
+        "model": "Hue white and color ambiance LightStrip plus"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 184,
+        "followed": 183,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x02050aff|0x01002900": {
+          "source": "0x02050aff",
+          "target": "0x01002900",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 184,
+            "followed": 183,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "98fd88045f6a"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "clipsal_wiser_switches": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 184,
+                "followed": 183,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "switch_actions": {
+              "label": "Switch actions",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 1
+              },
+              "values": {
+                "AlternateLight": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 184,
+                    "followed": 183,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_indication": {
+              "label": "Switch indication",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 1
+              },
+              "values": {
+                "AlwaysOn": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 184,
+                    "followed": 183,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "hue_light": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 184,
+                "followed": 183,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "hue_light": 1
+              },
+              "values": {
+                "On": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 184,
+                    "followed": 183,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "21|11": 1
+      },
+      "systems": {
+        "zha": 1
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-26T07:13:55Z",
+      "home_tags": [
+        "98fd88045f6a"
       ]
     },
     {
@@ -8687,6 +9902,203 @@
     {
       "mode": "direct",
       "source": {
+        "key": "schneider-electric/ch2ax-switch-1",
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1"
+      },
+      "target": {
+        "key": "philips/915005997201",
+        "manufacturer": "Philips",
+        "model": "915005997201"
+      },
+      "reports": 1,
+      "homes": 1,
+      "accepted": 1,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 6,
+        "followed": 6,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x02050aff|0x01002900": {
+          "source": "0x02050aff",
+          "target": "0x01002900",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 6,
+            "followed": 6,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "98fd88045f6a"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "clipsal_wiser_switches": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 6,
+                "followed": 6,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "switch_actions": {
+              "label": "Switch actions",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 1
+              },
+              "values": {
+                "AlternateLight": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 6,
+                    "followed": 6,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_indication": {
+              "label": "Switch indication",
+              "kind": "choice",
+              "quirks": {
+                "clipsal_wiser_switches": 1
+              },
+              "values": {
+                "AlwaysOn": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 6,
+                    "followed": 6,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 6,
+                "followed": 6,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "none": 1
+              },
+              "values": {
+                "Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 6,
+                    "followed": 6,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "21|11": 1
+      },
+      "systems": {
+        "zha": 1
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-26T07:13:55Z",
+      "home_tags": [
+        "98fd88045f6a"
+      ]
+    },
+    {
+      "mode": "direct",
+      "source": {
         "key": "ikea-of-sweden/rodret-wireless-dimmer",
         "manufacturer": "IKEA of Sweden",
         "model": "RODRET wireless dimmer"
@@ -9313,7 +10725,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -9448,596 +10860,6 @@
       "last_reported": "2026-12-13T20:05:28Z",
       "home_tags": [
         "74acfd51319e"
-      ]
-    },
-    {
-      "mode": "direct",
-      "source": {
-        "key": "schneider-electric/ch10ax-switch-1",
-        "manufacturer": "Schneider Electric",
-        "model": "CH10AX/SWITCH/1"
-      },
-      "target": {
-        "key": "philips/hue-akari-downlight",
-        "manufacturer": "Philips",
-        "model": "Hue Akari downlight"
-      },
-      "reports": 1,
-      "homes": 1,
-      "accepted": 1,
-      "refused": 0,
-      "works": {
-        "yes": 1,
-        "some": 0,
-        "no": 0,
-        "not_sure": 0
-      },
-      "seen": {
-        "presses": 0,
-        "followed": 0,
-        "missed": 0
-      },
-      "clusters": [
-        "0x0006",
-        "0x0008"
-      ],
-      "by_firmware": {
-        "002.010.009 R|0x01002b00": {
-          "source": "002.010.009 R",
-          "target": "0x01002b00",
-          "accepted": 1,
-          "refused": 0,
-          "works": {
-            "yes": 1,
-            "some": 0,
-            "no": 0,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 0,
-            "followed": 0,
-            "missed": 0
-          },
-          "homes": 1,
-          "home_tags": [
-            "98fd88045f6a"
-          ]
-        }
-      },
-      "setup": {
-        "source": {
-          "by_quirk": {
-            "clipsal_wiser_switches": {
-              "builtin": null,
-              "accepted": 1,
-              "refused": 0,
-              "works": {
-                "yes": 1,
-                "some": 0,
-                "no": 0,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 1,
-              "homes": 1
-            }
-          },
-          "by_setting": {
-            "switch_actions": {
-              "label": "Switch actions",
-              "kind": "choice",
-              "quirks": {
-                "clipsal_wiser_switches": 1
-              },
-              "values": {
-                "AlternateLight": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 1,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "switch_indication": {
-              "label": "Switch indication",
-              "kind": "choice",
-              "quirks": {
-                "clipsal_wiser_switches": 1
-              },
-              "values": {
-                "AlwaysOn": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 1,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        },
-        "target": {
-          "by_quirk": {
-            "hue_light": {
-              "builtin": true,
-              "accepted": 1,
-              "refused": 0,
-              "works": {
-                "yes": 1,
-                "some": 0,
-                "no": 0,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 1,
-              "homes": 1
-            }
-          },
-          "by_setting": {
-            "start_up_on_off": {
-              "label": "Power-on behaviour",
-              "kind": "choice",
-              "quirks": {
-                "hue_light": 1
-              },
-              "values": {
-                "Off": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 1,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        }
-      },
-      "endpoints": {
-        "21|11": 1
-      },
-      "systems": {
-        "zha": 1
-      },
-      "maker_tested": 0,
-      "last_reported": "2026-12-26T07:28:38Z",
-      "home_tags": [
-        "98fd88045f6a"
-      ]
-    },
-    {
-      "mode": "direct",
-      "source": {
-        "key": "schneider-electric/ch10ax-switch-1",
-        "manufacturer": "Schneider Electric",
-        "model": "CH10AX/SWITCH/1"
-      },
-      "target": {
-        "key": "schneider-electric/ch10ax-switch-1",
-        "manufacturer": "Schneider Electric",
-        "model": "CH10AX/SWITCH/1"
-      },
-      "reports": 1,
-      "homes": 1,
-      "accepted": 1,
-      "refused": 0,
-      "works": {
-        "yes": 1,
-        "some": 0,
-        "no": 0,
-        "not_sure": 0
-      },
-      "seen": {
-        "presses": 0,
-        "followed": 0,
-        "missed": 0
-      },
-      "clusters": [
-        "0x0006"
-      ],
-      "by_firmware": {
-        "002.010.009 R|002.010.009 R": {
-          "source": "002.010.009 R",
-          "target": "002.010.009 R",
-          "accepted": 1,
-          "refused": 0,
-          "works": {
-            "yes": 1,
-            "some": 0,
-            "no": 0,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 0,
-            "followed": 0,
-            "missed": 0
-          },
-          "homes": 1,
-          "home_tags": [
-            "98fd88045f6a"
-          ]
-        }
-      },
-      "setup": {
-        "source": {
-          "by_quirk": {
-            "clipsal_wiser_switches": {
-              "builtin": null,
-              "accepted": 1,
-              "refused": 0,
-              "works": {
-                "yes": 1,
-                "some": 0,
-                "no": 0,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 1,
-              "homes": 1
-            }
-          },
-          "by_setting": {
-            "switch_actions": {
-              "label": "Switch actions",
-              "kind": "choice",
-              "quirks": {
-                "clipsal_wiser_switches": 1
-              },
-              "values": {
-                "AlternateLight": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 1,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "switch_indication": {
-              "label": "Switch indication",
-              "kind": "choice",
-              "quirks": {
-                "clipsal_wiser_switches": 1
-              },
-              "values": {
-                "AlwaysOn": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 1,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        },
-        "target": {
-          "by_quirk": {
-            "clipsal_wiser_switches": {
-              "builtin": null,
-              "accepted": 1,
-              "refused": 0,
-              "works": {
-                "yes": 1,
-                "some": 0,
-                "no": 0,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 1,
-              "homes": 1
-            }
-          },
-          "by_setting": {
-            "on_time_reload_options": {
-              "label": "On time reload options",
-              "kind": "choice",
-              "quirks": {
-                "clipsal_wiser_switches": 1
-              },
-              "values": {
-                "OnTimeReloadCanceledByOffCommand": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 1,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        }
-      },
-      "endpoints": {
-        "21|1": 1
-      },
-      "systems": {
-        "zha": 1
-      },
-      "maker_tested": 0,
-      "last_reported": "2026-12-26T07:28:38Z",
-      "home_tags": [
-        "98fd88045f6a"
-      ]
-    },
-    {
-      "mode": "direct",
-      "source": {
-        "key": "schneider-electric/ch10ax-switch-1",
-        "manufacturer": "Schneider Electric",
-        "model": "CH10AX/SWITCH/1"
-      },
-      "target": {
-        "key": "signify-netherlands-b-v/ltd021",
-        "manufacturer": "Signify Netherlands B.V.",
-        "model": "LTD021"
-      },
-      "reports": 1,
-      "homes": 1,
-      "accepted": 1,
-      "refused": 0,
-      "works": {
-        "yes": 1,
-        "some": 0,
-        "no": 0,
-        "not_sure": 0
-      },
-      "seen": {
-        "presses": 0,
-        "followed": 0,
-        "missed": 0
-      },
-      "clusters": [
-        "0x0006",
-        "0x0008"
-      ],
-      "by_firmware": {
-        "002.010.009 R|0x01002b00": {
-          "source": "002.010.009 R",
-          "target": "0x01002b00",
-          "accepted": 1,
-          "refused": 0,
-          "works": {
-            "yes": 1,
-            "some": 0,
-            "no": 0,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 0,
-            "followed": 0,
-            "missed": 0
-          },
-          "homes": 1,
-          "home_tags": [
-            "98fd88045f6a"
-          ]
-        }
-      },
-      "setup": {
-        "source": {
-          "by_quirk": {
-            "clipsal_wiser_switches": {
-              "builtin": null,
-              "accepted": 1,
-              "refused": 0,
-              "works": {
-                "yes": 1,
-                "some": 0,
-                "no": 0,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 1,
-              "homes": 1
-            }
-          },
-          "by_setting": {
-            "switch_actions": {
-              "label": "Switch actions",
-              "kind": "choice",
-              "quirks": {
-                "clipsal_wiser_switches": 1
-              },
-              "values": {
-                "AlternateLight": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 1,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "switch_indication": {
-              "label": "Switch indication",
-              "kind": "choice",
-              "quirks": {
-                "clipsal_wiser_switches": 1
-              },
-              "values": {
-                "AlwaysOn": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 1,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        },
-        "target": {
-          "by_quirk": {
-            "none": {
-              "builtin": null,
-              "accepted": 1,
-              "refused": 0,
-              "works": {
-                "yes": 1,
-                "some": 0,
-                "no": 0,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 1,
-              "homes": 1
-            }
-          },
-          "by_setting": {
-            "start_up_on_off": {
-              "label": "Power-on behaviour",
-              "kind": "choice",
-              "quirks": {
-                "none": 1
-              },
-              "values": {
-                "On": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 1,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        }
-      },
-      "endpoints": {
-        "21|11": 1
-      },
-      "systems": {
-        "zha": 1
-      },
-      "maker_tested": 0,
-      "last_reported": "2026-12-26T07:28:38Z",
-      "home_tags": [
-        "98fd88045f6a"
       ]
     },
     {
@@ -12175,7 +12997,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -12759,7 +13581,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
