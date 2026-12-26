@@ -1,0 +1,90 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "_TZE284_oitavov2",
+      "model": "TS0601",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "0x00000050"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0004",
+              "0x0005",
+              "0xef00",
+              "0x0000",
+              "0xed00",
+              "0x0402",
+              "0x0001",
+              "0x0408"
+            ],
+            "out_clusters": [
+              "0x0019",
+              "0x000a"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-26T07:23:51.209Z",
+        "card_version": "1.20.2",
+        "source_issue": 1305
+      },
+      "installation_id": "25fd8150535db5c7",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.3",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "Nabu Casa",
+          "model": "Home Assistant Connect ZBT-2",
+          "firmware": "7.5.1.0 build 0 (20260224005837)"
+        },
+        "card_version": "1.20.2",
+        "integration_version": "1.20.2"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 4417,
+        "quirk": "builder:(_TZE200_myd45weu / TS0601)"
+      }
+    }
+  ],
+  "capabilities": {
+    "1|0x00000050": {
+      "endpoint": 1,
+      "firmware": "0x00000050",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-26T07:23:51.209Z",
+      "first_seen": "2026-12-26T07:23:51.209Z",
+      "manufacturer": "_TZE284_oitavov2",
+      "model": "TS0601",
+      "in_clusters": [
+        "0x0004",
+        "0x0005",
+        "0xef00",
+        "0x0000",
+        "0xed00",
+        "0x0402",
+        "0x0001",
+        "0x0408"
+      ],
+      "out_clusters": [
+        "0x0019",
+        "0x000a"
+      ],
+      "clusters": {}
+    }
+  }
+}
