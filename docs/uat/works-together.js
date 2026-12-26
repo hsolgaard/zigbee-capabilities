@@ -2,13 +2,13 @@
 // have bound and shared, by job (the type grid), by the devices proven with
 // the most partners, or as a filtered list. Data: data/pairs.json, built by
 // the index rebuild from binding reports.
-import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat29";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat29";
-import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat29";
-import { deviceUrl } from "./evidence.js?v=uat29";
-import { formatName } from "./firmware-updates.js?v=uat29";
-import { fetchAnswersDoc } from "./device-answers.js?v=uat29";
-import { deviceType, typeGroup } from "./capabilities.js?v=uat29";
+import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat32";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat32";
+import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat32";
+import { deviceUrl } from "./evidence.js?v=uat32";
+import { formatName } from "./firmware-updates.js?v=uat32";
+import { fetchAnswersDoc } from "./device-answers.js?v=uat32";
+import { deviceType, typeGroup } from "./capabilities.js?v=uat32";
 import {
   FROM_TYPES,
   TO_TYPES,
@@ -33,7 +33,7 @@ import {
   matchingDevices,
   setupSummary,
   pairUrl,
-} from "./works-together-data.js?v=uat29";
+} from "./works-together-data.js?v=uat32";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const PAGE = 30;
@@ -112,7 +112,7 @@ function renderGrid() {
       <thead><tr><th scope="col"><span class="muted small">controls &rarr;</span></th>${cols.map(([, l]) => `<th scope="col">${esc(l)}</th>`).join("")}</tr></thead>
       <tbody>${rows.map(([f, l]) => `<tr><th scope="row">${esc(l)}</th>${cols.map(([t]) => cellHtml(f, t)).join("")}</tr>`).join("")}</tbody>
     </table>
-    <p class="small muted wt-legend"><span class="chip-ev chip-good">Proven</span> works, in ${PROVEN_HOMES} or more homes · <span class="chip-ev chip-good">Works in 1 home</span> waiting for a second home to confirm it · <span class="chip-ev chip-warn">Mixed</span> · <span class="chip-ev chip-part">Accepted, not tried yet</span> · <span class="chip-ev chip-bad">Doesn't work</span></p>`;
+    <p class="small muted wt-legend"><span class="chip-ev chip-good">Proven</span> works, in ${PROVEN_HOMES} or more homes · <span class="chip-ev chip-good">Works in 1 home</span> waiting for a second home to confirm it (with ", 3 bindings" when it worked on several separate bindings there) · <span class="chip-ev chip-warn">Mixed</span> · <span class="chip-ev chip-part">Accepted, not tried yet</span> · <span class="chip-ev chip-bad">Doesn't work</span></p>`;
 }
 
 // ---- Plays well with others ----
@@ -163,7 +163,7 @@ function modeHtml(p) {
   const homes = p.homes ? `, from ${plural(p.homes, "home")}` : "";
   const fws = firmwareText(p);
   return `<div class="wt-mode">
-    <div class="wt-mode-head"><span class="chip-ev ${KIND_CHIP[kind]}">${esc(kindText(kind, p.homes, KIND_TEXT))}</span>
+    <div class="wt-mode-head"><span class="chip-ev ${KIND_CHIP[kind]}">${esc(kindText(kind, p.homes, KIND_TEXT, p.separate_working))}</span>
       <strong>${p.mode === "group" ? "Through a group" : "Direct binding"}</strong>${p.clusters.length ? ` <span class="muted small">${esc(clusterText(p.clusters))}</span>` : ""}</div>
     <div class="small">Accepted by the device: ${esc(acc || "no reports")} · Works when tried: ${esc(works || "nobody has said yet")}${esc(seen)}</div>
     <div class="small muted">${plural(p.reports, "report")}${homes}</div>
@@ -179,7 +179,7 @@ function pairHtml(g, focus = null) {
   const depends = g.modes.length > 1 && kinds.size > 1 ? `<span class="muted small">depends on how they're bound</span>` : "";
   const self = g.source.key === g.target.key;
   return `<div class="device-card wt-pair">
-    <div class="wt-pair-head"><span class="chip-ev ${KIND_CHIP[g.kind]}">${esc(kindText(g.kind, Math.max(...g.modes.filter((m) => pairKind(m) === "good").map((m) => m.homes || 1), 0), KIND_TEXT))}</span> ${waysText(g) ? `<span class="wt-ways small">${esc(waysText(g))}</span>` : ""} ${depends}</div>
+    <div class="wt-pair-head"><span class="chip-ev ${KIND_CHIP[g.kind]}">${esc(kindText(g.kind, Math.max(...g.modes.filter((m) => pairKind(m) === "good").map((m) => m.homes || 1), 0), KIND_TEXT, Math.max(0, ...g.modes.filter((m) => pairKind(m) === "good").map((m) => m.separate_working || 0))))}</span> ${waysText(g) ? `<span class="wt-ways small">${esc(waysText(g))}</span>` : ""} ${depends}</div>
     <div class="wt-pair-devices">
       <span><a href="${esc(deviceUrl(g.source.manufacturer, g.source.model))}">${esc(deviceName(g.source))}</a> ${ww(g.source)}</span>
       <span class="wt-arrow" aria-label="controls">&rarr;</span>

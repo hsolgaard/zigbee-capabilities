@@ -7,13 +7,13 @@
 <title>Guide - Zigbee Capabilities</title>
 <meta name="description" content="How to use Zigbee Capabilities: choosing a device, checking one before you buy, bind or update it, finding devices that work together, finding out why something stopped working, and how to read the evidence.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=uat29">
+<link rel="stylesheet" href="style.css?v=uat32">
 <script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="site-header">
   <div class="wrap">
-    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a> <span class="uat-tag" title="Test version 31, 23 Dec 2026">UAT 31</span></p>
+    <p class="site-name"><a href="index.html"><img class="site-logo" src="logo.svg" alt="" width="28" height="28">Zigbee Capabilities</a> <span class="uat-tag" title="Test version 32, 26 Dec 2026">UAT 32</span></p>
     <h1>Guide</h1>
     <p class="tagline">What this site is for, how to get an answer quickly, and how far to trust it.</p>
     <nav class="site-nav" aria-label="Site">
@@ -203,6 +203,13 @@
     <p>A binding with both (Identify and On/Off, say) counts as control: the result is about the switching.</p>
     <p class="hint">One known limit: a few devices are controlled by a sensor's readings, such as a radiator valve that uses a temperature sensor bound to it. Those bindings carry a reading (Temperature Measurement), not a control cluster, so for now they're listed as reporting and not counted as working, even when they do work. They'll be counted once the first one is shared and the pairing is known.</p>
     <p>Three different numbers are kept apart: how many binding results were shared, how many different pairs of devices they cover, and how many homes they came from. Ten results from one home are one home, so they never make a pair Proven on their own.</p>
+    <p>So a result that works has three levels:</p>
+    <ul>
+      <li><strong>Works in 1 home:</strong> one binding worked in one home.</li>
+      <li><strong>Works in 1 home, 3 bindings</strong> (or however many): separate bindings of the same two models worked in that home, usually several switches and lights. That rules out one odd device, but not something about that home's setup, such as its coordinator, settings or the way it was tested.</li>
+      <li><strong>Proven:</strong> 2 or more homes found it works.</li>
+    </ul>
+    <p>The same binding shared again doesn't add a binding or a home. And when a home shares again under a new installation ID (for example after moving from the card to the integration), the site recognises the repeated bindings and still counts it as one home.</p>
   </section>
 
   <section id="help-community">
@@ -334,7 +341,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="small">UAT version 31 (23 Dec 2026)</p>
+    <p class="small">UAT version 32 (26 Dec 2026)</p>
     <p class="footer-links"><a href="guide.html">Guide</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
     <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
     <p>Data is community-submitted and openly licensed - see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository.</p>

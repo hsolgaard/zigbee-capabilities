@@ -2,9 +2,9 @@
 // every way they were bound, the result, firmware, and how owners had them
 // set up (quirk and settings at both ends), from data/pairs.json.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat29";
-import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat29";
-import { deviceUrl } from "./evidence.js?v=uat29";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat32";
+import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=uat32";
+import { deviceUrl } from "./evidence.js?v=uat32";
 import {
   pairKind,
   KIND_TEXT,
@@ -18,10 +18,10 @@ import {
   humanValue,
   firmwareReader,
   firmwareRows,
-} from "./works-together-data.js?v=uat29";
-import { formatName } from "./firmware-updates.js?v=uat29";
-import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=uat29";
-import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=uat29";
+} from "./works-together-data.js?v=uat32";
+import { formatName } from "./firmware-updates.js?v=uat32";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=uat32";
+import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=uat32";
 
 let READ_FW = null;
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
@@ -131,7 +131,7 @@ function modeHtml(m, src, tgt) {
     })
     .join("");
   return `<section class="pair-mode">
-    <h2><span class="chip-ev ${KIND_CHIP[kind]}">${esc(kindText(kind, m.homes, KIND_TEXT))}</span> ${esc(modeName(m))}</h2>
+    <h2><span class="chip-ev ${KIND_CHIP[kind]}">${esc(kindText(kind, m.homes, KIND_TEXT, m.separate_working))}</span> ${esc(modeName(m))}</h2>
     <ul>
       <li>Accepted by the device: ${esc(t.acc || "no reports")}</li>
       <li>Works when tried: ${esc(t.works || "nobody has said yet")}</li>

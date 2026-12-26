@@ -3,7 +3,7 @@
 // device, as opposed to what its signature declares. Both files are built
 // by the index rebuild; this module only fetches and renders them.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat29";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat32";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data`;
 export const BEHAVIOUR_URL = `${RAW}/behaviour.json`;
@@ -101,9 +101,15 @@ export function pressesText(seen) {
 /** Homes needed before a result that works is "Proven" (UAT 16): one home
  *  could have answered wrongly. */
 export const PROVEN_HOMES = 2;
-/** The verdict's words: "Works in 1 home" until a second home agrees. */
-export function kindText(kind, homes, texts) {
-  if (kind === "good") return (homes || 0) >= PROVEN_HOMES ? "Proven" : (homes || 1) === 1 ? "Works in 1 home" : "Works";
+/** The verdict's words: "Works in 1 home" until a second home agrees.
+ *  In between (UAT 32): several separate bindings of the pair working in
+ *  that one home, which rules out a single odd device but not the setup. */
+export function kindText(kind, homes, texts, separate = 0) {
+  if (kind === "good") {
+    if ((homes || 0) >= PROVEN_HOMES) return "Proven";
+    if ((homes || 1) === 1) return (separate || 0) >= 2 ? `Works in 1 home, ${separate} bindings` : "Works in 1 home";
+    return "Works";
+  }
   return texts[kind];
 }
 

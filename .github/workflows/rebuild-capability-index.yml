@@ -603,14 +603,21 @@ jobs:
             if (unknownChanged) fs.writeFileSync("data/unknown-capabilities.json", nextUnknown);
 
             // Binding reports (one file per issue), then everything summarised.
-            const newEvents = (fs.existsSync("data/binding-reports") ? fs.readdirSync("data/binding-reports").filter((f) => f.endsWith(".json")).sort() : []).flatMap((f) => {
+            const bindingReportDocs = (fs.existsSync("data/binding-reports") ? fs.readdirSync("data/binding-reports").filter((f) => f.endsWith(".json")).sort() : []).flatMap((f) => {
               try {
-                return bindingLib.eventsFromReport(JSON.parse(fs.readFileSync(path.join("data/binding-reports", f), "utf8")));
+                return [JSON.parse(fs.readFileSync(path.join("data/binding-reports", f), "utf8"))];
               } catch (e) {
                 console.log(`Skipping data/binding-reports/${f}: ${e.message}`);
                 return [];
               }
             });
+            // One home that shared under two installation IDs (card, then
+            // integration) is counted once (UAT 32).
+            const sameHome = bindingLib.sameHomes(bindingReportDocs);
+            for (const [from, to] of Object.entries(sameHome)) console.log(`Same home: ${bindingLib.homeTag(from)} counted as ${bindingLib.homeTag(to)}`);
+            const homeOf = (id) => sameHome[id] || id;
+            const newEvents = bindingReportDocs.flatMap((r) => bindingLib.eventsFromReport(r, { homeOf }));
+            for (const e of bindingEvents) if (e.home) { e.installation = e.home; e.home = homeOf(e.home); }
             // Older cards read the one-result counts: new reports count there
             // too, where they map onto them (an answer of "not sure" doesn't).
             // UAT 18: what the older tests alone said (no partner model

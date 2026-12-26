@@ -139,14 +139,22 @@ function validate(input) {
 
 /** One normalised event per binding, from a new report or an old
  *  behaviour report (source side only, no target). */
-function eventsFromReport(r) {
+function eventsFromReport(r, { homeOf = null } = {}) {
   const at = (r.provenance && r.provenance.submitted_at) || null;
+  const id = r.installation_id || null;
+  const home = id && homeOf ? homeOf(id) : id;
   // A maker's own lab tests (UAT 26): welcome, but never an independent home.
   // Marked by ingest when the issue carries the manufacturer-test label.
   const maker = ((r.provenance && r.provenance.origin) || "") === "manufacturer";
   return (r.bindings || []).map((b) => ({
     report_id: b.report_id,
-    home: maker ? null : r.installation_id || null,
+    home: maker ? null : home,
+    // The installation's own tag, kept for matching a home's own results
+    // even when it's counted under another ID (UAT 32).
+    installation: maker ? null : id,
+    // Which share it came from: separate bindings in one share are separate
+    // devices, the same binding shared again is not (UAT 32).
+    share: (r.provenance && r.provenance.source_issue) || null,
     maker_tested: maker,
     system: (r.environment && r.environment.system) || null,
     at,
@@ -187,6 +195,82 @@ function eventFromBehaviourReport(r, n) {
     purpose: purposeOf(r.clusters),
     seen: null,
   };
+}
+
+/**
+ * One home, two installation IDs (UAT 32). A home that moves from the card
+ * to the integration (or clears its browser) gets a new ID, and sharing the
+ * same bindings again then looked like a second home agreeing. Two IDs are
+ * treated as one home when their shares hold at least 3 identical bindings
+ * (same devices, firmware, settings, endpoints and clusters), making up at
+ * least 80% of the smaller one, on the same system and coordinator model.
+ * Two different homes would need the same devices on the same firmware with
+ * the same settings, bound the same way, several times over.
+ * Returns { installation_id: id it's counted under }, the earliest ID.
+ */
+const SAME_HOME_MIN = 3;
+const SAME_HOME_SHARE = 0.8;
+function sortedJson(v) {
+  if (Array.isArray(v)) return `[${v.map(sortedJson).join(",")}]`;
+  if (v && typeof v === "object") return `{${Object.keys(v).sort().map((k) => `${JSON.stringify(k)}:${sortedJson(v[k])}`).join(",")}}`;
+  return JSON.stringify(v === undefined ? null : v);
+}
+function deviceSig(d) {
+  if (!d) return null;
+  const settings = (d.settings || []).map((x) => ({ key: x.key, value: x.value === undefined ? null : x.value })).sort((a, b) => String(a.key).localeCompare(String(b.key)));
+  return { mf: d.manufacturer || null, model: d.model || null, fw: d.firmware || null, ep: d.endpoint == null ? null : d.endpoint, settings };
+}
+function bindingSig(b) {
+  const targets = b.mode === "direct" ? [deviceSig(b.target)] : ((b.target && b.target.group_members) || []).map(deviceSig);
+  return sortedJson({
+    mode: b.mode,
+    source: deviceSig(b.source),
+    targets: targets.map(sortedJson).sort(),
+    clusters: (b.clusters || []).map((c) => String(c).toLowerCase()).sort(),
+  });
+}
+function sameHomes(reports) {
+  const inst = new Map();
+  for (const r of reports || []) {
+    const id = r && r.installation_id;
+    if (!id || ((r.provenance && r.provenance.origin) || "") === "manufacturer") continue;
+    const i = inst.get(id) || { id, sigs: new Set(), coords: new Set(), systems: new Set(), first: null };
+    const env = r.environment || {};
+    if (env.coordinator && env.coordinator.model) i.coords.add(String(env.coordinator.model));
+    if (env.system) i.systems.add(env.system);
+    for (const b of r.bindings || []) if (!b.withdrawn) i.sigs.add(bindingSig(b));
+    const at = (r.provenance && r.provenance.submitted_at) || "";
+    if (at && (!i.first || at < i.first)) i.first = at;
+    inst.set(id, i);
+  }
+  const list = [...inst.values()].sort((a, b) => String(a.first || "~").localeCompare(String(b.first || "~")) || a.id.localeCompare(b.id));
+  const root = new Map(list.map((i) => [i.id, i.id]));
+  const find = (id) => {
+    while (root.get(id) !== id) id = root.get(id);
+    return id;
+  };
+  const overlap = (a, b) => [...a].some((x) => b.has(x));
+  for (let i = 0; i < list.length; i++) {
+    for (let j = i + 1; j < list.length; j++) {
+      const a = list[i];
+      const b = list[j];
+      if (!overlap(a.coords, b.coords) || !overlap(a.systems, b.systems)) continue;
+      let shared = 0;
+      for (const x of a.sigs) if (b.sigs.has(x)) shared += 1;
+      if (shared < SAME_HOME_MIN || shared < SAME_HOME_SHARE * Math.min(a.sigs.size, b.sigs.size)) continue;
+      const ra = find(a.id);
+      const rb = find(b.id);
+      if (ra === rb) continue;
+      // Counted under the earliest ID.
+      const ia = list.findIndex((x) => x.id === ra);
+      const ib = list.findIndex((x) => x.id === rb);
+      if (ia <= ib) root.set(rb, ra);
+      else root.set(ra, rb);
+    }
+  }
+  const out = {};
+  for (const i of list) if (find(i.id) !== i.id) out[i.id] = find(i.id);
+  return out;
 }
 
 /** Keeps the latest event per report id (a binding shared again). */
@@ -414,6 +498,8 @@ function pairs(events, { pairsByKey = {} } = {}) {
           maker_tested: 0,
           last_reported: null,
           _homes: new Set(),
+          _installs: new Set(),
+          _shares: new Map(),
           _cl: new Set(),
         };
         by.set(id, p);
@@ -421,12 +507,23 @@ function pairs(events, { pairsByKey = {} } = {}) {
       p.reports += 1;
       addLayers(p, e);
       if (e.home) p._homes.add(e.home);
+      if (e.installation || e.home) p._installs.add(e.installation || e.home);
+      // Separate working bindings of this pair from one installation
+      // (UAT 32). A binding keeps its report id when shared again, so this
+      // counts bindings, not shares; and it's per installation, not per
+      // home, so a home that changed ID isn't counted twice.
+      if (e.works === "yes" && e.installation && e.report_id) {
+        const k = e.installation;
+        if (!p._shares.has(k)) p._shares.set(k, new Set());
+        p._shares.get(k).add(e.report_id);
+      }
       (e.clusters || []).forEach((c) => p._cl.add(c));
       const sf = fwName(e.source.firmware, src.key);
       const tf = fwName(t.firmware, tgt.key);
-      const f = (p.by_firmware[`${sf}|${tf}`] = p.by_firmware[`${sf}|${tf}`] || { source: sf, target: tf, ...emptyLayers(), homes: 0, _homes: new Set() });
+      const f = (p.by_firmware[`${sf}|${tf}`] = p.by_firmware[`${sf}|${tf}`] || { source: sf, target: tf, ...emptyLayers(), homes: 0, _homes: new Set(), _installs: new Set() });
       addLayers(f, e);
       if (e.home) f._homes.add(e.home);
+      if (e.installation || e.home) f._installs.add(e.installation || e.home);
       if (e.maker_tested) p.maker_tested += 1;
       addSetup(p.setup.source, e, e.source);
       addSetup(p.setup.target, e, t);
@@ -444,13 +541,21 @@ function pairs(events, { pairsByKey = {} } = {}) {
       for (const st of Object.values(end.by_setting)) for (const v of Object.values(st.values)) finishCounted(v);
     }
     for (const f of Object.values(p.by_firmware)) {
-      f.home_tags = tagsOf(f._homes);
+      f.home_tags = tagsOf(f._installs);
+      delete f._installs;
       finishCounted(f);
     }
-    p.home_tags = tagsOf(p._homes);
+    // Every installation's tag, so a home that changed ID still recognises
+    // its own results; homes counts each home once (UAT 32).
+    p.home_tags = tagsOf(p._installs);
     p.homes = p._homes.size;
+    // The most separate working bindings of this pair from one installation:
+    // several devices of the same models, in one home.
+    p.separate_working = Math.max(0, ...[...p._shares.values()].map((x) => x.size));
     p.clusters = [...p._cl].sort();
     delete p._homes;
+    delete p._installs;
+    delete p._shares;
     delete p._cl;
     return p;
   });
@@ -469,4 +574,4 @@ function pairs(events, { pairsByKey = {} } = {}) {
 }
 
 module.exports = {
-  homeTag, validate, eventsFromReport, eventFromBehaviourReport, latestPerReport, summarise, pairs, slugify, setAliases, canonicalKey };
+  homeTag, validate, sameHomes, bindingSig, eventsFromReport, eventFromBehaviourReport, latestPerReport, summarise, pairs, slugify, setAliases, canonicalKey };

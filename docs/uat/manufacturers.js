@@ -1,17 +1,17 @@
 // For manufacturers: one manufacturer's models, the evidence for each, the
 // problems people found and what works. Worked out from the data files;
 // nothing is curated by hand.
-import { fetchCapabilityIndex } from "./capexplorer.js?v=uat29";
-import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=uat29";
-import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=uat29";
-import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat29";
-import { makeCtx } from "./capabilities.js?v=uat29";
-import { buildFindings, isFinding } from "./findings.js?v=uat29";
-import { makerPairs, recentActivity, makerDiscussions, makerTestCount, KIND_TEXT } from "./maker-extras.js?v=uat29";
-import { fetchOpportunities, oppCardHtml, promiseChip, brandOf, brandSlug, feedUrl, TUYA_LABEL, REPO_URL } from "./opportunities-data.js?v=uat29";
-import { KIND_CHIP, pairUrl } from "./works-together-data.js?v=uat29";
-import { fetchDiscussions, threadHtml, cycleText } from "./discussions-data.js?v=uat29";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat29";
+import { fetchCapabilityIndex } from "./capexplorer.js?v=uat32";
+import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=uat32";
+import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=uat32";
+import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=uat32";
+import { makeCtx } from "./capabilities.js?v=uat32";
+import { buildFindings, isFinding } from "./findings.js?v=uat32";
+import { makerPairs, recentActivity, makerDiscussions, makerTestCount, KIND_TEXT } from "./maker-extras.js?v=uat32";
+import { fetchOpportunities, oppCardHtml, promiseChip, brandOf, brandSlug, feedUrl, TUYA_LABEL, REPO_URL } from "./opportunities-data.js?v=uat32";
+import { KIND_CHIP, pairUrl } from "./works-together-data.js?v=uat32";
+import { fetchDiscussions, threadHtml, cycleText } from "./discussions-data.js?v=uat32";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat32";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -201,7 +201,8 @@ const pairLink = (g) => `<a href="${esc(pairUrl(g.source, g.target))}">${short(g
 const pairChip = (g) => {
   const workingModes = g.modes.filter((p) => (p.works || {}).yes);
   const homes = Math.max(0, ...workingModes.map((p) => p.homes || 0));
-  const text = g.kind === "good" ? (homes >= 2 ? "Proven" : "Works in 1 home") : KIND_TEXT[g.kind];
+  const separate = Math.max(0, ...workingModes.map((p) => p.separate_working || 0));
+  const text = g.kind === "good" ? (homes >= 2 ? "Proven" : separate >= 2 ? `Works in 1 home, ${separate} bindings` : "Works in 1 home") : KIND_TEXT[g.kind];
   return `<span class="chip ${KIND_CHIP[g.kind]}">${esc(text)}</span>`;
 };
 const modesText = (g) => g.modes.map((p) => (p.mode === "group" ? "group" : "direct")).join(" and ");

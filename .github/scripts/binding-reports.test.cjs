@@ -278,3 +278,50 @@ test("a technical binding can be shared without a works answer", () => {
   assert.deepEqual(v.errors || [], []);
   assert.equal((v.record || v).bindings[0].works, null);
 });
+
+// UAT 32
+const withEnv = (r, coord = "Home Assistant Connect ZBT-2", system = "zha", issue = 1) => ({ ...r, environment: { system, coordinator: { model: coord } }, provenance: { ...r.provenance, source_issue: issue } });
+const three = (prefix) => ["ZBMINIR2", "MINI-ZB2GS", "MINI-ZBDIM"].map((m, i) => binding({ report_id: `${prefix}${i}`.padEnd(16, "0"), target: { manufacturer: "SONOFF", model: m, firmware: { registry_sw_version: "0x1" }, endpoint: 1 } }));
+
+test("the same bindings shared under a second installation ID count as one home (UAT 32)", () => {
+  const a = withEnv(report(three("a"), "aaaaaaaaaaaaaaaa", "2026-12-10T10:00:00Z"), undefined, undefined, 748);
+  const b = withEnv(report([...three("b"), binding({ report_id: "bbbbbbbbbbbbbbb9", source: { ...binding().source, model: "ZBM5-2C-80/86" } })], "bbbbbbbbbbbbbbbb", "2026-12-22T10:00:00Z"), undefined, undefined, 1219);
+  const same = br.sameHomes([a, b]);
+  assert.deepStrictEqual(same, { bbbbbbbbbbbbbbbb: "aaaaaaaaaaaaaaaa" });
+  const homeOf = (id) => same[id] || id;
+  const { pairs } = br.pairs([a, b].flatMap((r) => br.eventsFromReport(r, { homeOf })));
+  const p = pairs.find((x) => x.target.model === "ZBMINIR2");
+  assert.strictEqual(p.homes, 1);
+  // Both IDs' tags kept, so either recognises its own result.
+  assert.deepStrictEqual(p.home_tags, [br.homeTag("aaaaaaaaaaaaaaaa"), br.homeTag("bbbbbbbbbbbbbbbb")].sort());
+});
+
+test("different homes stay different: other coordinator, other firmware or settings, or too little in common", () => {
+  const a = withEnv(report(three("a"), "aaaaaaaaaaaaaaaa"));
+  assert.deepStrictEqual(br.sameHomes([a, withEnv(report(three("b"), "bbbbbbbbbbbbbbbb"), "Sonoff Dongle Plus MG24")]), {});
+  const otherFw = three("b").map((x) => ({ ...x, source: { ...x.source, firmware: { registry_sw_version: "0x00001100" } } }));
+  assert.deepStrictEqual(br.sameHomes([a, withEnv(report(otherFw, "bbbbbbbbbbbbbbbb"))]), {});
+  const otherSetting = three("b").map((x) => ({ ...x, target: { ...x.target, settings: [{ key: "detach_relay", value: true }] } }));
+  assert.deepStrictEqual(br.sameHomes([a, withEnv(report(otherSetting, "bbbbbbbbbbbbbbbb"))]), {});
+  // Two in common is not enough.
+  assert.deepStrictEqual(br.sameHomes([withEnv(report(three("a").slice(0, 2), "aaaaaaaaaaaaaaaa")), withEnv(report(three("b").slice(0, 2), "bbbbbbbbbbbbbbbb"))]), {});
+  // Three in common out of many more is not enough either.
+  const many = Array.from({ length: 10 }, (_, i) => binding({ report_id: `c${i}`.padEnd(16, "0"), target: { manufacturer: "IKEA", model: `M${i}`, firmware: {}, endpoint: 1 } }));
+  assert.deepStrictEqual(br.sameHomes([withEnv(report([...three("a"), ...many], "aaaaaaaaaaaaaaaa")), withEnv(report([...three("b"), ...many.map((x, i) => ({ ...x, report_id: `d${i}`.padEnd(16, "0"), target: { ...x.target, model: `N${i}` } }))], "bbbbbbbbbbbbbbbb"))]), {});
+});
+
+test("separate working bindings of a pair in one home are counted; the same binding shared again is not (UAT 32)", () => {
+  const two = [binding({ report_id: "1000000000000000" }), binding({ report_id: "2000000000000000" }), binding({ report_id: "3000000000000000", works: "no" })];
+  const first = withEnv(report(two), undefined, undefined, 10);
+  const again = withEnv(report([binding({ report_id: "1000000000000000" })], undefined, "2026-12-09T10:00:00Z"), undefined, undefined, 11);
+  const { pairs } = br.pairs([first, again].flatMap((r) => br.eventsFromReport(r)));
+  assert.strictEqual(pairs[0].separate_working, 2);
+  const { pairs: p2 } = br.pairs(br.eventsFromReport(first));
+  assert.strictEqual(p2[0].separate_working, 2);
+  // Not added up across two IDs of one home.
+  const otherId = withEnv(report([binding({ report_id: "4000000000000000" })], "1111111111111111"), undefined, undefined, 12);
+  const same = { "1111111111111111": "00ff00ff00ff00ff" };
+  const { pairs: p3 } = br.pairs([first, otherId].flatMap((r) => br.eventsFromReport(r, { homeOf: (id) => same[id] || id })));
+  assert.strictEqual(p3[0].separate_working, 2);
+  assert.strictEqual(p3[0].homes, 1);
+});

@@ -17,3 +17,12 @@ test("a pair bound directly and through a group counts once, with both ways", ()
   const [g] = groupPairs(pairs.slice(0, 2));
   assert.equal(waysText(g), "Works directly and through a group");
 });
+
+test("a working pair in 1 home says how many separate bindings worked there; 2 homes is still Proven (UAT 32)", async () => {
+  const { kindText } = await import("../../docs/uat/issues-data.js");
+  const T = { good: "Works" };
+  assert.equal(kindText("good", 1, T), "Works in 1 home");
+  assert.equal(kindText("good", 1, T, 1), "Works in 1 home");
+  assert.equal(kindText("good", 1, T, 13), "Works in 1 home, 13 bindings");
+  assert.equal(kindText("good", 2, T, 13), "Proven");
+});
