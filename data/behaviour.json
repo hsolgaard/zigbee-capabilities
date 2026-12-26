@@ -6689,7 +6689,7 @@
           }
         },
         "partners": {
-          "philips/rwl020": {
+          "philips/rwl021": {
             "manufacturer": "Philips",
             "model": "RWL020",
             "reports": 1,
@@ -6945,7 +6945,7 @@
           }
         },
         "partners": {
-          "philips/rwl020": {
+          "philips/rwl021": {
             "manufacturer": "Philips",
             "model": "RWL020",
             "reports": 1,
@@ -6968,45 +6968,88 @@
       }
     }
   },
-  "philips/rwl020": {
+  "philips/rwl021": {
     "manufacturer": "Philips",
-    "model": "RWL020",
+    "model": "RWL021",
     "group_binding": {
       "counts": {
-        "stored_ignored": 1,
-        "works": 1
+        "stored_ignored": 2,
+        "works": 3
       },
       "by_firmware": {
         "0x43007401": {
-          "stored_ignored": 1,
+          "stored_ignored": 2,
+          "works": 2
+        },
+        "0x42006f9d": {
           "works": 1
         }
       },
       "by_clusters": {
         "0x0006,0x0008": {
           "counts": {
-            "stored_ignored": 1,
-            "works": 1
+            "stored_ignored": 2,
+            "works": 3
           },
           "by_firmware": {
             "0x43007401": {
-              "stored_ignored": 1,
+              "stored_ignored": 2,
+              "works": 2
+            },
+            "0x42006f9d": {
               "works": 1
             }
           }
         }
       },
       "last_reported": "2026-12-23T18:13:53Z",
-      "homes": 0
+      "homes": 2,
+      "older": {
+        "counts": {
+          "stored_ignored": 1,
+          "works": 2
+        },
+        "homes": 2
+      }
+    },
+    "direct_binding": {
+      "counts": {
+        "stored_ignored": 1
+      },
+      "by_firmware": {
+        "0x43007401": {
+          "stored_ignored": 1
+        }
+      },
+      "by_clusters": {
+        "0x0006,0x0008": {
+          "counts": {
+            "stored_ignored": 1
+          },
+          "by_firmware": {
+            "0x43007401": {
+              "stored_ignored": 1
+            }
+          }
+        }
+      },
+      "last_reported": "2026-12-01T17:55:17.394Z",
+      "homes": 0,
+      "older": {
+        "counts": {
+          "stored_ignored": 1
+        },
+        "homes": 0
+      }
     },
     "binding": {
       "group": {
-        "accepted": 2,
+        "accepted": 5,
         "refused": 0,
         "works": {
-          "yes": 1,
+          "yes": 3,
           "some": 0,
-          "no": 1,
+          "no": 2,
           "not_sure": 0
         },
         "seen": {
@@ -7014,16 +7057,16 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 2,
-        "homes": 2,
+        "reports": 5,
+        "homes": 4,
         "by_firmware": {
           "0x43007401": {
-            "accepted": 2,
+            "accepted": 4,
             "refused": 0,
             "works": {
-              "yes": 1,
+              "yes": 2,
               "some": 0,
-              "no": 1,
+              "no": 2,
               "not_sure": 0
             },
             "seen": {
@@ -7031,17 +7074,33 @@
               "followed": 0,
               "missed": 0
             },
-            "homes": 2
-          }
-        },
-        "by_clusters": {
-          "0x0006,0x0008": {
-            "accepted": 2,
+            "homes": 3
+          },
+          "0x42006f9d": {
+            "accepted": 1,
             "refused": 0,
             "works": {
               "yes": 1,
               "some": 0,
-              "no": 1,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "homes": 1
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 5,
+            "refused": 0,
+            "works": {
+              "yes": 3,
+              "some": 0,
+              "no": 2,
               "not_sure": 0
             },
             "seen": {
@@ -7129,155 +7188,6 @@
           }
         },
         "last_reported": "2026-12-23T18:13:53Z"
-      }
-    }
-  },
-  "philips/rwl021": {
-    "manufacturer": "Philips",
-    "model": "RWL021",
-    "group_binding": {
-      "counts": {
-        "stored_ignored": 1,
-        "works": 2
-      },
-      "by_firmware": {
-        "0x43007401": {
-          "stored_ignored": 1,
-          "works": 1
-        },
-        "0x42006f9d": {
-          "works": 1
-        }
-      },
-      "by_clusters": {
-        "0x0006,0x0008": {
-          "counts": {
-            "stored_ignored": 1,
-            "works": 2
-          },
-          "by_firmware": {
-            "0x43007401": {
-              "stored_ignored": 1,
-              "works": 1
-            },
-            "0x42006f9d": {
-              "works": 1
-            }
-          }
-        }
-      },
-      "last_reported": "2026-12-07T18:09:57.781Z",
-      "homes": 2,
-      "older": {
-        "counts": {
-          "stored_ignored": 1,
-          "works": 2
-        },
-        "homes": 2
-      }
-    },
-    "direct_binding": {
-      "counts": {
-        "stored_ignored": 1
-      },
-      "by_firmware": {
-        "0x43007401": {
-          "stored_ignored": 1
-        }
-      },
-      "by_clusters": {
-        "0x0006,0x0008": {
-          "counts": {
-            "stored_ignored": 1
-          },
-          "by_firmware": {
-            "0x43007401": {
-              "stored_ignored": 1
-            }
-          }
-        }
-      },
-      "last_reported": "2026-12-01T17:55:17.394Z",
-      "homes": 0,
-      "older": {
-        "counts": {
-          "stored_ignored": 1
-        },
-        "homes": 0
-      }
-    },
-    "binding": {
-      "group": {
-        "accepted": 3,
-        "refused": 0,
-        "works": {
-          "yes": 2,
-          "some": 0,
-          "no": 1,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 3,
-        "homes": 2,
-        "by_firmware": {
-          "0x43007401": {
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          },
-          "0x42006f9d": {
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 1
-          }
-        },
-        "by_clusters": {
-          "0x0006,0x0008": {
-            "accepted": 3,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {},
-        "by_quirk": {},
-        "partners": {},
-        "last_reported": "2026-12-07T18:09:57.781Z"
       },
       "direct": {
         "accepted": 1,
@@ -8883,7 +8793,7 @@
           }
         },
         "partners": {
-          "philips/rwl020": {
+          "philips/rwl021": {
             "manufacturer": "Philips",
             "model": "RWL020",
             "reports": 2,
