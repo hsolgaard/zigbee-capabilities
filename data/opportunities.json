@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-24T10:21:16.440Z",
+ "generated_at": "2026-12-26T10:40:18.938Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -116,9 +116,9 @@
  ],
  "opportunities": [
   {
-   "id": "pair-group-philips-rwl020--signify-netherlands-b-v-lca003",
+   "id": "pair-group-philips-rwl021--signify-netherlands-b-v-lca003",
    "source": {
-    "key": "philips/rwl020",
+    "key": "philips/rwl021",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -128,7 +128,7 @@
     "model": "LCA003"
    },
    "devices": [
-    "philips/rwl020",
+    "philips/rwl021",
     "signify-netherlands-b-v/lca003"
    ],
    "mode": "group",
@@ -161,7 +161,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl020",
+     "philips/rwl021",
      "signify-netherlands-b-v/lca003"
     ],
     "mode": "group",
@@ -171,7 +171,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl020&target=signify-netherlands-b-v%2Flca003"
+    "pair": "pair.html?source=philips%2Frwl021&target=signify-netherlands-b-v%2Flca003"
    },
    "category": "mixed",
    "priority": 82,
@@ -197,7 +197,7 @@
     "failed": 1,
     "partial": 0
    },
-   "first_seen": "2026-12-24T10:21:16.440Z"
+   "first_seen": "2026-12-26T10:40:18.938Z"
   },
   {
    "id": "pair-direct-signify-netherlands-b-v-rwl022--signify-netherlands-b-v-lca015",
@@ -938,6 +938,87 @@
    "first_seen": "2026-12-17T22:11:06.466Z"
   },
   {
+   "id": "pair-direct-schneider-electric-ch2ax-switch-1--schneider-electric-ch2ax-switch-1",
+   "source": {
+    "key": "schneider-electric/ch2ax-switch-1",
+    "manufacturer": "Schneider Electric",
+    "model": "CH2AX/SWITCH/1"
+   },
+   "target": {
+    "key": "schneider-electric/ch2ax-switch-1",
+    "manufacturer": "Schneider Electric",
+    "model": "CH2AX/SWITCH/1"
+   },
+   "devices": [
+    "schneider-electric/ch2ax-switch-1",
+    "schneider-electric/ch2ax-switch-1"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 5,
+    "homes": 1,
+    "home_tags": [
+     "98fd88045f6a"
+    ],
+    "accepted": 5,
+    "refused": 0,
+    "works": {
+     "yes": 5,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 73,
+     "followed": 73,
+     "missed": 0
+    },
+    "last_reported": "2026-12-26T07:28:38Z"
+   },
+   "needs": {
+    "devices": [
+     "schneider-electric/ch2ax-switch-1",
+     "schneider-electric/ch2ax-switch-1"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=schneider-electric%2Fch2ax-switch-1&target=schneider-electric%2Fch2ax-switch-1"
+   },
+   "category": "confirm",
+   "priority": 55,
+   "question": "Does CH2AX/SWITCH/1 → CH2AX/SWITCH/1 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 5 times, all in one home.",
+   "test": "Bind CH2AX/SWITCH/1 to CH2AX/SWITCH/1 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Schneider Electric"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 5,
+    "positive": 5,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-26T10:40:18.938Z"
+  },
+  {
    "id": "pair-direct-sonoff-zbm5-2c-80-86--sonoff-zbm5-2c-80-86",
    "source": {
     "key": "sonoff/zbm5-2c-80-86",
@@ -1183,9 +1264,9 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-group-philips-rwl020--philips-hue-white-and-color-ambiance-e26-e27-e14",
+   "id": "pair-group-philips-rwl021--philips-hue-white-and-color-ambiance-e26-e27-e14",
    "source": {
-    "key": "philips/rwl020",
+    "key": "philips/rwl021",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -1195,7 +1276,7 @@
     "model": "Hue white and color ambiance E26/E27/E14"
    },
    "devices": [
-    "philips/rwl020",
+    "philips/rwl021",
     "philips/hue-white-and-color-ambiance-e26-e27-e14"
    ],
    "mode": "group",
@@ -1227,7 +1308,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl020",
+     "philips/rwl021",
      "philips/hue-white-and-color-ambiance-e26-e27-e14"
     ],
     "mode": "group",
@@ -1237,7 +1318,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl020&target=philips%2Fhue-white-and-color-ambiance-e26-e27-e14"
+    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Fhue-white-and-color-ambiance-e26-e27-e14"
    },
    "category": "confirm",
    "category_text": "Independently confirm a failure",
@@ -1263,7 +1344,7 @@
     "failed": 1,
     "partial": 0
    },
-   "first_seen": "2026-12-24T10:21:16.440Z"
+   "first_seen": "2026-12-26T10:40:18.938Z"
   },
   {
    "id": "pair-group-sonoff-zbm5-2c-80-86--repenic-ltd-rs-r03azg",
@@ -3073,6 +3154,255 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
+   "id": "pair-direct-schneider-electric-ch10ax-switch-1--philips-hue-akari-downlight",
+   "source": {
+    "key": "schneider-electric/ch10ax-switch-1",
+    "manufacturer": "Schneider Electric",
+    "model": "CH10AX/SWITCH/1"
+   },
+   "target": {
+    "key": "philips/hue-akari-downlight",
+    "manufacturer": "Philips",
+    "model": "Hue Akari downlight"
+   },
+   "devices": [
+    "schneider-electric/ch10ax-switch-1",
+    "philips/hue-akari-downlight"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "home_tags": [
+     "98fd88045f6a"
+    ],
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-26T07:28:38Z"
+   },
+   "needs": {
+    "devices": [
+     "schneider-electric/ch10ax-switch-1",
+     "philips/hue-akari-downlight"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=schneider-electric%2Fch10ax-switch-1&target=philips%2Fhue-akari-downlight"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does CH10AX/SWITCH/1 → Hue Akari downlight (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind CH10AX/SWITCH/1 to Hue Akari downlight with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Schneider Electric",
+    "Philips"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-26T10:40:18.938Z"
+  },
+  {
+   "id": "pair-direct-schneider-electric-ch10ax-switch-1--schneider-electric-ch10ax-switch-1",
+   "source": {
+    "key": "schneider-electric/ch10ax-switch-1",
+    "manufacturer": "Schneider Electric",
+    "model": "CH10AX/SWITCH/1"
+   },
+   "target": {
+    "key": "schneider-electric/ch10ax-switch-1",
+    "manufacturer": "Schneider Electric",
+    "model": "CH10AX/SWITCH/1"
+   },
+   "devices": [
+    "schneider-electric/ch10ax-switch-1",
+    "schneider-electric/ch10ax-switch-1"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "home_tags": [
+     "98fd88045f6a"
+    ],
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-26T07:28:38Z"
+   },
+   "needs": {
+    "devices": [
+     "schneider-electric/ch10ax-switch-1",
+     "schneider-electric/ch10ax-switch-1"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=schneider-electric%2Fch10ax-switch-1&target=schneider-electric%2Fch10ax-switch-1"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does CH10AX/SWITCH/1 → CH10AX/SWITCH/1 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind CH10AX/SWITCH/1 to CH10AX/SWITCH/1 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Schneider Electric"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-26T10:40:18.938Z"
+  },
+  {
+   "id": "pair-direct-schneider-electric-ch10ax-switch-1--signify-netherlands-b-v-ltd021",
+   "source": {
+    "key": "schneider-electric/ch10ax-switch-1",
+    "manufacturer": "Schneider Electric",
+    "model": "CH10AX/SWITCH/1"
+   },
+   "target": {
+    "key": "signify-netherlands-b-v/ltd021",
+    "manufacturer": "Signify Netherlands B.V.",
+    "model": "LTD021"
+   },
+   "devices": [
+    "schneider-electric/ch10ax-switch-1",
+    "signify-netherlands-b-v/ltd021"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 1,
+    "homes": 1,
+    "home_tags": [
+     "98fd88045f6a"
+    ],
+    "accepted": 1,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-26T07:28:38Z"
+   },
+   "needs": {
+    "devices": [
+     "schneider-electric/ch10ax-switch-1",
+     "signify-netherlands-b-v/ltd021"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=schneider-electric%2Fch10ax-switch-1&target=signify-netherlands-b-v%2Fltd021"
+   },
+   "category": "confirm",
+   "priority": 51,
+   "question": "Does CH10AX/SWITCH/1 → LTD021 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 1 time, all in one home.",
+   "test": "Bind CH10AX/SWITCH/1 to LTD021 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "Schneider Electric",
+    "Philips"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 1,
+    "positive": 1,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-26T10:40:18.938Z"
+  },
+  {
    "id": "pair-direct-sonoff-zbm5-1c-80-86--sonoff-s60zbtpg",
    "source": {
     "key": "sonoff/zbm5-1c-80-86",
@@ -3727,9 +4057,9 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-group-philips-rwl020--philips-lct024",
+   "id": "pair-group-philips-rwl021--philips-lct024",
    "source": {
-    "key": "philips/rwl020",
+    "key": "philips/rwl021",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -3739,7 +4069,7 @@
     "model": "LCT024"
    },
    "devices": [
-    "philips/rwl020",
+    "philips/rwl021",
     "philips/lct024"
    ],
    "mode": "group",
@@ -3771,7 +4101,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl020",
+     "philips/rwl021",
      "philips/lct024"
     ],
     "mode": "group",
@@ -3781,7 +4111,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl020&target=philips%2Flct024"
+    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Flct024"
    },
    "category": "confirm",
    "priority": 51,
@@ -3807,7 +4137,7 @@
     "failed": 0,
     "partial": 0
    },
-   "first_seen": "2026-12-24T10:21:16.440Z"
+   "first_seen": "2026-12-26T10:40:18.938Z"
   },
   {
    "id": "pair-group-shelly-i4--hornbach-baumarkt-ag-viyu-gu10-350-cct-10454470",
