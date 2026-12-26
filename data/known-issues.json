@@ -578,9 +578,9 @@
         {
           "id": "binding:direct_binding",
           "source": "binding",
-          "kind": "not_scanned",
+          "kind": "contradicts_declaration",
           "title": "Direct binding accepted but ignored",
-          "summary": "2 binding tests (On/Off + Level Control): accepted but ignored, accepted but ignored. Nobody has shared a scan of this device yet, so it isn't known whether it declares it can send these commands.",
+          "summary": "2 binding tests (On/Off + Level Control): accepted but ignored, accepted but ignored. The device declares it can send these commands, so this contradicts its own signature.",
           "reports": 2,
           "evidence": [
             500,
