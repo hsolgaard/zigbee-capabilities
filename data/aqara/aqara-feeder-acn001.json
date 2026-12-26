@@ -105,5 +105,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Aqara_ZNCWWSQ01LM.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "Aqara",
+    "checked_model": "aqara.feeder.acn001",
+    "manufacturer": {
+      "url": "https://www.aqara.com/en/product/smart-pet-feeder-c1",
+      "confidence": "high"
+    }
   }
 }

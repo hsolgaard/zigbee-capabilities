@@ -547,6 +547,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Aqara|aqara.feeder.acn001": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Aqara|Ceiling Light T1M": {
       "searched_at": "2026-12-23",
       "manufacturer_candidate": null,
@@ -644,6 +649,11 @@
     },
     "eWeLight|ZB-CL01": {
       "searched_at": "2026-12-19",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "eWeLight|ZB-CT01": {
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1453,6 +1463,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Philips|RWL021": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Philips|SML001": {
       "searched_at": "2026-12-24",
       "manufacturer_candidate": null,
@@ -1648,6 +1663,11 @@
     },
     "Signify Netherlands B.V.|LTW013": {
       "searched_at": "2026-12-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Signify Netherlands B.V.|LWA001": {
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2520,7 +2540,8 @@
       "shop": true
     },
     "https://www2.meethue.com/en-us/p/hue-motion-sensor/046677473389": null,
-    "https://www.aqara.com/aqara_qube_t1_pro_overview": null
+    "https://www.aqara.com/aqara_qube_t1_pro_overview": null,
+    "https://www2.meethue.com/en-us/p/hue-outdoor-sensor/046677541736": null
   },
-  "generated_at": "2026-12-26T10:46:23.587Z"
+  "generated_at": "2026-12-26T10:57:34.884Z"
 }

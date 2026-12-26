@@ -237,5 +237,18 @@
         "integration_version": "1.16.0"
       }
     }
-  ]
+  ],
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Philips_RWL021.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "Philips",
+    "checked_model": "RWL021",
+    "manufacturer": {
+      "url": "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157",
+      "confidence": "high"
+    }
+  }
 }
