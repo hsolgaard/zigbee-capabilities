@@ -360,6 +360,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ32101000000_5oy7cysk|TS0210": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3290_gnl5a6a5xvql7c2a|TS1201": {
       "searched_at": "2026-12-23",
       "manufacturer_candidate": null,
@@ -2541,7 +2546,12 @@
     },
     "https://www2.meethue.com/en-us/p/hue-motion-sensor/046677473389": null,
     "https://www.aqara.com/aqara_qube_t1_pro_overview": null,
-    "https://www2.meethue.com/en-us/p/hue-outdoor-sensor/046677541736": null
+    "https://www2.meethue.com/en-us/p/hue-outdoor-sensor/046677541736": null,
+    "https://www.aqara.com/en/product/smart-pet-feeder-c1": {
+      "title": "Smart Pet Feeder C1",
+      "shop": true
+    },
+    "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157": null
   },
-  "generated_at": "2026-12-26T10:57:34.884Z"
+  "generated_at": "2026-12-26T10:58:51.725Z"
 }
