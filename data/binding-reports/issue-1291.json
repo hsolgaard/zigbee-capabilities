@@ -1,0 +1,677 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "482f754eabec999e",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.3",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "",
+      "model": "Generic Zigbee Coordinator (EZSP)",
+      "firmware": "8.0.2.0 build 397"
+    },
+    "card_version": "1.20.2",
+    "integration_version": "1.20.2"
+  },
+  "card_version": "1.20.2",
+  "bindings": [
+    {
+      "report_id": "494caf41bf7fe8a5",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02050aff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 21
+      },
+      "target": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02050aff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 16,
+        "followed": 16,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "9b83f41849ab7d2d",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02050aff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 21
+      },
+      "target": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02050aff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 11,
+        "followed": 11,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "749e4e7ffea2e07b",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02050aff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 21
+      },
+      "target": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02050aff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 10,
+        "followed": 10,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "92ca4ec2a826f851",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02050aff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 21
+      },
+      "target": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02050aff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 25,
+        "followed": 25,
+        "missed": 0
+      }
+    },
+    {
+      "report_id": "21338fa9d510041c",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH10AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": "002.010.009 R",
+          "registry_sw_version": "0x020a09ff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 21
+      },
+      "target": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH10AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": "002.010.009 R",
+          "registry_sw_version": "0x020a09ff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "07e098da63d1ab6d",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH10AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": "002.010.009 R",
+          "registry_sw_version": "0x020a09ff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 21
+      },
+      "target": {
+        "manufacturer": "Philips",
+        "model": "Hue Akari downlight",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01002b00"
+        },
+        "quirk": {
+          "name": "hue_light",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 11
+          }
+        ],
+        "endpoint": 11
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "cdf460ac719d9146",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH10AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": "002.010.009 R",
+          "registry_sw_version": "0x020a09ff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 21
+      },
+      "target": {
+        "manufacturer": "Signify Netherlands B.V.",
+        "model": "LTD021",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x01002b00"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "On",
+            "endpoint": 11
+          }
+        ],
+        "endpoint": 11
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "c39d11815e0b8755",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02050aff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 21
+      },
+      "target": {
+        "manufacturer": "Schneider Electric",
+        "model": "CH2AX/SWITCH/1",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x02050aff"
+        },
+        "quirk": {
+          "name": "clipsal_wiser_switches",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "on_time_reload_options",
+            "label": "On time reload options",
+            "kind": "choice",
+            "value": "OnTimeReloadCanceledByOffCommand",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions",
+            "label": "Switch actions",
+            "kind": "choice",
+            "value": "AlternateLight",
+            "endpoint": 21
+          },
+          {
+            "key": "switch_indication",
+            "label": "Switch indication",
+            "kind": "choice",
+            "value": "AlwaysOn",
+            "endpoint": 21
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 11,
+        "followed": 11,
+        "missed": 0
+      }
+    }
+  ],
+  "provenance": {
+    "source_issue": 1291,
+    "submitted_at": "2026-12-26T07:28:38Z"
+  }
+}
