@@ -1,0 +1,85 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "eWeLight",
+      "model": "ZB-CT01",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0x0008",
+              "0x0300",
+              "0x1000",
+              "0x0b05"
+            ],
+            "out_clusters": []
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-25T18:08:06.526Z",
+        "card_version": "1.20.2",
+        "source_issue": 1257
+      },
+      "installation_id": "b802f49cb11bc28c",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.3",
+        "zigpy_version": "2.5.2",
+        "radio_type": "znp",
+        "coordinator": {
+          "manufacturer": "Texas Instruments",
+          "model": "CC2652",
+          "firmware": "Z-Stack 20210708"
+        },
+        "card_version": "1.20.2",
+        "integration_version": "1.20.2"
+      },
+      "device": {
+        "role": "router",
+        "power_source": "mains",
+        "manufacturer_code": 4107,
+        "quirk": null
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-25T18:08:06.526Z",
+      "first_seen": "2026-12-25T18:08:06.526Z",
+      "manufacturer": "eWeLight",
+      "model": "ZB-CT01",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0x0008",
+        "0x0300",
+        "0x1000",
+        "0x0b05"
+      ],
+      "out_clusters": [],
+      "clusters": {}
+    }
+  }
+}
