@@ -617,6 +617,17 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Candeo|C202": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": {
+        "url": "https://candeo.io/store/zigbee-smart-dimmer-switch-c202/",
+        "title": "Zigbee Smart Dimmer Switch (No Neutral Required)",
+        "shop": true,
+        "evidence": "page mentions \"c202\"",
+        "method": "shop search on candeo.io"
+      },
+      "buy_candidate": null
+    },
     "CentraLite|4257050-RZHAC": {
       "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
@@ -1180,6 +1191,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "innr|SP 222": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "innr|SP 240": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -1443,6 +1459,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Philips|929003055001": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Philips|929003055201": {
       "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
@@ -1668,6 +1689,11 @@
     },
     "Signify Netherlands B.V.|LTA002": {
       "searched_at": "2026-12-11",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Signify Netherlands B.V.|LTA009": {
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2578,5 +2604,5 @@
     },
     "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157": null
   },
-  "generated_at": "2026-12-26T22:00:14.181Z"
+  "generated_at": "2026-12-26T22:02:16.854Z"
 }

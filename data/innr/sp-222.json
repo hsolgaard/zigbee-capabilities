@@ -1335,5 +1335,18 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Innr_SP_222.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "innr",
+    "checked_model": "SP 222",
+    "manufacturer": {
+      "url": "https://www.innr.com/en/product/smart-plug-zigbee30/",
+      "confidence": "high"
+    }
   }
 }
