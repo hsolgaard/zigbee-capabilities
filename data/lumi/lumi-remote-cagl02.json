@@ -1,0 +1,150 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.cagl02",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "0x0000001c"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0019",
+              "0x0012",
+              "0x0002",
+              "0xfcc0"
+            ],
+            "out_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0019"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "in_clusters": [
+              "0x0012"
+            ],
+            "out_clusters": [
+              "0x0012"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 3,
+            "in_clusters": [
+              "0x000c"
+            ],
+            "out_clusters": [
+              "0x000c"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-26T07:23:51.914Z",
+        "card_version": "1.20.2",
+        "source_issue": 1319
+      },
+      "installation_id": "25fd8150535db5c7",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.3",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "Nabu Casa",
+          "model": "Home Assistant Connect ZBT-2",
+          "firmware": "7.5.1.0 build 0 (20260224005837)"
+        },
+        "card_version": "1.20.2",
+        "integration_version": "1.20.2"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 4447,
+        "quirk": "aqara_cube_t1pro:CubeT1ProWithManufacturerCluster"
+      }
+    }
+  ],
+  "capabilities": {
+    "1|0x0000001c": {
+      "endpoint": 1,
+      "firmware": "0x0000001c",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-26T07:23:51.914Z",
+      "first_seen": "2026-12-26T07:23:51.914Z",
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.cagl02",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0019",
+        "0x0012",
+        "0x0002",
+        "0xfcc0"
+      ],
+      "out_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0019"
+      ],
+      "clusters": {}
+    },
+    "2|0x0000001c": {
+      "endpoint": 2,
+      "firmware": "0x0000001c",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-26T07:23:51.914Z",
+      "first_seen": "2026-12-26T07:23:51.914Z",
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.cagl02",
+      "in_clusters": [
+        "0x0012"
+      ],
+      "out_clusters": [
+        "0x0012"
+      ],
+      "clusters": {}
+    },
+    "3|0x0000001c": {
+      "endpoint": 3,
+      "firmware": "0x0000001c",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-26T07:23:51.914Z",
+      "first_seen": "2026-12-26T07:23:51.914Z",
+      "manufacturer": "LUMI",
+      "model": "lumi.remote.cagl02",
+      "in_clusters": [
+        "0x000c"
+      ],
+      "out_clusters": [
+        "0x000c"
+      ],
+      "clusters": {}
+    }
+  }
+}
