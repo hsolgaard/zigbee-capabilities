@@ -790,6 +790,10 @@
       "confidence": "high"
     },
     "checked_manufacturer": "_TZ3000_iivsrikg",
-    "checked_model": "TS0505B"
+    "checked_model": "TS0505B",
+    "manufacturer": {
+      "url": "https://www.aldi-sued.de/",
+      "confidence": "high"
+    }
   }
 }

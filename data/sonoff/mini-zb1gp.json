@@ -1044,6 +1044,11 @@
   "references": {
     "blakadder": null,
     "checked_manufacturer": "SONOFF",
-    "checked_model": "MINI-ZB1GP"
+    "checked_model": "MINI-ZB1GP",
+    "manufacturer": {
+      "url": "https://sonoff.tech/en-us/products/sonoff-mini-pm-zigbee-power-meter-mini-zb1gp",
+      "confidence": "high",
+      "source": "vendor_search"
+    }
   }
 }
