@@ -7,7 +7,7 @@
       "buy_candidate": null
     },
     "_TZ2000_a476raq2|TS0201": {
-      "searched_at": "2026-11-27",
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -816,7 +816,7 @@
       "buy_candidate": null
     },
     "HOBEIAN|ZG-301Z": {
-      "searched_at": "2026-11-26",
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -831,7 +831,7 @@
       "buy_candidate": null
     },
     "IKEA of Sweden|09BA": {
-      "searched_at": "2026-11-26",
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1036,7 +1036,7 @@
       "buy_candidate": null
     },
     "IKEA of Sweden|TRADFRI on/off switch": {
-      "searched_at": "2026-11-26",
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1239,7 +1239,7 @@
       "buy_candidate": null
     },
     "LEDVANCE|PLUG EU EM T": {
-      "searched_at": "2026-11-26",
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1324,7 +1324,7 @@
       "buy_candidate": null
     },
     "Nabu Casa|Home Assistant Connect ZBT-1": {
-      "searched_at": "2026-11-26",
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1630,7 +1630,7 @@
       "buy_candidate": null
     },
     "SONOFF|Dongle-PMG24_ZBRouter": {
-      "searched_at": "2026-11-26",
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2409,7 +2409,16 @@
       "title": "LED ceiling/wall lamp, STOFTMOLN, smart wireless dimmable, 37 cm",
       "shop": true
     },
-    "https://www.philips-hue.com/en-gb/p/-t/5060731P7": null
+    "https://www.philips-hue.com/en-gb/p/-t/5060731P7": null,
+    "https://www.ikea.com/us/en/p/symfonisk-sound-remote-gen-2-30527312/": {
+      "title": "Products",
+      "shop": true
+    },
+    "https://www.aqara.com/en/product/curtain-driver-e1": {
+      "title": "Curtain Driver E1 (Track Version)",
+      "shop": true
+    },
+    "https://www2.meethue.com/en-us/p/hue-motion-sensor/046677473389": null
   },
-  "generated_at": "2026-12-24T10:20:31.594Z"
+  "generated_at": "2026-12-26T10:40:48.634Z"
 }
