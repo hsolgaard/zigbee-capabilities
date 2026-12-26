@@ -279,5 +279,10 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "Philips",
+    "checked_model": "Hue Akari downlight"
   }
 }

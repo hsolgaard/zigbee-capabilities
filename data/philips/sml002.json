@@ -119,5 +119,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Philips_SML002.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "Philips",
+    "checked_model": "SML002",
+    "manufacturer": {
+      "url": "https://www2.meethue.com/en-us/p/hue-outdoor-sensor/046677541736",
+      "confidence": "high"
+    }
   }
 }

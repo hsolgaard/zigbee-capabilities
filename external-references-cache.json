@@ -845,6 +845,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "HOBEIAN|ZG-303Z": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Home Control|HC-BPB8-1": {
       "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
@@ -1140,6 +1145,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "innr|RB 252 C": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "innr|RB 287 C": {
       "searched_at": "2026-12-23",
       "manufacturer_candidate": null,
@@ -1408,8 +1418,23 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Philips|915005997201": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Philips|Hue Akari downlight": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Philips|Hue white ambiance E27 with Bluetooth": {
       "searched_at": "2026-12-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Philips|Hue white and color ambiance LightStrip plus": {
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1430,6 +1455,11 @@
     },
     "Philips|SML001": {
       "searched_at": "2026-12-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Philips|SML002": {
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1479,6 +1509,11 @@
         "evidence": "page mentions \"water\"",
         "method": "sitemap of smartthings.com"
       },
+      "buy_candidate": null
+    },
+    "Schneider Electric|CH10AX/SWITCH/1": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
       "buy_candidate": null
     },
     "Schneider Electric|CH2AX/SWITCH/1": {
@@ -1556,6 +1591,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Signify Netherlands B.V.|LCA008": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Signify Netherlands B.V.|LCA014": {
       "searched_at": "2026-12-14",
       "manufacturer_candidate": null,
@@ -1596,6 +1636,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Signify Netherlands B.V.|LTD021": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Signify Netherlands B.V.|LTO004": {
       "searched_at": "2026-12-14",
       "manufacturer_candidate": null,
@@ -1603,6 +1648,11 @@
     },
     "Signify Netherlands B.V.|LTW013": {
       "searched_at": "2026-12-24",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "Signify Netherlands B.V.|LWA011": {
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1977,6 +2027,11 @@
     },
     "tqlv4ug4|TS0001-custom": {
       "searched_at": "2026-12-23",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "unk_manufacturer|lumi.magnet.acn001": {
+      "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2467,5 +2522,5 @@
     "https://www2.meethue.com/en-us/p/hue-motion-sensor/046677473389": null,
     "https://www.aqara.com/aqara_qube_t1_pro_overview": null
   },
-  "generated_at": "2026-12-26T10:44:32.660Z"
+  "generated_at": "2026-12-26T10:46:23.587Z"
 }

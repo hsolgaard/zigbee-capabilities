@@ -1387,5 +1387,10 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "Schneider Electric",
+    "checked_model": "CH10AX/SWITCH/1"
   }
 }
