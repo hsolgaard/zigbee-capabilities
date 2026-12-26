@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T22:01:44.809Z",
+  "generated_at": "2026-12-26T22:41:56.806Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -482,6 +482,41 @@
       ]
     },
     {
+      "id_hex": "0xfc82",
+      "seen_on": [
+        {
+          "manufacturer": "innr",
+          "model": "SP 222",
+          "count": 2
+        },
+        {
+          "manufacturer": "ADEO",
+          "model": "LDSENK02F",
+          "count": 1
+        },
+        {
+          "manufacturer": "Adeo",
+          "model": "ZBEK-5",
+          "count": 1
+        },
+        {
+          "manufacturer": "innr",
+          "model": "RS 232 C",
+          "count": 1
+        },
+        {
+          "manufacturer": "innr",
+          "model": "SP 224",
+          "count": 1
+        },
+        {
+          "manufacturer": "The Home Depot",
+          "model": "Ecosmart-ZBT-A19-CCT-Bulb",
+          "count": 1
+        }
+      ]
+    },
+    {
       "id_hex": "0xfc02",
       "seen_on": [
         {
@@ -512,41 +547,6 @@
         {
           "manufacturer": "Signify Netherlands B.V.",
           "model": "LTO004",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id_hex": "0xfc82",
-      "seen_on": [
-        {
-          "manufacturer": "ADEO",
-          "model": "LDSENK02F",
-          "count": 1
-        },
-        {
-          "manufacturer": "Adeo",
-          "model": "ZBEK-5",
-          "count": 1
-        },
-        {
-          "manufacturer": "innr",
-          "model": "RS 232 C",
-          "count": 1
-        },
-        {
-          "manufacturer": "innr",
-          "model": "SP 222",
-          "count": 1
-        },
-        {
-          "manufacturer": "innr",
-          "model": "SP 224",
-          "count": 1
-        },
-        {
-          "manufacturer": "The Home Depot",
-          "model": "Ecosmart-ZBT-A19-CCT-Bulb",
           "count": 1
         }
       ]
@@ -2743,6 +2743,102 @@
       ]
     },
     {
+      "cluster_id_hex": "0xfc82",
+      "id_hex": "0x0010",
+      "seen_on": [
+        {
+          "manufacturer": "innr",
+          "model": "SP 222",
+          "count": 1
+        },
+        {
+          "manufacturer": "innr",
+          "model": "SP 224",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc82",
+      "id_hex": "0x0011",
+      "seen_on": [
+        {
+          "manufacturer": "innr",
+          "model": "SP 222",
+          "count": 1
+        },
+        {
+          "manufacturer": "innr",
+          "model": "SP 224",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc82",
+      "id_hex": "0x0012",
+      "seen_on": [
+        {
+          "manufacturer": "innr",
+          "model": "SP 222",
+          "count": 1
+        },
+        {
+          "manufacturer": "innr",
+          "model": "SP 224",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc82",
+      "id_hex": "0x0013",
+      "seen_on": [
+        {
+          "manufacturer": "innr",
+          "model": "SP 222",
+          "count": 1
+        },
+        {
+          "manufacturer": "innr",
+          "model": "SP 224",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc82",
+      "id_hex": "0x0014",
+      "seen_on": [
+        {
+          "manufacturer": "innr",
+          "model": "SP 222",
+          "count": 1
+        },
+        {
+          "manufacturer": "innr",
+          "model": "SP 224",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc82",
+      "id_hex": "0x0015",
+      "seen_on": [
+        {
+          "manufacturer": "innr",
+          "model": "SP 222",
+          "count": 1
+        },
+        {
+          "manufacturer": "innr",
+          "model": "SP 224",
+          "count": 1
+        }
+      ]
+    },
+    {
       "cluster_id_hex": "0xfc31",
       "id_hex": "0x0104",
       "seen_on": [
@@ -3701,72 +3797,6 @@
         {
           "manufacturer": "IKEA of Sweden",
           "model": "VALLHORN Wireless Motion Sensor",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc82",
-      "id_hex": "0x0010",
-      "seen_on": [
-        {
-          "manufacturer": "innr",
-          "model": "SP 224",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc82",
-      "id_hex": "0x0011",
-      "seen_on": [
-        {
-          "manufacturer": "innr",
-          "model": "SP 224",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc82",
-      "id_hex": "0x0012",
-      "seen_on": [
-        {
-          "manufacturer": "innr",
-          "model": "SP 224",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc82",
-      "id_hex": "0x0013",
-      "seen_on": [
-        {
-          "manufacturer": "innr",
-          "model": "SP 224",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc82",
-      "id_hex": "0x0014",
-      "seen_on": [
-        {
-          "manufacturer": "innr",
-          "model": "SP 224",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc82",
-      "id_hex": "0x0015",
-      "seen_on": [
-        {
-          "manufacturer": "innr",
-          "model": "SP 224",
           "count": 1
         }
       ]
