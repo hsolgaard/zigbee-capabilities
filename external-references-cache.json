@@ -1691,6 +1691,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Signify Netherlands B.V.|RWL022": {
+      "searched_at": "2026-12-26",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Sinope Technologies|SP2600ZB": {
       "searched_at": "2026-12-05",
       "manufacturer_candidate": null,
@@ -2553,5 +2558,5 @@
     },
     "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157": null
   },
-  "generated_at": "2026-12-26T10:58:51.725Z"
+  "generated_at": "2026-12-26T17:32:05.809Z"
 }
