@@ -1066,5 +1066,14 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Candeo_HK-DIM-A.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "Candeo",
+    "checked_model": "Candeo Zigbee Dimmer"
   }
 }

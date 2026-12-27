@@ -772,5 +772,14 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Neo_NAS-WR01B.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZ3000_zloso4jk",
+    "checked_model": "TS011F"
   }
 }

@@ -253,6 +253,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_zloso4jk|TS011F": {
+      "searched_at": "2026-12-27",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3002_iedhxgyi|TS0726": {
       "searched_at": "2026-12-16",
       "manufacturer_candidate": null,
@@ -631,6 +636,11 @@
         "evidence": "page mentions \"c202\"",
         "method": "shop search on candeo.io"
       },
+      "buy_candidate": null
+    },
+    "Candeo|Candeo Zigbee Dimmer": {
+      "searched_at": "2026-12-27",
+      "manufacturer_candidate": null,
       "buy_candidate": null
     },
     "CentraLite|4257050-RZHAC": {
@@ -1192,7 +1202,7 @@
       "buy_candidate": null
     },
     "innr|RS 232 C": {
-      "searched_at": "2026-11-28",
+      "searched_at": "2026-12-27",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1290,7 +1300,7 @@
       "buy_candidate": null
     },
     "LEDVANCE|LEDVANCE DIM": {
-      "searched_at": "2026-11-28",
+      "searched_at": "2026-12-27",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1415,7 +1425,7 @@
       "buy_candidate": null
     },
     "OSRAM|CLA60 RGBW OSRAM": {
-      "searched_at": "2026-11-28",
+      "searched_at": "2026-12-27",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1430,7 +1440,7 @@
       "buy_candidate": null
     },
     "Paulmann lamp|Dimmable Light": {
-      "searched_at": "2026-11-28",
+      "searched_at": "2026-12-27",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2610,5 +2620,5 @@
     "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157": null,
     "https://www.innr.com/en/product/smart-plug-zigbee30/": null
   },
-  "generated_at": "2026-12-26T22:41:59.879Z"
+  "generated_at": "2026-12-27T12:58:49.953Z"
 }
