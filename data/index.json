@@ -11624,7 +11624,15 @@
   {
     "manufacturer_slug": "tz3000-zloso4jk",
     "model_slug": "ts011f",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Neo_NAS-WR01B.html",
+        "match_method": "manufacturer_string_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "_TZ3000_zloso4jk",
+      "checked_model": "TS011F"
+    },
     "endpoint": 1,
     "firmware": "0x0000004a",
     "scan_count": 1,
@@ -33625,7 +33633,15 @@
   {
     "manufacturer_slug": "candeo",
     "model_slug": "candeo-zigbee-dimmer",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Candeo_HK-DIM-A.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Candeo",
+      "checked_model": "Candeo Zigbee Dimmer"
+    },
     "endpoint": 1,
     "firmware": "1.00",
     "scan_count": 1,
@@ -34115,7 +34131,15 @@
   {
     "manufacturer_slug": "candeo",
     "model_slug": "candeo-zigbee-dimmer",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Candeo_HK-DIM-A.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Candeo",
+      "checked_model": "Candeo Zigbee Dimmer"
+    },
     "endpoint": 242,
     "firmware": "1.00",
     "scan_count": 1,
