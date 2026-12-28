@@ -223,6 +223,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_vsasbzkf|TS0003": {
+      "searched_at": "2026-12-28",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_w0qqde0g|TS011F": {
       "searched_at": "2026-12-23",
       "manufacturer_candidate": null,
@@ -2625,5 +2630,5 @@
     "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157": null,
     "https://www.innr.com/en/product/smart-plug-zigbee30/": null
   },
-  "generated_at": "2026-12-28T19:52:25.279Z"
+  "generated_at": "2026-12-28T19:53:59.555Z"
 }
