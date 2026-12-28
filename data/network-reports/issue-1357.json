@@ -1,0 +1,406 @@
+{
+  "kind": "network_report",
+  "schema": 2,
+  "installation_id": "20dc3d1f318fa289",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.3",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "",
+      "model": "Generic Zigbee Coordinator (EZSP)",
+      "firmware": "7.4.3.0 build 0"
+    },
+    "card_version": "1.20.3",
+    "integration_version": "1.20.3"
+  },
+  "card_version": "1.20.3",
+  "period": {
+    "days": 32.7
+  },
+  "system": "zha",
+  "coordinator": {
+    "manufacturer": "",
+    "model": "Generic Zigbee Coordinator (EZSP)",
+    "firmware": "7.4.3.0 build 0"
+  },
+  "network": {
+    "devices": 35,
+    "routers": 24,
+    "end_devices": 10
+  },
+  "devices": [
+    {
+      "id": "d1",
+      "manufacturer": "",
+      "model": "Generic Zigbee Coordinator (EZSP)",
+      "firmware": "",
+      "power": "mains",
+      "role": "coordinator",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d2",
+      "manufacturer": "Zbeacon",
+      "model": "DS01",
+      "firmware": "0x10033607",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d3",
+      "manufacturer": "Zbeacon",
+      "model": "DS01",
+      "firmware": "0x10033607",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d4",
+      "manufacturer": "Zbeacon",
+      "model": "SNZB-05P",
+      "firmware": "0x10033607",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d5",
+      "manufacturer": "Zbeacon",
+      "model": "SNZB-05P",
+      "firmware": "0x10033607",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d6",
+      "manufacturer": "Zbeacon",
+      "model": "SNZB-05P",
+      "firmware": "0x10033607",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d7",
+      "manufacturer": "Zbeacon",
+      "model": "SNZB-05P",
+      "firmware": "0x10033607",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d8",
+      "manufacturer": "_TZ3040_bb6xaihh",
+      "model": "TS0202",
+      "firmware": "0x00000048",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d9",
+      "manufacturer": "_TZ3000_lf56vpxj",
+      "model": "TS0202",
+      "firmware": "0x00000046",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d10",
+      "manufacturer": "_TZ3000_upgcbody",
+      "model": "TS0207",
+      "firmware": "0x00000041",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d11",
+      "manufacturer": "HOBEIAN",
+      "model": "ZG-303Z",
+      "firmware": "",
+      "power": "battery",
+      "role": "end_device",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d12",
+      "manufacturer": "eWeLink",
+      "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
+      "firmware": "0x00001306",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 339.2,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d13",
+      "manufacturer": "eWeLink",
+      "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
+      "firmware": "0x00001306",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 339.2,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d14",
+      "manufacturer": "eWeLink",
+      "model": "CK-BL702-AL-01(7009_Z102LG03-1)",
+      "firmware": "0x00001306",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 1,
+      "changes": [
+        {
+          "after_hours": 339.2,
+          "seen": "joined"
+        }
+      ]
+    },
+    {
+      "id": "d15",
+      "manufacturer": "_TZ3000_zw7yf6yk",
+      "model": "TS0001",
+      "firmware": "0x00000048",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d16",
+      "manufacturer": "_TZ3000_zw7yf6yk",
+      "model": "TS0001",
+      "firmware": "0x00000048",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d17",
+      "manufacturer": "_TZ3000_zw7yf6yk",
+      "model": "TS0001",
+      "firmware": "0x00000048",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d18",
+      "manufacturer": "_TZ3000_zw7yf6yk",
+      "model": "TS0001",
+      "firmware": "0x00000048",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d19",
+      "manufacturer": "_TZ3000_zw7yf6yk",
+      "model": "TS0001",
+      "firmware": "0x00000048",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d20",
+      "manufacturer": "_TZ3000_zw7yf6yk",
+      "model": "TS0001",
+      "firmware": "0x00000048",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d21",
+      "manufacturer": "_TZ3000_zw7yf6yk",
+      "model": "TS0001",
+      "firmware": "0x00000048",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d22",
+      "manufacturer": "_TZ3000_zw7yf6yk",
+      "model": "TS0001",
+      "firmware": "0x00000048",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d23",
+      "manufacturer": "_TZ3000_mtnpt6ws",
+      "model": "TS0002",
+      "firmware": "0x00000048",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d24",
+      "manufacturer": "_TZ3210_mja6r5ix",
+      "model": "TS0505B",
+      "firmware": "0x10013607",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d25",
+      "manufacturer": "_TZ3210_mja6r5ix",
+      "model": "TS0505B",
+      "firmware": "0x10013607",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d26",
+      "manufacturer": "_TZ3210_mja6r5ix",
+      "model": "TS0505B",
+      "firmware": "0x10013607",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d27",
+      "manufacturer": "_TZE200_nslr42tt",
+      "model": "TS0601",
+      "firmware": "0x00000045",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d28",
+      "manufacturer": "HOBEIAN",
+      "model": "ZG-301Z",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d29",
+      "manufacturer": "HOBEIAN",
+      "model": "ZG-301Z",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d30",
+      "manufacturer": "HOBEIAN",
+      "model": "ZG-301Z",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d31",
+      "manufacturer": "HOBEIAN",
+      "model": "ZG-301Z",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d32",
+      "manufacturer": "HOBEIAN",
+      "model": "ZG-301Z",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d33",
+      "manufacturer": "HOBEIAN",
+      "model": "ZG-301Z",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d34",
+      "manufacturer": "HOBEIAN",
+      "model": "ZG-301Z",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    },
+    {
+      "id": "d35",
+      "manufacturer": "HOBEIAN",
+      "model": "ZG-301Z",
+      "firmware": "",
+      "power": "mains",
+      "role": "router",
+      "address_changes": 0,
+      "changes": []
+    }
+  ],
+  "pairs": [],
+  "misses": [],
+  "provenance": {
+    "source_issue": 1357,
+    "submitted_at": "2026-12-28T14:23:46Z"
+  }
+}
