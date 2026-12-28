@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:52:08.696Z",
+  "generated_at": "2026-12-28T19:53:02.130Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -627,6 +627,16 @@
       ]
     },
     {
+      "id_hex": "0xfc10",
+      "seen_on": [
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG EU EM T",
+          "count": 2
+        }
+      ]
+    },
+    {
       "id_hex": "0xfc08",
       "seen_on": [
         {
@@ -707,16 +717,6 @@
         {
           "manufacturer": "LDS",
           "model": "ZBT-CCTSwitch-D0001",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "id_hex": "0xfc10",
-      "seen_on": [
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "PLUG EU EM T",
           "count": 1
         }
       ]
