@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:28:54.862Z",
+  "generated_at": "2026-12-28T23:30:13.374Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -617,6 +617,21 @@
       ]
     },
     {
+      "id_hex": "0xfc10",
+      "seen_on": [
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG EU EM T",
+          "count": 2
+        },
+        {
+          "manufacturer": "LEDVANCE",
+          "model": "PLUG COMPACT EU EM T",
+          "count": 1
+        }
+      ]
+    },
+    {
       "id_hex": "0xfc07",
       "seen_on": [
         {
@@ -628,16 +643,6 @@
           "manufacturer": "LEDVANCE",
           "model": "PLUG EU EM T",
           "count": 1
-        }
-      ]
-    },
-    {
-      "id_hex": "0xfc10",
-      "seen_on": [
-        {
-          "manufacturer": "LEDVANCE",
-          "model": "PLUG EU EM T",
-          "count": 2
         }
       ]
     },
