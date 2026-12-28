@@ -1,11 +1,16 @@
 {
-  "reports": 13,
+  "reports": 14,
   "superseded": 2,
   "by_coordinator": {
     "Generic Zigbee Coordinator (EZSP)|6.10.9.0 build 464": {
       "reports": 1,
       "devices": 20,
       "address_changes": 1
+    },
+    "Generic Zigbee Coordinator (EZSP)|7.4.3.0 build 0": {
+      "reports": 1,
+      "devices": 34,
+      "address_changes": 3
     },
     "Generic Zigbee Coordinator (EZSP)|unknown": {
       "reports": 3,
@@ -290,13 +295,25 @@
         }
       }
     },
-    "HOBEIAN|ZG-303Z": {
-      "devices": 1,
+    "HOBEIAN|ZG-301Z": {
+      "devices": 8,
       "devices_with_changes": 0,
       "address_changes": 0,
       "by_firmware": {
         "unknown": {
-          "devices": 1,
+          "devices": 8,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "HOBEIAN|ZG-303Z": {
+      "devices": 2,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "unknown": {
+          "devices": 2,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1393,6 +1410,18 @@
       }
     },
     "Zbeacon|DS01": {
+      "devices": 6,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x10033607": {
+          "devices": 6,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "Zbeacon|SNZB-05P": {
       "devices": 4,
       "devices_with_changes": 0,
       "address_changes": 0,
@@ -1548,6 +1577,30 @@
         }
       }
     },
+    "_TZ3000_lf56vpxj|TS0202": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000046": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "_TZ3000_mtnpt6ws|TS0002": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000048": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "_TZ3000_npzfdcof|TS0001": {
       "devices": 2,
       "devices_with_changes": 0,
@@ -1620,6 +1673,18 @@
         }
       }
     },
+    "_TZ3000_upgcbody|TS0207": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000041": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "_TZ3000_wkai4ga5|TS0044": {
       "devices": 2,
       "devices_with_changes": 1,
@@ -1649,6 +1714,30 @@
         }
       }
     },
+    "_TZ3000_zw7yf6yk|TS0001": {
+      "devices": 8,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000048": {
+          "devices": 8,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "_TZ3040_bb6xaihh|TS0202": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000048": {
+          "devices": 1,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
     "_TZ3210_j4pdtz9v|TS0001": {
       "devices": 2,
       "devices_with_changes": 0,
@@ -1656,6 +1745,18 @@
       "by_firmware": {
         "0x00000062": {
           "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "_TZ3210_mja6r5ix|TS0505B": {
+      "devices": 3,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x10013607": {
+          "devices": 3,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1757,6 +1858,18 @@
       "by_firmware": {
         "0x00000041": {
           "devices": 2,
+          "devices_with_changes": 0,
+          "address_changes": 0
+        }
+      }
+    },
+    "_TZE200_nslr42tt|TS0601": {
+      "devices": 1,
+      "devices_with_changes": 0,
+      "address_changes": 0,
+      "by_firmware": {
+        "0x00000045": {
+          "devices": 1,
           "devices_with_changes": 0,
           "address_changes": 0
         }
@@ -1883,9 +1996,9 @@
       }
     },
     "eWeLink|CK-BL702-AL-01(7009_Z102LG03-1)": {
-      "devices": 11,
-      "devices_with_changes": 0,
-      "address_changes": 0,
+      "devices": 14,
+      "devices_with_changes": 3,
+      "address_changes": 3,
       "by_firmware": {
         "0x00001305": {
           "devices": 5,
@@ -1898,9 +2011,9 @@
           "address_changes": 0
         },
         "0x00001306": {
-          "devices": 5,
-          "devices_with_changes": 0,
-          "address_changes": 0
+          "devices": 8,
+          "devices_with_changes": 3,
+          "address_changes": 3
         }
       }
     },
