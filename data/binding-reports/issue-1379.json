@@ -1,0 +1,143 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "c3bd3db01ae9be16",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.3",
+    "zigpy_version": "2.5.2",
+    "radio_type": "znp",
+    "coordinator": {
+      "manufacturer": "Texas Instruments",
+      "model": "CC2652",
+      "firmware": "Z-Stack 20220219"
+    },
+    "card_version": "1.20.3",
+    "integration_version": "1.20.3"
+  },
+  "card_version": "1.20.3",
+  "bindings": [
+    {
+      "report_id": "dbb3486118453c51",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Philips",
+        "model": "RWL020",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x42006f9d"
+        },
+        "quirk": null,
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Philips",
+            "model": "Hue white and color ambiance E26/E27/E14",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01002602"
+            },
+            "quirk": null,
+            "settings": [],
+            "count": 6
+          },
+          {
+            "manufacturer": "Signify Netherlands B.V.",
+            "model": "LCA003",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01001f0a"
+            },
+            "quirk": null,
+            "settings": [],
+            "count": 1
+          },
+          {
+            "manufacturer": "Signify Netherlands B.V.",
+            "model": "LCA005",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01001420"
+            },
+            "quirk": null,
+            "settings": [],
+            "count": 1
+          }
+        ],
+        "member_count": 8
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "refused",
+      "works": null,
+      "how": "existing"
+    },
+    {
+      "report_id": "8015a3a010c49a6c",
+      "mode": "group",
+      "source": {
+        "manufacturer": "Philips",
+        "model": "RWL020",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x42006f9d"
+        },
+        "quirk": null,
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "Philips",
+            "model": "Hue white and color ambiance E26/E27/E14",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01002602"
+            },
+            "quirk": null,
+            "settings": [],
+            "count": 6
+          },
+          {
+            "manufacturer": "Signify Netherlands B.V.",
+            "model": "LCA003",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01001f0a"
+            },
+            "quirk": null,
+            "settings": [],
+            "count": 1
+          },
+          {
+            "manufacturer": "Signify Netherlands B.V.",
+            "model": "LCA005",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x01001420"
+            },
+            "quirk": null,
+            "settings": [],
+            "count": 1
+          }
+        ],
+        "member_count": 8
+      },
+      "clusters": [
+        "0x0008"
+      ],
+      "accepted": "refused",
+      "works": null,
+      "how": "existing"
+    }
+  ],
+  "provenance": {
+    "source_issue": 1379,
+    "submitted_at": "2026-12-28T23:17:09Z"
+  }
+}
