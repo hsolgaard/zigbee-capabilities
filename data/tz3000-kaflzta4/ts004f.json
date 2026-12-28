@@ -1,0 +1,97 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "_TZ3000_kaflzta4",
+      "model": "TS004F",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0003",
+              "0x0004",
+              "0x0006",
+              "0x1000",
+              "0xe001"
+            ],
+            "out_clusters": [
+              "0x0019",
+              "0x000a",
+              "0x0003",
+              "0x0004",
+              "0x0006",
+              "0x0008",
+              "0x1000"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-28T14:33:22.443Z",
+        "card_version": "1.20.3",
+        "source_issue": 1365
+      },
+      "installation_id": "ddcc22dd223c8ec2",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.3",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "Nabu Casa",
+          "model": "Home Assistant Connect ZBT-1",
+          "firmware": "7.5.1.0 build 0 (20260224005823)"
+        },
+        "card_version": "1.20.3",
+        "integration_version": "1.20.3"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 4742,
+        "quirk": null
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-28T14:33:22.443Z",
+      "first_seen": "2026-12-28T14:33:22.443Z",
+      "manufacturer": "_TZ3000_kaflzta4",
+      "model": "TS004F",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0003",
+        "0x0004",
+        "0x0006",
+        "0x1000",
+        "0xe001"
+      ],
+      "out_clusters": [
+        "0x0019",
+        "0x000a",
+        "0x0003",
+        "0x0004",
+        "0x0006",
+        "0x0008",
+        "0x1000"
+      ],
+      "clusters": {}
+    }
+  }
+}
