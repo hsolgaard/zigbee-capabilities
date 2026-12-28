@@ -10770,7 +10770,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -13052,166 +13052,6 @@
       "separate_working": 1
     },
     {
-      "mode": "group",
-      "source": {
-        "key": "philips/rwl020",
-        "manufacturer": "Philips",
-        "model": "RWL020"
-      },
-      "target": {
-        "key": "signify-netherlands-b-v/lca003",
-        "manufacturer": "Signify Netherlands B.V.",
-        "model": "LCA003"
-      },
-      "reports": 2,
-      "homes": 2,
-      "accepted": 2,
-      "refused": 0,
-      "works": {
-        "yes": 1,
-        "some": 0,
-        "no": 1,
-        "not_sure": 0
-      },
-      "seen": {
-        "presses": 0,
-        "followed": 0,
-        "missed": 0
-      },
-      "clusters": [
-        "0x0006",
-        "0x0008"
-      ],
-      "by_firmware": {
-        "0x43007401|0x01002a00": {
-          "source": "0x43007401",
-          "target": "0x01002a00",
-          "accepted": 2,
-          "refused": 0,
-          "works": {
-            "yes": 1,
-            "some": 0,
-            "no": 1,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 0,
-            "followed": 0,
-            "missed": 0
-          },
-          "homes": 2,
-          "home_tags": [
-            "74acfd51319e",
-            "aba8c3fd6931"
-          ]
-        }
-      },
-      "setup": {
-        "source": {
-          "by_quirk": {
-            "rwlfirstgen": {
-              "builtin": true,
-              "accepted": 2,
-              "refused": 0,
-              "works": {
-                "yes": 1,
-                "some": 0,
-                "no": 1,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 2,
-              "homes": 2
-            }
-          },
-          "by_setting": {}
-        },
-        "target": {
-          "by_quirk": {
-            "none": {
-              "builtin": null,
-              "accepted": 2,
-              "refused": 0,
-              "works": {
-                "yes": 1,
-                "some": 0,
-                "no": 1,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 2,
-              "homes": 2
-            }
-          },
-          "by_setting": {
-            "start_up_on_off": {
-              "label": "Power-on behavior",
-              "kind": "choice",
-              "quirks": {
-                "none": 2
-              },
-              "values": {
-                "On": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 1,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                },
-                "PreviousValue": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 1,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        }
-      },
-      "endpoints": {},
-      "systems": {
-        "zha": 2
-      },
-      "maker_tested": 0,
-      "last_reported": "2026-12-23T18:13:53Z",
-      "home_tags": [
-        "74acfd51319e",
-        "aba8c3fd6931"
-      ],
-      "separate_working": 1
-    },
-    {
       "mode": "direct",
       "source": {
         "key": "signify-netherlands-b-v/rwl022",
@@ -13498,6 +13338,206 @@
       "separate_working": 0
     },
     {
+      "mode": "group",
+      "source": {
+        "key": "philips/rwl021",
+        "manufacturer": "Philips",
+        "model": "RWL020"
+      },
+      "target": {
+        "key": "signify-netherlands-b-v/lca003",
+        "manufacturer": "Signify Netherlands B.V.",
+        "model": "LCA003"
+      },
+      "reports": 4,
+      "homes": 3,
+      "accepted": 2,
+      "refused": 2,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 1,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x43007401|0x01002a00": {
+          "source": "0x43007401",
+          "target": "0x01002a00",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 1,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 2,
+          "home_tags": [
+            "74acfd51319e",
+            "aba8c3fd6931"
+          ]
+        },
+        "0x42006f9d|0x01001f0a": {
+          "source": "0x42006f9d",
+          "target": "0x01001f0a",
+          "accepted": 0,
+          "refused": 2,
+          "works": {
+            "yes": 0,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "20860b06742f"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "rwlfirstgen": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 1,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 2
+            },
+            "none": {
+              "builtin": null,
+              "accepted": 0,
+              "refused": 2,
+              "works": {
+                "yes": 0,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 2,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 1,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 4,
+              "homes": 3
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "none": 2
+              },
+              "values": {
+                "On": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 0,
+                    "some": 0,
+                    "no": 1,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                },
+                "PreviousValue": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 4
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-28T23:17:09Z",
+      "home_tags": [
+        "20860b06742f",
+        "74acfd51319e",
+        "aba8c3fd6931"
+      ],
+      "separate_working": 1
+    },
+    {
       "mode": "direct",
       "source": {
         "key": "ewelink/snzb-01p",
@@ -13636,147 +13676,6 @@
       "last_reported": "2026-12-17T22:09:05Z",
       "home_tags": [
         "60d7815a6784"
-      ],
-      "separate_working": 0
-    },
-    {
-      "mode": "group",
-      "source": {
-        "key": "philips/rwl020",
-        "manufacturer": "Philips",
-        "model": "RWL020"
-      },
-      "target": {
-        "key": "philips/hue-white-and-color-ambiance-e26-e27-e14",
-        "manufacturer": "Philips",
-        "model": "Hue white and color ambiance E26/E27/E14"
-      },
-      "reports": 1,
-      "homes": 1,
-      "accepted": 1,
-      "refused": 0,
-      "works": {
-        "yes": 0,
-        "some": 0,
-        "no": 1,
-        "not_sure": 0
-      },
-      "seen": {
-        "presses": 0,
-        "followed": 0,
-        "missed": 0
-      },
-      "clusters": [
-        "0x0006",
-        "0x0008"
-      ],
-      "by_firmware": {
-        "0x43007401|0x01002a00": {
-          "source": "0x43007401",
-          "target": "0x01002a00",
-          "accepted": 1,
-          "refused": 0,
-          "works": {
-            "yes": 0,
-            "some": 0,
-            "no": 1,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 0,
-            "followed": 0,
-            "missed": 0
-          },
-          "homes": 1,
-          "home_tags": [
-            "aba8c3fd6931"
-          ]
-        }
-      },
-      "setup": {
-        "source": {
-          "by_quirk": {
-            "rwlfirstgen": {
-              "builtin": true,
-              "accepted": 1,
-              "refused": 0,
-              "works": {
-                "yes": 0,
-                "some": 0,
-                "no": 1,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 1,
-              "homes": 1
-            }
-          },
-          "by_setting": {}
-        },
-        "target": {
-          "by_quirk": {
-            "hue_light": {
-              "builtin": true,
-              "accepted": 1,
-              "refused": 0,
-              "works": {
-                "yes": 0,
-                "some": 0,
-                "no": 1,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 1,
-              "homes": 1
-            }
-          },
-          "by_setting": {
-            "start_up_on_off": {
-              "label": "Power-on behavior",
-              "kind": "choice",
-              "quirks": {
-                "hue_light": 1
-              },
-              "values": {
-                "On": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 1,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        }
-      },
-      "endpoints": {},
-      "systems": {
-        "zha": 1
-      },
-      "maker_tested": 0,
-      "last_reported": "2026-12-23T18:13:53Z",
-      "home_tags": [
-        "aba8c3fd6931"
       ],
       "separate_working": 0
     },
@@ -14387,6 +14286,318 @@
       "last_reported": "2026-12-17T22:09:05Z",
       "home_tags": [
         "60d7815a6784"
+      ],
+      "separate_working": 0
+    },
+    {
+      "mode": "group",
+      "source": {
+        "key": "philips/rwl021",
+        "manufacturer": "Philips",
+        "model": "RWL020"
+      },
+      "target": {
+        "key": "signify-netherlands-b-v/lca005",
+        "manufacturer": "Signify Netherlands B.V.",
+        "model": "LCA005"
+      },
+      "reports": 2,
+      "homes": 1,
+      "accepted": 0,
+      "refused": 2,
+      "works": {
+        "yes": 0,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x42006f9d|0x01001420": {
+          "source": "0x42006f9d",
+          "target": "0x01001420",
+          "accepted": 0,
+          "refused": 2,
+          "works": {
+            "yes": 0,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "20860b06742f"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 0,
+              "refused": 2,
+              "works": {
+                "yes": 0,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 0,
+              "refused": 2,
+              "works": {
+                "yes": 0,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 2
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-28T23:17:09Z",
+      "home_tags": [
+        "20860b06742f"
+      ],
+      "separate_working": 0
+    },
+    {
+      "mode": "group",
+      "source": {
+        "key": "philips/rwl021",
+        "manufacturer": "Philips",
+        "model": "RWL020"
+      },
+      "target": {
+        "key": "philips/hue-white-and-color-ambiance-e26-e27-e14",
+        "manufacturer": "Philips",
+        "model": "Hue white and color ambiance E26/E27/E14"
+      },
+      "reports": 3,
+      "homes": 2,
+      "accepted": 1,
+      "refused": 2,
+      "works": {
+        "yes": 0,
+        "some": 0,
+        "no": 1,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x43007401|0x01002a00": {
+          "source": "0x43007401",
+          "target": "0x01002a00",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 0,
+            "some": 0,
+            "no": 1,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "aba8c3fd6931"
+          ]
+        },
+        "0x42006f9d|0x01002602": {
+          "source": "0x42006f9d",
+          "target": "0x01002602",
+          "accepted": 0,
+          "refused": 2,
+          "works": {
+            "yes": 0,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "20860b06742f"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "rwlfirstgen": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 0,
+                "some": 0,
+                "no": 1,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            },
+            "none": {
+              "builtin": null,
+              "accepted": 0,
+              "refused": 2,
+              "works": {
+                "yes": 0,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "hue_light": {
+              "builtin": true,
+              "accepted": 1,
+              "refused": 0,
+              "works": {
+                "yes": 0,
+                "some": 0,
+                "no": 1,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 1,
+              "homes": 1
+            },
+            "none": {
+              "builtin": null,
+              "accepted": 0,
+              "refused": 2,
+              "works": {
+                "yes": 0,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behavior",
+              "kind": "choice",
+              "quirks": {
+                "hue_light": 1
+              },
+              "values": {
+                "On": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 0,
+                    "some": 0,
+                    "no": 1,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 3
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-28T23:17:09Z",
+      "home_tags": [
+        "20860b06742f",
+        "aba8c3fd6931"
       ],
       "separate_working": 0
     }

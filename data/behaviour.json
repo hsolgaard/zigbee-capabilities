@@ -6590,7 +6590,7 @@
     "controlled_by": {
       "group": {
         "accepted": 1,
-        "refused": 0,
+        "refused": 2,
         "works": {
           "yes": 0,
           "some": 0,
@@ -6602,8 +6602,8 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 1,
-        "homes": 1,
+        "reports": 3,
+        "homes": 2,
         "by_firmware": {
           "0x01002a00": {
             "accepted": 1,
@@ -6612,6 +6612,22 @@
               "yes": 0,
               "some": 0,
               "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "homes": 1
+          },
+          "0x01002602": {
+            "accepted": 0,
+            "refused": 2,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
               "not_sure": 0
             },
             "seen": {
@@ -6630,6 +6646,36 @@
               "yes": 0,
               "some": 0,
               "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x0006": {
+            "accepted": 0,
+            "refused": 1,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x0008": {
+            "accepted": 0,
+            "refused": 1,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
               "not_sure": 0
             },
             "seen": {
@@ -6686,15 +6732,33 @@
             },
             "reports": 1,
             "homes": 1
+          },
+          "none": {
+            "builtin": null,
+            "accepted": 0,
+            "refused": 2,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 2,
+            "homes": 1
           }
         },
         "partners": {
-          "philips/rwl020": {
+          "philips/rwl021": {
             "manufacturer": "Philips",
             "model": "RWL020",
-            "reports": 1,
+            "reports": 3,
             "accepted": 1,
-            "refused": 0,
+            "refused": 2,
             "works": {
               "yes": 0,
               "some": 0,
@@ -6708,7 +6772,7 @@
             }
           }
         },
-        "last_reported": "2026-12-23T18:13:53Z"
+        "last_reported": "2026-12-28T23:17:09Z"
       }
     }
   },
@@ -6945,7 +7009,7 @@
           }
         },
         "partners": {
-          "philips/rwl020": {
+          "philips/rwl021": {
             "manufacturer": "Philips",
             "model": "RWL020",
             "reports": 1,
@@ -6968,205 +7032,63 @@
       }
     }
   },
-  "philips/rwl020": {
-    "manufacturer": "Philips",
-    "model": "RWL020",
-    "group_binding": {
-      "counts": {
-        "stored_ignored": 1,
-        "works": 1
-      },
-      "by_firmware": {
-        "0x43007401": {
-          "stored_ignored": 1,
-          "works": 1
-        }
-      },
-      "by_clusters": {
-        "0x0006,0x0008": {
-          "counts": {
-            "stored_ignored": 1,
-            "works": 1
-          },
-          "by_firmware": {
-            "0x43007401": {
-              "stored_ignored": 1,
-              "works": 1
-            }
-          }
-        }
-      },
-      "last_reported": "2026-12-23T18:13:53Z",
-      "homes": 0
-    },
-    "binding": {
-      "group": {
-        "accepted": 2,
-        "refused": 0,
-        "works": {
-          "yes": 1,
-          "some": 0,
-          "no": 1,
-          "not_sure": 0
-        },
-        "seen": {
-          "presses": 0,
-          "followed": 0,
-          "missed": 0
-        },
-        "reports": 2,
-        "homes": 2,
-        "by_firmware": {
-          "0x43007401": {
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "homes": 2
-          }
-        },
-        "by_clusters": {
-          "0x0006,0x0008": {
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "by_setting": {},
-        "by_quirk": {
-          "rwlfirstgen": {
-            "builtin": true,
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            },
-            "reports": 2,
-            "homes": 2
-          }
-        },
-        "partners": {
-          "philips/hue-white-and-color-ambiance-e26-e27-e14": {
-            "manufacturer": "Philips",
-            "model": "Hue white and color ambiance E26/E27/E14",
-            "reports": 1,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 0,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          },
-          "signify-netherlands-b-v/lca003": {
-            "manufacturer": "Signify Netherlands B.V.",
-            "model": "LCA003",
-            "reports": 2,
-            "accepted": 2,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          },
-          "philips/lct024": {
-            "manufacturer": "Philips",
-            "model": "LCT024",
-            "reports": 1,
-            "accepted": 1,
-            "refused": 0,
-            "works": {
-              "yes": 1,
-              "some": 0,
-              "no": 0,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
-            }
-          }
-        },
-        "last_reported": "2026-12-23T18:13:53Z"
-      }
-    }
-  },
   "philips/rwl021": {
     "manufacturer": "Philips",
     "model": "RWL021",
     "group_binding": {
       "counts": {
-        "stored_ignored": 1,
-        "works": 2
+        "stored_ignored": 2,
+        "works": 3,
+        "rejected": 2
       },
       "by_firmware": {
         "0x43007401": {
-          "stored_ignored": 1,
-          "works": 1
+          "stored_ignored": 2,
+          "works": 2
         },
         "0x42006f9d": {
-          "works": 1
+          "works": 1,
+          "rejected": 2
         }
       },
       "by_clusters": {
         "0x0006,0x0008": {
           "counts": {
-            "stored_ignored": 1,
-            "works": 2
+            "stored_ignored": 2,
+            "works": 3
           },
           "by_firmware": {
             "0x43007401": {
-              "stored_ignored": 1,
-              "works": 1
+              "stored_ignored": 2,
+              "works": 2
             },
             "0x42006f9d": {
               "works": 1
             }
           }
+        },
+        "0x0006": {
+          "counts": {
+            "rejected": 1
+          },
+          "by_firmware": {
+            "0x42006f9d": {
+              "rejected": 1
+            }
+          }
+        },
+        "0x0008": {
+          "counts": {
+            "rejected": 1
+          },
+          "by_firmware": {
+            "0x42006f9d": {
+              "rejected": 1
+            }
+          }
         }
       },
-      "last_reported": "2026-12-07T18:09:57.781Z",
+      "last_reported": "2026-12-28T23:17:09Z",
       "homes": 2,
       "older": {
         "counts": {
@@ -7208,12 +7130,12 @@
     },
     "binding": {
       "group": {
-        "accepted": 3,
-        "refused": 0,
+        "accepted": 5,
+        "refused": 2,
         "works": {
-          "yes": 2,
+          "yes": 3,
           "some": 0,
-          "no": 1,
+          "no": 2,
           "not_sure": 0
         },
         "seen": {
@@ -7221,10 +7143,93 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 3,
-        "homes": 2,
+        "reports": 7,
+        "homes": 5,
         "by_firmware": {
           "0x43007401": {
+            "accepted": 4,
+            "refused": 0,
+            "works": {
+              "yes": 2,
+              "some": 0,
+              "no": 2,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "homes": 3
+          },
+          "0x42006f9d": {
+            "accepted": 1,
+            "refused": 2,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "homes": 2
+          }
+        },
+        "by_clusters": {
+          "0x0006,0x0008": {
+            "accepted": 5,
+            "refused": 0,
+            "works": {
+              "yes": 3,
+              "some": 0,
+              "no": 2,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x0006": {
+            "accepted": 0,
+            "refused": 1,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x0008": {
+            "accepted": 0,
+            "refused": 1,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {},
+        "by_quirk": {
+          "rwlfirstgen": {
+            "builtin": true,
             "accepted": 2,
             "refused": 0,
             "works": {
@@ -7238,9 +7243,87 @@
               "followed": 0,
               "missed": 0
             },
-            "homes": 1
+            "reports": 2,
+            "homes": 2
           },
-          "0x42006f9d": {
+          "none": {
+            "builtin": null,
+            "accepted": 0,
+            "refused": 2,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 2,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "philips/hue-white-and-color-ambiance-e26-e27-e14": {
+            "manufacturer": "Philips",
+            "model": "Hue white and color ambiance E26/E27/E14",
+            "reports": 3,
+            "accepted": 1,
+            "refused": 2,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "signify-netherlands-b-v/lca003": {
+            "manufacturer": "Signify Netherlands B.V.",
+            "model": "LCA003",
+            "reports": 4,
+            "accepted": 2,
+            "refused": 2,
+            "works": {
+              "yes": 1,
+              "some": 0,
+              "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "signify-netherlands-b-v/lca005": {
+            "manufacturer": "Signify Netherlands B.V.",
+            "model": "LCA005",
+            "reports": 2,
+            "accepted": 0,
+            "refused": 2,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "philips/lct024": {
+            "manufacturer": "Philips",
+            "model": "LCT024",
+            "reports": 1,
             "accepted": 1,
             "refused": 0,
             "works": {
@@ -7253,31 +7336,10 @@
               "presses": 0,
               "followed": 0,
               "missed": 0
-            },
-            "homes": 1
-          }
-        },
-        "by_clusters": {
-          "0x0006,0x0008": {
-            "accepted": 3,
-            "refused": 0,
-            "works": {
-              "yes": 2,
-              "some": 0,
-              "no": 1,
-              "not_sure": 0
-            },
-            "seen": {
-              "presses": 0,
-              "followed": 0,
-              "missed": 0
             }
           }
         },
-        "by_setting": {},
-        "by_quirk": {},
-        "partners": {},
-        "last_reported": "2026-12-07T18:09:57.781Z"
+        "last_reported": "2026-12-28T23:17:09Z"
       },
       "direct": {
         "accepted": 1,
@@ -8767,7 +8829,7 @@
     "controlled_by": {
       "group": {
         "accepted": 2,
-        "refused": 0,
+        "refused": 2,
         "works": {
           "yes": 1,
           "some": 0,
@@ -8779,8 +8841,8 @@
           "followed": 0,
           "missed": 0
         },
-        "reports": 2,
-        "homes": 2,
+        "reports": 4,
+        "homes": 3,
         "by_firmware": {
           "0x01002a00": {
             "accepted": 2,
@@ -8797,6 +8859,22 @@
               "missed": 0
             },
             "homes": 2
+          },
+          "0x01001f0a": {
+            "accepted": 0,
+            "refused": 2,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "homes": 1
           }
         },
         "by_clusters": {
@@ -8807,6 +8885,36 @@
               "yes": 1,
               "some": 0,
               "no": 1,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x0006": {
+            "accepted": 0,
+            "refused": 1,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x0008": {
+            "accepted": 0,
+            "refused": 1,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
               "not_sure": 0
             },
             "seen": {
@@ -8866,7 +8974,7 @@
           "none": {
             "builtin": null,
             "accepted": 2,
-            "refused": 0,
+            "refused": 2,
             "works": {
               "yes": 1,
               "some": 0,
@@ -8878,17 +8986,17 @@
               "followed": 0,
               "missed": 0
             },
-            "reports": 2,
-            "homes": 2
+            "reports": 4,
+            "homes": 3
           }
         },
         "partners": {
-          "philips/rwl020": {
+          "philips/rwl021": {
             "manufacturer": "Philips",
             "model": "RWL020",
-            "reports": 2,
+            "reports": 4,
             "accepted": 2,
-            "refused": 0,
+            "refused": 2,
             "works": {
               "yes": 1,
               "some": 0,
@@ -8902,7 +9010,122 @@
             }
           }
         },
-        "last_reported": "2026-12-23T18:13:53Z"
+        "last_reported": "2026-12-28T23:17:09Z"
+      }
+    }
+  },
+  "signify-netherlands-b-v/lca005": {
+    "manufacturer": "Signify Netherlands B.V.",
+    "model": "LCA005",
+    "controlled_by": {
+      "group": {
+        "accepted": 0,
+        "refused": 2,
+        "works": {
+          "yes": 0,
+          "some": 0,
+          "no": 0,
+          "not_sure": 0
+        },
+        "seen": {
+          "presses": 0,
+          "followed": 0,
+          "missed": 0
+        },
+        "reports": 2,
+        "homes": 1,
+        "by_firmware": {
+          "0x01001420": {
+            "accepted": 0,
+            "refused": 2,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "homes": 1
+          }
+        },
+        "by_clusters": {
+          "0x0006": {
+            "accepted": 0,
+            "refused": 1,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          },
+          "0x0008": {
+            "accepted": 0,
+            "refused": 1,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "by_setting": {},
+        "by_quirk": {
+          "none": {
+            "builtin": null,
+            "accepted": 0,
+            "refused": 2,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            },
+            "reports": 2,
+            "homes": 1
+          }
+        },
+        "partners": {
+          "philips/rwl021": {
+            "manufacturer": "Philips",
+            "model": "RWL020",
+            "reports": 2,
+            "accepted": 0,
+            "refused": 2,
+            "works": {
+              "yes": 0,
+              "some": 0,
+              "no": 0,
+              "not_sure": 0
+            },
+            "seen": {
+              "presses": 0,
+              "followed": 0,
+              "missed": 0
+            }
+          }
+        },
+        "last_reported": "2026-12-28T23:17:09Z"
       }
     }
   },
