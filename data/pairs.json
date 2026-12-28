@@ -10628,9 +10628,9 @@
         "0x0006"
       ],
       "by_firmware": {
-        "0x01000064|0x02040008": {
+        "0x01000064|2.4.8": {
           "source": "0x01000064",
-          "target": "0x02040008",
+          "target": "2.4.8",
           "accepted": 1,
           "refused": 0,
           "works": {
@@ -10770,7 +10770,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -13054,7 +13054,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -13642,7 +13642,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
