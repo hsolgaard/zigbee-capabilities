@@ -1,0 +1,79 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "eWeLink",
+      "model": "DS01",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0500",
+              "0x0001"
+            ],
+            "out_clusters": [
+              "0x0003"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-28T14:29:15.095Z",
+        "card_version": "1.20.3",
+        "source_issue": 1359
+      },
+      "installation_id": "ddcc22dd223c8ec2",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.3",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "Nabu Casa",
+          "model": "Home Assistant Connect ZBT-1",
+          "firmware": "7.5.1.0 build 0 (20260224005823)"
+        },
+        "card_version": "1.20.3",
+        "integration_version": "1.20.3"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": null,
+        "quirk": null
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-28T14:29:15.095Z",
+      "first_seen": "2026-12-28T14:29:15.095Z",
+      "manufacturer": "eWeLink",
+      "model": "DS01",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0500",
+        "0x0001"
+      ],
+      "out_clusters": [
+        "0x0003"
+      ],
+      "clusters": {}
+    }
+  }
+}
