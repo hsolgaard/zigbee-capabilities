@@ -637,6 +637,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Candeo|C-ZB-RD1Pv2-REM": {
+      "searched_at": "2026-12-28",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Candeo|C202": {
       "searched_at": "2026-12-26",
       "manufacturer_candidate": {
@@ -1411,6 +1416,11 @@
     },
     "LUMI|lumi.sensor_smoke": {
       "searched_at": "2026-12-23",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "LUMI|lumi.switch.l2aeu1": {
+      "searched_at": "2026-12-28",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2635,5 +2645,5 @@
     "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157": null,
     "https://www.innr.com/en/product/smart-plug-zigbee30/": null
   },
-  "generated_at": "2026-12-28T23:26:52.064Z"
+  "generated_at": "2026-12-28T23:29:06.710Z"
 }

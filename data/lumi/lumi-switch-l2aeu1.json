@@ -2088,5 +2088,18 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Aqara_WS-EUK02.html",
+      "match_method": "vendor_alias_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "LUMI",
+    "checked_model": "lumi.switch.l2aeu1",
+    "manufacturer": {
+      "url": "https://www.aqara.com/eu/product/smart-wall-switch-h1-no-neutral",
+      "confidence": "high"
+    }
   }
 }
