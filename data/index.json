@@ -108800,7 +108800,11 @@
   {
     "manufacturer_slug": "ledvance",
     "model_slug": "plug-compact-eu-em-t",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "LEDVANCE",
+      "checked_model": "PLUG COMPACT EU EM T"
+    },
     "endpoint": 1,
     "firmware": "0x03483712",
     "scan_count": 1,
@@ -109173,7 +109177,11 @@
   {
     "manufacturer_slug": "ledvance",
     "model_slug": "plug-compact-eu-em-t",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "LEDVANCE",
+      "checked_model": "PLUG COMPACT EU EM T"
+    },
     "endpoint": 242,
     "firmware": "0x03483712",
     "scan_count": 1,
