@@ -825,5 +825,10 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "LEDVANCE",
+    "checked_model": "PLUG COMPACT EU EM T"
   }
 }

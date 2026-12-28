@@ -138,6 +138,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_kaflzta4|TS004F": {
+      "searched_at": "2026-12-28",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_kstbkt6a|TS0207": {
       "searched_at": "2026-12-14",
       "manufacturer_candidate": null,
@@ -711,6 +716,17 @@
     "eWeLink|CK-BL702-AL-01(7009_Z102LG03-1)": {
       "searched_at": "2026-12-23",
       "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "eWeLink|DS01": {
+      "searched_at": "2026-12-28",
+      "manufacturer_candidate": {
+        "url": "https://sonoff.tech/en-us/products/sonoff-zigbee-door-window-sensor-snzb-04p",
+        "title": "SONOFF Zigbee Door/Window Sensor - SNZB-04P",
+        "shop": true,
+        "evidence": "page mentions \"snzb04\"",
+        "method": "shop search on sonoff.tech"
+      },
       "buy_candidate": null
     },
     "eWeLink|SA-003-Zigbee": {
@@ -1341,6 +1357,11 @@
     },
     "LEDVANCE|PLUG": {
       "searched_at": "2026-12-01",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "LEDVANCE|PLUG COMPACT EU EM T": {
+      "searched_at": "2026-12-28",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2643,7 +2664,11 @@
       "shop": true
     },
     "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157": null,
-    "https://www.innr.com/en/product/smart-plug-zigbee30/": null
+    "https://www.innr.com/en/product/smart-plug-zigbee30/": null,
+    "https://www.aqara.com/eu/product/smart-wall-switch-h1-no-neutral": {
+      "title": "Smart Wall Switch H1 EU (No Neutral)",
+      "shop": true
+    }
   },
-  "generated_at": "2026-12-28T23:29:06.710Z"
+  "generated_at": "2026-12-28T23:30:38.974Z"
 }
