@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T19:53:02.130Z",
+  "generated_at": "2026-12-28T23:28:54.862Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -608,6 +608,11 @@
           "manufacturer": "Aqara",
           "model": "lumi.models.4447_6219",
           "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
         }
       ]
     },
@@ -897,6 +902,11 @@
         },
         {
           "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
           "model": "lumi.switch.n1aeu1",
           "count": 1
         }
@@ -934,6 +944,11 @@
         {
           "manufacturer": "LUMI",
           "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
           "count": 1
         },
         {
@@ -979,6 +994,11 @@
         },
         {
           "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
           "model": "lumi.switch.n1aeu1",
           "count": 1
         }
@@ -1016,6 +1036,11 @@
         {
           "manufacturer": "LUMI",
           "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
           "count": 1
         },
         {
@@ -1061,6 +1086,11 @@
         },
         {
           "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
           "model": "lumi.switch.n1aeu1",
           "count": 1
         }
@@ -1098,6 +1128,11 @@
         {
           "manufacturer": "LUMI",
           "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
           "count": 1
         },
         {
@@ -1143,6 +1178,11 @@
         },
         {
           "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
           "model": "lumi.switch.n1aeu1",
           "count": 1
         }
@@ -1180,6 +1220,11 @@
         {
           "manufacturer": "LUMI",
           "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
           "count": 1
         },
         {
@@ -1225,38 +1270,12 @@
         },
         {
           "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
           "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfc31",
-      "id_hex": "0x0000",
-      "seen_on": [
-        {
-          "manufacturer": "Inovelli",
-          "model": "VZM31-SN",
-          "count": 2
-        },
-        {
-          "manufacturer": "Inovelli",
-          "model": "VZM36",
-          "count": 2
-        },
-        {
-          "manufacturer": "Inovelli",
-          "model": "VZM30-SN",
-          "count": 1
-        },
-        {
-          "manufacturer": "Inovelli",
-          "model": "VZM32-SN",
-          "count": 1
-        },
-        {
-          "manufacturer": "Inovelli",
-          "model": "VZM35-SN",
           "count": 1
         }
       ]
@@ -1294,6 +1313,11 @@
           "manufacturer": "LUMI",
           "model": "lumi.plug.maeu01",
           "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
         }
       ]
     },
@@ -1324,6 +1348,11 @@
         {
           "manufacturer": "Aqara",
           "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
           "count": 1
         },
         {
@@ -1364,7 +1393,151 @@
         },
         {
           "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
           "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfc31",
+      "id_hex": "0x0000",
+      "seen_on": [
+        {
+          "manufacturer": "Inovelli",
+          "model": "VZM31-SN",
+          "count": 2
+        },
+        {
+          "manufacturer": "Inovelli",
+          "model": "VZM36",
+          "count": 2
+        },
+        {
+          "manufacturer": "Inovelli",
+          "model": "VZM30-SN",
+          "count": 1
+        },
+        {
+          "manufacturer": "Inovelli",
+          "model": "VZM32-SN",
+          "count": 1
+        },
+        {
+          "manufacturer": "Inovelli",
+          "model": "VZM35-SN",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0005",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.models.4447_6219",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0008",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00f5",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.acn003",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl001",
+          "count": 1
+        },
+        {
+          "manufacturer": "Aqara",
+          "model": "lumi.light.agl003",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
           "count": 1
         }
       ]
@@ -1526,38 +1699,7 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0005",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.models.4447_6219",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0008",
+      "id_hex": "0x0009",
       "seen_on": [
         {
           "manufacturer": "Aqara",
@@ -1581,7 +1723,7 @@
         },
         {
           "manufacturer": "LUMI",
-          "model": "lumi.plug.maeu01",
+          "model": "lumi.switch.l2aeu1",
           "count": 1
         }
       ]
@@ -1861,37 +2003,6 @@
         {
           "manufacturer": "Aqara",
           "model": "lumi.models.4447_6219",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00f5",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.plug.maeu01",
           "count": 1
         }
       ]
@@ -2256,32 +2367,6 @@
           "manufacturer": "Sunricher",
           "model": "HK-LN-SOCKET-A",
           "count": 5
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0009",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.acn003",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl001",
-          "count": 1
-        },
-        {
-          "manufacturer": "Aqara",
-          "model": "lumi.light.agl003",
-          "count": 1
         }
       ]
     },
@@ -2652,6 +2737,27 @@
       ]
     },
     {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0100",
+      "seen_on": [
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
       "cluster_id_hex": "0xfc11",
       "id_hex": "0x0021",
       "seen_on": [
@@ -2663,6 +2769,22 @@
         {
           "manufacturer": "SONOFF",
           "model": "TRVZB",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0201",
+      "seen_on": [
+        {
+          "manufacturer": "Aqara",
+          "model": "Ceiling Light T1M",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
           "count": 1
         }
       ]
@@ -2968,22 +3090,6 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0100",
-      "seen_on": [
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.plug.maeu01",
-          "count": 1
-        },
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
       "id_hex": "0x0204",
       "seen_on": [
         {
@@ -3005,6 +3111,70 @@
         {
           "manufacturer": "LUMI",
           "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0xf000",
+      "seen_on": [
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.plug.maeu01",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x000d",
+      "seen_on": [
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x00ed",
+      "seen_on": [
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        },
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.n1aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x023e",
+      "seen_on": [
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
           "count": 1
         },
         {
@@ -3143,17 +3313,6 @@
           "manufacturer": "Third Reality, Inc",
           "model": "3RSP02028BZ",
           "count": 2
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x0201",
-      "seen_on": [
-        {
-          "manufacturer": "Aqara",
-          "model": "Ceiling Light T1M",
-          "count": 1
         }
       ]
     },
@@ -3918,22 +4077,77 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0xf000",
+      "id_hex": "0x0004",
       "seen_on": [
         {
           "manufacturer": "LUMI",
-          "model": "lumi.plug.maeu01",
+          "model": "lumi.switch.l2aeu1",
           "count": 1
         }
       ]
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x000d",
+      "id_hex": "0x00f0",
       "seen_on": [
         {
           "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0200",
+      "seen_on": [
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x0203",
+      "seen_on": [
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x020c",
+      "seen_on": [
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x020d",
+      "seen_on": [
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xfcc0",
+      "id_hex": "0x020e",
+      "seen_on": [
+        {
+          "manufacturer": "LUMI",
+          "model": "lumi.switch.l2aeu1",
           "count": 1
         }
       ]
@@ -3995,17 +4209,6 @@
     },
     {
       "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x00ed",
-      "seen_on": [
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
       "id_hex": "0x020b",
       "seen_on": [
         {
@@ -4018,17 +4221,6 @@
     {
       "cluster_id_hex": "0xfcc0",
       "id_hex": "0x023b",
-      "seen_on": [
-        {
-          "manufacturer": "LUMI",
-          "model": "lumi.switch.n1aeu1",
-          "count": 1
-        }
-      ]
-    },
-    {
-      "cluster_id_hex": "0xfcc0",
-      "id_hex": "0x023e",
       "seen_on": [
         {
           "manufacturer": "LUMI",
