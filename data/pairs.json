@@ -9097,8 +9097,8 @@
             "60d7815a6784"
           ]
         },
-        "0x00002202|1.1.1": {
-          "source": "0x00002202",
+        "2.2.2|1.1.1": {
+          "source": "2.2.2",
           "target": "1.1.1",
           "accepted": 2,
           "refused": 0,
@@ -11311,7 +11311,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -13644,8 +13644,8 @@
             "60d7815a6784"
           ]
         },
-        "0x00002202|1.0.5": {
-          "source": "0x00002202",
+        "2.2.2|1.0.5": {
+          "source": "2.2.2",
           "target": "1.0.5",
           "accepted": 1,
           "refused": 0,
@@ -13971,8 +13971,8 @@
             "60d7815a6784"
           ]
         },
-        "0x00002202|1.1.1": {
-          "source": "0x00002202",
+        "2.2.2|1.1.1": {
+          "source": "2.2.2",
           "target": "1.1.1",
           "accepted": 1,
           "refused": 0,
@@ -14334,7 +14334,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -14608,7 +14608,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -14721,7 +14721,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl020",
+        "key": "philips/rwl021",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
