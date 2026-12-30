@@ -2167,6 +2167,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Third Reality, Inc|3RSPU01080Z": {
+      "searched_at": "2026-12-30",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Third Reality, Inc|3RSS009Z": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -2686,5 +2691,5 @@
     },
     "https://www.innr.com/en/product/smart-bulb-colour-e27/": null
   },
-  "generated_at": "2026-12-30T09:59:03.153Z"
+  "generated_at": "2026-12-30T10:00:37.917Z"
 }
