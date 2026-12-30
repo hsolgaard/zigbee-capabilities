@@ -1,0 +1,739 @@
+{
+  "kind": "binding_report",
+  "schema": 3,
+  "installation_id": "699535ec27245636",
+  "environment": {
+    "system": "zha",
+    "ha_version": "2026.12.2",
+    "zigpy_version": "2.5.2",
+    "radio_type": "ezsp",
+    "coordinator": {
+      "manufacturer": "SONOFF",
+      "model": "Dongle-M",
+      "firmware": "7.4.5.0 build 0"
+    },
+    "card_version": "1.20.3",
+    "integration_version": "1.20.3"
+  },
+  "card_version": "1.20.3",
+  "bindings": [
+    {
+      "report_id": "0271babff0942cbd",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "sonoff_snzb01m_switch_actions",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "switch_actions_button_1",
+            "label": "Button 1 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions_button_2",
+            "label": "Button 2 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 2
+          },
+          {
+            "key": "switch_actions_button_3",
+            "label": "Button 3 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 3
+          },
+          {
+            "key": "switch_actions_button_4",
+            "label": "Button 4 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 4
+          }
+        ],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "934eb7e75fbb3e14",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "sonoff_snzb01m_switch_actions",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "switch_actions_button_1",
+            "label": "Button 1 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions_button_2",
+            "label": "Button 2 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 2
+          },
+          {
+            "key": "switch_actions_button_3",
+            "label": "Button 3 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 3
+          },
+          {
+            "key": "switch_actions_button_4",
+            "label": "Button 4 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 4
+          }
+        ],
+        "endpoint": 2
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "6ccd5e2a27d0f99d",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "sonoff_snzb01m_switch_actions",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "switch_actions_button_1",
+            "label": "Button 1 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions_button_2",
+            "label": "Button 2 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 2
+          },
+          {
+            "key": "switch_actions_button_3",
+            "label": "Button 3 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 3
+          },
+          {
+            "key": "switch_actions_button_4",
+            "label": "Button 4 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 4
+          }
+        ],
+        "endpoint": 3
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "6b44b3d5b4ea8b62",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "sonoff_snzb01m_switch_actions",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "switch_actions_button_1",
+            "label": "Button 1 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions_button_2",
+            "label": "Button 2 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 2
+          },
+          {
+            "key": "switch_actions_button_3",
+            "label": "Button 3 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 3
+          },
+          {
+            "key": "switch_actions_button_4",
+            "label": "Button 4 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 4
+          }
+        ],
+        "endpoint": 4
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001007"
+        },
+        "quirk": null,
+        "settings": [
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "b6f02e29691fac1f",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "sonoff_snzb01m_switch_actions",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "switch_actions_button_1",
+            "label": "Button 1 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions_button_2",
+            "label": "Button 2 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 2
+          },
+          {
+            "key": "switch_actions_button_3",
+            "label": "Button 3 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 3
+          },
+          {
+            "key": "switch_actions_button_4",
+            "label": "Button 4 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 4
+          }
+        ],
+        "endpoint": 3
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZB2GS",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001102"
+        },
+        "quirk": {
+          "name": "mini_zb2gs",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "a038d150cc653084",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "sonoff_snzb01m_switch_actions",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "switch_actions_button_1",
+            "label": "Button 1 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 1
+          },
+          {
+            "key": "switch_actions_button_2",
+            "label": "Button 2 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 2
+          },
+          {
+            "key": "switch_actions_button_3",
+            "label": "Button 3 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 3
+          },
+          {
+            "key": "switch_actions_button_4",
+            "label": "Button 4 switch actions",
+            "kind": "choice",
+            "value": "On then Off",
+            "endpoint": 4
+          }
+        ],
+        "endpoint": 3
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZB2GS",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001102"
+        },
+        "quirk": {
+          "name": "mini_zb2gs",
+          "builtin": null
+        },
+        "settings": [],
+        "endpoint": 2
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "1119740f573eef9c",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "eWeLink",
+        "model": "SNZB-01P",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00002202"
+        },
+        "quirk": {
+          "name": "button",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger",
+            "endpoint": 1
+          },
+          {
+            "key": "network_led",
+            "label": "Network LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "PreviousValue",
+            "endpoint": 1
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 88,
+        "followed": 38,
+        "missed": 46
+      }
+    },
+    {
+      "report_id": "4a239bc50bf35d87",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "eWeLink",
+        "model": "SNZB-01P",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00002202"
+        },
+        "quirk": {
+          "name": "button",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "Repenic Ltd.",
+        "model": "RS-R03AZG",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00000017"
+        },
+        "quirk": {
+          "name": "repenic_rs_r03azg",
+          "builtin": null
+        },
+        "settings": [
+          {
+            "key": "remote_mode",
+            "label": "Remote mode",
+            "kind": "choice",
+            "value": "Load",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 75,
+        "followed": 11,
+        "missed": 60
+      }
+    },
+    {
+      "report_id": "5102952b8038e3fa",
+      "mode": "group",
+      "source": {
+        "manufacturer": "eWeLink",
+        "model": "SNZB-01P",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00002202"
+        },
+        "quirk": {
+          "name": "button",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "group_members": [
+          {
+            "manufacturer": "SONOFF",
+            "model": "ZBMINIR2",
+            "firmware": {
+              "sw_build_id": null,
+              "registry_sw_version": "0x00001101"
+            },
+            "quirk": {
+              "name": "zbminir2",
+              "builtin": true
+            },
+            "settings": [
+              {
+                "key": "detach_relay",
+                "label": "Detach relay",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "external_trigger_mode",
+                "label": "External trigger mode",
+                "kind": "choice",
+                "value": "Edge trigger",
+                "endpoint": 1
+              },
+              {
+                "key": "network_led",
+                "label": "Network LED",
+                "kind": "on_off",
+                "value": "on",
+                "endpoint": 1
+              },
+              {
+                "key": "start_up_on_off",
+                "label": "Power-on behaviour",
+                "kind": "choice",
+                "value": "PreviousValue",
+                "endpoint": 1
+              },
+              {
+                "key": "turbo_mode",
+                "label": "Turbo mode",
+                "kind": "on_off",
+                "value": "off",
+                "endpoint": 1
+              }
+            ],
+            "count": 1
+          }
+        ],
+        "member_count": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing"
+    },
+    {
+      "report_id": "4ede5cdb47d299d4",
+      "mode": "direct",
+      "source": {
+        "manufacturer": "eWeLink",
+        "model": "SNZB-01P",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00002202"
+        },
+        "quirk": {
+          "name": "button",
+          "builtin": true
+        },
+        "settings": [],
+        "endpoint": 1
+      },
+      "target": {
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2",
+        "firmware": {
+          "sw_build_id": null,
+          "registry_sw_version": "0x00001101"
+        },
+        "quirk": {
+          "name": "zbminir2",
+          "builtin": true
+        },
+        "settings": [
+          {
+            "key": "detach_relay",
+            "label": "Detach relay",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "external_trigger_mode",
+            "label": "External trigger mode",
+            "kind": "choice",
+            "value": "Edge trigger",
+            "endpoint": 1
+          },
+          {
+            "key": "network_led",
+            "label": "Network LED",
+            "kind": "on_off",
+            "value": "on",
+            "endpoint": 1
+          },
+          {
+            "key": "start_up_on_off",
+            "label": "Power-on behaviour",
+            "kind": "choice",
+            "value": "Off",
+            "endpoint": 1
+          },
+          {
+            "key": "turbo_mode",
+            "label": "Turbo mode",
+            "kind": "on_off",
+            "value": "off",
+            "endpoint": 1
+          }
+        ],
+        "endpoint": 1
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "accepted": "accepted",
+      "works": "yes",
+      "how": "existing",
+      "seen": {
+        "presses": 39,
+        "followed": 11,
+        "missed": 27
+      }
+    }
+  ],
+  "provenance": {
+    "source_issue": 1391,
+    "submitted_at": "2026-12-30T09:56:29Z"
+  }
+}
