@@ -799,6 +799,11 @@
       },
       "buy_candidate": null
     },
+    "eWeLink|ZB-SW01": {
+      "searched_at": "2026-12-30",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "gjrubzje|TS0001-ZTU": {
       "searched_at": "2026-12-23",
       "manufacturer_candidate": null,
@@ -2681,5 +2686,5 @@
     },
     "https://www.innr.com/en/product/smart-bulb-colour-e27/": null
   },
-  "generated_at": "2026-12-30T09:57:24.578Z"
+  "generated_at": "2026-12-30T09:59:03.153Z"
 }
