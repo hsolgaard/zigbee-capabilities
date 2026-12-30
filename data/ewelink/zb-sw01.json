@@ -1,0 +1,95 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "eWeLink",
+      "model": "ZB-SW01",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006"
+            ],
+            "out_clusters": [
+              "0x0000"
+            ]
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-30T03:42:30.206Z",
+        "card_version": "1.20.3",
+        "source_issue": 1389
+      },
+      "installation_id": "07ab7c46f2f57922",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.4",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "Nabu Casa",
+          "model": "Home Assistant Connect ZBT-1",
+          "firmware": "7.5.1.0 build 0 (20260224005823)"
+        },
+        "card_version": "1.20.3",
+        "integration_version": "1.20.3"
+      },
+      "device": {
+        "role": "router",
+        "power_source": "mains",
+        "manufacturer_code": null,
+        "quirk": null
+      },
+      "observed": {
+        "bindings": {
+          "count": 1,
+          "to": {
+            "device": 0,
+            "group": 0,
+            "coordinator": 1
+          },
+          "clusters": {
+            "0x0006": 1
+          },
+          "target_models": []
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-30T03:42:30.206Z",
+      "first_seen": "2026-12-30T03:42:30.206Z",
+      "manufacturer": "eWeLink",
+      "model": "ZB-SW01",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006"
+      ],
+      "out_clusters": [
+        "0x0000"
+      ],
+      "clusters": {}
+    }
+  }
+}
