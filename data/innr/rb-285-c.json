@@ -944,5 +944,18 @@
       ],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Innr_RB_285_C.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "innr",
+    "checked_model": "RB 285 C",
+    "manufacturer": {
+      "url": "https://www.innr.com/en/product/smart-bulb-colour-e27/",
+      "confidence": "high"
+    }
   }
 }

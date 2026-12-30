@@ -1237,6 +1237,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "innr|RB 285 C": {
+      "searched_at": "2026-12-30",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "innr|RB 287 C": {
       "searched_at": "2026-12-23",
       "manufacturer_candidate": null,
@@ -1361,7 +1366,7 @@
       "buy_candidate": null
     },
     "LEDVANCE|PLUG": {
-      "searched_at": "2026-12-01",
+      "searched_at": "2026-12-30",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2128,7 +2133,7 @@
       "buy_candidate": null
     },
     "Third Reality, Inc|3RSB22BZ": {
-      "searched_at": "2026-12-01",
+      "searched_at": "2026-12-30",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2675,5 +2680,5 @@
       "shop": true
     }
   },
-  "generated_at": "2026-12-29T23:29:28.271Z"
+  "generated_at": "2026-12-30T07:13:48.384Z"
 }
