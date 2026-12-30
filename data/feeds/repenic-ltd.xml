@@ -5,11 +5,11 @@
   <link href="https://zigbee.solgaard.uk/manufacturers.html?m=Repenic%20Ltd."/>
   <updated>2026-12-17T22:11:06.466Z</updated>
   <entry>
-    <title>Help wanted: Why does SNZB-01P → RS-R03AZG (direct binding) work in some tests and not others?</title>
+    <title>Help wanted: Does SNZB-01P → RS-R03AZG (direct binding) work in another home on SNZB-01P firmware 2.2.2 or newer?</title>
     <id>https://zigbee.solgaard.uk/#pair-direct-ewelink-snzb-01p--repenic-ltd-rs-r03azg</id>
     <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-ewelink-snzb-01p--repenic-ltd-rs-r03azg"/>
     <updated>2026-12-17T22:11:06.466Z</updated>
-    <summary>Conflicting results usually point to a firmware or setup difference. Pinning it down tells buyers what to check, and tells the maker what to fix.</summary>
+    <summary>It didn't work on SNZB-01P firmware 2.2.0 and works on 2.2.2: a firmware update changed it. A second home on the new firmware turns that into Proven.</summary>
   </entry>
   <entry>
     <title>Help wanted: Does ZBM5-2C-80/86 → RS-R03AZG (group binding) fail in another home too?</title>
