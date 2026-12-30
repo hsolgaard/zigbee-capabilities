@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-30T07:15:16.451Z",
+ "generated_at": "2026-12-30T09:58:00.521Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -34,15 +34,25 @@
       "answer": "press_sends",
       "value": "toggle"
      },
-     "status": "awaiting",
-     "status_text": "Awaiting firmware",
-     "evidence": null
+     "status": "candidate",
+     "status_text": "New firmware seen: verification pending",
+     "evidence": {
+      "positive": 0,
+      "negative": 0,
+      "homes": 0,
+      "reports": 0,
+      "origin": "owner_report",
+      "firmware": [],
+      "home_tags": []
+     }
     }
    ],
-   "candidate_firmware": [],
+   "candidate_firmware": [
+    "1.1.1"
+   ],
    "unordered_firmware": [],
-   "status": "awaiting",
-   "status_text": "Awaiting firmware",
+   "status": "candidate",
+   "status_text": "New firmware seen: verification pending",
    "brand": "SONOFF"
   },
   {
@@ -76,9 +86,21 @@
       "binding": "any",
       "cluster": "0x0006"
      },
-     "status": "awaiting",
-     "status_text": "Awaiting firmware",
-     "evidence": null
+     "status": "confirmed_one",
+     "status_text": "Confirmed by one owner",
+     "evidence": {
+      "positive": 4,
+      "negative": 0,
+      "homes": 1,
+      "reports": 4,
+      "origin": "community_tested",
+      "firmware": [
+       "2.2.2"
+      ],
+      "home_tags": [
+       "60d7815a6784"
+      ]
+     }
     },
     {
      "id": "toggle",
@@ -89,9 +111,17 @@
       "answer": "press_sends",
       "value": "toggle"
      },
-     "status": "awaiting",
-     "status_text": "Awaiting firmware",
-     "evidence": null
+     "status": "candidate",
+     "status_text": "New firmware seen: verification pending",
+     "evidence": {
+      "positive": 0,
+      "negative": 0,
+      "homes": 0,
+      "reports": 0,
+      "origin": "owner_report",
+      "firmware": [],
+      "home_tags": []
+     }
     },
     {
      "id": "level",
@@ -102,23 +132,533 @@
       "binding": "any",
       "cluster": "0x0008"
      },
-     "status": "awaiting",
-     "status_text": "Awaiting firmware",
-     "evidence": null
+     "status": "candidate",
+     "status_text": "New firmware seen: verification pending",
+     "evidence": {
+      "positive": 0,
+      "negative": 0,
+      "homes": 0,
+      "reports": 0,
+      "origin": "community_tested",
+      "firmware": [],
+      "home_tags": []
+     }
     }
    ],
-   "candidate_firmware": [],
+   "candidate_firmware": [
+    "2.2.2"
+   ],
    "unordered_firmware": [],
-   "status": "awaiting",
-   "status_text": "Awaiting firmware",
+   "status": "candidate",
+   "status_text": "New firmware seen: verification pending",
    "brand": "SONOFF"
   }
  ],
  "opportunities": [
   {
-   "id": "pair-group-philips-rwl021--signify-netherlands-b-v-lca003",
+   "id": "verify-sonoff-snzb-01m-toggle-toggle",
+   "category": "verify",
+   "priority": 100,
+   "devices": [
+    "sonoff/snzb-01m"
+   ],
    "source": {
-    "key": "philips/rwl021",
+    "key": "sonoff/snzb-01m",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01M"
+   },
+   "origin": "manufacturer_statement",
+   "statement": "sonoff-snzb-01m-toggle",
+   "promise": "toggle",
+   "question": "SNZB-01M: On the new firmware, can a button be set to send Toggle instead of alternating On and Off?",
+   "why": "SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.",
+   "known": "Finding: A single press alternates On and Off instead of sending Toggle, so the first press after the light was switched elsewhere does nothing. SONOFF said: SONOFF says its binding improvements for the SNZB-01M will let users switch between On/Off and Toggle modes, with firmware submitted to Zigbee2MQTT and ZHA. Newer firmware seen: 1.1.1.",
+   "test": "Update to the new firmware, set a button to Toggle if the option appears, bind it to a light, switch the light another way, then press once. Answer 'What does a single press send?' for your Orb.",
+   "needs": {
+    "devices": [
+     "sonoff/snzb-01m"
+    ],
+    "firmware_after": [
+     "0x00001100"
+    ],
+    "firmware": "1.1.1",
+    "mode": null,
+    "clusters": []
+   },
+   "evidence": {
+    "positive": 0,
+    "negative": 0,
+    "homes": 0,
+    "reports": 0,
+    "origin": "owner_report",
+    "firmware": [],
+    "home_tags": []
+   },
+   "objective": {
+    "homes": 2,
+    "kind": "verify"
+   },
+   "status": "ready",
+   "links": {
+    "statement": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820"
+   },
+   "category_text": "Verify a manufacturer improvement",
+   "status_text": "Ready for testing",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 2,
+    "reports": 0,
+    "positive": 0,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z"
+  },
+  {
+   "id": "verify-sonoff-snzb-01p-binding-level",
+   "category": "verify",
+   "priority": 100,
+   "devices": [
+    "ewelink/snzb-01p"
+   ],
+   "source": {
+    "key": "ewelink/snzb-01p",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01P"
+   },
+   "origin": "manufacturer_statement",
+   "statement": "sonoff-snzb-01p-binding",
+   "promise": "level",
+   "question": "SNZB-01P: Does a long press dim a bound light?",
+   "why": "SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.",
+   "known": "Finding: The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored). SONOFF said: SONOFF says the SNZB-01P will get a firmware update adding binding support, for on/off, toggle and level control. Newer firmware seen: 2.2.2.",
+   "test": "Bind the button to a dimmable light for Level Control, hold the button, and share the binding result.",
+   "needs": {
+    "devices": [
+     "ewelink/snzb-01p"
+    ],
+    "firmware_after": [
+     "0x00002200"
+    ],
+    "firmware": "2.2.2",
+    "mode": "any",
+    "clusters": [
+     "0x0008"
+    ]
+   },
+   "evidence": {
+    "positive": 0,
+    "negative": 0,
+    "homes": 0,
+    "reports": 0,
+    "origin": "community_tested",
+    "firmware": [],
+    "home_tags": []
+   },
+   "objective": {
+    "homes": 2,
+    "kind": "verify"
+   },
+   "status": "ready",
+   "links": {
+    "statement": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820"
+   },
+   "category_text": "Verify a manufacturer improvement",
+   "status_text": "Ready for testing",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 2,
+    "reports": 0,
+    "positive": 0,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z"
+  },
+  {
+   "id": "verify-sonoff-snzb-01p-binding-toggle",
+   "category": "verify",
+   "priority": 100,
+   "devices": [
+    "ewelink/snzb-01p"
+   ],
+   "source": {
+    "key": "ewelink/snzb-01p",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01P"
+   },
+   "origin": "manufacturer_statement",
+   "statement": "sonoff-snzb-01p-binding",
+   "promise": "toggle",
+   "question": "SNZB-01P: Does a single press toggle the bound light, even after it was switched another way?",
+   "why": "SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.",
+   "known": "Finding: The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored). SONOFF said: SONOFF says the SNZB-01P will get a firmware update adding binding support, for on/off, toggle and level control. Newer firmware seen: 2.2.2.",
+   "test": "With the button bound, switch the light another way, press once, and answer 'What does a single press send?'.",
+   "needs": {
+    "devices": [
+     "ewelink/snzb-01p"
+    ],
+    "firmware_after": [
+     "0x00002200"
+    ],
+    "firmware": "2.2.2",
+    "mode": null,
+    "clusters": []
+   },
+   "evidence": {
+    "positive": 0,
+    "negative": 0,
+    "homes": 0,
+    "reports": 0,
+    "origin": "owner_report",
+    "firmware": [],
+    "home_tags": []
+   },
+   "objective": {
+    "homes": 2,
+    "kind": "verify"
+   },
+   "status": "ready",
+   "links": {
+    "statement": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820"
+   },
+   "category_text": "Verify a manufacturer improvement",
+   "status_text": "Ready for testing",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 0,
+    "target": 2,
+    "reports": 0,
+    "positive": 0,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z"
+  },
+  {
+   "id": "verify-sonoff-snzb-01p-binding-switching",
+   "category": "verify",
+   "priority": 90,
+   "devices": [
+    "ewelink/snzb-01p"
+   ],
+   "source": {
+    "key": "ewelink/snzb-01p",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01P"
+   },
+   "origin": "manufacturer_statement",
+   "statement": "sonoff-snzb-01p-binding",
+   "promise": "switching",
+   "question": "SNZB-01P: On the new firmware, does a press switch a bound light or group?",
+   "why": "SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.",
+   "known": "Finding: The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored). SONOFF said: SONOFF says the SNZB-01P will get a firmware update adding binding support, for on/off, toggle and level control. Newer firmware seen: 2.2.2.",
+   "test": "Update to the new firmware, bind the button to a light or group (On/Off), press it, and share the binding result.",
+   "needs": {
+    "devices": [
+     "ewelink/snzb-01p"
+    ],
+    "firmware_after": [
+     "0x00002200"
+    ],
+    "firmware": "2.2.2",
+    "mode": "any",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "evidence": {
+    "positive": 4,
+    "negative": 0,
+    "homes": 1,
+    "reports": 4,
+    "origin": "community_tested",
+    "firmware": [
+     "2.2.2"
+    ],
+    "home_tags": [
+     "60d7815a6784"
+    ]
+   },
+   "objective": {
+    "homes": 2,
+    "kind": "verify"
+   },
+   "status": "more_needed",
+   "links": {
+    "statement": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820"
+   },
+   "category_text": "Verify a manufacturer improvement",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 4,
+    "positive": 4,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z"
+  },
+  {
+   "id": "pair-direct-ewelink-snzb-01p--sonoff-zbminir2",
+   "source": {
+    "key": "ewelink/snzb-01p",
+    "manufacturer": "eWeLink",
+    "model": "SNZB-01P"
+   },
+   "target": {
+    "key": "sonoff/zbminir2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIR2"
+   },
+   "devices": [
+    "ewelink/snzb-01p",
+    "sonoff/zbminir2"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 4,
+    "homes": 1,
+    "home_tags": [
+     "60d7815a6784"
+    ],
+    "accepted": 4,
+    "refused": 0,
+    "works": {
+     "yes": 2,
+     "some": 0,
+     "no": 2,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 176,
+     "followed": 49,
+     "missed": 119
+    },
+    "last_reported": "2026-12-30T09:56:29Z"
+   },
+   "needs": {
+    "devices": [
+     "ewelink/snzb-01p",
+     "sonoff/zbminir2"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ewelink%2Fsnzb-01p&target=sonoff%2Fzbminir2"
+   },
+   "category": "mixed",
+   "priority": 84,
+   "question": "Why does SNZB-01P → ZBMINIR2 (direct binding) work in some tests and not others?",
+   "why": "Conflicting results usually point to a firmware or setup difference. Pinning it down tells buyers what to check, and tells the maker what to fix.",
+   "known": "2 worked, 2 didn't, 0 partly, from 1 home.",
+   "test": "Bind SNZB-01P to ZBMINIR2 with direct binding, press a few times, including after switching ZBMINIR2 another way, and share whether each press arrived. Note your firmware for both.",
+   "objective": {
+    "homes": 2,
+    "kind": "explain"
+   },
+   "status": "mixed",
+   "category_text": "Investigate conflicting results",
+   "status_text": "Mixed results",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 4,
+    "positive": 2,
+    "failed": 2,
+    "partial": 0
+   },
+   "first_seen": "2026-12-17T22:11:06.466Z"
+  },
+  {
+   "id": "pair-group-ewelink-snzb-01p--sonoff-zbminir2",
+   "source": {
+    "key": "ewelink/snzb-01p",
+    "manufacturer": "eWeLink",
+    "model": "SNZB-01P"
+   },
+   "target": {
+    "key": "sonoff/zbminir2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIR2"
+   },
+   "devices": [
+    "ewelink/snzb-01p",
+    "sonoff/zbminir2"
+   ],
+   "mode": "group",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 3,
+    "homes": 1,
+    "home_tags": [
+     "60d7815a6784"
+    ],
+    "accepted": 3,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 2,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-30T09:56:29Z"
+   },
+   "needs": {
+    "devices": [
+     "ewelink/snzb-01p",
+     "sonoff/zbminir2"
+    ],
+    "mode": "group",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ewelink%2Fsnzb-01p&target=sonoff%2Fzbminir2"
+   },
+   "category": "mixed",
+   "priority": 83,
+   "question": "Why does SNZB-01P → ZBMINIR2 (group binding) work in some tests and not others?",
+   "why": "Conflicting results usually point to a firmware or setup difference. Pinning it down tells buyers what to check, and tells the maker what to fix.",
+   "known": "1 worked, 2 didn't, 0 partly, from 1 home.",
+   "test": "Bind SNZB-01P to ZBMINIR2 with group binding, press a few times, including after switching ZBMINIR2 another way, and share whether each press arrived. Note your firmware for both.",
+   "objective": {
+    "homes": 2,
+    "kind": "explain"
+   },
+   "status": "mixed",
+   "category_text": "Investigate conflicting results",
+   "status_text": "Mixed results",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 3,
+    "positive": 1,
+    "failed": 2,
+    "partial": 0
+   },
+   "first_seen": "2026-12-17T22:10:24.057Z"
+  },
+  {
+   "id": "pair-direct-ewelink-snzb-01p--repenic-ltd-rs-r03azg",
+   "source": {
+    "key": "ewelink/snzb-01p",
+    "manufacturer": "eWeLink",
+    "model": "SNZB-01P"
+   },
+   "target": {
+    "key": "repenic-ltd/rs-r03azg",
+    "manufacturer": "Repenic Ltd.",
+    "model": "RS-R03AZG"
+   },
+   "devices": [
+    "ewelink/snzb-01p",
+    "repenic-ltd/rs-r03azg"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 2,
+    "homes": 1,
+    "home_tags": [
+     "60d7815a6784"
+    ],
+    "accepted": 2,
+    "refused": 0,
+    "works": {
+     "yes": 1,
+     "some": 0,
+     "no": 1,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 111,
+     "followed": 11,
+     "missed": 93
+    },
+    "last_reported": "2026-12-30T09:56:29Z"
+   },
+   "needs": {
+    "devices": [
+     "ewelink/snzb-01p",
+     "repenic-ltd/rs-r03azg"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=ewelink%2Fsnzb-01p&target=repenic-ltd%2Frs-r03azg"
+   },
+   "category": "mixed",
+   "priority": 82,
+   "question": "Why does SNZB-01P → RS-R03AZG (direct binding) work in some tests and not others?",
+   "why": "Conflicting results usually point to a firmware or setup difference. Pinning it down tells buyers what to check, and tells the maker what to fix.",
+   "known": "1 worked, 1 didn't, 0 partly, from 1 home.",
+   "test": "Bind SNZB-01P to RS-R03AZG with direct binding, press a few times, including after switching RS-R03AZG another way, and share whether each press arrived. Note your firmware for both.",
+   "objective": {
+    "homes": 2,
+    "kind": "explain"
+   },
+   "status": "mixed",
+   "category_text": "Investigate conflicting results",
+   "status_text": "Mixed results",
+   "brands": [
+    "SONOFF",
+    "Repenic Ltd."
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 2,
+    "positive": 1,
+    "failed": 1,
+    "partial": 0
+   },
+   "first_seen": "2026-12-17T22:11:06.466Z"
+  },
+  {
+   "id": "pair-group-philips-rwl020--signify-netherlands-b-v-lca003",
+   "source": {
+    "key": "philips/rwl020",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -128,7 +668,7 @@
     "model": "LCA003"
    },
    "devices": [
-    "philips/rwl021",
+    "philips/rwl020",
     "signify-netherlands-b-v/lca003"
    ],
    "mode": "group",
@@ -162,7 +702,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl021",
+     "philips/rwl020",
      "signify-netherlands-b-v/lca003"
     ],
     "mode": "group",
@@ -172,7 +712,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl021&target=signify-netherlands-b-v%2Flca003"
+    "pair": "pair.html?source=philips%2Frwl020&target=signify-netherlands-b-v%2Flca003"
    },
    "category": "mixed",
    "priority": 82,
@@ -198,7 +738,7 @@
     "failed": 1,
     "partial": 0
    },
-   "first_seen": "2026-12-30T07:15:16.451Z"
+   "first_seen": "2026-12-30T09:58:00.521Z"
   },
   {
    "id": "pair-direct-signify-netherlands-b-v-rwl022--signify-netherlands-b-v-lca015",
@@ -861,6 +1401,89 @@
    "first_seen": "2026-12-26T10:47:12.851Z"
   },
   {
+   "id": "pair-direct-sonoff-snzb-01m--sonoff-mini-zbdim",
+   "source": {
+    "key": "sonoff/snzb-01m",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01M"
+   },
+   "target": {
+    "key": "sonoff/mini-zbdim",
+    "manufacturer": "SONOFF",
+    "model": "MINI-ZBDIM"
+   },
+   "devices": [
+    "sonoff/snzb-01m",
+    "sonoff/mini-zbdim"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006",
+    "0x0008"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 8,
+    "homes": 1,
+    "home_tags": [
+     "60d7815a6784"
+    ],
+    "accepted": 8,
+    "refused": 0,
+    "works": {
+     "yes": 8,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-30T09:56:29Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/snzb-01m",
+     "sonoff/mini-zbdim"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006",
+     "0x0008"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fsnzb-01m&target=sonoff%2Fmini-zbdim"
+   },
+   "category": "confirm",
+   "priority": 58,
+   "question": "Does SNZB-01M → MINI-ZBDIM (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 8 times, all in one home.",
+   "test": "Bind SNZB-01M to MINI-ZBDIM with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 8,
+    "positive": 8,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z"
+  },
+  {
    "id": "pair-direct-ikea-of-sweden-rodret-wireless-dimmer--sonoff-zbminir2",
    "source": {
     "key": "ikea-of-sweden/rodret-wireless-dimmer",
@@ -930,6 +1553,87 @@
    "status_text": "Additional independent confirmation required",
    "brands": [
     "IKEA",
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 6,
+    "positive": 6,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z"
+  },
+  {
+   "id": "pair-direct-sonoff-snzb-01m--sonoff-mini-zb2gs",
+   "source": {
+    "key": "sonoff/snzb-01m",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01M"
+   },
+   "target": {
+    "key": "sonoff/mini-zb2gs",
+    "manufacturer": "SONOFF",
+    "model": "MINI-ZB2GS"
+   },
+   "devices": [
+    "sonoff/snzb-01m",
+    "sonoff/mini-zb2gs"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 6,
+    "homes": 1,
+    "home_tags": [
+     "60d7815a6784"
+    ],
+    "accepted": 6,
+    "refused": 0,
+    "works": {
+     "yes": 6,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 0,
+     "followed": 0,
+     "missed": 0
+    },
+    "last_reported": "2026-12-30T09:56:29Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/snzb-01m",
+     "sonoff/mini-zb2gs"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fsnzb-01m&target=sonoff%2Fmini-zb2gs"
+   },
+   "category": "confirm",
+   "priority": 56,
+   "question": "Does SNZB-01M → MINI-ZB2GS (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 6 times, all in one home.",
+   "test": "Bind SNZB-01M to MINI-ZB2GS with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
     "SONOFF"
    ],
    "progress": {
@@ -1107,169 +1811,6 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-direct-ewelink-snzb-01p--repenic-ltd-rs-r03azg",
-   "source": {
-    "key": "ewelink/snzb-01p",
-    "manufacturer": "eWeLink",
-    "model": "SNZB-01P"
-   },
-   "target": {
-    "key": "repenic-ltd/rs-r03azg",
-    "manufacturer": "Repenic Ltd.",
-    "model": "RS-R03AZG"
-   },
-   "devices": [
-    "ewelink/snzb-01p",
-    "repenic-ltd/rs-r03azg"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0006"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 1,
-    "homes": 1,
-    "home_tags": [
-     "60d7815a6784"
-    ],
-    "accepted": 1,
-    "refused": 0,
-    "works": {
-     "yes": 0,
-     "some": 0,
-     "no": 1,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 36,
-     "followed": 0,
-     "missed": 33
-    },
-    "last_reported": "2026-12-17T22:09:05Z"
-   },
-   "needs": {
-    "devices": [
-     "ewelink/snzb-01p",
-     "repenic-ltd/rs-r03azg"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0006"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ewelink%2Fsnzb-01p&target=repenic-ltd%2Frs-r03azg"
-   },
-   "category": "confirm",
-   "category_text": "Independently confirm a failure",
-   "priority": 55,
-   "question": "Does SNZB-01P → RS-R03AZG (direct binding) fail in another home too?",
-   "why": "A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.",
-   "known": "Didn't work 1 time, in 1 home.",
-   "test": "Bind SNZB-01P to RS-R03AZG with direct binding, press it, and share whether it worked. Either answer helps.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "SONOFF",
-    "Repenic Ltd."
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 1,
-    "positive": 0,
-    "failed": 1,
-    "partial": 0
-   },
-   "first_seen": "2026-12-17T22:11:06.466Z"
-  },
-  {
-   "id": "pair-direct-ewelink-snzb-01p--sonoff-zbminir2",
-   "source": {
-    "key": "ewelink/snzb-01p",
-    "manufacturer": "eWeLink",
-    "model": "SNZB-01P"
-   },
-   "target": {
-    "key": "sonoff/zbminir2",
-    "manufacturer": "SONOFF",
-    "model": "ZBMINIR2"
-   },
-   "devices": [
-    "ewelink/snzb-01p",
-    "sonoff/zbminir2"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0006"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 2,
-    "homes": 1,
-    "home_tags": [
-     "60d7815a6784"
-    ],
-    "accepted": 2,
-    "refused": 0,
-    "works": {
-     "yes": 0,
-     "some": 0,
-     "no": 2,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 49,
-     "followed": 0,
-     "missed": 46
-    },
-    "last_reported": "2026-12-17T22:09:05Z"
-   },
-   "needs": {
-    "devices": [
-     "ewelink/snzb-01p",
-     "sonoff/zbminir2"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0006"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ewelink%2Fsnzb-01p&target=sonoff%2Fzbminir2"
-   },
-   "category": "confirm",
-   "category_text": "Independently confirm a failure",
-   "priority": 55,
-   "question": "Does SNZB-01P → ZBMINIR2 (direct binding) fail in another home too?",
-   "why": "A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.",
-   "known": "Didn't work 2 times, in 1 home.",
-   "test": "Bind SNZB-01P to ZBMINIR2 with direct binding, press it, and share whether it worked. Either answer helps.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "SONOFF"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 2,
-    "positive": 0,
-    "failed": 2,
-    "partial": 0
-   },
-   "first_seen": "2026-12-17T22:11:06.466Z"
-  },
-  {
    "id": "pair-direct-schneider-electric-ch10ax-switch-1--signify-netherlands-b-v-ltd021",
    "source": {
     "key": "schneider-electric/ch10ax-switch-1",
@@ -1433,87 +1974,6 @@
     "partial": 0
    },
    "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "pair-group-ewelink-snzb-01p--sonoff-zbminir2",
-   "source": {
-    "key": "ewelink/snzb-01p",
-    "manufacturer": "eWeLink",
-    "model": "SNZB-01P"
-   },
-   "target": {
-    "key": "sonoff/zbminir2",
-    "manufacturer": "SONOFF",
-    "model": "ZBMINIR2"
-   },
-   "devices": [
-    "ewelink/snzb-01p",
-    "sonoff/zbminir2"
-   ],
-   "mode": "group",
-   "clusters": [
-    "0x0006"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 2,
-    "homes": 1,
-    "home_tags": [
-     "60d7815a6784"
-    ],
-    "accepted": 2,
-    "refused": 0,
-    "works": {
-     "yes": 0,
-     "some": 0,
-     "no": 2,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-17T22:09:05Z"
-   },
-   "needs": {
-    "devices": [
-     "ewelink/snzb-01p",
-     "sonoff/zbminir2"
-    ],
-    "mode": "group",
-    "clusters": [
-     "0x0006"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=ewelink%2Fsnzb-01p&target=sonoff%2Fzbminir2"
-   },
-   "category": "confirm",
-   "category_text": "Independently confirm a failure",
-   "priority": 55,
-   "question": "Does SNZB-01P → ZBMINIR2 (group binding) fail in another home too?",
-   "why": "A failure in one home might be that home's setup. A second result shows whether buyers should avoid this combination.",
-   "known": "Didn't work 2 times, in 1 home.",
-   "test": "Bind SNZB-01P to ZBMINIR2 with group binding, press it, and share whether it worked. Either answer helps.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "SONOFF"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 2,
-    "positive": 0,
-    "failed": 2,
-    "partial": 0
-   },
-   "first_seen": "2026-12-17T22:10:24.057Z"
   },
   {
    "id": "pair-group-inovelli-vzm32-sn--inovelli-vzm32-sn",
@@ -1845,170 +2305,6 @@
     "partial": 0
    },
    "first_seen": "2026-12-26T12:10:35.043Z"
-  },
-  {
-   "id": "pair-direct-sonoff-snzb-01m--sonoff-mini-zb2gs",
-   "source": {
-    "key": "sonoff/snzb-01m",
-    "manufacturer": "SONOFF",
-    "model": "SNZB-01M"
-   },
-   "target": {
-    "key": "sonoff/mini-zb2gs",
-    "manufacturer": "SONOFF",
-    "model": "MINI-ZB2GS"
-   },
-   "devices": [
-    "sonoff/snzb-01m",
-    "sonoff/mini-zb2gs"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0006"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 4,
-    "homes": 1,
-    "home_tags": [
-     "60d7815a6784"
-    ],
-    "accepted": 4,
-    "refused": 0,
-    "works": {
-     "yes": 4,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-13T00:17:26Z"
-   },
-   "needs": {
-    "devices": [
-     "sonoff/snzb-01m",
-     "sonoff/mini-zb2gs"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0006"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=sonoff%2Fsnzb-01m&target=sonoff%2Fmini-zb2gs"
-   },
-   "category": "confirm",
-   "priority": 54,
-   "question": "Does SNZB-01M → MINI-ZB2GS (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 4 times, all in one home.",
-   "test": "Bind SNZB-01M to MINI-ZB2GS with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "SONOFF"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 4,
-    "positive": 4,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "pair-direct-sonoff-snzb-01m--sonoff-mini-zbdim",
-   "source": {
-    "key": "sonoff/snzb-01m",
-    "manufacturer": "SONOFF",
-    "model": "SNZB-01M"
-   },
-   "target": {
-    "key": "sonoff/mini-zbdim",
-    "manufacturer": "SONOFF",
-    "model": "MINI-ZBDIM"
-   },
-   "devices": [
-    "sonoff/snzb-01m",
-    "sonoff/mini-zbdim"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0006",
-    "0x0008"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 4,
-    "homes": 1,
-    "home_tags": [
-     "60d7815a6784"
-    ],
-    "accepted": 4,
-    "refused": 0,
-    "works": {
-     "yes": 4,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-09T20:07:06Z"
-   },
-   "needs": {
-    "devices": [
-     "sonoff/snzb-01m",
-     "sonoff/mini-zbdim"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0006",
-     "0x0008"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=sonoff%2Fsnzb-01m&target=sonoff%2Fmini-zbdim"
-   },
-   "category": "confirm",
-   "priority": 54,
-   "question": "Does SNZB-01M → MINI-ZBDIM (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 4 times, all in one home.",
-   "test": "Bind SNZB-01M to MINI-ZBDIM with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "SONOFF"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 4,
-    "positive": 4,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-2c-80-86--sonoff-mini-zbdim",
@@ -4811,9 +5107,9 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-group-philips-rwl021--philips-lct024",
+   "id": "pair-group-philips-rwl020--philips-lct024",
    "source": {
-    "key": "philips/rwl021",
+    "key": "philips/rwl020",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -4823,7 +5119,7 @@
     "model": "LCT024"
    },
    "devices": [
-    "philips/rwl021",
+    "philips/rwl020",
     "philips/lct024"
    ],
    "mode": "group",
@@ -4855,7 +5151,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl021",
+     "philips/rwl020",
      "philips/lct024"
     ],
     "mode": "group",
@@ -4865,7 +5161,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Flct024"
+    "pair": "pair.html?source=philips%2Frwl020&target=philips%2Flct024"
    },
    "category": "confirm",
    "priority": 51,
@@ -4891,7 +5187,7 @@
     "failed": 0,
     "partial": 0
    },
-   "first_seen": "2026-12-30T07:15:16.451Z"
+   "first_seen": "2026-12-30T09:58:00.521Z"
   },
   {
    "id": "pair-group-shelly-i4--hornbach-baumarkt-ag-viyu-gu10-350-cct-10454470",
@@ -5533,226 +5829,6 @@
    "progress": {
     "homes": 0,
     "target": 1,
-    "reports": 0,
-    "positive": 0,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "verify-sonoff-snzb-01m-toggle-toggle",
-   "category": "verify",
-   "priority": 20,
-   "devices": [
-    "sonoff/snzb-01m"
-   ],
-   "source": {
-    "key": "sonoff/snzb-01m",
-    "manufacturer": "SONOFF",
-    "model": "SNZB-01M"
-   },
-   "origin": "manufacturer_statement",
-   "statement": "sonoff-snzb-01m-toggle",
-   "promise": "toggle",
-   "question": "SNZB-01M: On the new firmware, can a button be set to send Toggle instead of alternating On and Off?",
-   "why": "SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.",
-   "known": "Finding: A single press alternates On and Off instead of sending Toggle, so the first press after the light was switched elsewhere does nothing. SONOFF said: SONOFF says its binding improvements for the SNZB-01M will let users switch between On/Off and Toggle modes, with firmware submitted to Zigbee2MQTT and ZHA. No newer firmware seen yet.",
-   "test": "Update to the new firmware, set a button to Toggle if the option appears, bind it to a light, switch the light another way, then press once. Answer 'What does a single press send?' for your Orb.",
-   "needs": {
-    "devices": [
-     "sonoff/snzb-01m"
-    ],
-    "firmware_after": [
-     "0x00001100"
-    ],
-    "firmware": null,
-    "mode": null,
-    "clusters": []
-   },
-   "evidence": null,
-   "objective": {
-    "homes": 2,
-    "kind": "verify"
-   },
-   "status": "awaiting_firmware",
-   "links": {
-    "statement": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820"
-   },
-   "category_text": "Verify a manufacturer improvement",
-   "status_text": "Awaiting relevant firmware",
-   "brands": [
-    "SONOFF"
-   ],
-   "progress": {
-    "homes": 0,
-    "target": 2,
-    "reports": 0,
-    "positive": 0,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "verify-sonoff-snzb-01p-binding-level",
-   "category": "verify",
-   "priority": 20,
-   "devices": [
-    "ewelink/snzb-01p"
-   ],
-   "source": {
-    "key": "ewelink/snzb-01p",
-    "manufacturer": "SONOFF",
-    "model": "SNZB-01P"
-   },
-   "origin": "manufacturer_statement",
-   "statement": "sonoff-snzb-01p-binding",
-   "promise": "level",
-   "question": "SNZB-01P: Does a long press dim a bound light?",
-   "why": "SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.",
-   "known": "Finding: The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored). SONOFF said: SONOFF says the SNZB-01P will get a firmware update adding binding support, for on/off, toggle and level control. No newer firmware seen yet.",
-   "test": "Bind the button to a dimmable light for Level Control, hold the button, and share the binding result.",
-   "needs": {
-    "devices": [
-     "ewelink/snzb-01p"
-    ],
-    "firmware_after": [
-     "0x00002200"
-    ],
-    "firmware": null,
-    "mode": "any",
-    "clusters": [
-     "0x0008"
-    ]
-   },
-   "evidence": null,
-   "objective": {
-    "homes": 2,
-    "kind": "verify"
-   },
-   "status": "awaiting_firmware",
-   "links": {
-    "statement": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820"
-   },
-   "category_text": "Verify a manufacturer improvement",
-   "status_text": "Awaiting relevant firmware",
-   "brands": [
-    "SONOFF"
-   ],
-   "progress": {
-    "homes": 0,
-    "target": 2,
-    "reports": 0,
-    "positive": 0,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "verify-sonoff-snzb-01p-binding-switching",
-   "category": "verify",
-   "priority": 20,
-   "devices": [
-    "ewelink/snzb-01p"
-   ],
-   "source": {
-    "key": "ewelink/snzb-01p",
-    "manufacturer": "SONOFF",
-    "model": "SNZB-01P"
-   },
-   "origin": "manufacturer_statement",
-   "statement": "sonoff-snzb-01p-binding",
-   "promise": "switching",
-   "question": "SNZB-01P: On the new firmware, does a press switch a bound light or group?",
-   "why": "SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.",
-   "known": "Finding: The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored). SONOFF said: SONOFF says the SNZB-01P will get a firmware update adding binding support, for on/off, toggle and level control. No newer firmware seen yet.",
-   "test": "Update to the new firmware, bind the button to a light or group (On/Off), press it, and share the binding result.",
-   "needs": {
-    "devices": [
-     "ewelink/snzb-01p"
-    ],
-    "firmware_after": [
-     "0x00002200"
-    ],
-    "firmware": null,
-    "mode": "any",
-    "clusters": [
-     "0x0006"
-    ]
-   },
-   "evidence": null,
-   "objective": {
-    "homes": 2,
-    "kind": "verify"
-   },
-   "status": "awaiting_firmware",
-   "links": {
-    "statement": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820"
-   },
-   "category_text": "Verify a manufacturer improvement",
-   "status_text": "Awaiting relevant firmware",
-   "brands": [
-    "SONOFF"
-   ],
-   "progress": {
-    "homes": 0,
-    "target": 2,
-    "reports": 0,
-    "positive": 0,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
-  },
-  {
-   "id": "verify-sonoff-snzb-01p-binding-toggle",
-   "category": "verify",
-   "priority": 20,
-   "devices": [
-    "ewelink/snzb-01p"
-   ],
-   "source": {
-    "key": "ewelink/snzb-01p",
-    "manufacturer": "SONOFF",
-    "model": "SNZB-01P"
-   },
-   "origin": "manufacturer_statement",
-   "statement": "sonoff-snzb-01p-binding",
-   "promise": "toggle",
-   "question": "SNZB-01P: Does a single press toggle the bound light, even after it was switched another way?",
-   "why": "SONOFF has said this will change. Owners checking it on the new firmware is how buyers will know it actually did.",
-   "known": "Finding: The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored). SONOFF said: SONOFF says the SNZB-01P will get a firmware update adding binding support, for on/off, toggle and level control. No newer firmware seen yet.",
-   "test": "With the button bound, switch the light another way, press once, and answer 'What does a single press send?'.",
-   "needs": {
-    "devices": [
-     "ewelink/snzb-01p"
-    ],
-    "firmware_after": [
-     "0x00002200"
-    ],
-    "firmware": null,
-    "mode": null,
-    "clusters": []
-   },
-   "evidence": null,
-   "objective": {
-    "homes": 2,
-    "kind": "verify"
-   },
-   "status": "awaiting_firmware",
-   "links": {
-    "statement": "https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820"
-   },
-   "category_text": "Verify a manufacturer improvement",
-   "status_text": "Awaiting relevant firmware",
-   "brands": [
-    "SONOFF"
-   ],
-   "progress": {
-    "homes": 0,
-    "target": 2,
     "reports": 0,
     "positive": 0,
     "failed": 0,
