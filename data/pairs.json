@@ -5657,8 +5657,8 @@
         "not_sure": 0
       },
       "seen": {
-        "presses": 13,
-        "followed": 13,
+        "presses": 18,
+        "followed": 18,
         "missed": 0
       },
       "clusters": [
@@ -5678,8 +5678,8 @@
             "not_sure": 0
           },
           "seen": {
-            "presses": 13,
-            "followed": 13,
+            "presses": 18,
+            "followed": 18,
             "missed": 0
           },
           "homes": 1,
@@ -5690,11 +5690,49 @@
       },
       "setup": {
         "source": {
-          "by_quirk": {},
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 18,
+                "followed": 18,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
           "by_setting": {}
         },
         "target": {
-          "by_quirk": {},
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 18,
+                "followed": 18,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
           "by_setting": {}
         }
       },
@@ -5705,7 +5743,7 @@
         "zha": 2
       },
       "maker_tested": 0,
-      "last_reported": "2026-12-09T08:38:12Z",
+      "last_reported": "2026-12-30T03:39:24Z",
       "home_tags": [
         "9b43a0ec00e6"
       ],
@@ -10770,7 +10808,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -13340,7 +13378,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -14292,7 +14330,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -14405,7 +14443,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
