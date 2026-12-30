@@ -85972,7 +85972,19 @@
   {
     "manufacturer_slug": "innr",
     "model_slug": "rb-285-c",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Innr_RB_285_C.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "innr",
+      "checked_model": "RB 285 C",
+      "manufacturer": {
+        "url": "https://www.innr.com/en/product/smart-bulb-colour-e27/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 1,
     "firmware": "2.0",
     "scan_count": 1,
@@ -86406,7 +86418,19 @@
   {
     "manufacturer_slug": "innr",
     "model_slug": "rb-285-c",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Innr_RB_285_C.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "innr",
+      "checked_model": "RB 285 C",
+      "manufacturer": {
+        "url": "https://www.innr.com/en/product/smart-bulb-colour-e27/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 242,
     "firmware": "2.0",
     "scan_count": 1,
