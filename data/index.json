@@ -39491,6 +39491,32 @@
     "homes": 1
   },
   {
+    "manufacturer_slug": "ewelink",
+    "model_slug": "zb-sw01",
+    "references": null,
+    "endpoint": 1,
+    "firmware": null,
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-30T03:42:30.206Z",
+    "first_seen": "2026-12-30T03:42:30.206Z",
+    "manufacturer": "eWeLink",
+    "model": "ZB-SW01",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006"
+    ],
+    "out_clusters": [
+      "0x0000"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "frient-a-s",
     "model_slug": "smszb-120",
     "references": {
