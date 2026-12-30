@@ -2,11 +2,12 @@
 // every way they were bound, the result, firmware, and how owners had them
 // set up (quirk and settings at both ends), from data/pairs.json.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.21";
-import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=2026.12.21";
-import { deviceUrl } from "./evidence.js?v=2026.12.21";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.30";
+import { escapeHtml as esc, layerTexts, pressesText, kindText } from "./issues-data.js?v=2026.12.30";
+import { deviceUrl } from "./evidence.js?v=2026.12.30";
 import {
   pairKind,
+  firmwareNote,
   KIND_TEXT,
   KIND_CHIP,
   KIND_RANK,
@@ -18,10 +19,10 @@ import {
   humanValue,
   firmwareReader,
   firmwareRows,
-} from "./works-together-data.js?v=2026.12.21";
-import { formatName } from "./firmware-updates.js?v=2026.12.21";
-import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2026.12.21";
-import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=2026.12.21";
+} from "./works-together-data.js?v=2026.12.30";
+import { formatName } from "./firmware-updates.js?v=2026.12.30";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2026.12.30";
+import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=2026.12.30";
 
 let READ_FW = null;
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
@@ -131,8 +132,9 @@ function modeHtml(m, src, tgt) {
     })
     .join("");
   return `<section class="pair-mode">
-    <h2><span class="chip-ev ${KIND_CHIP[kind]}">${esc(kindText(kind, m.homes, KIND_TEXT))}</span> ${esc(modeName(m))}</h2>
+    <h2><span class="chip-ev ${KIND_CHIP[kind]}">${esc(kindText(kind, m.homes, KIND_TEXT, m.separate_working))}</span> ${esc(modeName(m))}</h2>
     <ul>
+      ${firmwareNote(m) ? `<li><strong>${esc(firmwareNote(m))}</strong></li>` : ""}
       <li>Accepted by the device: ${esc(t.acc || "no reports")}</li>
       <li>Works when tried: ${esc(t.works || "nobody has said yet")}</li>
       ${seen}

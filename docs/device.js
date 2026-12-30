@@ -1,15 +1,15 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2026.12.21";
-import { fetchOpportunities, promiseChip, helpWantedHtml } from "./opportunities-data.js?v=2026.12.21";
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.21";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.21";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.21";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.21";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=2026.12.21";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.21";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=2026.12.21";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2026.12.30";
+import { fetchOpportunities, promiseChip, helpWantedHtml } from "./opportunities-data.js?v=2026.12.30";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.30";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.30";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.30";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.30";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=2026.12.30";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.30";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=2026.12.30";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -20,7 +20,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=2026.12.21";
+} from "./evidence.js?v=2026.12.30";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;

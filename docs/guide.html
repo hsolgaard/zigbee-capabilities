@@ -6,7 +6,7 @@
 <title>Guide - Zigbee Capabilities</title>
 <meta name="description" content="How to use Zigbee Capabilities: choosing a device, checking one before you buy, bind or update it, finding devices that work together, finding out why something stopped working, and how to read the evidence.">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=2026.12.21">
+<link rel="stylesheet" href="style.css?v=2026.12.30">
 <script data-goatcounter="https://solgaardzigbee.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
@@ -32,6 +32,7 @@
 
 <main class="wrap about guide">
   <nav class="guide-toc small" aria-label="On this page">
+    <a href="#why">Why this exists</a>
     <a href="#built-for">What it's built for</a>
     <a href="#find">Find the right device</a>
     <a href="#explore">Explore a device</a>
@@ -47,6 +48,25 @@
     <a href="#developers">For developers</a>
     <a href="#privacy">Privacy</a>
   </nav>
+
+  <section id="why">
+    <h2>Why this exists</h2>
+    <p>Zigbee is a really useful standard, but a lot of devices don't implement it fully, and binding is where it shows
+      most: one remote works with a light directly, another accepts the binding and ignores it, a third only works through
+      a group. I built this to do three things:</p>
+    <ol class="guide-aims">
+      <li><strong>Make binding easy.</strong> <a href="https://github.com/hsolgaard/zha-bindings-manager">ZHA Bindings Manager</a>
+        (and <a href="https://github.com/hsolgaard/zigbee-network-manager-integration">Zigbee Network Manager</a> for
+        Zigbee2MQTT) let you create and see bindings, and spot problems in your network, without needing to know the
+        Zigbee internals.</li>
+      <li><strong>Pool what owners find.</strong> This site collects what happens in real homes, so you can see which
+        devices actually work together before you buy or bind them.</li>
+      <li><strong>Give manufacturers clear evidence.</strong> When many homes report the same problem, it's hard to
+        ignore. SONOFF have already <a href="https://github.com/Koenkk/zigbee2mqtt/discussions/33739#discussioncomment-20097820">committed
+        to a firmware fix</a> after results like these were raised, and I think we can do much better together.</li>
+    </ol>
+    <p class="guide-signoff">Hans</p>
+  </section>
 
   <section id="built-for">
     <h2>What this site is built for</h2>
@@ -182,6 +202,14 @@
     <p>A binding with both (Identify and On/Off, say) counts as control: the result is about the switching.</p>
     <p class="hint">One known limit: a few devices are controlled by a sensor's readings, such as a radiator valve that uses a temperature sensor bound to it. Those bindings carry a reading (Temperature Measurement), not a control cluster, so for now they're listed as reporting and not counted as working, even when they do work. They'll be counted once the first one is shared and the pairing is known.</p>
     <p>Three different numbers are kept apart: how many binding results were shared, how many different pairs of devices they cover, and how many homes they came from. Ten results from one home are one home, so they never make a pair Proven on their own.</p>
+    <p>So a result that works has three levels:</p>
+    <ul>
+      <li><strong>Works in 1 home:</strong> one binding worked in one home.</li>
+      <li><strong>Works in 1 home, 3 bindings</strong> (or however many): separate bindings of the same two models worked in that home, usually several switches and lights. That rules out one odd device, but not something about that home's setup, such as its coordinator, settings or the way it was tested.</li>
+      <li><strong>Proven:</strong> 2 or more homes found it works.</li>
+    </ul>
+    <p>When a pair failed on one firmware and works on a newer one, that's a firmware update fixing it, not mixed results: the pair shows as working, with a line saying from which firmware.</p>
+    <p>The same binding shared again doesn't add a binding or a home. And when a home shares again under a new installation ID (for example after moving from the card to the integration), the site recognises the repeated bindings and still counts it as one home.</p>
   </section>
 
   <section id="help-community">
@@ -313,7 +341,7 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="small">Release 2026.12.21</p>
+    <p class="small">Release 2026.12.30</p>
     <p class="footer-links"><a href="guide.html">Guide</a> · <a href="clusters.html">Cluster glossary</a> · <a href="case-studies.html">Case studies</a> · <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">Database on GitHub</a></p>
     <p>Something wrong on this site, such as a broken link or wrong information? <a href="https://github.com/hsolgaard/zigbee-capabilities/issues/new?template=site-problem.yml" target="_blank" rel="noopener">Report a problem</a></p>
     <p>Data is community-submitted and openly licensed - see the <a href="https://github.com/hsolgaard/zigbee-capabilities" target="_blank" rel="noopener">zigbee-capabilities</a> repository.</p>
