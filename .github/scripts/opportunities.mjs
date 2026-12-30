@@ -264,8 +264,42 @@ export const STATUS = {
 
 const modeText = (m) => (m === "group" ? "group binding" : "direct binding");
 
+/**
+ * Results that differ only by firmware (2026.12.30). When every firmware of
+ * one side has only working results or only failing ones, and every failing
+ * firmware is older than every working one, a firmware update changed it:
+ * that's a finding, not conflicting results to investigate. Returns
+ * { side, from, failedOn } (display names), or null. Firmware that can't be
+ * put in order never counts as explained.
+ */
+export function firmwareChange(p, rules = null) {
+  const bf = Object.values(p.by_firmware || {});
+  if (!bf.length) return null;
+  for (const side of ["source", "target"]) {
+    const maker = (p[side] && p[side].manufacturer) || "";
+    const by = new Map();
+    for (const e of bf) {
+      const v = e[side];
+      if (v == null || v === "") continue;
+      const w = e.works || {};
+      const cur = by.get(v) || { good: 0, bad: 0 };
+      cur.good += w.yes || 0;
+      cur.bad += (w.no || 0) + (w.some || 0);
+      by.set(v, cur);
+    }
+    const good = [...by].filter(([, c]) => c.good && !c.bad).map(([v]) => v);
+    const bad = [...by].filter(([, c]) => c.bad && !c.good).map(([v]) => v);
+    if (!good.length || !bad.length || [...by.values()].some((c) => c.good && c.bad)) continue;
+    const before = bad.every((b) => good.every((g) => compareFw(maker, b, g, rules) === -1));
+    if (!before) continue;
+    const sorted = (xs) => [...xs].sort((a, b) => compareFw(maker, a, b, rules) || 0);
+    return { side, from: fwName(maker, sorted(good)[0], rules), failedOn: sorted(bad).map((v) => fwName(maker, v, rules)) };
+  }
+  return null;
+}
+
 /** Opportunities from binding pairs. */
-export function pairOpportunities(pairs, nameOf = (d) => d.model) {
+export function pairOpportunities(pairs, nameOf = (d) => d.model, rules = null) {
   const out = [];
   for (const p of pairs) {
     const w = works(p);
@@ -285,7 +319,26 @@ export function pairOpportunities(pairs, nameOf = (d) => d.model) {
       needs: { devices: [p.source.key, p.target.key], mode: p.mode, clusters: p.clusters || [] },
       links: { pair: `pair.html?source=${encodeURIComponent(p.source.key)}&target=${encodeURIComponent(p.target.key)}` },
     };
-    if (w.yes && (w.no || w.some)) {
+    const change = w.yes && (w.no || w.some) ? firmwareChange(p, rules) : null;
+    if (change) {
+      // Fixed (or broken) by a firmware update: ask for a second home on the
+      // working firmware, not for an explanation of "conflicting" results.
+      const dev = change.side === "source" ? src : tgt;
+      if ((p.homes || 0) < PROVEN_HOMES) {
+        out.push({
+          ...base,
+          category: "confirm",
+          priority: 60 + Math.min(20, p.reports || 0),
+          question: `Does ${src} → ${tgt} (${modeText(p.mode)}) work in another home on ${dev} firmware ${change.from} or newer?`,
+          why: `It didn't work on ${dev} firmware ${change.failedOn.join(", ")} and works on ${change.from}: a firmware update changed it. A second home on the new firmware turns that into Proven.`,
+          known: `Works on ${dev} ${change.from}; didn't on ${change.failedOn.join(", ")}${p.homes ? `, from ${p.homes} home${p.homes === 1 ? "" : "s"}` : ""}.`,
+          test: `Update ${dev} to ${change.from} or newer, bind ${src} to ${tgt} with ${modeText(p.mode)}, press it a few times, and share the result. A result that doesn't work is just as useful.`,
+          objective: { homes: PROVEN_HOMES, kind: "confirm" },
+          firmware_change: change,
+          status: "more_needed",
+        });
+      }
+    } else if (w.yes && (w.no || w.some)) {
       out.push({
         ...base,
         category: "mixed",
@@ -521,7 +574,7 @@ export function buildAll(data, rules, { previous = null, now = new Date().toISOS
   const opps = [
     ...statementOpportunities(statements, nameOf),
     ...requestOpportunities((data.requests && data.requests.requests) || []),
-    ...pairOpportunities(data.pairs, nameOf),
+    ...pairOpportunities(data.pairs, nameOf, rules),
     ...firmwareOpportunities(data, rules, nameOf),
   ].map((o) => ({
     ...o,

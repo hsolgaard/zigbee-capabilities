@@ -172,3 +172,27 @@ test("a failure to confirm is labelled as one, and progress says which way resul
   assert.deepEqual(m.progressOf(o), { homes: 1, target: 2, reports: 3, positive: 0, failed: 2, partial: 1 });
   assert.equal(m.CATEGORY.request, "Testing request");
 });
+
+test("results split by firmware are a firmware change, not mixed (2026.12.30)", async () => {
+  const m = await import("./opportunities.mjs");
+  const pair = (bf) => ({
+    mode: "direct", source: { key: "ewelink/snzb-01p", model: "SNZB-01P", manufacturer: "eWeLink" }, target: { key: "sonoff/zbminir2", model: "ZBMINIR2", manufacturer: "SONOFF" },
+    homes: 1, reports: 4, clusters: ["0x0006"],
+    works: Object.values(bf).reduce((a, e) => ({ yes: a.yes + e.works.yes, some: a.some + e.works.some, no: a.no + e.works.no, not_sure: 0 }), { yes: 0, some: 0, no: 0, not_sure: 0 }),
+    by_firmware: bf,
+  });
+  const fw = (source, target, yes, no, some = 0) => ({ [`${source}|${target}`]: { source, target, works: { yes, no, some, not_sure: 0 } } });
+  const fixed = pair({ ...fw("2.2.0", "1.1.1", 0, 2), ...fw("2.2.2", "1.1.1", 2, 0) });
+  assert.deepEqual(m.firmwareChange(fixed), { side: "source", from: "2.2.2", failedOn: ["2.2.0"] });
+  const [o] = m.pairOpportunities([fixed]);
+  assert.equal(o.category, "confirm");
+  assert.match(o.question, /on SNZB-01P firmware 2\.2\.2 or newer\?$/);
+  // The same firmware working and failing is still mixed.
+  const mixed = pair({ ...fw("2.2.2", "1.1.1", 1, 1) });
+  assert.equal(m.firmwareChange(mixed), null);
+  assert.equal(m.pairOpportunities([mixed])[0].category, "mixed");
+  // Working on the older firmware and failing on the newer is mixed too: not a fix.
+  assert.equal(m.firmwareChange(pair({ ...fw("2.2.0", "1.1.1", 2, 0), ...fw("2.2.2", "1.1.1", 0, 2) })), null);
+  // Versions that can't be put in order never count as explained.
+  assert.equal(m.firmwareChange(pair({ ...fw("beta", "1.1.1", 0, 2), ...fw("2.2.2", "1.1.1", 2, 0) })), null);
+});

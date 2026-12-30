@@ -2,18 +2,19 @@
 // have bound and shared, by job (the type grid), by the devices proven with
 // the most partners, or as a filtered list. Data: data/pairs.json, built by
 // the index rebuild from binding reports.
-import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat32";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat32";
-import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat32";
-import { deviceUrl } from "./evidence.js?v=uat32";
-import { formatName } from "./firmware-updates.js?v=uat32";
-import { fetchAnswersDoc } from "./device-answers.js?v=uat32";
-import { deviceType, typeGroup } from "./capabilities.js?v=uat32";
+import { fetchCapabilityIndex, groupByDevice, powerSourceEvidence } from "./capexplorer.js?v=uat33";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat33";
+import { escapeHtml as esc, layerTexts, pressesText, kindText, PROVEN_HOMES, fetchBehaviour } from "./issues-data.js?v=uat33";
+import { deviceUrl } from "./evidence.js?v=uat33";
+import { formatName } from "./firmware-updates.js?v=uat33";
+import { fetchAnswersDoc } from "./device-answers.js?v=uat33";
+import { deviceType, typeGroup } from "./capabilities.js?v=uat33";
 import {
   FROM_TYPES,
   TO_TYPES,
   OTHER,
   pairKind,
+  firmwareNote,
   firmwareReader,
   firmwareRows,
   olderTests,
@@ -33,7 +34,7 @@ import {
   matchingDevices,
   setupSummary,
   pairUrl,
-} from "./works-together-data.js?v=uat32";
+} from "./works-together-data.js?v=uat33";
 
 const PAIRS_URL = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data/pairs.json`;
 const PAGE = 30;
@@ -165,6 +166,7 @@ function modeHtml(p) {
   return `<div class="wt-mode">
     <div class="wt-mode-head"><span class="chip-ev ${KIND_CHIP[kind]}">${esc(kindText(kind, p.homes, KIND_TEXT, p.separate_working))}</span>
       <strong>${p.mode === "group" ? "Through a group" : "Direct binding"}</strong>${p.clusters.length ? ` <span class="muted small">${esc(clusterText(p.clusters))}</span>` : ""}</div>
+    ${firmwareNote(p) ? `<div class="small"><strong>${esc(firmwareNote(p))}</strong></div>` : ""}
     <div class="small">Accepted by the device: ${esc(acc || "no reports")} · Works when tried: ${esc(works || "nobody has said yet")}${esc(seen)}</div>
     <div class="small muted">${plural(p.reports, "report")}${homes}</div>
     ${setupLine(p)}

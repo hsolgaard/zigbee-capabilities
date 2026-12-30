@@ -26,3 +26,17 @@ test("a working pair in 1 home says how many separate bindings worked there; 2 h
   assert.equal(kindText("good", 1, T, 13), "Works in 1 home, 13 bindings");
   assert.equal(kindText("good", 2, T, 13), "Proven");
 });
+
+test("a pair fixed by a firmware update shows as working from that firmware (2026.12.30)", async () => {
+  const m = await import("../../docs/uat/works-together-data.js");
+  const p = {
+    source: { model: "SNZB-01P" }, target: { model: "ZBMINIR2" },
+    accepted: 4, refused: 0, works: { yes: 2, some: 0, no: 2, not_sure: 0 },
+    by_firmware: { "2.2.0|1.1.1": { source: "2.2.0", target: "1.1.1", works: { yes: 0, some: 0, no: 2, not_sure: 0 } }, "2.2.2|1.1.1": { source: "2.2.2", target: "1.1.1", works: { yes: 2, some: 0, no: 0, not_sure: 0 } } },
+  };
+  assert.equal(m.pairKind(p), "good");
+  assert.equal(m.firmwareNote(p), "From SNZB-01P firmware 2.2.2; didn't work on 2.2.0.");
+  const same = { ...p, by_firmware: { "2.2.2|1.1.1": { source: "2.2.2", target: "1.1.1", works: { yes: 2, some: 0, no: 2, not_sure: 0 } } } };
+  assert.equal(m.pairKind(same), "warn");
+  assert.equal(m.firmwareNote(same), "");
+});

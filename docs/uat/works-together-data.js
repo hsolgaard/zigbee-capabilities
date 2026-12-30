@@ -1,7 +1,7 @@
 // "Works together" (docs/works-together.html): pure helpers over
 // data/pairs.json, kept apart from the page so they can be tested.
 
-import { layerKind, PROVEN_HOMES } from "./issues-data.js?v=uat32";
+import { layerKind, PROVEN_HOMES } from "./issues-data.js?v=uat33";
 
 /** Rows: what does the controlling. Columns: what gets controlled. */
 export const FROM_TYPES = [
@@ -17,7 +17,63 @@ export const TO_TYPES = [
 export const OTHER = ["other", "Other devices", "other device"];
 
 /** good: works every time tried; warn: mixed; bad: doesn't or refused; part: accepted, not tried. */
-export const pairKind = (p) => layerKind(p);
+/**
+ * Results that differ only by firmware (2026.12.30): failed on older firmware
+ * of one side, works on newer. Same rule as the database's requests: every
+ * firmware has only working or only failing results, and every failing one
+ * sorts before every working one. Returns { side, from, failedOn } or null.
+ */
+const fwOrderParts = (v) => {
+  const s = String(v == null ? "" : v).trim();
+  if (/^0x[0-9a-f]+$/i.test(s)) return { style: "int", parts: [parseInt(s, 16)] };
+  if (/^\d+(\.\d+)+$/.test(s)) return { style: "dotted", parts: s.split(".").map(Number) };
+  if (/^\d+$/.test(s)) return { style: "int", parts: [Number(s)] };
+  return null;
+};
+const fwCompare = (a, b) => {
+  const x = fwOrderParts(a);
+  const y = fwOrderParts(b);
+  if (!x || !y || x.style !== y.style) return null;
+  for (let i = 0; i < Math.max(x.parts.length, y.parts.length); i++) {
+    const d = (x.parts[i] || 0) - (y.parts[i] || 0);
+    if (d) return d > 0 ? 1 : -1;
+  }
+  return 0;
+};
+export function firmwareChange(p) {
+  const bf = Object.values((p && p.by_firmware) || {});
+  for (const side of ["source", "target"]) {
+    const by = new Map();
+    for (const e of bf) {
+      const v = e[side];
+      if (v == null || v === "") continue;
+      const w = e.works || {};
+      const cur = by.get(v) || { good: 0, bad: 0 };
+      cur.good += w.yes || 0;
+      cur.bad += (w.no || 0) + (w.some || 0);
+      by.set(v, cur);
+    }
+    const good = [...by].filter(([, c]) => c.good && !c.bad).map(([v]) => v);
+    const bad = [...by].filter(([, c]) => c.bad && !c.good).map(([v]) => v);
+    if (!good.length || !bad.length || [...by.values()].some((c) => c.good && c.bad)) continue;
+    if (!bad.every((b) => good.every((g) => fwCompare(b, g) === -1))) continue;
+    const sorted = (xs) => [...xs].sort((a, b) => fwCompare(a, b) || 0);
+    return { side, from: sorted(good)[0], failedOn: sorted(bad) };
+  }
+  return null;
+}
+/** "Mixed" results explained by a firmware update count as working, from
+ *  that firmware on; firmwareNote says which. */
+export const pairKind = (p) => {
+  const k = layerKind(p);
+  return k === "warn" && firmwareChange(p) ? "good" : k;
+};
+export function firmwareNote(p) {
+  const c = layerKind(p) === "warn" ? firmwareChange(p) : null;
+  if (!c) return "";
+  const dev = (p[c.side] && p[c.side].model) || (c.side === "source" ? "the controller" : "the controlled device");
+  return `From ${dev} firmware ${c.from}; didn't work on ${c.failedOn.join(", ")}.`;
+}
 /** Works, and at least PROVEN_HOMES homes say so. */
 export const isProven = (p) => layerKind(p) === "good" && (p.homes || 0) >= PROVEN_HOMES;
 export const KIND_RANK = { good: 0, warn: 1, part: 2, bad: 3, none: 4 };
