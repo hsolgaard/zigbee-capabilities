@@ -1553,6 +1553,300 @@
     {
       "mode": "direct",
       "source": {
+        "key": "sonoff/snzb-01m",
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M"
+      },
+      "target": {
+        "key": "sonoff/mini-zbdim",
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZBDIM"
+      },
+      "reports": 8,
+      "homes": 1,
+      "accepted": 8,
+      "refused": 0,
+      "works": {
+        "yes": 8,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006",
+        "0x0008"
+      ],
+      "by_firmware": {
+        "0x00001101|1.0.7": {
+          "source": "0x00001101",
+          "target": "1.0.7",
+          "accepted": 4,
+          "refused": 0,
+          "works": {
+            "yes": 4,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "60d7815a6784"
+          ]
+        },
+        "0x00001100|1.0.7": {
+          "source": "0x00001100",
+          "target": "1.0.7",
+          "accepted": 4,
+          "refused": 0,
+          "works": {
+            "yes": 4,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "60d7815a6784"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "sonoff_snzb01m_switch_actions": {
+              "builtin": null,
+              "accepted": 4,
+              "refused": 0,
+              "works": {
+                "yes": 4,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 4,
+              "homes": 1
+            },
+            "snzb01m": {
+              "builtin": true,
+              "accepted": 4,
+              "refused": 0,
+              "works": {
+                "yes": 4,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 4,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "switch_actions_button_1": {
+              "label": "Button 1 switch actions",
+              "kind": "choice",
+              "quirks": {
+                "sonoff_snzb01m_switch_actions": 1
+              },
+              "values": {
+                "On then Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_actions_button_2": {
+              "label": "Button 2 switch actions",
+              "kind": "choice",
+              "quirks": {
+                "sonoff_snzb01m_switch_actions": 1
+              },
+              "values": {
+                "On then Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_actions_button_3": {
+              "label": "Button 3 switch actions",
+              "kind": "choice",
+              "quirks": {
+                "sonoff_snzb01m_switch_actions": 1
+              },
+              "values": {
+                "On then Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "switch_actions_button_4": {
+              "label": "Button 4 switch actions",
+              "kind": "choice",
+              "quirks": {
+                "sonoff_snzb01m_switch_actions": 1
+              },
+              "values": {
+                "On then Off": {
+                  "accepted": 1,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 1,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "none": {
+              "builtin": null,
+              "accepted": 8,
+              "refused": 0,
+              "works": {
+                "yes": 8,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 8,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "none": 8
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 8,
+                  "refused": 0,
+                  "works": {
+                    "yes": 8,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 8,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 2,
+        "2|1": 2,
+        "3|1": 2,
+        "4|1": 2
+      },
+      "systems": {
+        "zha": 8
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-30T09:56:29Z",
+      "home_tags": [
+        "60d7815a6784"
+      ],
+      "separate_working": 8
+    },
+    {
+      "mode": "direct",
+      "source": {
         "key": "sonoff/zbm5-2c-80-86",
         "manufacturer": "SONOFF",
         "model": "ZBM5-2C-80/86"
@@ -2945,6 +3239,345 @@
       "last_reported": "2026-12-12T17:53:12Z",
       "home_tags": [
         "04f8c1f3b570"
+      ],
+      "separate_working": 6
+    },
+    {
+      "mode": "direct",
+      "source": {
+        "key": "sonoff/snzb-01m",
+        "manufacturer": "SONOFF",
+        "model": "SNZB-01M"
+      },
+      "target": {
+        "key": "sonoff/mini-zb2gs",
+        "manufacturer": "SONOFF",
+        "model": "MINI-ZB2GS"
+      },
+      "reports": 6,
+      "homes": 1,
+      "accepted": 6,
+      "refused": 0,
+      "works": {
+        "yes": 6,
+        "some": 0,
+        "no": 0,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "0x00001101|1.1.2": {
+          "source": "0x00001101",
+          "target": "1.1.2",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "60d7815a6784"
+          ]
+        },
+        "0x00001100|1.0.7": {
+          "source": "0x00001100",
+          "target": "1.0.7",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "60d7815a6784"
+          ]
+        },
+        "0x00001100|1.1.2": {
+          "source": "0x00001100",
+          "target": "1.1.2",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "60d7815a6784"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "sonoff_snzb01m_switch_actions": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 2,
+              "homes": 1
+            },
+            "snzb01m": {
+              "builtin": true,
+              "accepted": 4,
+              "refused": 0,
+              "works": {
+                "yes": 4,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 4,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "switch_actions_button_3": {
+              "label": "Button 3 switch actions",
+              "kind": "choice",
+              "quirks": {
+                "sonoff_snzb01m_switch_actions": 2
+              },
+              "values": {
+                "On then Off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        },
+        "target": {
+          "by_quirk": {
+            "mini_zb2gs": {
+              "builtin": null,
+              "accepted": 6,
+              "refused": 0,
+              "works": {
+                "yes": 6,
+                "some": 0,
+                "no": 0,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 6,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay": {
+              "label": "Detach relay",
+              "kind": "choice",
+              "quirks": {
+                "mini_zb2gs": 2
+              },
+              "values": {
+                "All channels disabled": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "external_trigger_mode": {
+              "label": "External trigger mode",
+              "kind": "choice",
+              "quirks": {
+                "mini_zb2gs": 4
+              },
+              "values": {
+                "Edge trigger": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 4,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 4,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "network_led": {
+              "label": "Network LED",
+              "kind": "on_off",
+              "quirks": {
+                "mini_zb2gs": 2
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "mini_zb2gs": 4
+              },
+              "values": {
+                "Off": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 4,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 4,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "turbo_mode": {
+              "label": "Turbo mode",
+              "kind": "on_off",
+              "quirks": {
+                "mini_zb2gs": 2
+              },
+              "values": {
+                "on": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 0,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "3|1": 3,
+        "3|2": 3
+      },
+      "systems": {
+        "zha": 6
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-30T09:56:29Z",
+      "home_tags": [
+        "60d7815a6784"
       ],
       "separate_working": 6
     },
@@ -4480,424 +5113,6 @@
         "6781009c9f3d"
       ],
       "separate_working": 2
-    },
-    {
-      "mode": "direct",
-      "source": {
-        "key": "sonoff/snzb-01m",
-        "manufacturer": "SONOFF",
-        "model": "SNZB-01M"
-      },
-      "target": {
-        "key": "sonoff/mini-zb2gs",
-        "manufacturer": "SONOFF",
-        "model": "MINI-ZB2GS"
-      },
-      "reports": 4,
-      "homes": 1,
-      "accepted": 4,
-      "refused": 0,
-      "works": {
-        "yes": 4,
-        "some": 0,
-        "no": 0,
-        "not_sure": 0
-      },
-      "seen": {
-        "presses": 0,
-        "followed": 0,
-        "missed": 0
-      },
-      "clusters": [
-        "0x0006"
-      ],
-      "by_firmware": {
-        "0x00001100|1.0.7": {
-          "source": "0x00001100",
-          "target": "1.0.7",
-          "accepted": 2,
-          "refused": 0,
-          "works": {
-            "yes": 2,
-            "some": 0,
-            "no": 0,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 0,
-            "followed": 0,
-            "missed": 0
-          },
-          "homes": 1,
-          "home_tags": [
-            "60d7815a6784"
-          ]
-        },
-        "0x00001100|1.1.2": {
-          "source": "0x00001100",
-          "target": "1.1.2",
-          "accepted": 2,
-          "refused": 0,
-          "works": {
-            "yes": 2,
-            "some": 0,
-            "no": 0,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 0,
-            "followed": 0,
-            "missed": 0
-          },
-          "homes": 1,
-          "home_tags": [
-            "60d7815a6784"
-          ]
-        }
-      },
-      "setup": {
-        "source": {
-          "by_quirk": {
-            "snzb01m": {
-              "builtin": true,
-              "accepted": 4,
-              "refused": 0,
-              "works": {
-                "yes": 4,
-                "some": 0,
-                "no": 0,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 4,
-              "homes": 1
-            }
-          },
-          "by_setting": {}
-        },
-        "target": {
-          "by_quirk": {
-            "mini_zb2gs": {
-              "builtin": null,
-              "accepted": 4,
-              "refused": 0,
-              "works": {
-                "yes": 4,
-                "some": 0,
-                "no": 0,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 4,
-              "homes": 1
-            }
-          },
-          "by_setting": {
-            "detach_relay": {
-              "label": "Detach relay",
-              "kind": "choice",
-              "quirks": {
-                "mini_zb2gs": 2
-              },
-              "values": {
-                "All channels disabled": {
-                  "accepted": 2,
-                  "refused": 0,
-                  "works": {
-                    "yes": 2,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 2,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "external_trigger_mode": {
-              "label": "External trigger mode",
-              "kind": "choice",
-              "quirks": {
-                "mini_zb2gs": 4
-              },
-              "values": {
-                "Edge trigger": {
-                  "accepted": 4,
-                  "refused": 0,
-                  "works": {
-                    "yes": 4,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 4,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "network_led": {
-              "label": "Network LED",
-              "kind": "on_off",
-              "quirks": {
-                "mini_zb2gs": 2
-              },
-              "values": {
-                "on": {
-                  "accepted": 2,
-                  "refused": 0,
-                  "works": {
-                    "yes": 2,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 2,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "start_up_on_off": {
-              "label": "Power-on behaviour",
-              "kind": "choice",
-              "quirks": {
-                "mini_zb2gs": 4
-              },
-              "values": {
-                "Off": {
-                  "accepted": 4,
-                  "refused": 0,
-                  "works": {
-                    "yes": 4,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 4,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "turbo_mode": {
-              "label": "Turbo mode",
-              "kind": "on_off",
-              "quirks": {
-                "mini_zb2gs": 2
-              },
-              "values": {
-                "on": {
-                  "accepted": 2,
-                  "refused": 0,
-                  "works": {
-                    "yes": 2,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 2,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        }
-      },
-      "endpoints": {
-        "3|1": 2,
-        "3|2": 2
-      },
-      "systems": {
-        "zha": 4
-      },
-      "maker_tested": 0,
-      "last_reported": "2026-12-13T00:17:26Z",
-      "home_tags": [
-        "60d7815a6784"
-      ],
-      "separate_working": 4
-    },
-    {
-      "mode": "direct",
-      "source": {
-        "key": "sonoff/snzb-01m",
-        "manufacturer": "SONOFF",
-        "model": "SNZB-01M"
-      },
-      "target": {
-        "key": "sonoff/mini-zbdim",
-        "manufacturer": "SONOFF",
-        "model": "MINI-ZBDIM"
-      },
-      "reports": 4,
-      "homes": 1,
-      "accepted": 4,
-      "refused": 0,
-      "works": {
-        "yes": 4,
-        "some": 0,
-        "no": 0,
-        "not_sure": 0
-      },
-      "seen": {
-        "presses": 0,
-        "followed": 0,
-        "missed": 0
-      },
-      "clusters": [
-        "0x0006",
-        "0x0008"
-      ],
-      "by_firmware": {
-        "0x00001100|1.0.7": {
-          "source": "0x00001100",
-          "target": "1.0.7",
-          "accepted": 4,
-          "refused": 0,
-          "works": {
-            "yes": 4,
-            "some": 0,
-            "no": 0,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 0,
-            "followed": 0,
-            "missed": 0
-          },
-          "homes": 1,
-          "home_tags": [
-            "60d7815a6784"
-          ]
-        }
-      },
-      "setup": {
-        "source": {
-          "by_quirk": {
-            "snzb01m": {
-              "builtin": true,
-              "accepted": 4,
-              "refused": 0,
-              "works": {
-                "yes": 4,
-                "some": 0,
-                "no": 0,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 4,
-              "homes": 1
-            }
-          },
-          "by_setting": {}
-        },
-        "target": {
-          "by_quirk": {
-            "none": {
-              "builtin": null,
-              "accepted": 4,
-              "refused": 0,
-              "works": {
-                "yes": 4,
-                "some": 0,
-                "no": 0,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 4,
-              "homes": 1
-            }
-          },
-          "by_setting": {
-            "start_up_on_off": {
-              "label": "Power-on behaviour",
-              "kind": "choice",
-              "quirks": {
-                "none": 4
-              },
-              "values": {
-                "PreviousValue": {
-                  "accepted": 4,
-                  "refused": 0,
-                  "works": {
-                    "yes": 4,
-                    "some": 0,
-                    "no": 0,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 4,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        }
-      },
-      "endpoints": {
-        "1|1": 1,
-        "2|1": 1,
-        "3|1": 1,
-        "4|1": 1
-      },
-      "systems": {
-        "zha": 4
-      },
-      "maker_tested": 0,
-      "last_reported": "2026-12-09T20:07:06Z",
-      "home_tags": [
-        "60d7815a6784"
-      ],
-      "separate_working": 4
     },
     {
       "mode": "direct",
@@ -8831,6 +9046,294 @@
       "separate_working": 1
     },
     {
+      "mode": "direct",
+      "source": {
+        "key": "ewelink/snzb-01p",
+        "manufacturer": "eWeLink",
+        "model": "SNZB-01P"
+      },
+      "target": {
+        "key": "sonoff/zbminir2",
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2"
+      },
+      "reports": 4,
+      "homes": 1,
+      "accepted": 4,
+      "refused": 0,
+      "works": {
+        "yes": 2,
+        "some": 0,
+        "no": 2,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 176,
+        "followed": 49,
+        "missed": 119
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "2.2.0|1.1.1": {
+          "source": "2.2.0",
+          "target": "1.1.1",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 0,
+            "some": 0,
+            "no": 2,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 49,
+            "followed": 0,
+            "missed": 46
+          },
+          "homes": 1,
+          "home_tags": [
+            "60d7815a6784"
+          ]
+        },
+        "0x00002202|1.1.1": {
+          "source": "0x00002202",
+          "target": "1.1.1",
+          "accepted": 2,
+          "refused": 0,
+          "works": {
+            "yes": 2,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 127,
+            "followed": 49,
+            "missed": 73
+          },
+          "homes": 1,
+          "home_tags": [
+            "60d7815a6784"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "button": {
+              "builtin": true,
+              "accepted": 4,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 2,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 176,
+                "followed": 49,
+                "missed": 119
+              },
+              "reports": 4,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "zbminir2": {
+              "builtin": true,
+              "accepted": 4,
+              "refused": 0,
+              "works": {
+                "yes": 2,
+                "some": 0,
+                "no": 2,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 176,
+                "followed": 49,
+                "missed": 119
+              },
+              "reports": 4,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 4
+              },
+              "values": {
+                "on": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 2,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 176,
+                    "followed": 49,
+                    "missed": 119
+                  },
+                  "reports": 4,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "external_trigger_mode": {
+              "label": "External trigger mode",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 4
+              },
+              "values": {
+                "Edge trigger": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 2,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 176,
+                    "followed": 49,
+                    "missed": 119
+                  },
+                  "reports": 4,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "network_led": {
+              "label": "Network LED",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 4
+              },
+              "values": {
+                "on": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 2,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 176,
+                    "followed": 49,
+                    "missed": 119
+                  },
+                  "reports": 4,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 4
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 1,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 137,
+                    "followed": 38,
+                    "missed": 92
+                  },
+                  "reports": 2,
+                  "homes": 1
+                },
+                "Off": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 1,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 39,
+                    "followed": 11,
+                    "missed": 27
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "turbo_mode": {
+              "label": "Turbo mode",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 4
+              },
+              "values": {
+                "off": {
+                  "accepted": 4,
+                  "refused": 0,
+                  "works": {
+                    "yes": 2,
+                    "some": 0,
+                    "no": 2,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 176,
+                    "followed": 49,
+                    "missed": 119
+                  },
+                  "reports": 4,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 4
+      },
+      "systems": {
+        "zha": 4
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-30T09:56:29Z",
+      "home_tags": [
+        "60d7815a6784"
+      ],
+      "separate_working": 2
+    },
+    {
       "mode": "group",
       "source": {
         "key": "sonoff/zbm5-3c-80-86",
@@ -10808,7 +11311,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -13092,6 +13595,169 @@
     {
       "mode": "direct",
       "source": {
+        "key": "ewelink/snzb-01p",
+        "manufacturer": "eWeLink",
+        "model": "SNZB-01P"
+      },
+      "target": {
+        "key": "repenic-ltd/rs-r03azg",
+        "manufacturer": "Repenic Ltd.",
+        "model": "RS-R03AZG"
+      },
+      "reports": 2,
+      "homes": 1,
+      "accepted": 2,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 1,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 111,
+        "followed": 11,
+        "missed": 93
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "2.2.0|1.0.5": {
+          "source": "2.2.0",
+          "target": "1.0.5",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 0,
+            "some": 0,
+            "no": 1,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 36,
+            "followed": 0,
+            "missed": 33
+          },
+          "homes": 1,
+          "home_tags": [
+            "60d7815a6784"
+          ]
+        },
+        "0x00002202|1.0.5": {
+          "source": "0x00002202",
+          "target": "1.0.5",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 75,
+            "followed": 11,
+            "missed": 60
+          },
+          "homes": 1,
+          "home_tags": [
+            "60d7815a6784"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "button": {
+              "builtin": true,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 1,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 111,
+                "followed": 11,
+                "missed": 93
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "repenic_rs_r03azg": {
+              "builtin": null,
+              "accepted": 2,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 1,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 111,
+                "followed": 11,
+                "missed": 93
+              },
+              "reports": 2,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "remote_mode": {
+              "label": "Remote mode",
+              "kind": "choice",
+              "quirks": {
+                "repenic_rs_r03azg": 2
+              },
+              "values": {
+                "Load": {
+                  "accepted": 2,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 1,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 111,
+                    "followed": 11,
+                    "missed": 93
+                  },
+                  "reports": 2,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {
+        "1|1": 2
+      },
+      "systems": {
+        "zha": 2
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-30T09:56:29Z",
+      "home_tags": [
+        "60d7815a6784"
+      ],
+      "separate_working": 1
+    },
+    {
+      "mode": "direct",
+      "source": {
         "key": "signify-netherlands-b-v/rwl022",
         "manufacturer": "Signify Netherlands B.V.",
         "model": "RWL022"
@@ -13231,6 +13897,296 @@
         "aba8c3fd6931"
       ],
       "separate_working": 0
+    },
+    {
+      "mode": "group",
+      "source": {
+        "key": "ewelink/snzb-01p",
+        "manufacturer": "eWeLink",
+        "model": "SNZB-01P"
+      },
+      "target": {
+        "key": "sonoff/zbminir2",
+        "manufacturer": "SONOFF",
+        "model": "ZBMINIR2"
+      },
+      "reports": 3,
+      "homes": 1,
+      "accepted": 3,
+      "refused": 0,
+      "works": {
+        "yes": 1,
+        "some": 0,
+        "no": 2,
+        "not_sure": 0
+      },
+      "seen": {
+        "presses": 0,
+        "followed": 0,
+        "missed": 0
+      },
+      "clusters": [
+        "0x0006"
+      ],
+      "by_firmware": {
+        "2.2.0|0x00001004": {
+          "source": "2.2.0",
+          "target": "0x00001004",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 0,
+            "some": 0,
+            "no": 1,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "60d7815a6784"
+          ]
+        },
+        "2.2.0|1.1.1": {
+          "source": "2.2.0",
+          "target": "1.1.1",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 0,
+            "some": 0,
+            "no": 1,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "60d7815a6784"
+          ]
+        },
+        "0x00002202|1.1.1": {
+          "source": "0x00002202",
+          "target": "1.1.1",
+          "accepted": 1,
+          "refused": 0,
+          "works": {
+            "yes": 1,
+            "some": 0,
+            "no": 0,
+            "not_sure": 0
+          },
+          "seen": {
+            "presses": 0,
+            "followed": 0,
+            "missed": 0
+          },
+          "homes": 1,
+          "home_tags": [
+            "60d7815a6784"
+          ]
+        }
+      },
+      "setup": {
+        "source": {
+          "by_quirk": {
+            "button": {
+              "builtin": true,
+              "accepted": 3,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 2,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 3,
+              "homes": 1
+            }
+          },
+          "by_setting": {}
+        },
+        "target": {
+          "by_quirk": {
+            "zbminir2": {
+              "builtin": true,
+              "accepted": 3,
+              "refused": 0,
+              "works": {
+                "yes": 1,
+                "some": 0,
+                "no": 2,
+                "not_sure": 0
+              },
+              "seen": {
+                "presses": 0,
+                "followed": 0,
+                "missed": 0
+              },
+              "reports": 3,
+              "homes": 1
+            }
+          },
+          "by_setting": {
+            "detach_relay": {
+              "label": "Detach relay",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 3
+              },
+              "values": {
+                "on": {
+                  "accepted": 3,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 2,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 3,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "external_trigger_mode": {
+              "label": "External trigger mode",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 3
+              },
+              "values": {
+                "Edge trigger": {
+                  "accepted": 3,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 2,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 3,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "network_led": {
+              "label": "Network LED",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 3
+              },
+              "values": {
+                "on": {
+                  "accepted": 3,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 2,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 3,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "start_up_on_off": {
+              "label": "Power-on behaviour",
+              "kind": "choice",
+              "quirks": {
+                "zbminir2": 3
+              },
+              "values": {
+                "PreviousValue": {
+                  "accepted": 3,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 2,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 3,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            },
+            "turbo_mode": {
+              "label": "Turbo mode",
+              "kind": "on_off",
+              "quirks": {
+                "zbminir2": 3
+              },
+              "values": {
+                "off": {
+                  "accepted": 3,
+                  "refused": 0,
+                  "works": {
+                    "yes": 1,
+                    "some": 0,
+                    "no": 2,
+                    "not_sure": 0
+                  },
+                  "seen": {
+                    "presses": 0,
+                    "followed": 0,
+                    "missed": 0
+                  },
+                  "reports": 3,
+                  "homes": 1
+                }
+              },
+              "per_endpoint": true
+            }
+          }
+        }
+      },
+      "endpoints": {},
+      "systems": {
+        "zha": 3
+      },
+      "maker_tested": 0,
+      "last_reported": "2026-12-30T09:56:29Z",
+      "home_tags": [
+        "60d7815a6784"
+      ],
+      "separate_working": 1
     },
     {
       "mode": "direct",
@@ -13378,7 +14334,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -13576,148 +14532,6 @@
       "separate_working": 1
     },
     {
-      "mode": "direct",
-      "source": {
-        "key": "ewelink/snzb-01p",
-        "manufacturer": "eWeLink",
-        "model": "SNZB-01P"
-      },
-      "target": {
-        "key": "repenic-ltd/rs-r03azg",
-        "manufacturer": "Repenic Ltd.",
-        "model": "RS-R03AZG"
-      },
-      "reports": 1,
-      "homes": 1,
-      "accepted": 1,
-      "refused": 0,
-      "works": {
-        "yes": 0,
-        "some": 0,
-        "no": 1,
-        "not_sure": 0
-      },
-      "seen": {
-        "presses": 36,
-        "followed": 0,
-        "missed": 33
-      },
-      "clusters": [
-        "0x0006"
-      ],
-      "by_firmware": {
-        "2.2.0|1.0.5": {
-          "source": "2.2.0",
-          "target": "1.0.5",
-          "accepted": 1,
-          "refused": 0,
-          "works": {
-            "yes": 0,
-            "some": 0,
-            "no": 1,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 36,
-            "followed": 0,
-            "missed": 33
-          },
-          "homes": 1,
-          "home_tags": [
-            "60d7815a6784"
-          ]
-        }
-      },
-      "setup": {
-        "source": {
-          "by_quirk": {
-            "button": {
-              "builtin": true,
-              "accepted": 1,
-              "refused": 0,
-              "works": {
-                "yes": 0,
-                "some": 0,
-                "no": 1,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 36,
-                "followed": 0,
-                "missed": 33
-              },
-              "reports": 1,
-              "homes": 1
-            }
-          },
-          "by_setting": {}
-        },
-        "target": {
-          "by_quirk": {
-            "repenic_rs_r03azg": {
-              "builtin": null,
-              "accepted": 1,
-              "refused": 0,
-              "works": {
-                "yes": 0,
-                "some": 0,
-                "no": 1,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 36,
-                "followed": 0,
-                "missed": 33
-              },
-              "reports": 1,
-              "homes": 1
-            }
-          },
-          "by_setting": {
-            "remote_mode": {
-              "label": "Remote mode",
-              "kind": "choice",
-              "quirks": {
-                "repenic_rs_r03azg": 1
-              },
-              "values": {
-                "Load": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 1,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 36,
-                    "followed": 0,
-                    "missed": 33
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        }
-      },
-      "endpoints": {
-        "1|1": 1
-      },
-      "systems": {
-        "zha": 1
-      },
-      "maker_tested": 0,
-      "last_reported": "2026-12-17T22:09:05Z",
-      "home_tags": [
-        "60d7815a6784"
-      ],
-      "separate_working": 0
-    },
-    {
       "mode": "group",
       "source": {
         "key": "sonoff/zbm5-2c-80-86",
@@ -13794,543 +14608,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "ewelink/snzb-01p",
-        "manufacturer": "eWeLink",
-        "model": "SNZB-01P"
-      },
-      "target": {
-        "key": "sonoff/zbminir2",
-        "manufacturer": "SONOFF",
-        "model": "ZBMINIR2"
-      },
-      "reports": 2,
-      "homes": 1,
-      "accepted": 2,
-      "refused": 0,
-      "works": {
-        "yes": 0,
-        "some": 0,
-        "no": 2,
-        "not_sure": 0
-      },
-      "seen": {
-        "presses": 0,
-        "followed": 0,
-        "missed": 0
-      },
-      "clusters": [
-        "0x0006"
-      ],
-      "by_firmware": {
-        "2.2.0|0x00001004": {
-          "source": "2.2.0",
-          "target": "0x00001004",
-          "accepted": 1,
-          "refused": 0,
-          "works": {
-            "yes": 0,
-            "some": 0,
-            "no": 1,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 0,
-            "followed": 0,
-            "missed": 0
-          },
-          "homes": 1,
-          "home_tags": [
-            "60d7815a6784"
-          ]
-        },
-        "2.2.0|1.1.1": {
-          "source": "2.2.0",
-          "target": "1.1.1",
-          "accepted": 1,
-          "refused": 0,
-          "works": {
-            "yes": 0,
-            "some": 0,
-            "no": 1,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 0,
-            "followed": 0,
-            "missed": 0
-          },
-          "homes": 1,
-          "home_tags": [
-            "60d7815a6784"
-          ]
-        }
-      },
-      "setup": {
-        "source": {
-          "by_quirk": {
-            "button": {
-              "builtin": true,
-              "accepted": 2,
-              "refused": 0,
-              "works": {
-                "yes": 0,
-                "some": 0,
-                "no": 2,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 2,
-              "homes": 1
-            }
-          },
-          "by_setting": {}
-        },
-        "target": {
-          "by_quirk": {
-            "zbminir2": {
-              "builtin": true,
-              "accepted": 2,
-              "refused": 0,
-              "works": {
-                "yes": 0,
-                "some": 0,
-                "no": 2,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 0,
-                "followed": 0,
-                "missed": 0
-              },
-              "reports": 2,
-              "homes": 1
-            }
-          },
-          "by_setting": {
-            "detach_relay": {
-              "label": "Detach relay",
-              "kind": "on_off",
-              "quirks": {
-                "zbminir2": 2
-              },
-              "values": {
-                "on": {
-                  "accepted": 2,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 2,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 2,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "external_trigger_mode": {
-              "label": "External trigger mode",
-              "kind": "choice",
-              "quirks": {
-                "zbminir2": 2
-              },
-              "values": {
-                "Edge trigger": {
-                  "accepted": 2,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 2,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 2,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "network_led": {
-              "label": "Network LED",
-              "kind": "on_off",
-              "quirks": {
-                "zbminir2": 2
-              },
-              "values": {
-                "on": {
-                  "accepted": 2,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 2,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 2,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "start_up_on_off": {
-              "label": "Power-on behaviour",
-              "kind": "choice",
-              "quirks": {
-                "zbminir2": 2
-              },
-              "values": {
-                "PreviousValue": {
-                  "accepted": 2,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 2,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 2,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "turbo_mode": {
-              "label": "Turbo mode",
-              "kind": "on_off",
-              "quirks": {
-                "zbminir2": 2
-              },
-              "values": {
-                "off": {
-                  "accepted": 2,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 2,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 2,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        }
-      },
-      "endpoints": {},
-      "systems": {
-        "zha": 2
-      },
-      "maker_tested": 0,
-      "last_reported": "2026-12-17T22:09:05Z",
-      "home_tags": [
-        "60d7815a6784"
-      ],
-      "separate_working": 0
-    },
-    {
-      "mode": "direct",
-      "source": {
-        "key": "ewelink/snzb-01p",
-        "manufacturer": "eWeLink",
-        "model": "SNZB-01P"
-      },
-      "target": {
-        "key": "sonoff/zbminir2",
-        "manufacturer": "SONOFF",
-        "model": "ZBMINIR2"
-      },
-      "reports": 2,
-      "homes": 1,
-      "accepted": 2,
-      "refused": 0,
-      "works": {
-        "yes": 0,
-        "some": 0,
-        "no": 2,
-        "not_sure": 0
-      },
-      "seen": {
-        "presses": 49,
-        "followed": 0,
-        "missed": 46
-      },
-      "clusters": [
-        "0x0006"
-      ],
-      "by_firmware": {
-        "2.2.0|1.1.1": {
-          "source": "2.2.0",
-          "target": "1.1.1",
-          "accepted": 2,
-          "refused": 0,
-          "works": {
-            "yes": 0,
-            "some": 0,
-            "no": 2,
-            "not_sure": 0
-          },
-          "seen": {
-            "presses": 49,
-            "followed": 0,
-            "missed": 46
-          },
-          "homes": 1,
-          "home_tags": [
-            "60d7815a6784"
-          ]
-        }
-      },
-      "setup": {
-        "source": {
-          "by_quirk": {
-            "button": {
-              "builtin": true,
-              "accepted": 2,
-              "refused": 0,
-              "works": {
-                "yes": 0,
-                "some": 0,
-                "no": 2,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 49,
-                "followed": 0,
-                "missed": 46
-              },
-              "reports": 2,
-              "homes": 1
-            }
-          },
-          "by_setting": {}
-        },
-        "target": {
-          "by_quirk": {
-            "zbminir2": {
-              "builtin": true,
-              "accepted": 2,
-              "refused": 0,
-              "works": {
-                "yes": 0,
-                "some": 0,
-                "no": 2,
-                "not_sure": 0
-              },
-              "seen": {
-                "presses": 49,
-                "followed": 0,
-                "missed": 46
-              },
-              "reports": 2,
-              "homes": 1
-            }
-          },
-          "by_setting": {
-            "detach_relay": {
-              "label": "Detach relay",
-              "kind": "on_off",
-              "quirks": {
-                "zbminir2": 2
-              },
-              "values": {
-                "on": {
-                  "accepted": 2,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 2,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 49,
-                    "followed": 0,
-                    "missed": 46
-                  },
-                  "reports": 2,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "external_trigger_mode": {
-              "label": "External trigger mode",
-              "kind": "choice",
-              "quirks": {
-                "zbminir2": 2
-              },
-              "values": {
-                "Edge trigger": {
-                  "accepted": 2,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 2,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 49,
-                    "followed": 0,
-                    "missed": 46
-                  },
-                  "reports": 2,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "network_led": {
-              "label": "Network LED",
-              "kind": "on_off",
-              "quirks": {
-                "zbminir2": 2
-              },
-              "values": {
-                "on": {
-                  "accepted": 2,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 2,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 49,
-                    "followed": 0,
-                    "missed": 46
-                  },
-                  "reports": 2,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "start_up_on_off": {
-              "label": "Power-on behaviour",
-              "kind": "choice",
-              "quirks": {
-                "zbminir2": 2
-              },
-              "values": {
-                "PreviousValue": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 1,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 49,
-                    "followed": 0,
-                    "missed": 46
-                  },
-                  "reports": 1,
-                  "homes": 1
-                },
-                "Off": {
-                  "accepted": 1,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 1,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 0,
-                    "followed": 0,
-                    "missed": 0
-                  },
-                  "reports": 1,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            },
-            "turbo_mode": {
-              "label": "Turbo mode",
-              "kind": "on_off",
-              "quirks": {
-                "zbminir2": 2
-              },
-              "values": {
-                "off": {
-                  "accepted": 2,
-                  "refused": 0,
-                  "works": {
-                    "yes": 0,
-                    "some": 0,
-                    "no": 2,
-                    "not_sure": 0
-                  },
-                  "seen": {
-                    "presses": 49,
-                    "followed": 0,
-                    "missed": 46
-                  },
-                  "reports": 2,
-                  "homes": 1
-                }
-              },
-              "per_endpoint": true
-            }
-          }
-        }
-      },
-      "endpoints": {
-        "1|1": 2
-      },
-      "systems": {
-        "zha": 2
-      },
-      "maker_tested": 0,
-      "last_reported": "2026-12-17T22:09:05Z",
-      "home_tags": [
-        "60d7815a6784"
-      ],
-      "separate_working": 0
-    },
-    {
-      "mode": "group",
-      "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
@@ -14443,7 +14721,7 @@
     {
       "mode": "group",
       "source": {
-        "key": "philips/rwl021",
+        "key": "philips/rwl020",
         "manufacturer": "Philips",
         "model": "RWL020"
       },
