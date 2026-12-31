@@ -1,0 +1,241 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "_TZ3000_cfnprab5",
+      "model": "TS011F",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0xe000"
+            ],
+            "out_clusters": [
+              "0x000a"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0xe000"
+            ],
+            "out_clusters": []
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 3,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0xe000"
+            ],
+            "out_clusters": []
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 4,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0xe000"
+            ],
+            "out_clusters": []
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 5,
+            "in_clusters": [
+              "0x0000",
+              "0x0003",
+              "0x0004",
+              "0x0005",
+              "0x0006",
+              "0xe000"
+            ],
+            "out_clusters": []
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-31T21:19:56.738Z",
+        "card_version": "1.20.3",
+        "source_issue": 1435
+      },
+      "installation_id": "200988c6712c4f6a",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.4",
+        "zigpy_version": "2.5.2",
+        "radio_type": "znp",
+        "coordinator": {
+          "manufacturer": "Texas Instruments",
+          "model": "CC2652",
+          "firmware": "Z-Stack 20261228"
+        },
+        "card_version": "1.20.3",
+        "integration_version": "1.20.3"
+      },
+      "device": {
+        "role": "router",
+        "power_source": "mains",
+        "manufacturer_code": 4417,
+        "quirk": null
+      },
+      "observed": {
+        "bindings": {
+          "count": 5,
+          "to": {
+            "device": 0,
+            "group": 0,
+            "coordinator": 5
+          },
+          "clusters": {
+            "0x0006": 5
+          },
+          "target_models": []
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "1|unknown": {
+      "endpoint": 1,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-31T21:19:56.738Z",
+      "first_seen": "2026-12-31T21:19:56.738Z",
+      "manufacturer": "_TZ3000_cfnprab5",
+      "model": "TS011F",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0xe000"
+      ],
+      "out_clusters": [
+        "0x000a"
+      ],
+      "clusters": {}
+    },
+    "2|unknown": {
+      "endpoint": 2,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-31T21:19:56.738Z",
+      "first_seen": "2026-12-31T21:19:56.738Z",
+      "manufacturer": "_TZ3000_cfnprab5",
+      "model": "TS011F",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0xe000"
+      ],
+      "out_clusters": [],
+      "clusters": {}
+    },
+    "3|unknown": {
+      "endpoint": 3,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-31T21:19:56.738Z",
+      "first_seen": "2026-12-31T21:19:56.738Z",
+      "manufacturer": "_TZ3000_cfnprab5",
+      "model": "TS011F",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0xe000"
+      ],
+      "out_clusters": [],
+      "clusters": {}
+    },
+    "4|unknown": {
+      "endpoint": 4,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-31T21:19:56.738Z",
+      "first_seen": "2026-12-31T21:19:56.738Z",
+      "manufacturer": "_TZ3000_cfnprab5",
+      "model": "TS011F",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0xe000"
+      ],
+      "out_clusters": [],
+      "clusters": {}
+    },
+    "5|unknown": {
+      "endpoint": 5,
+      "firmware": null,
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-31T21:19:56.738Z",
+      "first_seen": "2026-12-31T21:19:56.738Z",
+      "manufacturer": "_TZ3000_cfnprab5",
+      "model": "TS011F",
+      "in_clusters": [
+        "0x0000",
+        "0x0003",
+        "0x0004",
+        "0x0005",
+        "0x0006",
+        "0xe000"
+      ],
+      "out_clusters": [],
+      "clusters": {}
+    }
+  }
+}
