@@ -1,6 +1,6 @@
 {
  "version": 1,
- "generated_at": "2026-12-31T18:19:57.465Z",
+ "generated_at": "2026-12-31T18:21:25.514Z",
  "about": "Generated from the database's evidence. Progress counts homes and qualifying results, never views or replies. A statement is never treated as a fix until owners confirm it.",
  "statements": [
   {
@@ -412,9 +412,9 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-group-philips-rwl020--signify-netherlands-b-v-lca003",
+   "id": "pair-group-philips-rwl021--signify-netherlands-b-v-lca003",
    "source": {
-    "key": "philips/rwl020",
+    "key": "philips/rwl021",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -424,7 +424,7 @@
     "model": "LCA003"
    },
    "devices": [
-    "philips/rwl020",
+    "philips/rwl021",
     "signify-netherlands-b-v/lca003"
    ],
    "mode": "group",
@@ -458,7 +458,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl020",
+     "philips/rwl021",
      "signify-netherlands-b-v/lca003"
     ],
     "mode": "group",
@@ -468,7 +468,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl020&target=signify-netherlands-b-v%2Flca003"
+    "pair": "pair.html?source=philips%2Frwl021&target=signify-netherlands-b-v%2Flca003"
    },
    "category": "mixed",
    "priority": 82,
@@ -494,7 +494,7 @@
     "failed": 1,
     "partial": 0
    },
-   "first_seen": "2026-12-31T18:19:57.465Z"
+   "first_seen": "2026-12-31T18:21:25.514Z"
   },
   {
    "id": "pair-direct-signify-netherlands-b-v-rwl022--signify-netherlands-b-v-lca015",
@@ -750,6 +750,87 @@
     "partial": 0
    },
    "first_seen": "2026-12-17T22:11:06.466Z"
+  },
+  {
+   "id": "pair-direct-sonoff-snzb-01m--sonoff-zbminir2",
+   "source": {
+    "key": "sonoff/snzb-01m",
+    "manufacturer": "SONOFF",
+    "model": "SNZB-01M"
+   },
+   "target": {
+    "key": "sonoff/zbminir2",
+    "manufacturer": "SONOFF",
+    "model": "ZBMINIR2"
+   },
+   "devices": [
+    "sonoff/snzb-01m",
+    "sonoff/zbminir2"
+   ],
+   "mode": "direct",
+   "clusters": [
+    "0x0006"
+   ],
+   "origin": "automatic",
+   "evidence": {
+    "reports": 14,
+    "homes": 1,
+    "home_tags": [
+     "60d7815a6784"
+    ],
+    "accepted": 14,
+    "refused": 0,
+    "works": {
+     "yes": 14,
+     "some": 0,
+     "no": 0,
+     "not_sure": 0
+    },
+    "seen": {
+     "presses": 4,
+     "followed": 2,
+     "missed": 1
+    },
+    "last_reported": "2026-12-31T18:19:44Z"
+   },
+   "needs": {
+    "devices": [
+     "sonoff/snzb-01m",
+     "sonoff/zbminir2"
+    ],
+    "mode": "direct",
+    "clusters": [
+     "0x0006"
+    ]
+   },
+   "links": {
+    "pair": "pair.html?source=sonoff%2Fsnzb-01m&target=sonoff%2Fzbminir2"
+   },
+   "category": "confirm",
+   "priority": 64,
+   "question": "Does SNZB-01M → ZBMINIR2 (direct binding) work in another home?",
+   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
+   "known": "Worked 14 times, all in one home.",
+   "test": "Bind SNZB-01M to ZBMINIR2 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
+   "objective": {
+    "homes": 2,
+    "kind": "confirm"
+   },
+   "status": "more_needed",
+   "category_text": "Independently confirm a working combination",
+   "status_text": "Additional independent confirmation required",
+   "brands": [
+    "SONOFF"
+   ],
+   "progress": {
+    "homes": 1,
+    "target": 2,
+    "reports": 14,
+    "positive": 14,
+    "failed": 0,
+    "partial": 0
+   },
+   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminir2",
@@ -1173,87 +1254,6 @@
     "partial": 0
    },
    "first_seen": "2026-12-17T22:11:06.466Z"
-  },
-  {
-   "id": "pair-direct-sonoff-snzb-01m--sonoff-zbminir2",
-   "source": {
-    "key": "sonoff/snzb-01m",
-    "manufacturer": "SONOFF",
-    "model": "SNZB-01M"
-   },
-   "target": {
-    "key": "sonoff/zbminir2",
-    "manufacturer": "SONOFF",
-    "model": "ZBMINIR2"
-   },
-   "devices": [
-    "sonoff/snzb-01m",
-    "sonoff/zbminir2"
-   ],
-   "mode": "direct",
-   "clusters": [
-    "0x0006"
-   ],
-   "origin": "automatic",
-   "evidence": {
-    "reports": 12,
-    "homes": 1,
-    "home_tags": [
-     "60d7815a6784"
-    ],
-    "accepted": 12,
-    "refused": 0,
-    "works": {
-     "yes": 12,
-     "some": 0,
-     "no": 0,
-     "not_sure": 0
-    },
-    "seen": {
-     "presses": 0,
-     "followed": 0,
-     "missed": 0
-    },
-    "last_reported": "2026-12-10T09:56:55Z"
-   },
-   "needs": {
-    "devices": [
-     "sonoff/snzb-01m",
-     "sonoff/zbminir2"
-    ],
-    "mode": "direct",
-    "clusters": [
-     "0x0006"
-    ]
-   },
-   "links": {
-    "pair": "pair.html?source=sonoff%2Fsnzb-01m&target=sonoff%2Fzbminir2"
-   },
-   "category": "confirm",
-   "priority": 62,
-   "question": "Does SNZB-01M → ZBMINIR2 (direct binding) work in another home?",
-   "why": "A result from one home might depend on that home's setup. A second home turns \"works in 1 home\" into Proven, which is what buyers rely on.",
-   "known": "Worked 12 times, all in one home.",
-   "test": "Bind SNZB-01M to ZBMINIR2 with direct binding, press it a few times, and share the result. A result that doesn't work is just as useful.",
-   "objective": {
-    "homes": 2,
-    "kind": "confirm"
-   },
-   "status": "more_needed",
-   "category_text": "Independently confirm a working combination",
-   "status_text": "Additional independent confirmation required",
-   "brands": [
-    "SONOFF"
-   ],
-   "progress": {
-    "homes": 1,
-    "target": 2,
-    "reports": 12,
-    "positive": 12,
-    "failed": 0,
-    "partial": 0
-   },
-   "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
    "id": "pair-direct-ikea-of-sweden-tradfri-on-off-switch--ikea-of-sweden-tradfri-control-outlet",
@@ -5128,9 +5128,9 @@
    "first_seen": "2026-12-14T23:11:53.697Z"
   },
   {
-   "id": "pair-group-philips-rwl020--philips-lct024",
+   "id": "pair-group-philips-rwl021--philips-lct024",
    "source": {
-    "key": "philips/rwl020",
+    "key": "philips/rwl021",
     "manufacturer": "Philips",
     "model": "RWL020"
    },
@@ -5140,7 +5140,7 @@
     "model": "LCT024"
    },
    "devices": [
-    "philips/rwl020",
+    "philips/rwl021",
     "philips/lct024"
    ],
    "mode": "group",
@@ -5172,7 +5172,7 @@
    },
    "needs": {
     "devices": [
-     "philips/rwl020",
+     "philips/rwl021",
      "philips/lct024"
     ],
     "mode": "group",
@@ -5182,7 +5182,7 @@
     ]
    },
    "links": {
-    "pair": "pair.html?source=philips%2Frwl020&target=philips%2Flct024"
+    "pair": "pair.html?source=philips%2Frwl021&target=philips%2Flct024"
    },
    "category": "confirm",
    "priority": 51,
@@ -5208,7 +5208,7 @@
     "failed": 0,
     "partial": 0
    },
-   "first_seen": "2026-12-31T18:19:57.465Z"
+   "first_seen": "2026-12-31T18:21:25.514Z"
   },
   {
    "id": "pair-group-shelly-i4--hornbach-baumarkt-ag-viyu-gu10-350-cct-10454470",

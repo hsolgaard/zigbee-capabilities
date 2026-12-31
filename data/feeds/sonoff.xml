@@ -3,33 +3,33 @@
   <title>SONOFF: Zigbee Capabilities Database</title>
   <id>https://zigbee.solgaard.uk/feeds/sonoff</id>
   <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF"/>
-  <updated>2026-12-31T18:19:57.465Z</updated>
+  <updated>2026-12-31T18:21:25.514Z</updated>
   <entry>
     <title>Single press can be set to send Toggle: New firmware seen: verification pending</title>
     <id>https://zigbee.solgaard.uk/#sonoff-snzb-01m-toggle-toggle-candidate</id>
     <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF#improving"/>
-    <updated>2026-12-31T18:19:57.465Z</updated>
+    <updated>2026-12-31T18:21:25.514Z</updated>
     <summary>A single press alternates On and Off instead of sending Toggle, so the first press after the light was switched elsewhere does nothing.</summary>
   </entry>
   <entry>
     <title>Binding switches lights: Confirmed by one owner</title>
     <id>https://zigbee.solgaard.uk/#sonoff-snzb-01p-binding-switching-confirmed_one</id>
     <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF#improving"/>
-    <updated>2026-12-31T18:19:57.465Z</updated>
+    <updated>2026-12-31T18:21:25.514Z</updated>
     <summary>The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored).</summary>
   </entry>
   <entry>
     <title>Single press sends Toggle: New firmware seen: verification pending</title>
     <id>https://zigbee.solgaard.uk/#sonoff-snzb-01p-binding-toggle-candidate</id>
     <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF#improving"/>
-    <updated>2026-12-31T18:19:57.465Z</updated>
+    <updated>2026-12-31T18:21:25.514Z</updated>
     <summary>The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored).</summary>
   </entry>
   <entry>
     <title>Binding controls brightness: New firmware seen: verification pending</title>
     <id>https://zigbee.solgaard.uk/#sonoff-snzb-01p-binding-level-candidate</id>
     <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF#improving"/>
-    <updated>2026-12-31T18:19:57.465Z</updated>
+    <updated>2026-12-31T18:21:25.514Z</updated>
     <summary>The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored).</summary>
   </entry>
   <entry>
@@ -96,16 +96,16 @@
     <summary>Partly working usually means some presses or functions get through and others don't. Knowing which, and on what firmware, tells buyers what to expect.</summary>
   </entry>
   <entry>
-    <title>Help wanted: Does ZBM5-3C-80/86 → ZBMINIR2 (direct binding) work in another home?</title>
-    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminir2</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminir2"/>
+    <title>Help wanted: Does SNZB-01M → ZBMINIR2 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-snzb-01m--sonoff-zbminir2</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-snzb-01m--sonoff-zbminir2"/>
     <updated>2026-12-14T23:11:53.697Z</updated>
     <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
   </entry>
   <entry>
-    <title>Help wanted: Does SNZB-01M → ZBMINIR2 (direct binding) work in another home?</title>
-    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-snzb-01m--sonoff-zbminir2</id>
-    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-snzb-01m--sonoff-zbminir2"/>
+    <title>Help wanted: Does ZBM5-3C-80/86 → ZBMINIR2 (direct binding) work in another home?</title>
+    <id>https://zigbee.solgaard.uk/#pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminir2</id>
+    <link href="https://zigbee.solgaard.uk/opportunity.html?id=pair-direct-sonoff-zbm5-3c-80-86--sonoff-zbminir2"/>
     <updated>2026-12-14T23:11:53.697Z</updated>
     <summary>A result from one home might depend on that home's setup. A second home turns &quot;works in 1 home&quot; into Proven, which is what buyers rely on.</summary>
   </entry>
