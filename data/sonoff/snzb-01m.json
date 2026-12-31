@@ -3054,6 +3054,59 @@
         "submitted_at": "2026-11-13T20:35:29.007Z",
         "source_issue": 472
       }
+    },
+    {
+      "kind": "device_answers",
+      "schema": 1,
+      "questions_version": 3,
+      "manufacturer": "SONOFF",
+      "model": "SNZB-01M",
+      "firmware": {
+        "registry_sw_version": "0x00001100"
+      },
+      "device_type": "remote",
+      "use": "control_lights",
+      "answers": {
+        "direct_control": "yes",
+        "press_sends": "depends_on_mode",
+        "needed_setting": "no",
+        "presses_arrive": "always",
+        "hold_to_dim": "works",
+        "keeps_bindings": "yes",
+        "stays_connected": "always",
+        "routers": "any",
+        "rejoins": "never_dropped",
+        "pairing": "first_time",
+        "battery_life": "too_early",
+        "battery_report": "accurate",
+        "ota": "worked"
+      },
+      "rating": 5,
+      "tip": "Firmware 1.1.1 now supports OnOff, OffOn as well as Toggle!",
+      "context": {
+        "system": "zha",
+        "coordinator": "silabs",
+        "owned_for": "lt_year"
+      },
+      "installation_id": "699535ec27245636",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.2",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "SONOFF",
+          "model": "Dongle-M",
+          "firmware": "7.4.5.0 build 0"
+        },
+        "card_version": "1.20.3",
+        "integration_version": "1.20.3"
+      },
+      "card_version": "1.20.3",
+      "provenance": {
+        "submitted_at": "2026-12-31T00:08:39.723Z",
+        "source_issue": 1397
+      }
     }
   ]
 }
