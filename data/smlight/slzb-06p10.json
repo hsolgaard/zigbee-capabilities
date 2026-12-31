@@ -217,5 +217,18 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/SMLIGHT_SLZB-06p10.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "SMLIGHT",
+    "checked_model": "SLZB-06P10",
+    "manufacturer": {
+      "url": "https://smlight.tech/product/slzb-06p10/",
+      "confidence": "high"
+    }
   }
 }

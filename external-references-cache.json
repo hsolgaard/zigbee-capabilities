@@ -77,6 +77,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3000_cfnprab5|TS011F": {
+      "searched_at": "2026-12-31",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3000_dowj6gyi|TS0201": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -300,6 +305,11 @@
     },
     "_TZ3210_2putqrmw|TS011F": {
       "searched_at": "2026-12-10",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "_TZ3210_bfwvfyx1|TS0505B": {
+      "searched_at": "2026-12-31",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1859,6 +1869,17 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "SMLIGHT|SLZB-06P10": {
+      "searched_at": "2026-12-31",
+      "manufacturer_candidate": {
+        "url": "https://smlight.tech/products/slzb-06mu",
+        "title": "SLZB-06MU - EFR32MG21 - Silicon Labs for Thread.",
+        "shop": false,
+        "evidence": "page mentions \"slzb06m\"",
+        "method": "sitemap of smlight.tech"
+      },
+      "buy_candidate": null
+    },
     "SMLIGHT|SLZB-06P7": {
       "searched_at": "2026-12-31",
       "manufacturer_candidate": {
@@ -2750,7 +2771,11 @@
     "http://www.lutron.com/en-US/pages/SupportCenter/support.aspx?productName=Aurora%20smart%20bulb%20dimmer&SECTION=Documents": {
       "title": null,
       "shop": false
+    },
+    "https://smlight.tech/product/slzb-06p7/": {
+      "title": "SLZB-06p7 Zigbee Ethernet PoE LAN USB WiFi Adapter CC2652P7 - Zigbee2MQTT - Home Assistant - SMLIGHT",
+      "shop": true
     }
   },
-  "generated_at": "2026-12-31T21:39:30.708Z"
+  "generated_at": "2026-12-31T21:42:51.186Z"
 }

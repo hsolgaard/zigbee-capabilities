@@ -237,5 +237,18 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Xenon_SM-SO306.html",
+      "match_method": "manufacturer_string_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "_TZ3000_cfnprab5",
+    "checked_model": "TS011F",
+    "manufacturer": {
+      "url": "http://www.xenon.cn/surge-protector100/sm-so306-e1/sm-so306-ez1.html",
+      "confidence": "high"
+    }
   }
 }
