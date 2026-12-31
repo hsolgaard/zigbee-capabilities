@@ -409,5 +409,10 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "SMLIGHT",
+    "checked_model": "SLZB-MR5U"
   }
 }

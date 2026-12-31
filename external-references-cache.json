@@ -353,6 +353,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "_TZ3210_r3wubmyh|TS0505B": {
+      "searched_at": "2026-12-31",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "_TZ3210_r5afgmkl|TS0505B": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -423,6 +428,17 @@
     "_TZE200_a8sdabtg|TS0601": {
       "searched_at": "2026-12-12",
       "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
+    "_TZE200_aoclfnxz|TS0601": {
+      "searched_at": "2026-12-31",
+      "manufacturer_candidate": {
+        "url": "https://moeshouse.com/products/wifi-bht002-thermostats",
+        "title": "WiFi Smart Temperature Thermostat| Heated Floor Gas Boiler BHT 002",
+        "shop": true,
+        "evidence": "page mentions \"bht002\"",
+        "method": "shop search on moeshouse.com"
+      },
       "buy_candidate": null
     },
     "_TZE200_cwnjrr72|TS0601": {
@@ -1843,6 +1859,22 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "SMLIGHT|SLZB-06P7": {
+      "searched_at": "2026-12-31",
+      "manufacturer_candidate": {
+        "url": "https://smlight.tech/products/slzb-06mu",
+        "title": "SLZB-06MU - EFR32MG21 - Silicon Labs for Thread.",
+        "shop": false,
+        "evidence": "page mentions \"slzb06m\"",
+        "method": "sitemap of smlight.tech"
+      },
+      "buy_candidate": null
+    },
+    "SMLIGHT|SLZB-MR5U": {
+      "searched_at": "2026-12-31",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "SONOFF|01MINIZB": {
       "searched_at": "2026-12-17",
       "manufacturer_candidate": {
@@ -2720,5 +2752,5 @@
       "shop": false
     }
   },
-  "generated_at": "2026-12-31T21:38:22.910Z"
+  "generated_at": "2026-12-31T21:39:30.708Z"
 }
