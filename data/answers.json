@@ -556,76 +556,84 @@
   "sonoff/snzb-01m": {
     "manufacturer": "SONOFF",
     "model": "SNZB-01M",
-    "total": 1,
+    "total": 2,
     "by_firmware": {
       "0x00001100": {
         "scan_linked": false,
-        "total": 1,
+        "total": 2,
         "by_use": {
           "control_lights": {
-            "count": 1,
+            "count": 2,
             "ratings": {
-              "4": 1
+              "4": 1,
+              "5": 1
             },
             "rating_average": null,
             "answers": {
               "direct_control": {
-                "yes": 1
+                "yes": 2
               },
               "press_sends": {
-                "on_and_off": 1
+                "on_and_off": 1,
+                "depends_on_mode": 1
               },
               "needed_setting": {
-                "no": 1
+                "no": 2
               },
               "presses_arrive": {
-                "always": 1
+                "always": 2
               },
               "hold_to_dim": {
-                "works": 1
+                "works": 2
               },
               "keeps_bindings": {
-                "yes": 1
+                "yes": 2
               },
               "stays_connected": {
-                "always": 1
+                "always": 2
               },
               "routers": {
-                "any": 1
+                "any": 2
               },
               "rejoins": {
-                "never_dropped": 1
+                "never_dropped": 2
               },
               "pairing": {
-                "first_time": 1
+                "first_time": 2
               },
               "battery_life": {
-                "too_early": 1
+                "too_early": 2
               },
               "battery_report": {
-                "accurate": 1
+                "accurate": 2
               },
               "ota": {
-                "worked": 1
+                "worked": 2
               }
             },
             "context": {
               "system": {
-                "zha": 1
+                "zha": 2
               },
               "coordinator": {
-                "silabs": 1
+                "silabs": 2
               },
               "owned_for": {
-                "lt_year": 1
+                "lt_year": 2
               }
             },
-            "tips": []
+            "tips": [
+              {
+                "text": "Firmware 1.1.1 now supports OnOff, OffOn as well as Toggle!",
+                "kind": "tip",
+                "submitted_at": "2026-12-31T00:08:39.723Z"
+              }
+            ]
           }
         }
       }
     },
-    "homes": 0
+    "homes": 1
   },
   "sonoff/zbm5-1c-80-86": {
     "manufacturer": "SONOFF",
