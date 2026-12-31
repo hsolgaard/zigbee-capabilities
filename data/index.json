@@ -164948,6 +164948,336 @@
   },
   {
     "manufacturer_slug": "third-reality-inc",
+    "model_slug": "3rsb015bz",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x00000054",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-31T17:20:24.329Z",
+    "first_seen": "2026-12-31T17:20:24.329Z",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSB015BZ",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0006",
+      "0x0102",
+      "0xfff1"
+    ],
+    "out_clusters": [
+      "0x0006",
+      "0x0019",
+      "0x0102"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "zcl_version",
+            "access": "READ"
+          },
+          {
+            "id": 1,
+            "name": "app_version",
+            "access": "READ"
+          },
+          {
+            "id": 2,
+            "name": "stack_version",
+            "access": "READ"
+          },
+          {
+            "id": 3,
+            "name": "hw_version",
+            "access": "READ"
+          },
+          {
+            "id": 4,
+            "name": "manufacturer",
+            "access": "READ"
+          },
+          {
+            "id": 5,
+            "name": "model",
+            "access": "READ"
+          },
+          {
+            "id": 7,
+            "name": "power_source",
+            "access": "READ"
+          },
+          {
+            "id": 18,
+            "name": "device_enabled",
+            "access": "READ|WRITE"
+          },
+          {
+            "id": 16384,
+            "name": "sw_build_id",
+            "access": "READ"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision",
+            "access": "READ"
+          }
+        ]
+      },
+      "0x0001": {
+        "name": "Power Configuration",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 32,
+            "name": "battery_voltage",
+            "access": "READ"
+          },
+          {
+            "id": 33,
+            "name": "battery_percentage_remaining",
+            "access": "READ|REPORT"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision",
+            "access": "READ"
+          }
+        ]
+      },
+      "0x0006": {
+        "name": "On/Off",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "on_off",
+            "access": "READ|REPORT"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision",
+            "access": "READ"
+          }
+        ]
+      },
+      "0x0102": {
+        "name": "Window Covering",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "window_covering_type",
+            "access": "READ"
+          },
+          {
+            "id": 1,
+            "name": "physical_closed_limit_lift",
+            "access": "READ"
+          },
+          {
+            "id": 3,
+            "name": "current_position_lift",
+            "access": "READ"
+          },
+          {
+            "id": 7,
+            "name": "config_status",
+            "access": "READ"
+          },
+          {
+            "id": 8,
+            "name": "current_position_lift_percentage",
+            "access": "READ|REPORT"
+          }
+        ]
+      },
+      "0xfff1": {
+        "name": "ThirdRealityCurtainCluster",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "enable_disable_pir_remote",
+            "access": "READ|WRITE"
+          },
+          {
+            "id": 2,
+            "name": "2",
+            "access": "READ|WRITE"
+          },
+          {
+            "id": 3,
+            "name": "3",
+            "access": "READ|WRITE"
+          },
+          {
+            "id": 32,
+            "name": "allow_bind",
+            "access": "READ|WRITE"
+          }
+        ]
+      }
+    },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "third-reality-inc",
+    "model_slug": "3rsb22bz",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x0000002f",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-31T17:19:18.768Z",
+    "first_seen": "2026-12-31T17:19:18.768Z",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSB22BZ",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0012",
+      "0xff01"
+    ],
+    "out_clusters": [
+      "0x0006",
+      "0x0008",
+      "0x0019"
+    ],
+    "clusters": {
+      "0x0000": {
+        "name": "Basic",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "zcl_version",
+            "access": "READ"
+          },
+          {
+            "id": 1,
+            "name": "app_version",
+            "access": "READ"
+          },
+          {
+            "id": 2,
+            "name": "stack_version",
+            "access": "READ"
+          },
+          {
+            "id": 3,
+            "name": "hw_version",
+            "access": "READ"
+          },
+          {
+            "id": 4,
+            "name": "manufacturer",
+            "access": "READ"
+          },
+          {
+            "id": 5,
+            "name": "model",
+            "access": "READ"
+          },
+          {
+            "id": 7,
+            "name": "power_source",
+            "access": "READ"
+          },
+          {
+            "id": 18,
+            "name": "device_enabled",
+            "access": "READ|WRITE"
+          },
+          {
+            "id": 16384,
+            "name": "sw_build_id",
+            "access": "READ"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision",
+            "access": "READ"
+          }
+        ]
+      },
+      "0x0001": {
+        "name": "Power Configuration",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 32,
+            "name": "battery_voltage",
+            "access": "READ|REPORT"
+          },
+          {
+            "id": 33,
+            "name": "battery_percentage_remaining",
+            "access": "READ|REPORT"
+          },
+          {
+            "id": 65533,
+            "name": "cluster_revision",
+            "access": "READ"
+          }
+        ]
+      },
+      "0x0012": {
+        "name": "MultistateInputCluster",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 74,
+            "name": "number_of_states",
+            "access": "READ|WRITE"
+          },
+          {
+            "id": 81,
+            "name": "out_of_service",
+            "access": "READ|WRITE"
+          },
+          {
+            "id": 85,
+            "name": "present_value",
+            "access": "READ|WRITE"
+          },
+          {
+            "id": 111,
+            "name": "status_flags",
+            "access": "READ"
+          }
+        ]
+      },
+      "0xff01": {
+        "name": "ThirdRealityButtonCluster",
+        "commands_received": [],
+        "commands_received_scan_count": 0,
+        "attributes_confirmed": [
+          {
+            "id": 0,
+            "name": "disable_double_click",
+            "access": "READ|WRITE"
+          }
+        ]
+      }
+    },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "third-reality-inc",
     "model_slug": "3rsb22bz",
     "references": null,
     "endpoint": 1,
@@ -165090,7 +165420,7 @@
         ]
       }
     },
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "third-reality-inc",
@@ -166995,7 +167325,11 @@
   {
     "manufacturer_slug": "third-reality-inc",
     "model_slug": "3rths0224z",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Third Reality, Inc",
+      "checked_model": "3RTHS0224Z"
+    },
     "endpoint": 1,
     "firmware": "0x0000002f",
     "scan_count": 1,

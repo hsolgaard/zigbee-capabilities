@@ -723,5 +723,58 @@
       }
     },
     "homes": 0
+  },
+  "third-reality-inc/3rsb22bz": {
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RSB22BZ",
+    "total": 1,
+    "by_firmware": {
+      "0x0000002f": {
+        "scan_linked": false,
+        "total": 1,
+        "by_use": {
+          "automations": {
+            "count": 1,
+            "ratings": {
+              "5": 1
+            },
+            "rating_average": null,
+            "answers": {
+              "presses_arrive": {
+                "always": 1
+              },
+              "stays_connected": {
+                "always": 1
+              },
+              "routers": {
+                "any": 1
+              },
+              "rejoins": {
+                "by_itself": 1
+              },
+              "pairing": {
+                "first_time": 1
+              },
+              "battery_life": {
+                "m6_12": 1
+              }
+            },
+            "context": {
+              "system": {
+                "zha": 1
+              },
+              "coordinator": {
+                "silabs": 1
+              },
+              "owned_for": {
+                "lt_year": 1
+              }
+            },
+            "tips": []
+          }
+        }
+      }
+    },
+    "homes": 1
   }
 }
