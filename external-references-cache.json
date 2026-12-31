@@ -1465,6 +1465,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Lutron|Z3-1BRL": {
+      "searched_at": "2026-12-31",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "MLI|tint smart power strip": {
       "searched_at": "2026-12-20",
       "manufacturer_candidate": null,
@@ -2691,5 +2696,5 @@
     },
     "https://www.innr.com/en/product/smart-bulb-colour-e27/": null
   },
-  "generated_at": "2026-12-31T00:09:33.223Z"
+  "generated_at": "2026-12-31T18:13:31.243Z"
 }

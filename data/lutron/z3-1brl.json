@@ -474,5 +474,18 @@
         }
       }
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Lutron_Z3-1BRL.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "Lutron",
+    "checked_model": "Z3-1BRL",
+    "manufacturer": {
+      "url": "http://www.lutron.com/en-US/pages/SupportCenter/support.aspx?productName=Aurora%20smart%20bulb%20dimmer&SECTION=Documents",
+      "confidence": "high"
+    }
   }
 }
