@@ -2182,6 +2182,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Third Reality, Inc|3RTHS0224Z": {
+      "searched_at": "2026-12-31",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Third Reality, Inc|3RWS18BZ": {
       "searched_at": "2026-12-08",
       "manufacturer_candidate": null,
@@ -2694,7 +2699,11 @@
       "title": "Smart Wall Switch H1 EU (No Neutral)",
       "shop": true
     },
-    "https://www.innr.com/en/product/smart-bulb-colour-e27/": null
+    "https://www.innr.com/en/product/smart-bulb-colour-e27/": null,
+    "http://www.lutron.com/en-US/pages/SupportCenter/support.aspx?productName=Aurora%20smart%20bulb%20dimmer&SECTION=Documents": {
+      "title": null,
+      "shop": false
+    }
   },
-  "generated_at": "2026-12-31T18:13:31.243Z"
+  "generated_at": "2026-12-31T18:17:00.610Z"
 }
