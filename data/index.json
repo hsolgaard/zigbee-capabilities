@@ -139661,7 +139661,19 @@
   {
     "manufacturer_slug": "smlight",
     "model_slug": "slzb-06p7",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/SMLIGHT_SLZB-06p7.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "SMLIGHT",
+      "checked_model": "SLZB-06P7",
+      "manufacturer": {
+        "url": "https://smlight.tech/product/slzb-06p7/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 8,
     "firmware": "20250325",
     "scan_count": 1,
@@ -139737,7 +139749,19 @@
   {
     "manufacturer_slug": "smlight",
     "model_slug": "slzb-06p7",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/SMLIGHT_SLZB-06p7.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "SMLIGHT",
+      "checked_model": "SLZB-06P7",
+      "manufacturer": {
+        "url": "https://smlight.tech/product/slzb-06p7/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 242,
     "firmware": "20250325",
     "scan_count": 1,
@@ -139755,7 +139779,11 @@
   {
     "manufacturer_slug": "smlight",
     "model_slug": "slzb-mr5u",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "SMLIGHT",
+      "checked_model": "SLZB-MR5U"
+    },
     "endpoint": 1,
     "firmware": "2026.6.2_Nerivec",
     "scan_count": 1,
@@ -139927,7 +139955,11 @@
   {
     "manufacturer_slug": "smlight",
     "model_slug": "slzb-mr5u",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "SMLIGHT",
+      "checked_model": "SLZB-MR5U"
+    },
     "endpoint": 242,
     "firmware": "2026.6.2_Nerivec",
     "scan_count": 1,
