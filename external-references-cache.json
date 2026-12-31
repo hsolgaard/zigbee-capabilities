@@ -1596,7 +1596,7 @@
       "buy_candidate": null
     },
     "qa8s8vca|TS130F-LT": {
-      "searched_at": "2026-12-02",
+      "searched_at": "2026-12-31",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -1644,7 +1644,7 @@
       "buy_candidate": null
     },
     "Schneider Electric|CH2AX/SWITCH/1": {
-      "searched_at": "2026-12-02",
+      "searched_at": "2026-12-31",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2691,5 +2691,5 @@
     },
     "https://www.innr.com/en/product/smart-bulb-colour-e27/": null
   },
-  "generated_at": "2026-12-30T10:00:37.917Z"
+  "generated_at": "2026-12-31T00:09:33.223Z"
 }
