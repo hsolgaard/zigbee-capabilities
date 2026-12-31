@@ -662,5 +662,52 @@
         "source_issue": 537
       }
     }
+  ],
+  "device_answers": [
+    {
+      "kind": "device_answers",
+      "schema": 1,
+      "questions_version": 3,
+      "manufacturer": "Third Reality, Inc",
+      "model": "3RSB22BZ",
+      "firmware": {
+        "registry_sw_version": "0x0000002f"
+      },
+      "device_type": "remote",
+      "use": "automations",
+      "answers": {
+        "presses_arrive": "always",
+        "stays_connected": "always",
+        "routers": "any",
+        "rejoins": "by_itself",
+        "pairing": "first_time",
+        "battery_life": "m6_12"
+      },
+      "rating": 5,
+      "context": {
+        "system": "zha",
+        "coordinator": "silabs",
+        "owned_for": "lt_year"
+      },
+      "installation_id": "4557588f1c359630",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.4",
+        "zigpy_version": "2.5.2",
+        "radio_type": "deconz",
+        "coordinator": {
+          "manufacturer": "dresden elektronik",
+          "model": "Conbee II",
+          "firmware": "0x26780700"
+        },
+        "card_version": "1.20.3",
+        "integration_version": "1.20.3"
+      },
+      "card_version": "1.20.3",
+      "provenance": {
+        "submitted_at": "2026-12-31T17:17:37.571Z",
+        "source_issue": 1403
+      }
+    }
   ]
 }
