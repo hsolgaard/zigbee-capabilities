@@ -1,0 +1,221 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "SMLIGHT",
+      "model": "SLZB-06P7",
+      "identity": {
+        "sw_build_id": "20250325",
+        "hw_version": 1,
+        "date_code": null
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 8,
+            "profile": "0x0104",
+            "device_type": "0x00ff",
+            "in_clusters": [
+              "0x0000",
+              "0x0003"
+            ],
+            "out_clusters": [
+              "0x0000"
+            ]
+          },
+          "scanned": true,
+          "clusters": {
+            "0x0000": {
+              "name": "Basic",
+              "commands_received": [
+                {
+                  "id": 0,
+                  "name": "Reset to factory defaults",
+                  "present": true
+                }
+              ],
+              "commands_received_confirmed": true,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 3,
+                  "name": "hw_version",
+                  "access": "READ"
+                },
+                {
+                  "id": 5,
+                  "name": "model",
+                  "access": "READ"
+                },
+                {
+                  "id": 16384,
+                  "name": "sw_build_id",
+                  "access": "READ"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision",
+                  "access": "READ"
+                }
+              ]
+            },
+            "0x0003": {
+              "name": "Identify",
+              "commands_received": [],
+              "commands_received_confirmed": false,
+              "commands_generated": [],
+              "attributes_confirmed": [
+                {
+                  "id": 0,
+                  "name": "identify_time",
+                  "access": "READ|WRITE"
+                },
+                {
+                  "id": 65533,
+                  "name": "cluster_revision",
+                  "access": "READ"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "endpoint": {
+            "id": 242,
+            "profile": "0xa1e0",
+            "device_type": "0x0061",
+            "in_clusters": [],
+            "out_clusters": []
+          },
+          "scanned": true,
+          "clusters": {}
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2026-12-31T20:57:10.181Z",
+        "card_version": "1.20.3",
+        "source_issue": 1426
+      },
+      "installation_id": "200988c6712c4f6a",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.4",
+        "zigpy_version": "2.5.2",
+        "radio_type": "znp",
+        "coordinator": {
+          "manufacturer": "Texas Instruments",
+          "model": "CC2652",
+          "firmware": "Z-Stack 20261228"
+        },
+        "card_version": "1.20.3",
+        "integration_version": "1.20.3"
+      },
+      "device": {
+        "role": "router",
+        "power_source": "mains",
+        "manufacturer_code": null,
+        "quirk": null
+      },
+      "observed": {
+        "bindings": {
+          "count": 0,
+          "to": {
+            "device": 0,
+            "group": 0,
+            "coordinator": 0
+          },
+          "clusters": {},
+          "target_models": []
+        }
+      }
+    }
+  ],
+  "capabilities": {
+    "8|20250325": {
+      "endpoint": 8,
+      "firmware": "20250325",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-31T20:57:10.181Z",
+      "first_seen": "2026-12-31T20:57:10.181Z",
+      "manufacturer": "SMLIGHT",
+      "model": "SLZB-06P7",
+      "in_clusters": [
+        "0x0000",
+        "0x0003"
+      ],
+      "out_clusters": [
+        "0x0000"
+      ],
+      "clusters": {
+        "0x0000": {
+          "name": "Basic",
+          "commands_received": [
+            {
+              "id": 0,
+              "name": "Reset to factory defaults",
+              "present": true,
+              "conflicting": false,
+              "scan_count": 1
+            }
+          ],
+          "commands_received_scan_count": 1,
+          "attributes_confirmed": [
+            {
+              "id": 3,
+              "name": "hw_version",
+              "access": "READ"
+            },
+            {
+              "id": 5,
+              "name": "model",
+              "access": "READ"
+            },
+            {
+              "id": 16384,
+              "name": "sw_build_id",
+              "access": "READ"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision",
+              "access": "READ"
+            }
+          ]
+        },
+        "0x0003": {
+          "name": "Identify",
+          "commands_received": [],
+          "commands_received_scan_count": 0,
+          "attributes_confirmed": [
+            {
+              "id": 0,
+              "name": "identify_time",
+              "access": "READ|WRITE"
+            },
+            {
+              "id": 65533,
+              "name": "cluster_revision",
+              "access": "READ"
+            }
+          ]
+        }
+      }
+    },
+    "242|20250325": {
+      "endpoint": 242,
+      "firmware": "20250325",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2026-12-31T20:57:10.181Z",
+      "first_seen": "2026-12-31T20:57:10.181Z",
+      "manufacturer": "SMLIGHT",
+      "model": "SLZB-06P7",
+      "in_clusters": [],
+      "out_clusters": [],
+      "clusters": {}
+    }
+  }
+}
