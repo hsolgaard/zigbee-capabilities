@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:30:13.374Z",
+  "generated_at": "2026-12-31T18:13:29.412Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -727,6 +727,16 @@
         {
           "manufacturer": "LDS",
           "model": "ZBT-CCTSwitch-D0001",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "id_hex": "0xfc00",
+      "seen_on": [
+        {
+          "manufacturer": "Lutron",
+          "model": "Z3-1BRL",
           "count": 1
         }
       ]
