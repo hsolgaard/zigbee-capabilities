@@ -82060,10 +82060,10 @@
     },
     "endpoint": 1,
     "firmware": "1.0.11",
-    "scan_count": 1,
-    "installations": 0,
-    "schema": 1,
-    "last_seen": "2026-08-23T14:02:17.631Z",
+    "scan_count": 2,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-31T15:09:36.609Z",
     "first_seen": "2026-08-23T14:02:17.631Z",
     "manufacturer": "IKEA of Sweden",
     "model": "VINDSTYRKA",
@@ -82093,10 +82093,10 @@
             "name": "Reset to factory defaults",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -82168,24 +82168,24 @@
             "name": "Identify",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "Identify query",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 64,
             "name": "Trigger identify effect",
             "present": false,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -82207,45 +82207,45 @@
             "name": "Add to group",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 1,
             "name": "View group",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 2,
             "name": "Get group membership",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 3,
             "name": "Remove from group",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 4,
             "name": "Remove from all groups",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           },
           {
             "id": 5,
             "name": "Add to group if identifying",
             "present": true,
             "conflicting": false,
-            "scan_count": 1
+            "scan_count": 2
           }
         ],
-        "commands_received_scan_count": 1,
+        "commands_received_scan_count": 2,
         "attributes_confirmed": [
           {
             "id": 0,
@@ -82388,7 +82388,7 @@
         ]
       }
     },
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "ikea-of-sweden",
@@ -82404,10 +82404,10 @@
     },
     "endpoint": 242,
     "firmware": "1.0.11",
-    "scan_count": 1,
-    "installations": 0,
-    "schema": 1,
-    "last_seen": "2026-08-23T14:02:17.631Z",
+    "scan_count": 2,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2026-12-31T15:09:36.609Z",
     "first_seen": "2026-08-23T14:02:17.631Z",
     "manufacturer": "IKEA of Sweden",
     "model": "VINDSTYRKA",
@@ -82416,7 +82416,7 @@
       "0x0021"
     ],
     "clusters": {},
-    "homes": 0
+    "homes": 1
   },
   {
     "manufacturer_slug": "iluminize",
