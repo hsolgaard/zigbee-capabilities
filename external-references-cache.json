@@ -374,7 +374,7 @@
       "buy_candidate": null
     },
     "_TZ3210_rcggc0ys|TS0505B": {
-      "searched_at": "2026-12-03",
+      "searched_at": "2027-01-01",
       "manufacturer_candidate": {
         "url": "https://moeshouse.com/products/zigbee-smart-bulb-zb-td5-rcw-gu10-ms",
         "title": "MOES ZigBee GU10 Led Bulb Light|Smart RGB Colorful Dimmable Lamp",
@@ -1299,7 +1299,7 @@
       "buy_candidate": null
     },
     "innr|SP 242": {
-      "searched_at": "2026-12-03",
+      "searched_at": "2027-01-01",
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
@@ -2775,7 +2775,15 @@
     "https://smlight.tech/product/slzb-06p7/": {
       "title": "SLZB-06p7 Zigbee Ethernet PoE LAN USB WiFi Adapter CC2652P7 - Zigbee2MQTT - Home Assistant - SMLIGHT",
       "shop": true
+    },
+    "https://smlight.tech/product/slzb-06p10/": {
+      "title": "SLZB-06p10 Zigbee Ethernet PoE LAN USB WiFi Adapter CC2674P10 - Zigbee2MQTT - Home Assistant - SMLIGHT",
+      "shop": true
+    },
+    "http://www.xenon.cn/surge-protector100/sm-so306-e1/sm-so306-ez1.html": {
+      "title": "SM-SO306-2A 10A-SZ Xenon Industrial Ltd",
+      "shop": false
     }
   },
-  "generated_at": "2026-12-31T21:42:51.186Z"
+  "generated_at": "2027-01-01T08:26:16.422Z"
 }
