@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:37:26.318Z",
+  "generated_at": "2027-01-01T17:22:47.117Z",
   "unresolved_clusters": [
     {
       "id_hex": "0xfc7c",
@@ -4442,6 +4442,61 @@
         {
           "manufacturer": "sengled",
           "model": "E1F-N5E",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xff01",
+      "id_hex": "0x0001",
+      "seen_on": [
+        {
+          "manufacturer": "Sinope Technologies",
+          "model": "RM3250ZB",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xff01",
+      "id_hex": "0x0004",
+      "seen_on": [
+        {
+          "manufacturer": "Sinope Technologies",
+          "model": "RM3250ZB",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xff01",
+      "id_hex": "0x0074",
+      "seen_on": [
+        {
+          "manufacturer": "Sinope Technologies",
+          "model": "RM3250ZB",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xff01",
+      "id_hex": "0x0080",
+      "seen_on": [
+        {
+          "manufacturer": "Sinope Technologies",
+          "model": "RM3250ZB",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "cluster_id_hex": "0xff01",
+      "id_hex": "0x00b0",
+      "seen_on": [
+        {
+          "manufacturer": "Sinope Technologies",
+          "model": "RM3250ZB",
           "count": 1
         }
       ]
