@@ -1,15 +1,15 @@
 // One device, answer first: what it can do, what the device itself says
 // (scans) next to what was found in homes (binding tests and owner reports),
 // how we know each one, and the raw data one click away.
-import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2026.12.30";
-import { fetchOpportunities, promiseChip, helpWantedHtml } from "./opportunities-data.js?v=2026.12.30";
-import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2026.12.30";
-import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2026.12.30";
-import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2026.12.30";
-import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2026.12.30";
-import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=2026.12.30";
-import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2026.12.30";
-import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName } from "./firmware-updates.js?v=2026.12.30";
+import { discussionsSectionHtml, trackDiscussions } from "./discussions-data.js?v=2027.01.01";
+import { fetchOpportunities, promiseChip, helpWantedHtml } from "./opportunities-data.js?v=2027.01.01";
+import { fetchCapabilityIndex, slugify, powerSourceEvidence, useCaseTags, compareFirmwareStrings } from "./capexplorer.js?v=2027.01.01";
+import { deviceAnswersHtml, externalReferencesHtml, deviceOverviewHtml, goodForHtml, capabilitiesGroupsHtml } from "./sections.js?v=2027.01.01";
+import { CAPABILITY_DB_REPO, capabilityOutcomePhrase, deviceImageUrl } from "./capexplorer-constants.js?v=2027.01.01";
+import { fetchQuestions, fetchAnswersDoc, ISSUE_FORM_URL } from "./device-answers.js?v=2027.01.01";
+import { fetchBehaviour, fetchKnownIssues, RESULT_LABEL, bindingTestsHtml, issueHtml, layerTexts, layerKind } from "./issues-data.js?v=2027.01.01";
+import { chip, buildRows, answerLabel, makeCtx } from "./capabilities.js?v=2027.01.01";
+import { changesBetween, findingsHtml, z2mChanges, z2mHtml, fileVersionInt, formatName, byFirmwareName } from "./firmware-updates.js?v=2027.01.01";
 import {
   escapeHtml as esc,
   evidenceCounts,
@@ -20,7 +20,7 @@ import {
   onlyOlderData,
   STATIC_PAGES,
   staticDevicePath,
-} from "./evidence.js?v=2026.12.30";
+} from "./evidence.js?v=2027.01.01";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;
@@ -102,8 +102,11 @@ const CONTROL = { "0x0006": "on/off", "0x0008": "dimming", "0x0300": "colour", "
 
 function firmwareRows(ctx) {
   const rows = new Map();
+  // One row per version, by the device's own name (1.1.0), also for results
+  // filed under Home Assistant's number (0x00001100).
+  const nameOf = (fw) => (fw && ctx.readFw ? ctx.readFw(fw) : fw);
   const row = (fw) => {
-    const k = fw || "";
+    const k = nameOf(fw) || "";
     if (!rows.has(k)) rows.set(k, { fw: k, scans: 0, sends: new Map(), tests: [], answers: null, problems: [] });
     return rows.get(k);
   };
@@ -124,7 +127,7 @@ function firmwareRows(ctx) {
       for (const mode of ["direct", "group"]) {
         const l = ctx.behaviour[part] && ctx.behaviour[part][mode];
         if (!l) continue;
-        Object.entries(l.by_firmware || {}).forEach(([fw, f]) => {
+        Object.entries(byFirmwareName(l.by_firmware, nameOf)).forEach(([fw, f]) => {
           const t = layerTexts(f);
           const k = layerKind(f);
           const label = `${part === "binding" ? (mode === "direct" ? "Controls directly" : "Controls a group") : mode === "direct" ? "Controlled directly" : "Controlled via a group"}`;
@@ -133,13 +136,13 @@ function firmwareRows(ctx) {
       }
   }
   if (!layered) ["direct_binding", "group_binding"].forEach((k) => {
-    Object.entries(((ctx.behaviour || {})[k] || {}).by_firmware || {}).forEach(([fw, counts]) => {
+    Object.entries(byFirmwareName(((ctx.behaviour || {})[k] || {}).by_firmware, nameOf)).forEach(([fw, counts]) => {
       const total = Object.values(counts).reduce((a, b) => a + b, 0);
       const works = counts.works || 0;
       row(fw).tests.push({ kind: works === total ? "good" : works ? "warn" : "bad", text: `${k === "direct_binding" ? "Direct" : "Group"} binding: ${Object.entries(counts).map(([r, n]) => `${RESULT_LABEL[r] || r} ${n}`).join(", ")}` });
     });
   });
-  Object.entries((ctx.answerDoc || {}).by_firmware || {}).forEach(([fw, entry]) => (row(fw).answers = entry));
+  Object.entries(byFirmwareName((ctx.answerDoc || {}).by_firmware, nameOf)).forEach(([fw, entry]) => (row(fw).answers = entry));
   ctx.issues.forEach((i) => (i.firmware || []).filter((f) => f.bad > 0).forEach((f) => row(f.firmware).problems.push(i.title)));
   return [...rows.values()].sort((a, b) => {
     if (!a.fw) return 1;
@@ -377,7 +380,7 @@ function render(ctx) {
 
     <section id="tests">
       <h2>Binding results</h2>
-      ${bindingTestsHtml(ctx.behaviour) || `<p class="muted">${ctx.behaviour && ctx.behaviour.technical ? "No results yet for bindings that control something." : "Nobody has shared a binding result yet."}</p>`}
+      ${bindingTestsHtml(ctx.behaviour, { nameOf: ctx.readFw }) || `<p class="muted">${ctx.behaviour && ctx.behaviour.technical ? "No results yet for bindings that control something." : "Nobody has shared a binding result yet."}</p>`}
       ${technicalBindingsHtml(ctx.behaviour)}
       <p class="small muted">Have a binding with this device, made any way, either end? ZHA Bindings Manager and Zigbee Network Manager offer to share your bindings: whether each device accepted it, and whether it works. <a href="contribute.html#test">How to share</a></p>
     </section>
@@ -481,7 +484,6 @@ async function init() {
     const n = /^0x/i.test(String(f || "")) ? fileVersionInt(f) : null;
     return (n != null && formatName(formats, maker, n)) || f;
   };
-  const readKeys = (o) => (o && typeof o === "object" ? Object.fromEntries(Object.entries(o).map(([k, v]) => [readFw(k), v])) : o);
   const readFrom = new Set();
   entries = entries.map((e) => {
     const name = readFw(e.firmware);
@@ -489,7 +491,7 @@ async function init() {
     readFrom.add(`${name} = ${e.firmware}`);
     return { ...e, firmware: name, firmware_number: e.firmware };
   });
-  if (answersAll[key] && answersAll[key].by_firmware) answersAll[key] = { ...answersAll[key], by_firmware: readKeys(answersAll[key].by_firmware) };
+  if (answersAll[key] && answersAll[key].by_firmware) answersAll[key] = { ...answersAll[key], by_firmware: byFirmwareName(answersAll[key].by_firmware, readFw) };
   const answerDoc = answersAll[key] || null;
   const behaviour = behaviourAll[key] || null;
   if (!entries.length && !answerDoc && !behaviour) {

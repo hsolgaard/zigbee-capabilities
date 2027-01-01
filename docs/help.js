@@ -1,8 +1,8 @@
 // Help the Zigbee community (UAT 26): every open testing opportunity, with
 // filters by device, manufacturer, kind of help and status. One record per
 // opportunity, the same one linked from device, pair and maker pages.
-import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=2026.12.30";
-import { escapeHtml as esc } from "./issues-data.js?v=2026.12.30";
+import { fetchOpportunities, oppCardHtml } from "./opportunities-data.js?v=2027.01.01";
+import { escapeHtml as esc } from "./issues-data.js?v=2027.01.01";
 
 const $ = (id) => document.getElementById(id);
 const norm = (s) => String(s || "").toLowerCase();

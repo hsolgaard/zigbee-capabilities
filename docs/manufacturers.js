@@ -1,17 +1,17 @@
 // For manufacturers: one manufacturer's models, the evidence for each, the
 // problems people found and what works. Worked out from the data files;
 // nothing is curated by hand.
-import { fetchCapabilityIndex } from "./capexplorer.js?v=2026.12.30";
-import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=2026.12.30";
-import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=2026.12.30";
-import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=2026.12.30";
-import { makeCtx } from "./capabilities.js?v=2026.12.30";
-import { buildFindings, isFinding } from "./findings.js?v=2026.12.30";
-import { makerPairs, recentActivity, makerDiscussions, makerTestCount, KIND_TEXT } from "./maker-extras.js?v=2026.12.30";
-import { fetchOpportunities, oppCardHtml, promiseChip, brandOf, brandSlug, feedUrl, TUYA_LABEL, REPO_URL } from "./opportunities-data.js?v=2026.12.30";
-import { KIND_CHIP, pairUrl } from "./works-together-data.js?v=2026.12.30";
-import { fetchDiscussions, threadHtml, cycleText } from "./discussions-data.js?v=2026.12.30";
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.30";
+import { fetchCapabilityIndex } from "./capexplorer.js?v=2027.01.01";
+import { fetchQuestions, fetchAnswersDoc } from "./device-answers.js?v=2027.01.01";
+import { fetchBehaviour, fetchKnownIssues, issueHtml } from "./issues-data.js?v=2027.01.01";
+import { escapeHtml as esc, deviceUrl, evidenceCounts, ownerRating, ownerRatingHtml } from "./evidence.js?v=2027.01.01";
+import { makeCtx } from "./capabilities.js?v=2027.01.01";
+import { buildFindings, isFinding } from "./findings.js?v=2027.01.01";
+import { makerPairs, recentActivity, makerDiscussions, makerTestCount, KIND_TEXT } from "./maker-extras.js?v=2027.01.01";
+import { fetchOpportunities, oppCardHtml, promiseChip, brandOf, brandSlug, feedUrl, TUYA_LABEL, REPO_URL } from "./opportunities-data.js?v=2027.01.01";
+import { KIND_CHIP, pairUrl } from "./works-together-data.js?v=2027.01.01";
+import { fetchDiscussions, threadHtml, cycleText } from "./discussions-data.js?v=2027.01.01";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2027.01.01";
 
 const $ = (id) => document.getElementById(id);
 const plural = (n, one, many = `${one}s`) => `${n} ${n === 1 ? one : many}`;

@@ -10,7 +10,37 @@
 // Pure functions; the card does the fetching and drawing.
 // -----------------------------------------------------------------------
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2026.12.30";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=2027.01.01";
+
+/** Two results for the same firmware, added up: counts are summed, and
+ *  "homes" keeps the larger (the same home may be behind both). */
+export function addUpResults(a, b, key = "") {
+  if (typeof a === "number" || typeof b === "number") {
+    if (key === "homes") return Math.max(a || 0, b || 0);
+    // An average can't be added up: keep the first one.
+    if (/average/.test(key)) return a ?? b;
+    return (a || 0) + (b || 0);
+  }
+  if (a && b && typeof a === "object" && typeof b === "object" && !Array.isArray(a)) {
+    const out = { ...a };
+    for (const k of Object.keys(b)) out[k] = k in a ? addUpResults(a[k], b[k], k) : b[k];
+    return out;
+  }
+  return a ?? b;
+}
+
+/** A by_firmware object re-keyed by each version's name. Home Assistant
+ *  files a version as 0x00001100 and the device calls it 1.1.0: where the
+ *  maker's numbering is known, both land under one name and their results
+ *  are added up, so a version doesn't show twice. */
+export function byFirmwareName(byFw, nameOf) {
+  const out = {};
+  for (const [fw, v] of Object.entries(byFw || {})) {
+    const k = (nameOf && fw ? nameOf(fw) : fw) || fw;
+    out[k] = k in out ? addUpResults(out[k], v) : v;
+  }
+  return out;
+}
 
 /** A 32-bit firmware file version as an integer: from a number, a decimal
  *  string ("4102") or a 0x hex string ("0x00001006"). Anything else (dotted
