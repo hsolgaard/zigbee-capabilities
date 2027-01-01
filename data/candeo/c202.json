@@ -1285,6 +1285,11 @@
   "references": {
     "blakadder": null,
     "checked_manufacturer": "Candeo",
-    "checked_model": "C202"
+    "checked_model": "C202",
+    "manufacturer": {
+      "url": "https://candeo.io/store/zigbee-smart-dimmer-switch-c202/",
+      "confidence": "high",
+      "source": "vendor_search"
+    }
   }
 }

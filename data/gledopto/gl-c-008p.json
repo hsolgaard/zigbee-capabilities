@@ -1472,6 +1472,11 @@
       "confidence": "high"
     },
     "checked_manufacturer": "GLEDOPTO",
-    "checked_model": "GL-C-008P"
+    "checked_model": "GL-C-008P",
+    "manufacturer": {
+      "url": "https://www.gledopto.com/GL-C-008P.html",
+      "confidence": "high",
+      "source": "vendor_search"
+    }
   }
 }
