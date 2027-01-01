@@ -1288,6 +1288,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "innr|RS 242 C": {
+      "searched_at": "2027-01-01",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "innr|SP 222": {
       "searched_at": "2026-12-26",
       "manufacturer_candidate": null,
@@ -2785,5 +2790,5 @@
       "shop": false
     }
   },
-  "generated_at": "2027-01-01T08:26:16.422Z"
+  "generated_at": "2027-01-01T08:36:03.632Z"
 }

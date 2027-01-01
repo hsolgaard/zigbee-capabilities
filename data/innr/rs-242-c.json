@@ -1021,5 +1021,10 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "innr",
+    "checked_model": "RS 242 C"
   }
 }
