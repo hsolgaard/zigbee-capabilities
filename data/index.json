@@ -10613,11 +10613,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_odzoiovu",
-      "checked_model": "TS0003",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/907020",
-        "confidence": "high"
-      }
+      "checked_model": "TS0003"
     },
     "endpoint": 1,
     "firmware": "0x00000043",
@@ -10883,11 +10879,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_odzoiovu",
-      "checked_model": "TS0003",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/907020",
-        "confidence": "high"
-      }
+      "checked_model": "TS0003"
     },
     "endpoint": 2,
     "firmware": "0x00000043",
@@ -10918,11 +10910,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_odzoiovu",
-      "checked_model": "TS0003",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/907020",
-        "confidence": "high"
-      }
+      "checked_model": "TS0003"
     },
     "endpoint": 3,
     "firmware": "0x00000043",
@@ -10953,11 +10941,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_odzoiovu",
-      "checked_model": "TS0003",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/907020",
-        "confidence": "high"
-      }
+      "checked_model": "TS0003"
     },
     "endpoint": 242,
     "firmware": "0x00000043",
@@ -12471,11 +12455,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_vsasbzkf",
-      "checked_model": "TS0003",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/907020",
-        "confidence": "high"
-      }
+      "checked_model": "TS0003"
     },
     "endpoint": 1,
     "firmware": "0x00000040",
@@ -12757,11 +12737,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_vsasbzkf",
-      "checked_model": "TS0003",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/907020",
-        "confidence": "high"
-      }
+      "checked_model": "TS0003"
     },
     "endpoint": 2,
     "firmware": "0x00000040",
@@ -12957,11 +12933,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_vsasbzkf",
-      "checked_model": "TS0003",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/907020",
-        "confidence": "high"
-      }
+      "checked_model": "TS0003"
     },
     "endpoint": 3,
     "firmware": "0x00000040",
@@ -13157,11 +13129,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_vsasbzkf",
-      "checked_model": "TS0003",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/907020",
-        "confidence": "high"
-      }
+      "checked_model": "TS0003"
     },
     "endpoint": 242,
     "firmware": "0x00000040",
@@ -13734,11 +13702,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_xr3htd96",
-      "checked_model": "TS0201",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/897026",
-        "confidence": "high"
-      }
+      "checked_model": "TS0201"
     },
     "endpoint": 1,
     "firmware": "0x00000046",
@@ -13774,11 +13738,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZ3000_xr3htd96",
-      "checked_model": "TS0201",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/897026",
-        "confidence": "high"
-      }
+      "checked_model": "TS0201"
     },
     "endpoint": 1,
     "firmware": null,
@@ -23782,11 +23742,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZE200_dwcarsat",
-      "checked_model": "TS0601",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/943029",
-        "confidence": "high"
-      }
+      "checked_model": "TS0601"
     },
     "endpoint": 1,
     "firmware": "0x00000046",
@@ -23826,11 +23782,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZE200_dwcarsat",
-      "checked_model": "TS0601",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/943029",
-        "confidence": "high"
-      }
+      "checked_model": "TS0601"
     },
     "endpoint": 242,
     "firmware": "0x00000046",
@@ -24681,11 +24633,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZE204_ogkdpgy2",
-      "checked_model": "TS0601",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/842277",
-        "confidence": "high"
-      }
+      "checked_model": "TS0601"
     },
     "endpoint": 1,
     "firmware": null,
@@ -24836,11 +24784,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "_TZE204_ogkdpgy2",
-      "checked_model": "TS0601",
-      "manufacturer": {
-        "url": "https://expo.tuya.com/product/842277",
-        "confidence": "high"
-      }
+      "checked_model": "TS0601"
     },
     "endpoint": 242,
     "firmware": null,
@@ -43248,11 +43192,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "GLEDOPTO",
-      "checked_model": "GL-C-008P",
-      "manufacturer": {
-        "url": "http://www.gledopto.com/h-col-365.html",
-        "confidence": "high"
-      }
+      "checked_model": "GL-C-008P"
     },
     "endpoint": 11,
     "firmware": "0x30013001",
@@ -43600,11 +43540,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "GLEDOPTO",
-      "checked_model": "GL-C-008P",
-      "manufacturer": {
-        "url": "http://www.gledopto.com/h-col-365.html",
-        "confidence": "high"
-      }
+      "checked_model": "GL-C-008P"
     },
     "endpoint": 11,
     "firmware": "0x31013001",
@@ -43988,11 +43924,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "GLEDOPTO",
-      "checked_model": "GL-LB-001P",
-      "manufacturer": {
-        "url": "https://www.gledopto.com/h-col-421.html",
-        "confidence": "high"
-      }
+      "checked_model": "GL-LB-001P"
     },
     "endpoint": 11,
     "firmware": "20551203",
@@ -44289,11 +44221,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "GLEDOPTO",
-      "checked_model": "GL-LB-001P",
-      "manufacturer": {
-        "url": "https://www.gledopto.com/h-col-421.html",
-        "confidence": "high"
-      }
+      "checked_model": "GL-LB-001P"
     },
     "endpoint": 242,
     "firmware": "20551203",
@@ -44834,11 +44762,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Heiman",
-      "checked_model": "SmartPlug",
-      "manufacturer": {
-        "url": "http://www.heimantech.com/product/?type=detail&id=15",
-        "confidence": "high"
-      }
+      "checked_model": "SmartPlug"
     },
     "endpoint": 1,
     "firmware": "0x00000011",
@@ -47903,11 +47827,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "FYRTUR block-out roller blind",
-      "manufacturer": {
-        "url": "https://www.ikea.com/us/en/p/tredansen-black-out-cellular-blind-smart-wireless-battery-operated-white-90512464/",
-        "confidence": "high"
-      }
+      "checked_model": "FYRTUR block-out roller blind"
     },
     "endpoint": 1,
     "firmware": "0x24040013",
@@ -50318,11 +50238,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "KADRILJ roller blind",
-      "manufacturer": {
-        "url": "https://www.ikea.com/nl/en/p/kadrilj-roller-blind-wireless-battery-operated-grey-20408116/",
-        "confidence": "high"
-      }
+      "checked_model": "KADRILJ roller blind"
     },
     "endpoint": 1,
     "firmware": "0x24040013",
@@ -52844,11 +52760,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "RODRET wireless dimmer",
-      "manufacturer": {
-        "url": "https://www.ikea.com/ma/en/p/rodret-wireless-dimmer-power-switch-smart-white-20528128/",
-        "confidence": "high"
-      }
+      "checked_model": "RODRET wireless dimmer"
     },
     "endpoint": 1,
     "firmware": "1.0.57",
@@ -54931,11 +54843,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "SYMFONISK sound remote gen2",
-      "manufacturer": {
-        "url": "https://www.ikea.com/us/en/p/symfonisk-sound-remote-gen-2-30527312/",
-        "confidence": "high"
-      }
+      "checked_model": "SYMFONISK sound remote gen2"
     },
     "endpoint": 1,
     "firmware": "0x01000035",
@@ -54975,11 +54883,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "SYMFONISK sound remote gen2",
-      "manufacturer": {
-        "url": "https://www.ikea.com/us/en/p/symfonisk-sound-remote-gen-2-30527312/",
-        "confidence": "high"
-      }
+      "checked_model": "SYMFONISK sound remote gen2"
     },
     "endpoint": 2,
     "firmware": "0x01000035",
@@ -55013,11 +54917,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "SYMFONISK sound remote gen2",
-      "manufacturer": {
-        "url": "https://www.ikea.com/us/en/p/symfonisk-sound-remote-gen-2-30527312/",
-        "confidence": "high"
-      }
+      "checked_model": "SYMFONISK sound remote gen2"
     },
     "endpoint": 3,
     "firmware": "0x01000035",
@@ -60284,11 +60184,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb E14 WS globe 470lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/se/en/p/tradfri-led-bulb-e14-470-lumen-smart-wireless-dimmable-white-spectrum-globe-70518179/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb E14 WS globe 470lm"
     },
     "endpoint": 1,
     "firmware": "1.1.20",
@@ -61108,11 +61004,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb E14 WS globe 470lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/se/en/p/tradfri-led-bulb-e14-470-lumen-smart-wireless-dimmable-white-spectrum-globe-70518179/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb E14 WS globe 470lm"
     },
     "endpoint": 242,
     "firmware": "1.1.20",
@@ -74642,11 +74534,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb GU10 W 400lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/jo/en/catalog/products/80365270/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb GU10 W 400lm"
     },
     "endpoint": 1,
     "firmware": "0x23094631",
@@ -74686,11 +74574,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb GU10 W 400lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/jo/en/catalog/products/80365270/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb GU10 W 400lm"
     },
     "endpoint": 242,
     "firmware": "0x23094631",
@@ -75551,11 +75435,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb GU10 WW 345lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/pt/en/p/tradfri-remote-control-kit-white-spectrum-20495910/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb GU10 WW 345lm"
     },
     "endpoint": 1,
     "firmware": "1.0.42",
@@ -75800,11 +75680,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb GU10 WW 345lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/pt/en/p/tradfri-remote-control-kit-white-spectrum-20495910/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb GU10 WW 345lm"
     },
     "endpoint": 242,
     "firmware": "1.0.42",
@@ -76452,11 +76328,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb GU10 WW 400lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/gb/en/p/tradfri-led-bulb-gu10-400-lumen-wireless-dimmable-warm-white-60420041/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb GU10 WW 400lm"
     },
     "endpoint": 1,
     "firmware": "2.3.093",
@@ -77024,11 +76896,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI bulb GU10 WW 400lm",
-      "manufacturer": {
-        "url": "https://www.ikea.com/gb/en/p/tradfri-led-bulb-gu10-400-lumen-wireless-dimmable-warm-white-60420041/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI bulb GU10 WW 400lm"
     },
     "endpoint": 242,
     "firmware": "2.3.093",
@@ -79438,11 +79306,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "IKEA of Sweden",
-      "checked_model": "TRADFRI remote control",
-      "manufacturer": {
-        "url": "https://www.ikea.com/nl/en/p/tradfri-remote-control-30443124/",
-        "confidence": "high"
-      }
+      "checked_model": "TRADFRI remote control"
     },
     "endpoint": 1,
     "firmware": "24.4.5",
@@ -89516,11 +89380,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "innr",
-      "checked_model": "RB 285 C",
-      "manufacturer": {
-        "url": "https://www.innr.com/en/product/smart-bulb-colour-e27/",
-        "confidence": "high"
-      }
+      "checked_model": "RB 285 C"
     },
     "endpoint": 1,
     "firmware": "2.0",
@@ -89962,11 +89822,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "innr",
-      "checked_model": "RB 285 C",
-      "manufacturer": {
-        "url": "https://www.innr.com/en/product/smart-bulb-colour-e27/",
-        "confidence": "high"
-      }
+      "checked_model": "RB 285 C"
     },
     "endpoint": 242,
     "firmware": "2.0",
@@ -91739,11 +91595,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "innr",
-      "checked_model": "SP 222",
-      "manufacturer": {
-        "url": "https://www.innr.com/en/product/smart-plug-zigbee30/",
-        "confidence": "high"
-      }
+      "checked_model": "SP 222"
     },
     "endpoint": 1,
     "firmware": "2.1",
@@ -92369,11 +92221,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "innr",
-      "checked_model": "SP 222",
-      "manufacturer": {
-        "url": "https://www.innr.com/en/product/smart-plug-zigbee30/",
-        "confidence": "high"
-      }
+      "checked_model": "SP 222"
     },
     "endpoint": 242,
     "firmware": "2.1",
@@ -92399,11 +92247,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "innr",
-      "checked_model": "SP 222",
-      "manufacturer": {
-        "url": "https://www.innr.com/en/product/smart-plug-zigbee30/",
-        "confidence": "high"
-      }
+      "checked_model": "SP 222"
     },
     "endpoint": 1,
     "firmware": "2.7",
@@ -93072,11 +92916,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "innr",
-      "checked_model": "SP 222",
-      "manufacturer": {
-        "url": "https://www.innr.com/en/product/smart-plug-zigbee30/",
-        "confidence": "high"
-      }
+      "checked_model": "SP 222"
     },
     "endpoint": 242,
     "firmware": "2.7",
@@ -119439,11 +119279,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "LUMI",
-      "checked_model": "lumi.remote.cagl02",
-      "manufacturer": {
-        "url": "https://www.aqara.com/aqara_qube_t1_pro_overview",
-        "confidence": "high"
-      }
+      "checked_model": "lumi.remote.cagl02"
     },
     "endpoint": 1,
     "firmware": "0x0000001c",
@@ -119481,11 +119317,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "LUMI",
-      "checked_model": "lumi.remote.cagl02",
-      "manufacturer": {
-        "url": "https://www.aqara.com/aqara_qube_t1_pro_overview",
-        "confidence": "high"
-      }
+      "checked_model": "lumi.remote.cagl02"
     },
     "endpoint": 2,
     "firmware": "0x0000001c",
@@ -119515,11 +119347,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "LUMI",
-      "checked_model": "lumi.remote.cagl02",
-      "manufacturer": {
-        "url": "https://www.aqara.com/aqara_qube_t1_pro_overview",
-        "confidence": "high"
-      }
+      "checked_model": "lumi.remote.cagl02"
     },
     "endpoint": 3,
     "firmware": "0x0000001c",
@@ -119623,7 +119451,11 @@
         "confidence": "high"
       },
       "checked_manufacturer": "LUMI",
-      "checked_model": "lumi.sensor_magnet"
+      "checked_model": "lumi.sensor_magnet",
+      "manufacturer": {
+        "url": "https://item.mi.com/product/5010.html",
+        "confidence": "high"
+      }
     },
     "endpoint": 1,
     "firmware": null,
@@ -126809,11 +126641,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Philips",
-      "checked_model": "5060731P7_01",
-      "manufacturer": {
-        "url": "https://www.philips-hue.com/en-gb/p/-t/5060731P7",
-        "confidence": "high"
-      }
+      "checked_model": "5060731P7_01"
     },
     "endpoint": 11,
     "firmware": "0x01002900",
@@ -126853,11 +126681,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Philips",
-      "checked_model": "5060731P7_01",
-      "manufacturer": {
-        "url": "https://www.philips-hue.com/en-gb/p/-t/5060731P7",
-        "confidence": "high"
-      }
+      "checked_model": "5060731P7_01"
     },
     "endpoint": 242,
     "firmware": "0x01002900",
@@ -127584,11 +127408,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Philips",
-      "checked_model": "LCT024",
-      "manufacturer": {
-        "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-play-light-bar-single-pack/7820130U7",
-        "confidence": "high"
-      }
+      "checked_model": "LCT024"
     },
     "endpoint": 11,
     "firmware": "0x01002800",
@@ -127695,11 +127515,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Philips",
-      "checked_model": "LCT024",
-      "manufacturer": {
-        "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-play-light-bar-single-pack/7820130U7",
-        "confidence": "high"
-      }
+      "checked_model": "LCT024"
     },
     "endpoint": 242,
     "firmware": "0x01002800",
@@ -127725,11 +127541,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Philips",
-      "checked_model": "LTW010",
-      "manufacturer": {
-        "url": "https://www.philips-hue.com/en-gb/p/-/8719514291256",
-        "confidence": "high"
-      }
+      "checked_model": "LTW010"
     },
     "endpoint": 11,
     "firmware": "0x01001100",
@@ -127815,11 +127627,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Philips",
-      "checked_model": "LTW010",
-      "manufacturer": {
-        "url": "https://www.philips-hue.com/en-gb/p/-/8719514291256",
-        "confidence": "high"
-      }
+      "checked_model": "LTW010"
     },
     "endpoint": 242,
     "firmware": "0x01001100",
@@ -127959,11 +127767,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Philips",
-      "checked_model": "RWL021",
-      "manufacturer": {
-        "url": "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157",
-        "confidence": "high"
-      }
+      "checked_model": "RWL021"
     },
     "endpoint": 1,
     "firmware": "0x43007305",
@@ -127998,11 +127802,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Philips",
-      "checked_model": "RWL021",
-      "manufacturer": {
-        "url": "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157",
-        "confidence": "high"
-      }
+      "checked_model": "RWL021"
     },
     "endpoint": 2,
     "firmware": "0x43007305",
@@ -128036,11 +127836,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Philips",
-      "checked_model": "SML001",
-      "manufacturer": {
-        "url": "https://www2.meethue.com/en-us/p/hue-motion-sensor/046677473389",
-        "confidence": "high"
-      }
+      "checked_model": "SML001"
     },
     "endpoint": 1,
     "firmware": "0x43007401",
@@ -128076,11 +127872,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Philips",
-      "checked_model": "SML001",
-      "manufacturer": {
-        "url": "https://www2.meethue.com/en-us/p/hue-motion-sensor/046677473389",
-        "confidence": "high"
-      }
+      "checked_model": "SML001"
     },
     "endpoint": 2,
     "firmware": "0x43007401",
@@ -128115,11 +127907,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Philips",
-      "checked_model": "SML002",
-      "manufacturer": {
-        "url": "https://www2.meethue.com/en-us/p/hue-outdoor-sensor/046677541736",
-        "confidence": "high"
-      }
+      "checked_model": "SML002"
     },
     "endpoint": 1,
     "firmware": "0x43007305",
@@ -128155,11 +127943,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Philips",
-      "checked_model": "SML002",
-      "manufacturer": {
-        "url": "https://www2.meethue.com/en-us/p/hue-outdoor-sensor/046677541736",
-        "confidence": "high"
-      }
+      "checked_model": "SML002"
     },
     "endpoint": 2,
     "firmware": "0x43007305",
@@ -132398,11 +132182,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Schneider Electric",
-      "checked_model": "PUCK/SHUTTER/1",
-      "manufacturer": {
-        "url": "https://www.se.com/ww/en/product/CCT5015-0001/wiser-micro-module-blinds-shutters/",
-        "confidence": "high"
-      }
+      "checked_model": "PUCK/SHUTTER/1"
     },
     "endpoint": 5,
     "firmware": "003.000.000 R",
@@ -132847,11 +132627,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "Schneider Electric",
-      "checked_model": "PUCK/SHUTTER/1",
-      "manufacturer": {
-        "url": "https://www.se.com/ww/en/product/CCT5015-0001/wiser-micro-module-blinds-shutters/",
-        "confidence": "high"
-      }
+      "checked_model": "PUCK/SHUTTER/1"
     },
     "endpoint": 242,
     "firmware": "003.000.000 R",
@@ -134898,11 +134674,7 @@
         "confidence": "high"
       },
       "checked_manufacturer": "sengled",
-      "checked_model": "E21-N1EA",
-      "manufacturer": {
-        "url": "https://us.sengled.com/products/sengled-smart-led-with-motion-sensor-par38-bulb",
-        "confidence": "high"
-      }
+      "checked_model": "E21-N1EA"
     },
     "endpoint": 1,
     "firmware": null,
