@@ -3,33 +3,33 @@
   <title>SONOFF: Zigbee Capabilities Database</title>
   <id>https://zigbee.solgaard.uk/feeds/sonoff</id>
   <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF"/>
-  <updated>2027-01-01T08:26:32.691Z</updated>
+  <updated>2027-01-01T08:27:16.813Z</updated>
   <entry>
     <title>Single press can be set to send Toggle: New firmware seen: verification pending</title>
     <id>https://zigbee.solgaard.uk/#sonoff-snzb-01m-toggle-toggle-candidate</id>
     <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF#improving"/>
-    <updated>2027-01-01T08:26:32.691Z</updated>
+    <updated>2027-01-01T08:27:16.813Z</updated>
     <summary>A single press alternates On and Off instead of sending Toggle, so the first press after the light was switched elsewhere does nothing.</summary>
   </entry>
   <entry>
     <title>Binding switches lights: Confirmed by one owner</title>
     <id>https://zigbee.solgaard.uk/#sonoff-snzb-01p-binding-switching-confirmed_one</id>
     <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF#improving"/>
-    <updated>2027-01-01T08:26:32.691Z</updated>
+    <updated>2027-01-01T08:27:16.813Z</updated>
     <summary>The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored).</summary>
   </entry>
   <entry>
     <title>Single press sends Toggle: New firmware seen: verification pending</title>
     <id>https://zigbee.solgaard.uk/#sonoff-snzb-01p-binding-toggle-candidate</id>
     <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF#improving"/>
-    <updated>2027-01-01T08:26:32.691Z</updated>
+    <updated>2027-01-01T08:27:16.813Z</updated>
     <summary>The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored).</summary>
   </entry>
   <entry>
     <title>Binding controls brightness: New firmware seen: verification pending</title>
     <id>https://zigbee.solgaard.uk/#sonoff-snzb-01p-binding-level-candidate</id>
     <link href="https://zigbee.solgaard.uk/manufacturers.html?m=SONOFF#improving"/>
-    <updated>2027-01-01T08:26:32.691Z</updated>
+    <updated>2027-01-01T08:27:16.813Z</updated>
     <summary>The button accepts a binding, but its presses don't reach what it's bound to (binding stored but ignored).</summary>
   </entry>
   <entry>
