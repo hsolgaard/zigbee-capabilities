@@ -3,7 +3,8 @@
 // device, as opposed to what its signature declares. Both files are built
 // by the index rebuild; this module only fetches and renders them.
 
-import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat33";
+import { CAPABILITY_DB_REPO } from "./capexplorer-constants.js?v=uat34";
+import { byFirmwareName } from "./firmware-updates.js?v=uat34";
 
 const RAW = `https://raw.githubusercontent.com/${CAPABILITY_DB_REPO}/main/data`;
 export const BEHAVIOUR_URL = `${RAW}/behaviour.json`;
@@ -123,11 +124,11 @@ export function layerKind(l) {
 }
 
 
-function layeredRow(part, mode, l) {
+function layeredRow(part, mode, l, nameOf = null) {
   const { acc, works } = layerTexts(l);
   const kind = layerKind(l);
   const cls = { good: "test-ok", warn: "test-mixed", bad: "test-bad", part: "test-mixed", none: "test-mixed" }[kind];
-  const fws = Object.entries(l.by_firmware || {})
+  const fws = Object.entries(byFirmwareName(l.by_firmware, nameOf))
     .map(([fw, f]) => {
       const t = layerTexts(f);
       return `${escapeHtml(fw)}: ${escapeHtml([t.acc, t.works].filter(Boolean).join("; "))}`;
@@ -225,13 +226,14 @@ function worksWithLink(dev) {
   return `<p class="small"><a href="works-together.html?${escapeHtml(q.toString())}">See everything it works with &rarr;</a></p>`;
 }
 
-/** "Tested by users" panel for a device card; empty string when nobody has tested it. */
-export function bindingTestsHtml(dev) {
+/** "Tested by users" panel for a device card; empty string when nobody has
+ *  tested it. nameOf shows each firmware by the device's own name. */
+export function bindingTestsHtml(dev, { nameOf = null } = {}) {
   if (!dev) return "";
   if (dev.binding || dev.controlled_by) {
     const rows = [];
     for (const part of ["binding", "controlled_by"])
-      for (const mode of ["direct", "group"]) if (dev[part] && dev[part][mode]) rows.push(layeredRow(part, mode, dev[part][mode]));
+      for (const mode of ["direct", "group"]) if (dev[part] && dev[part][mode]) rows.push(layeredRow(part, mode, dev[part][mode], nameOf));
     if (rows.length)
       return `<div class="tests-panel"><div class="tests-head"><strong>Binding results</strong>
         <span class="muted">two kinds of evidence: whether the device accepted the binding (read from its own binding table), and whether it worked when owners tried it</span></div>
@@ -241,7 +243,7 @@ export function bindingTestsHtml(dev) {
     .filter((k) => dev[k] && dev[k].counts)
     .map((k) => {
       const b = dev[k];
-      const fws = Object.entries(b.by_firmware || {})
+      const fws = Object.entries(byFirmwareName(b.by_firmware, nameOf))
         .map(([fw, c]) => `${escapeHtml(fw)}: ${escapeHtml(countsText(c))}`)
         .join(" · ");
       const ok = Object.keys(b.counts).every((r) => r === "works");
