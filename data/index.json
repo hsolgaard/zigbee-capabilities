@@ -748,6 +748,72 @@
     "homes": 1
   },
   {
+    "manufacturer_slug": "tz3000-1kmurvlx",
+    "model_slug": "ts0043",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x00000044",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2027-01-01T16:27:00.233Z",
+    "first_seen": "2027-01-01T16:27:00.233Z",
+    "manufacturer": "_TZ3000_1kmurvlx",
+    "model": "TS0043",
+    "in_clusters": [
+      "0x0000",
+      "0x0001",
+      "0x0006",
+      "0xe000"
+    ],
+    "out_clusters": [
+      "0x000a",
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "tz3000-1kmurvlx",
+    "model_slug": "ts0043",
+    "references": null,
+    "endpoint": 2,
+    "firmware": "0x00000044",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2027-01-01T16:27:00.233Z",
+    "first_seen": "2027-01-01T16:27:00.233Z",
+    "manufacturer": "_TZ3000_1kmurvlx",
+    "model": "TS0043",
+    "in_clusters": [
+      "0x0006"
+    ],
+    "out_clusters": [],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "tz3000-1kmurvlx",
+    "model_slug": "ts0043",
+    "references": null,
+    "endpoint": 3,
+    "firmware": "0x00000044",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2027-01-01T16:27:00.233Z",
+    "first_seen": "2027-01-01T16:27:00.233Z",
+    "manufacturer": "_TZ3000_1kmurvlx",
+    "model": "TS0043",
+    "in_clusters": [
+      "0x0006"
+    ],
+    "out_clusters": [],
+    "clusters": {},
+    "homes": 1
+  },
+  {
     "manufacturer_slug": "tz3000-1obwwnmq",
     "model_slug": "ts011f",
     "references": {
@@ -169226,7 +169292,11 @@
   {
     "manufacturer_slug": "third-reality-inc",
     "model_slug": "3rcb1095z",
-    "references": null,
+    "references": {
+      "blakadder": null,
+      "checked_manufacturer": "Third Reality, Inc",
+      "checked_model": "3RCB1095Z"
+    },
     "endpoint": 1,
     "firmware": "0x00000006",
     "scan_count": 1,
@@ -172665,6 +172735,61 @@
         "attributes_confirmed": []
       }
     },
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "third-reality-inc",
+    "model_slug": "3rwp01073z",
+    "references": null,
+    "endpoint": 1,
+    "firmware": "0x0000003e",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2027-01-01T16:27:00.359Z",
+    "first_seen": "2027-01-01T16:27:00.359Z",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RWP01073Z",
+    "in_clusters": [
+      "0x0000",
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0702",
+      "0x0b04",
+      "0xff03"
+    ],
+    "out_clusters": [
+      "0x0019"
+    ],
+    "clusters": {},
+    "homes": 1
+  },
+  {
+    "manufacturer_slug": "third-reality-inc",
+    "model_slug": "3rwp01073z",
+    "references": null,
+    "endpoint": 2,
+    "firmware": "0x0000003e",
+    "scan_count": 1,
+    "installations": 1,
+    "schema": 2,
+    "last_seen": "2027-01-01T16:27:00.359Z",
+    "first_seen": "2027-01-01T16:27:00.359Z",
+    "manufacturer": "Third Reality, Inc",
+    "model": "3RWP01073Z",
+    "in_clusters": [
+      "0x0003",
+      "0x0004",
+      "0x0005",
+      "0x0006",
+      "0x0702",
+      "0x0b04",
+      "0xff03"
+    ],
+    "out_clusters": [],
+    "clusters": {},
     "homes": 1
   },
   {
