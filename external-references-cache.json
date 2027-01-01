@@ -1689,6 +1689,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Schneider Electric|PUCK/SHUTTER/1": {
+      "searched_at": "2027-01-01",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Schneider Electric|W599501": {
       "searched_at": "2026-12-04",
       "manufacturer_candidate": null,
@@ -2790,5 +2795,5 @@
       "shop": false
     }
   },
-  "generated_at": "2027-01-01T08:36:03.632Z"
+  "generated_at": "2027-01-01T12:36:25.342Z"
 }

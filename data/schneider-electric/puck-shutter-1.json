@@ -961,5 +961,18 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": {
+      "url": "https://zigbee.blakadder.com/Schneider_Electric_W50150.html",
+      "match_method": "vendor_model_exact",
+      "confidence": "high"
+    },
+    "checked_manufacturer": "Schneider Electric",
+    "checked_model": "PUCK/SHUTTER/1",
+    "manufacturer": {
+      "url": "https://www.se.com/ww/en/product/CCT5015-0001/wiser-micro-module-blinds-shutters/",
+      "confidence": "high"
+    }
   }
 }
