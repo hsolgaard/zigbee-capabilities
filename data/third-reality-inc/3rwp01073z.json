@@ -138,5 +138,10 @@
       "out_clusters": [],
       "clusters": {}
     }
+  },
+  "references": {
+    "blakadder": null,
+    "checked_manufacturer": "Third Reality, Inc",
+    "checked_model": "3RWP01073Z"
   }
 }
