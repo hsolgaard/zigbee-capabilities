@@ -2204,6 +2204,11 @@
       "manufacturer_candidate": null,
       "buy_candidate": null
     },
+    "Third Reality, Inc|3RCB1095Z": {
+      "searched_at": "2027-01-01",
+      "manufacturer_candidate": null,
+      "buy_candidate": null
+    },
     "Third Reality, Inc|3RDP01072Z": {
       "searched_at": "2026-12-10",
       "manufacturer_candidate": null,
@@ -2812,7 +2817,11 @@
     "https://www.se.com/ww/en/product/CCT5015-0001/wiser-micro-module-blinds-shutters/": {
       "title": "Country Selector",
       "shop": true
+    },
+    "https://itead.cc/product/sonoff-switchman-zigbee-smart-wall-switch-zbm5/": {
+      "title": "SONOFF SwitchMan Zigbee Smart Wall Switch - ZBM5",
+      "shop": true
     }
   },
-  "generated_at": "2027-01-01T17:17:05.171Z"
+  "generated_at": "2027-01-01T17:20:26.204Z"
 }
