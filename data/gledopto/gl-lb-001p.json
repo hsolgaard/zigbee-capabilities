@@ -606,6 +606,11 @@
       "confidence": "high"
     },
     "checked_manufacturer": "GLEDOPTO",
-    "checked_model": "GL-LB-001P"
+    "checked_model": "GL-LB-001P",
+    "manufacturer": {
+      "url": "https://www.gledopto.com/GL-LB-001P.html",
+      "confidence": "high",
+      "source": "vendor_search"
+    }
   }
 }

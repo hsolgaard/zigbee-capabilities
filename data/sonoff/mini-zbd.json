@@ -118,6 +118,11 @@
   "references": {
     "blakadder": null,
     "checked_manufacturer": "SONOFF",
-    "checked_model": "MINI-ZBD"
+    "checked_model": "MINI-ZBD",
+    "manufacturer": {
+      "url": "https://sonoff.tech/en-us/products/sonoff-mini-dry-zigbee-dry-contact-smart-switch-mini-zbd",
+      "confidence": "high",
+      "source": "vendor_search"
+    }
   }
 }

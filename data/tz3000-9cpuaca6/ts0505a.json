@@ -710,6 +710,10 @@
       "confidence": "high"
     },
     "checked_manufacturer": "_TZ3000_9cpuaca6",
-    "checked_model": "TS0505A"
+    "checked_model": "TS0505A",
+    "manufacturer": {
+      "url": "https://www.lidl.com/",
+      "confidence": "high"
+    }
   }
 }

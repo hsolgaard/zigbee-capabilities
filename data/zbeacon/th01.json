@@ -160,6 +160,11 @@
   "references": {
     "blakadder": null,
     "checked_manufacturer": "Zbeacon",
-    "checked_model": "TH01"
+    "checked_model": "TH01",
+    "manufacturer": {
+      "url": "https://sonoff.tech/en-us/products/snzb-02wd-ip65-zigbee-lcd-smart-temperature-humidity-sensor",
+      "confidence": "high",
+      "source": "vendor_search"
+    }
   }
 }
