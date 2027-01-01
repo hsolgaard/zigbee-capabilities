@@ -132391,7 +132391,19 @@
   {
     "manufacturer_slug": "schneider-electric",
     "model_slug": "puck-shutter-1",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Schneider_Electric_W50150.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Schneider Electric",
+      "checked_model": "PUCK/SHUTTER/1",
+      "manufacturer": {
+        "url": "https://www.se.com/ww/en/product/CCT5015-0001/wiser-micro-module-blinds-shutters/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 5,
     "firmware": "003.000.000 R",
     "scan_count": 1,
@@ -132828,7 +132840,19 @@
   {
     "manufacturer_slug": "schneider-electric",
     "model_slug": "puck-shutter-1",
-    "references": null,
+    "references": {
+      "blakadder": {
+        "url": "https://zigbee.blakadder.com/Schneider_Electric_W50150.html",
+        "match_method": "vendor_model_exact",
+        "confidence": "high"
+      },
+      "checked_manufacturer": "Schneider Electric",
+      "checked_model": "PUCK/SHUTTER/1",
+      "manufacturer": {
+        "url": "https://www.se.com/ww/en/product/CCT5015-0001/wiser-micro-module-blinds-shutters/",
+        "confidence": "high"
+      }
+    },
     "endpoint": 242,
     "firmware": "003.000.000 R",
     "scan_count": 1,

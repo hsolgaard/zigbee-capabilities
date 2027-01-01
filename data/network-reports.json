@@ -1,6 +1,6 @@
 {
   "reports": 14,
-  "superseded": 2,
+  "superseded": 3,
   "by_coordinator": {
     "Generic Zigbee Coordinator (EZSP)|6.10.9.0 build 464": {
       "reports": 1,
@@ -25,7 +25,7 @@
     "Nabu Casa Home Assistant Connect ZBT-2|7.5.1.0 build 0 (20260224005837)": {
       "reports": 1,
       "devices": 58,
-      "address_changes": 15
+      "address_changes": 28
     },
     "Nabu Casa Home Assistant Connect ZBT-2|unknown": {
       "reports": 3,
@@ -1335,12 +1335,12 @@
     "Signify Netherlands B.V.|SML003": {
       "devices": 12,
       "devices_with_changes": 2,
-      "address_changes": 6,
+      "address_changes": 7,
       "by_firmware": {
         "0x02005501": {
           "devices": 6,
           "devices_with_changes": 2,
-          "address_changes": 6
+          "address_changes": 7
         },
         "0x02003506": {
           "devices": 6,
@@ -1800,13 +1800,13 @@
     },
     "_TZ3210_rcggc0ys|TS0505B": {
       "devices": 30,
-      "devices_with_changes": 0,
-      "address_changes": 0,
+      "devices_with_changes": 1,
+      "address_changes": 1,
       "by_firmware": {
         "0x00000064": {
           "devices": 30,
-          "devices_with_changes": 0,
-          "address_changes": 0
+          "devices_with_changes": 1,
+          "address_changes": 1
         }
       }
     },
@@ -2079,13 +2079,13 @@
     },
     "eWeLink|TH01": {
       "devices": 14,
-      "devices_with_changes": 4,
-      "address_changes": 6,
+      "devices_with_changes": 5,
+      "address_changes": 17,
       "by_firmware": {
         "unknown": {
           "devices": 14,
-          "devices_with_changes": 4,
-          "address_changes": 6
+          "devices_with_changes": 5,
+          "address_changes": 17
         }
       }
     },
