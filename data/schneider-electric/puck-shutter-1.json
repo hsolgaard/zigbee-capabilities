@@ -969,10 +969,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "Schneider Electric",
-    "checked_model": "PUCK/SHUTTER/1",
-    "manufacturer": {
-      "url": "https://www.se.com/ww/en/product/CCT5015-0001/wiser-micro-module-blinds-shutters/",
-      "confidence": "high"
-    }
+    "checked_model": "PUCK/SHUTTER/1"
   }
 }

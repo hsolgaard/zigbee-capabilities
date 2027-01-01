@@ -245,10 +245,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "Philips",
-    "checked_model": "RWL021",
-    "manufacturer": {
-      "url": "https://www2.meethue.com/en-gb/p/hue-dimmer-switch/8718696743157",
-      "confidence": "high"
-    }
+    "checked_model": "RWL021"
   }
 }

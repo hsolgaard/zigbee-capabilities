@@ -124,10 +124,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "IKEA of Sweden",
-    "checked_model": "TRADFRI bulb GU10 W 400lm",
-    "manufacturer": {
-      "url": "https://www.ikea.com/jo/en/catalog/products/80365270/",
-      "confidence": "high"
-    }
+    "checked_model": "TRADFRI bulb GU10 W 400lm"
   }
 }

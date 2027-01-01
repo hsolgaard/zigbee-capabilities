@@ -285,10 +285,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "Philips",
-    "checked_model": "LCT024",
-    "manufacturer": {
-      "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-play-light-bar-single-pack/7820130U7",
-      "confidence": "high"
-    }
+    "checked_model": "LCT024"
   }
 }

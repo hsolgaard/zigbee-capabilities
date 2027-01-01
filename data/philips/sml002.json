@@ -127,10 +127,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "Philips",
-    "checked_model": "SML002",
-    "manufacturer": {
-      "url": "https://www2.meethue.com/en-us/p/hue-outdoor-sensor/046677541736",
-      "confidence": "high"
-    }
+    "checked_model": "SML002"
   }
 }

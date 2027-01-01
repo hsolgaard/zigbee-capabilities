@@ -154,10 +154,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "LUMI",
-    "checked_model": "lumi.remote.cagl02",
-    "manufacturer": {
-      "url": "https://www.aqara.com/aqara_qube_t1_pro_overview",
-      "confidence": "high"
-    }
+    "checked_model": "lumi.remote.cagl02"
   }
 }

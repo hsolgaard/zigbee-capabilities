@@ -125,10 +125,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "IKEA of Sweden",
-    "checked_model": "TRADFRI remote control",
-    "manufacturer": {
-      "url": "https://www.ikea.com/nl/en/p/tradfri-remote-control-30443124/",
-      "confidence": "high"
-    }
+    "checked_model": "TRADFRI remote control"
   }
 }

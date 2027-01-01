@@ -1373,10 +1373,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "_TZ3000_vsasbzkf",
-    "checked_model": "TS0003",
-    "manufacturer": {
-      "url": "https://expo.tuya.com/product/907020",
-      "confidence": "high"
-    }
+    "checked_model": "TS0003"
   }
 }

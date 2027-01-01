@@ -856,10 +856,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "sengled",
-    "checked_model": "E21-N1EA",
-    "manufacturer": {
-      "url": "https://us.sengled.com/products/sengled-smart-led-with-motion-sensor-par38-bulb",
-      "confidence": "high"
-    }
+    "checked_model": "E21-N1EA"
   }
 }

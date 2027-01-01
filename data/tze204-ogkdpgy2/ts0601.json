@@ -321,10 +321,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "_TZE204_ogkdpgy2",
-    "checked_model": "TS0601",
-    "manufacturer": {
-      "url": "https://expo.tuya.com/product/842277",
-      "confidence": "high"
-    }
+    "checked_model": "TS0601"
   }
 }

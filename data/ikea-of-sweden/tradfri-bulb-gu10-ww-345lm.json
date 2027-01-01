@@ -580,10 +580,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "IKEA of Sweden",
-    "checked_model": "TRADFRI bulb GU10 WW 345lm",
-    "manufacturer": {
-      "url": "https://www.ikea.com/pt/en/p/tradfri-remote-control-kit-white-spectrum-20495910/",
-      "confidence": "high"
-    }
+    "checked_model": "TRADFRI bulb GU10 WW 345lm"
   }
 }

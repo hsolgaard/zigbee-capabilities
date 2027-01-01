@@ -124,10 +124,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "_TZE200_dwcarsat",
-    "checked_model": "TS0601",
-    "manufacturer": {
-      "url": "https://expo.tuya.com/product/943029",
-      "confidence": "high"
-    }
+    "checked_model": "TS0601"
   }
 }

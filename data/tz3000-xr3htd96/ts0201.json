@@ -148,10 +148,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "_TZ3000_xr3htd96",
-    "checked_model": "TS0201",
-    "manufacturer": {
-      "url": "https://expo.tuya.com/product/897026",
-      "confidence": "high"
-    }
+    "checked_model": "TS0201"
   }
 }

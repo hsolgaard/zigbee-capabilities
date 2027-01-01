@@ -1632,10 +1632,6 @@
       "confidence": "high"
     },
     "checked_manufacturer": "IKEA of Sweden",
-    "checked_model": "TRADFRI bulb E14 WS globe 470lm",
-    "manufacturer": {
-      "url": "https://www.ikea.com/se/en/p/tradfri-led-bulb-e14-470-lumen-smart-wireless-dimmable-white-spectrum-globe-70518179/",
-      "confidence": "high"
-    }
+    "checked_model": "TRADFRI bulb E14 WS globe 470lm"
   }
 }
