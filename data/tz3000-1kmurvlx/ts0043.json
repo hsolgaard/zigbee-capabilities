@@ -1,0 +1,134 @@
+{
+  "observations": [
+    {
+      "schema": 2,
+      "manufacturer": "_TZ3000_1kmurvlx",
+      "model": "TS0043",
+      "identity": {
+        "sw_build_id": null,
+        "hw_version": null,
+        "date_code": null,
+        "registry_firmware": "0x00000044"
+      },
+      "endpoints": [
+        {
+          "endpoint": {
+            "id": 1,
+            "in_clusters": [
+              "0x0000",
+              "0x0001",
+              "0x0006",
+              "0xe000"
+            ],
+            "out_clusters": [
+              "0x000a",
+              "0x0019"
+            ]
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 2,
+            "in_clusters": [
+              "0x0006"
+            ],
+            "out_clusters": []
+          },
+          "scanned": false
+        },
+        {
+          "endpoint": {
+            "id": 3,
+            "in_clusters": [
+              "0x0006"
+            ],
+            "out_clusters": []
+          },
+          "scanned": false
+        }
+      ],
+      "provenance": {
+        "submitted_at": "2027-01-01T16:27:00.233Z",
+        "card_version": "1.20.3",
+        "source_issue": 1466
+      },
+      "installation_id": "8065ee19a93a5a2a",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.4",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "SONOFF",
+          "model": "ZBDongle-E",
+          "firmware": "7.4.4.0 build 0"
+        },
+        "card_version": "1.20.3",
+        "integration_version": "1.20.3"
+      },
+      "device": {
+        "role": "end_device",
+        "power_source": "battery",
+        "manufacturer_code": 4417,
+        "quirk": "ts0043:TuyaSmartRemote0043TOPlusA"
+      }
+    }
+  ],
+  "capabilities": {
+    "1|0x00000044": {
+      "endpoint": 1,
+      "firmware": "0x00000044",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2027-01-01T16:27:00.233Z",
+      "first_seen": "2027-01-01T16:27:00.233Z",
+      "manufacturer": "_TZ3000_1kmurvlx",
+      "model": "TS0043",
+      "in_clusters": [
+        "0x0000",
+        "0x0001",
+        "0x0006",
+        "0xe000"
+      ],
+      "out_clusters": [
+        "0x000a",
+        "0x0019"
+      ],
+      "clusters": {}
+    },
+    "2|0x00000044": {
+      "endpoint": 2,
+      "firmware": "0x00000044",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2027-01-01T16:27:00.233Z",
+      "first_seen": "2027-01-01T16:27:00.233Z",
+      "manufacturer": "_TZ3000_1kmurvlx",
+      "model": "TS0043",
+      "in_clusters": [
+        "0x0006"
+      ],
+      "out_clusters": [],
+      "clusters": {}
+    },
+    "3|0x00000044": {
+      "endpoint": 3,
+      "firmware": "0x00000044",
+      "scan_count": 1,
+      "installations": 1,
+      "schema": 2,
+      "last_seen": "2027-01-01T16:27:00.233Z",
+      "first_seen": "2027-01-01T16:27:00.233Z",
+      "manufacturer": "_TZ3000_1kmurvlx",
+      "model": "TS0043",
+      "in_clusters": [
+        "0x0006"
+      ],
+      "out_clusters": [],
+      "clusters": {}
+    }
+  }
+}
