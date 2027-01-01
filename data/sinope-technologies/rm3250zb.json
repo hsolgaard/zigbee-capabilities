@@ -1,0 +1,53 @@
+{
+  "observations": [],
+  "capabilities": {},
+  "device_answers": [
+    {
+      "kind": "device_answers",
+      "schema": 1,
+      "questions_version": 3,
+      "manufacturer": "Sinope Technologies",
+      "model": "RM3250ZB",
+      "firmware": {
+        "registry_sw_version": "0x01030300"
+      },
+      "device_type": "plug",
+      "use": "appliance",
+      "answers": {
+        "power_on": "last_state",
+        "stays_connected": "always",
+        "rejoins": "never_dropped",
+        "pairing": "first_time",
+        "responds_to_bindings": "not_bound",
+        "state_reported": "not_bound",
+        "router_quality": "not_sure",
+        "ota": "never_offered"
+      },
+      "rating": 5,
+      "context": {
+        "system": "zha",
+        "coordinator": "not_sure",
+        "owned_for": "lt_year"
+      },
+      "installation_id": "8065ee19a93a5a2a",
+      "environment": {
+        "system": "zha",
+        "ha_version": "2026.12.4",
+        "zigpy_version": "2.5.2",
+        "radio_type": "ezsp",
+        "coordinator": {
+          "manufacturer": "SONOFF",
+          "model": "ZBDongle-E",
+          "firmware": "7.4.4.0 build 0"
+        },
+        "card_version": "1.20.3",
+        "integration_version": "1.20.3"
+      },
+      "card_version": "1.20.3",
+      "provenance": {
+        "submitted_at": "2027-01-01T16:41:53.920Z",
+        "source_issue": 1471
+      }
+    }
+  ]
+}
